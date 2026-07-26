@@ -40,14 +40,29 @@ export {
   sampleChanceXg,
   summarizeMatchStats,
   chaseIntensity,
+  identityPhaseProfile,
+  identityChanceBias,
 } from "./chance-model.js";
 export {
   buildSquadSynergy,
   setSimPartnershipPairs,
   synergyChanceBoost,
+  synergySimModifiers,
   type SquadSynergy,
+  type SynergySimModifiers,
   type SimPartnershipPair,
 } from "./synergy-graph.js";
+export { resolveOpenPlayChain } from "./open-play-chain.js";
+export {
+  buildMatchSummary,
+  formatMatchSummaryLines,
+  scoreXgPosture,
+  matchPeriodId,
+  openPlayCauseForIdentity,
+} from "./match-story.js";
+export { buildChemistryBrief, linkHintsForCandidate } from "./chemistry-brief.js";
+export { identityFormationBias, chaseFormationForIdentity } from "./identity-tactics.js";
+export { pickRivalIdentity, withRivalIdentity } from "./rival-identity.js";
 export {
   derivePlayerTraits,
   buildPersonaMap,

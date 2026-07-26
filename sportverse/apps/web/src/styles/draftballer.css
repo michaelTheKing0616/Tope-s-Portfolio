@@ -2611,6 +2611,65 @@ body:has(.db-root) {
   letter-spacing: 0.04em;
 }
 
+.db-fixture-report {
+  display: block;
+  grid-column: 1 / -1;
+  margin: 0.15rem 0 0.35rem;
+  padding-left: 0.15rem;
+  color: var(--db-muted, #9aa4b2);
+  font-size: 0.72rem;
+  line-height: 1.35;
+}
+
+.db-match-report {
+  margin: 12px 0;
+}
+
+.db-match-report__body {
+  margin-top: 8px;
+  display: grid;
+  gap: 6px;
+}
+
+.db-match-report__line {
+  margin: 0;
+  color: var(--db-muted, #9aa4b2);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.db-chem-links {
+  margin: 0 0 12px;
+  padding-left: 1.1rem;
+  font-size: 0.85rem;
+  color: var(--db-muted, #9aa4b2);
+}
+
+.db-chem-kind {
+  opacity: 0.75;
+  font-size: 0.75rem;
+}
+
+.db-chem-channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 0.75rem;
+  color: var(--db-muted, #9aa4b2);
+}
+
+.db-chem-channels strong {
+  color: var(--db-gold, #d4af37);
+  font-weight: 700;
+}
+
+.db-link-hint {
+  margin: 4px 0 0;
+  font-size: 0.75rem;
+  color: var(--db-gold, #d4af37);
+  line-height: 1.35;
+}
+
 /* Key moments — matchday badges, capped list */
 .db-moments-list {
   list-style: none;

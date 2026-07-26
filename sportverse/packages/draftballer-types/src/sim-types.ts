@@ -117,6 +117,11 @@ export type ExtendedMatchEventType =
   | "penalty_goal"
   | "penalty_miss";
 
+/** How a chance/goal arose — Layer 2 story tag (never alters Dixon–Coles). */
+export type ChanceCause = "build_up" | "transition" | "set_piece" | "chaos";
+
+export type MatchPeriodId = "p1" | "p2" | "p3" | "p4";
+
 export interface ExtendedMatchEvent {
   minute: number;
   type: ExtendedMatchEventType;
@@ -125,7 +130,33 @@ export interface ExtendedMatchEvent {
   text: string;
   /** Hidden chance quality for narrative / UI (not shown as raw xG by default). */
   xg?: number;
+  /** Causal tag for structured match summaries. */
+  cause?: ChanceCause;
 }
+
+/** Periodized pulse — 0–20 / 21–45 / 46–70 / 71–90. */
+export interface MatchPeriodPulse {
+  id: MatchPeriodId;
+  label: string;
+  possessionHome: number;
+  possessionAway: number;
+  xGHome: number;
+  xGAway: number;
+  shotsHome: number;
+  shotsAway: number;
+}
+
+/** Short structured match report (not an essay). */
+export interface MatchSummary {
+  lede: string;
+  turningPoint?: string;
+  response?: string;
+  decisive?: string;
+  footer?: string;
+}
+
+/** Scoreline vs chance quality — explains variance without accusing scripting. */
+export type ScoreXgPosture = "clinical" | "wasteful" | "smash_and_grab" | "even";
 
 /** Pre-match synergy pulse for the spectator story. */
 export interface MatchSynergyPulse {
@@ -145,6 +176,8 @@ export interface MatchPulseStats {
   shotsAway: number;
   bigChancesHome: number;
   bigChancesAway: number;
+  /** Optional period breakdown for structured summaries. */
+  periods?: MatchPeriodPulse[];
 }
 
 export interface MatchResultV2 {
@@ -173,6 +206,8 @@ export interface MatchResultV2 {
   matchStats?: MatchPulseStats;
   /** Layer 2 synergy graph summary (links / chemistry feel). */
   synergyPulse?: MatchSynergyPulse;
+  /** Short structured match report from periodized telemetry. */
+  matchSummary?: MatchSummary;
 }
 
 export interface FormationSlotDef {

@@ -1,3 +1,13 @@
+/**
+ * Display / hub chemistry helpers.
+ *
+ * Ownership split (do not collapse these):
+ * - **rating-engine `computeChemistryBonus`** — squad OVR badge only.
+ * - **match-sim `buildSquadSynergy` / `synergySimModifiers`** — Layer-2 sim feel.
+ * - **match-sim `buildChemistryBrief`** — player-facing sim chemistry panel.
+ *
+ * The `multiplier` below is UI flavour only and must never feed Dixon–Coles λ/μ.
+ */
 import type { RatedPlayerCard } from "@sportverse/draftballer-types";
 import { computeChemistryBonus, setPartnershipPairs, type PartnershipPair } from "@sportverse/rating-engine";
 
@@ -11,6 +21,7 @@ export interface ChemistryLink {
 export interface SquadChemistryResult {
   score: number;
   links: ChemistryLink[];
+  /** Display-only; never pass into match goal rates. */
   multiplier: number;
 }
 

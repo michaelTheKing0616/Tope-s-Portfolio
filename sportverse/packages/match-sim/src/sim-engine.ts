@@ -52,7 +52,7 @@ import {
   consumeGoalSlot,
   dueGoalSlot,
   emptyPhaseStats,
-  identityChanceBias,
+  identityPhaseProfile,
   isBigChance,
   sampleChanceXg,
   scheduleGoalMinutes,
@@ -65,7 +65,7 @@ import {
 import {
   buildSquadSynergy,
   pickLinkedScorer,
-  synergyChanceBoost,
+  synergySimModifiers,
 } from "./synergy-graph.js";
 import {
   buildPersonaMap,
@@ -75,7 +75,17 @@ import {
   type PlayerMatchPersona,
 } from "./player-traits.js";
 import { pickSetPieceKind, resolveSetPiece, shouldTriggerSetPiece } from "./set-piece.js";
+import { resolveOpenPlayChain } from "./open-play-chain.js";
+import {
+  buildMatchSummary,
+  buildPeriodPulses,
+  emptyPeriodAccumulators,
+  matchPeriodIndex,
+  openPlayCauseForIdentity,
+} from "./match-story.js";
+import { chaseFormationForIdentity, identityFormationBias } from "./identity-tactics.js";
 
+/** Phase density for Layer-2 possession loop (score targets still come from Dixon–Coles). */
 const PHASES = 85;
 const MOMENTUM_DECAY = 0.92;
 
@@ -198,6 +208,13 @@ export function simulateMatchV2(
   const weather = resolveWeather(config.weather, rng);
   const formHome = config.formationHomeId ?? (home as SimSquadInputV2).formationId ?? "4-4-2";
   const formAway = config.formationAwayId ?? (away as SimSquadInputV2).formationId ?? "4-4-2";
+  // Callers (season / H2H) should set identities per venue side; squad field is fallback.
+  const identityHome =
+    config.tacticalIdentityHome ?? (home as SimSquadInputV2).tacticalIdentity ?? "balanced";
+  const identityAway =
+    config.tacticalIdentityAway ?? (away as SimSquadInputV2).tacticalIdentity ?? "balanced";
+  const formBiasHome = identityFormationBias(identityHome, formHome);
+  const formBiasAway = identityFormationBias(identityAway, formAway);
   const statsFor = options.statsFor ?? (() => []);
 
   const homeStates = initPlayerStates(home.players, options.carryFatigueHome);
@@ -215,7 +232,7 @@ export function simulateMatchV2(
 
   const effectiveHome = home.players.map((p, i) => {
     const peakEraId = playerPeakEraId(statsFor(p.playerId));
-    const terms = computeFitTerms(era, p.attributes, homeMeta[i]!, config.tacticalIdentityHome, peakEraId);
+    const terms = computeFitTerms(era, p.attributes, homeMeta[i]!, identityHome, peakEraId);
     const slot = homeAssignments.get(p.playerId);
     const roleMod = slot ? roleFitModifier(p, slot) : 0;
     const attrs = effectiveAttributes(p.attributes, terms, 1, 1, 0, roleMod);
@@ -228,7 +245,7 @@ export function simulateMatchV2(
   });
   const effectiveAway = away.players.map((p, i) => {
     const peakEraId = playerPeakEraId(statsFor(p.playerId));
-    const terms = computeFitTerms(era, p.attributes, awayMeta[i]!, config.tacticalIdentityAway, peakEraId);
+    const terms = computeFitTerms(era, p.attributes, awayMeta[i]!, identityAway, peakEraId);
     const slot = awayAssignments.get(p.playerId);
     const roleMod = slot ? roleFitModifier(p, slot) : 0;
     const attrs = effectiveAttributes(p.attributes, terms, 1, 1, 0, roleMod);
@@ -263,10 +280,10 @@ export function simulateMatchV2(
     formationAwayId: formAway,
     homeAdvantage: config.venue.homeAdvantage,
     era,
-    tacticalIdentityHome: config.tacticalIdentityHome,
-    tacticalIdentityAway: config.tacticalIdentityAway,
-    tacticalAttackBoostHome: tacticalAttackBoost(config.tacticalIdentityHome),
-    tacticalAttackBoostAway: tacticalAttackBoost(config.tacticalIdentityAway),
+    tacticalIdentityHome: identityHome,
+    tacticalIdentityAway: identityAway,
+    tacticalAttackBoostHome: tacticalAttackBoost(identityHome),
+    tacticalAttackBoostAway: tacticalAttackBoost(identityAway),
     homeEraFriction,
     awayEraFriction,
   });
@@ -305,12 +322,15 @@ export function simulateMatchV2(
   const events: ExtendedMatchEvent[] = [];
   const zoneEvents: ZoneOverloadEvent[] = [];
   const phaseStats = emptyPhaseStats();
+  const periodAcc = emptyPeriodAccumulators();
   const homeGoalSlots = scheduleGoalMinutes(targetHomeGoals, rng);
   const awayGoalSlots = scheduleGoalMinutes(targetAwayGoals, rng);
   const homeSynergy = buildSquadSynergy(effectiveHome);
   const awaySynergy = buildSquadSynergy(effectiveAway);
-  const chemHome = synergyChanceBoost(homeSynergy);
-  const chemAway = synergyChanceBoost(awaySynergy);
+  const chemHome = synergySimModifiers(homeSynergy);
+  const chemAway = synergySimModifiers(awaySynergy);
+  const homeIdentityProfile = identityPhaseProfile(identityHome);
+  const awayIdentityProfile = identityPhaseProfile(identityAway);
   const homePersonas = buildPersonaMap(effectiveHome);
   const awayPersonas = buildPersonaMap(effectiveAway);
   const homeSpThreat = squadSetPieceThreat(homePersonas);
@@ -361,7 +381,7 @@ export function simulateMatchV2(
       homeGoals <= awayGoals - 2 &&
       homeFormationChanges < 1
     ) {
-      activeFormHome = activeFormHome === "4-4-2" ? "4-3-3" : "4-4-2";
+      activeFormHome = chaseFormationForIdentity(identityHome, activeFormHome);
       homeFormationChanges++;
       events.push({
         minute,
@@ -376,7 +396,7 @@ export function simulateMatchV2(
       awayGoals <= homeGoals - 2 &&
       awayFormationChanges < 1
     ) {
-      activeFormAway = activeFormAway === "4-4-2" ? "4-3-3" : "4-4-2";
+      activeFormAway = chaseFormationForIdentity(identityAway, activeFormAway);
       awayFormationChanges++;
       events.push({
         minute,
@@ -413,6 +433,9 @@ export function simulateMatchV2(
     const chaseHome = chaseIntensity(homeGoals - awayGoals, minute);
     const chaseAway = chaseIntensity(awayGoals - homeGoals, minute);
 
+    const pressVsHome = identityAway === "high_press" ? chemHome.pressResistance : 0;
+    const pressVsAway = identityHome === "high_press" ? chemAway.pressResistance : 0;
+
     let homePossession =
       rng() <
       sigmoid(
@@ -420,13 +443,25 @@ export function simulateMatchV2(
           (config.venue.homeAdvantage ? 0.15 : 0) +
           momentum / 200 +
           (chaseHome - chaseAway) * 1.4 +
-          (chemHome - chemAway) * 2,
+          (chemHome.retention - chemAway.retention) * 2.5 +
+          (pressVsHome - pressVsAway) * 1.2 +
+          (homeIdentityProfile.possessionBias - awayIdentityProfile.possessionBias) +
+          (formBiasHome.possessionBias - formBiasAway.possessionBias),
       );
 
-    if (homePossession) phaseStats.possessionHomePhases++;
-    else phaseStats.possessionAwayPhases++;
+    const periodIdx = matchPeriodIndex(minute);
+    const periodBucket = periodAcc[periodIdx]!;
+    if (homePossession) {
+      phaseStats.possessionHomePhases++;
+      periodBucket.possessionHome++;
+    } else {
+      phaseStats.possessionAwayPhases++;
+      periodBucket.possessionAway++;
+    }
 
-    const atkIdentity = homePossession ? config.tacticalIdentityHome : config.tacticalIdentityAway;
+    const atkIdentity = homePossession ? identityHome : identityAway;
+    const atkIdentityProfile = homePossession ? homeIdentityProfile : awayIdentityProfile;
+    const atkFormBias = homePossession ? formBiasHome : formBiasAway;
     const zone = pickPhaseZone(atkIdentity, rng);
     const atkForm = homePossession ? activeFormHome : activeFormAway;
     const defForm = homePossession ? activeFormAway : activeFormHome;
@@ -461,7 +496,7 @@ export function simulateMatchV2(
     if (
       shouldTriggerSetPiece({
         minute,
-        chase: teamChase,
+        chase: teamChase + atkIdentityProfile.setPieceBias + atkFormBias.setPieceBias,
         setPieceThreat: teamSpThreat,
         dueSoon,
         rng,
@@ -485,25 +520,31 @@ export function simulateMatchV2(
       if (homePossession) {
         phaseStats.chancesHome++;
         phaseStats.xGHome += sp.xg;
+        periodBucket.xGHome += sp.xg;
         if (sp.scored) {
           homeGoals++;
           consumeGoalSlot(slots);
           momentum += 20;
           phaseStats.shotsHome++;
+          periodBucket.shotsHome++;
         } else if (sp.xg >= 0.2) {
           phaseStats.shotsHome++;
+          periodBucket.shotsHome++;
           if (isBigChance(sp.xg)) phaseStats.bigChancesHome++;
         }
       } else {
         phaseStats.chancesAway++;
         phaseStats.xGAway += sp.xg;
+        periodBucket.xGAway += sp.xg;
         if (sp.scored) {
           awayGoals++;
           consumeGoalSlot(slots);
           momentum -= 20;
           phaseStats.shotsAway++;
+          periodBucket.shotsAway++;
         } else if (sp.xg >= 0.2) {
           phaseStats.shotsAway++;
+          periodBucket.shotsAway++;
           if (isBigChance(sp.xg)) phaseStats.bigChancesAway++;
         }
       }
@@ -512,8 +553,12 @@ export function simulateMatchV2(
 
     // Due goal slots force a chance window so goals land on-script, not 89' dumps.
     const chanceProb =
-      (dueSoon ? 0.92 : sigmoid((atk.attack * momBoost * chaos - def.defense) / 14) * weather.chanceMultiplier) *
-      (1 + teamChem);
+      (dueSoon
+        ? 0.92
+        : sigmoid((atk.attack * momBoost * chaos - def.defense) / 14) * weather.chanceMultiplier) *
+      (1 + teamChem.chanceCreation) *
+      atkIdentityProfile.chanceVolumeMult *
+      atkFormBias.chanceVolumeMult;
     if (!dueSoon && rng() > Math.min(0.95, chanceProb * 0.88)) continue;
 
     if (homePossession) phaseStats.chancesHome++;
@@ -531,74 +576,76 @@ export function simulateMatchV2(
         gk: def.gk,
         zoneMod: zMod,
         momentumBoost: momBoost,
-        identityBias: identityChanceBias(atkIdentity) + teamChase * 0.5 + teamChem * 0.4,
+        identityBias:
+          atkIdentityProfile.xgBias +
+          atkIdentityProfile.transitionXgBonus +
+          teamChase * 0.5 +
+          teamChem.chanceQuality,
         rng,
       }) + traitXgBias(scorerPersona, "open"),
     );
-    if (homePossession) phaseStats.xGHome += xg;
-    else phaseStats.xGAway += xg;
-
-    const big = isBigChance(xg);
-    if (big) {
-      if (homePossession) phaseStats.bigChancesHome++;
-      else phaseStats.bigChancesAway++;
-    }
-
-    const shotProb = dueSoon ? 0.97 : Math.min(0.96, 0.35 + xg * 1.1 + teamChase * 0.3);
-    if (rng() > shotProb) {
-      events.push({
-        minute,
-        type: big ? "big_chance" : "chance_missed",
-        team,
-        playerName: scorer.name,
-        xg,
-        text: eventCommentary(big ? "big_chance" : "chance_missed", scorer, minute, options.statsFor, xg),
-      });
-      continue;
-    }
-
-    if (homePossession) phaseStats.shotsHome++;
-    else phaseStats.shotsAway++;
 
     const teamCurrent = homePossession ? homeGoals : awayGoals;
     const teamTarget = homePossession ? targetHomeGoals : targetAwayGoals;
-    const canScore = teamCurrent < teamTarget && slots.length > 0;
-    // Convert when the slot is due, or (rarely) early if xG is huge and quota remains.
-    const convertP = dueSoon
-      ? Math.min(0.98, 0.72 + xg * 0.35)
-      : canScore && big && minute >= (slots[0] ?? 99) - 8
-        ? xg * 0.55
-        : 0;
+    const canScore =
+      teamCurrent < teamTarget &&
+      slots.length > 0 &&
+      (dueSoon || (isBigChance(xg) && minute >= (slots[0] ?? 99) - 8));
 
-    if (canScore && rng() < convertP) {
-      if (homePossession) homeGoals++;
-      else awayGoals++;
-      consumeGoalSlot(slots);
-      momentum = homePossession ? momentum + 18 + (big ? 6 : 0) : momentum - 18 - (big ? 6 : 0);
-      events.push({
-        minute,
-        type: "goal",
-        team,
-        playerName: scorer.name,
-        xg,
-        text: eventCommentary("goal", scorer, minute, options.statsFor, xg),
-      });
-      if (Math.abs(momentum) > 36) {
-        events.push({
-          minute,
-          type: "momentum_swing",
-          team,
-          text: momentumCommentary(team === "home" ? home.name! : away.name!, momentum),
-        });
+    const chain = resolveOpenPlayChain({
+      minute,
+      team,
+      attackers: atkSquad.players,
+      synergy: teamSynergy,
+      personas: teamPersonas,
+      scorer,
+      xg,
+      canScore,
+      dueSoon,
+      retentionAid: teamChem.retention,
+      cause: openPlayCauseForIdentity(atkIdentity, rng),
+      rng,
+      goalText: (s, m, x) => eventCommentary("goal", s, m, options.statsFor, x),
+      missText: (s, m, x, isBig) =>
+        eventCommentary(isBig ? "big_chance" : "chance_missed", s, m, options.statsFor, x),
+      saveText: (s, m, x, isBig) =>
+        eventCommentary(isBig ? "big_chance" : "shot_saved", s, m, options.statsFor, x),
+    });
+
+    events.push(...chain.events);
+    if (homePossession) {
+      phaseStats.xGHome += chain.xg;
+      periodBucket.xGHome += chain.xg;
+      if (isBigChance(chain.xg)) phaseStats.bigChancesHome++;
+      if (chain.shotTaken) {
+        phaseStats.shotsHome++;
+        periodBucket.shotsHome++;
+      }
+      if (chain.scored) {
+        homeGoals++;
+        consumeGoalSlot(slots);
+        momentum += 18 + (isBigChance(chain.xg) ? 6 : 0);
       }
     } else {
+      phaseStats.xGAway += chain.xg;
+      periodBucket.xGAway += chain.xg;
+      if (isBigChance(chain.xg)) phaseStats.bigChancesAway++;
+      if (chain.shotTaken) {
+        phaseStats.shotsAway++;
+        periodBucket.shotsAway++;
+      }
+      if (chain.scored) {
+        awayGoals++;
+        consumeGoalSlot(slots);
+        momentum -= 18 + (isBigChance(chain.xg) ? 6 : 0);
+      }
+    }
+    if (chain.scored && Math.abs(momentum) > 36) {
       events.push({
         minute,
-        type: big ? "big_chance" : "shot_saved",
+        type: "momentum_swing",
         team,
-        playerName: scorer.name,
-        xg,
-        text: eventCommentary(big ? "big_chance" : "shot_saved", scorer, minute, options.statsFor, xg),
+        text: momentumCommentary(team === "home" ? home.name! : away.name!, momentum),
       });
     }
 
@@ -650,7 +697,7 @@ export function simulateMatchV2(
   homeGoals = targetHomeGoals;
   awayGoals = targetAwayGoals;
 
-  const matchStats = summarizeMatchStats(phaseStats);
+  const matchStats = summarizeMatchStats(phaseStats, buildPeriodPulses(periodAcc));
   events.push({
     minute: 90,
     type: "fulltime",
@@ -699,7 +746,7 @@ export function simulateMatchV2(
     }
   }
 
-  return {
+  const resultBase = {
     homeGoals,
     awayGoals,
     homeName: home.name ?? "Your XI",
@@ -727,6 +774,11 @@ export function simulateMatchV2(
       homeHeadline: homeSynergy.headline,
       awayHeadline: awaySynergy.headline,
     },
+  };
+
+  return {
+    ...resultBase,
+    matchSummary: buildMatchSummary(resultBase, "home"),
   };
 }
 
@@ -759,6 +811,7 @@ function injectRemainingGoals(
       type: "goal",
       team: "home",
       playerName: scorer.name,
+      cause: "chaos",
       text: eventCommentary("goal", scorer, minute, statsFor),
     });
   }
@@ -771,6 +824,7 @@ function injectRemainingGoals(
       type: "goal",
       team: "away",
       playerName: scorer.name,
+      cause: "chaos",
       text: eventCommentary("goal", scorer, minute, statsFor),
     });
   }

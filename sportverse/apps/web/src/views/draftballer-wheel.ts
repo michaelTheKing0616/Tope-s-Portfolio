@@ -41,6 +41,7 @@ import { computeSquadRating } from "@sportverse/rating-engine";
 import { playerCardHtml } from "./draftballer-hub.js";
 import { bindPlayerCardBreakdownsWithPool, showDraftPickInspect } from "./draftballer-breakdown.js";
 import { submitDailyScore } from "./draftballer-daily.js";
+import { chemistryPanelHtml, linkHintHtml } from "./draftballer-chemistry.js";
 import { playDraftSound } from "../lib/draft-sound.js";
 import { mountStagedReveal } from "../lib/staged-reveal.js";
 import { bindIdentityPicker, identityPickerHtml } from "./draftballer-identity.js";
@@ -95,6 +96,7 @@ function pickBoardSectionHtml(
   selectedPickId: string | null,
   _blind: boolean,
   squadQuality: ReturnType<typeof evaluateSquadQuality>,
+  rosterCards: RatedPlayerCard[],
 ): string {
   const round = state.roster.length + 1;
   const eligible = pickBoard.filter((e) => e.eligible);
@@ -103,6 +105,7 @@ function pickBoardSectionHtml(
     eligible[0] ||
     null;
   const selectedName = selectedEntry?.card.name ?? "Select a player";
+  const hint = linkHintHtml(selectedEntry?.card ?? null, rosterCards);
 
   return `
     <section class="db-select-board">
@@ -150,6 +153,7 @@ function pickBoardSectionHtml(
         <div>
           <span class="db-label-caps">Selection</span>
           <strong class="db-select-board__name">${escapeHtml(selectedName)}</strong>
+          ${hint}
         </div>
         <button class="db-btn-pitch db-select-confirm" id="confirm-pick" type="button" ${
           !selectedEntry?.eligible ? "disabled" : ""
@@ -430,10 +434,15 @@ export function renderDraftballerWheel(root: HTMLElement, navigate: Navigate, ch
               ${state.roster.map((id) => playerCardHtml(poolMap.get(id)!, true)).join("")}
             </div>`
             }
+            ${chemistryPanelHtml(players)}
             ${identityPickerHtml("balanced")}
-            <button class="btn db-btn-pitch" id="simulate">Simulate Season</button>
-            <button class="btn btn--ghost" id="again">Spin again</button>
-            <button class="btn btn--ghost" id="hub">DRAFTBALLER Hub</button>
+            <div class="db-season-actions" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px">
+              <button class="btn db-btn-pitch" id="simulate">Simulate Season</button>
+              <button class="btn" id="mini">Run Mini League</button>
+              <button class="btn btn--ghost" id="h2h">Instant Match</button>
+              <button class="btn btn--ghost" id="again">Spin again</button>
+              <button class="btn btn--ghost" id="hub">DRAFTBALLER Hub</button>
+            </div>
           </div>
         </div>`;
       if (blind) {
@@ -451,7 +460,7 @@ export function renderDraftballerWheel(root: HTMLElement, navigate: Navigate, ch
         swapFromRef,
       );
       const getIdentity = bindIdentityPicker(root);
-      root.querySelector("#simulate")?.addEventListener("click", () => {
+      const persistWheelSquad = () => {
         saveSquadForSeason(mode, state.roster, pool, rating, "wheel", {
           seed: state.seed,
           formationId,
@@ -460,7 +469,18 @@ export function renderDraftballerWheel(root: HTMLElement, navigate: Navigate, ch
         if (mode.id.startsWith("daily-")) {
           void submitDailyScore("Guest", rating);
         }
+      };
+      root.querySelector("#simulate")?.addEventListener("click", () => {
+        persistWheelSquad();
         navigate("draftballer", "season");
+      });
+      root.querySelector("#mini")?.addEventListener("click", () => {
+        persistWheelSquad();
+        navigate("draftballer", "mini-league");
+      });
+      root.querySelector("#h2h")?.addEventListener("click", () => {
+        persistWheelSquad();
+        navigate("draftballer", "h2h");
       });
       root.querySelector("#again")?.addEventListener("click", () => {
         sessionStorage.removeItem("db_wheel_seed");
@@ -600,7 +620,15 @@ export function renderDraftballerWheel(root: HTMLElement, navigate: Navigate, ch
 
         ${
           state.phase === "picking" && segment
-            ? pickBoardSectionHtml(state, pickBoard, segment, selectedPickId, blind, squadQuality)
+            ? pickBoardSectionHtml(
+                state,
+                pickBoard,
+                segment,
+                selectedPickId,
+                blind,
+                squadQuality,
+                state.roster.map((id) => poolMap.get(id)!).filter(Boolean),
+              )
             : ""
         }
       </div>`;

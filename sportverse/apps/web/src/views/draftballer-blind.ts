@@ -6,6 +6,7 @@ import {
   createDraftRoom,
   PRESET_MODES,
   resolveBlindRound,
+  saveDraftRival,
   saveSquadForSeason,
   squadRating,
   startNextBlindRound,
@@ -308,6 +309,7 @@ export function renderDraftballerBlind(root: HTMLElement, navigate: Navigate) {
           tacticalIdentity: getIdentity(),
           formationId: mode.formationId,
         });
+        saveDraftRival("Rival Bot", room.rosters[1]!, poolMap, botRating, "blind");
         navigate("draftballer", "season");
       });
       root.querySelector("#again")?.addEventListener("click", () => renderDraftballerBlind(root, navigate));

@@ -14,6 +14,7 @@ import { generateHistoricalOpponents, generateOpponents } from "./opponent.js";
 import { gradeSeasonVsPrediction, predictSeasonOutlook } from "./season-prediction.js";
 import { resolveEraProfile } from "./era-profiles.js";
 import { computeSquadFitReport } from "./fit-model.js";
+import { buildMatchSummary } from "./match-story.js";
 
 export const SEASON_LENGTH = 38;
 
@@ -146,15 +147,30 @@ export async function simulateSeason(
 
     const isHome = i % 2 === 0;
     const opponent = opponents[i]!;
+    const userIdentity =
+      config.tacticalIdentityHome ??
+      (activeSquad as SimSquadInputV2).tacticalIdentity ??
+      "balanced";
+    const oppIdentity = (opponent as SimSquadInputV2).tacticalIdentity ?? "balanced";
     // Opponent is always "home" in the away-leg call — keep HA on for the venue side.
     const match = isHome
       ? simulateMatchV2(activeSquad, opponent, simSeed, i + 1, {
-          config: { ...config, venue: { homeAdvantage: true } },
+          config: {
+            ...config,
+            venue: { homeAdvantage: true },
+            tacticalIdentityHome: userIdentity,
+            tacticalIdentityAway: oppIdentity,
+          },
           statsFor: (id) => getSeasonStats(id),
           carryFatigueHome: carryFatigue,
         })
       : simulateMatchV2(opponent, activeSquad, simSeed, i + 1, {
-          config: { ...config, venue: { homeAdvantage: true } },
+          config: {
+            ...config,
+            venue: { homeAdvantage: true },
+            tacticalIdentityHome: oppIdentity,
+            tacticalIdentityAway: userIdentity,
+          },
           statsFor: (id) => getSeasonStats(id),
           carryFatigueAway: carryFatigue,
         });
@@ -213,6 +229,7 @@ export async function simulateSeason(
       goalsAgainst: oppGoals,
       result,
       events: selectFixtureStoryEvents(match.events),
+      matchSummary: buildMatchSummary(match, isHome ? "home" : "away"),
     });
 
     const hook = options.onMatchComplete?.({

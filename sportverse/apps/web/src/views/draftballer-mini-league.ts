@@ -1,12 +1,15 @@
 import type { SimSquadInput } from "@sportverse/draftballer-types";
 import {
   buildDraftPool,
+  draftRivalToSimSquad,
+  loadDraftRival,
   loadSimConfig,
   loadSquadForSeason,
   PRESET_MODES,
 } from "@sportverse/draftballer-core";
 import { simulateRoundRobin, type RoundRobinTeam } from "@sportverse/match-sim";
 import { getSeasonStats } from "@sportverse/sports-db";
+import { matchSummaryHtml } from "./draftballer-match-summary.js";
 
 type Navigate = (route: string, param?: string) => void;
 
@@ -74,15 +77,29 @@ export function renderDraftballerMiniLeague(root: HTMLElement, navigate: Navigat
     teams.push({ id: "you", name: "Your XI", squad: userSquad });
   }
 
-  for (let i = 0; i < AI_TEAM_COUNT; i++) {
-    const slice = pool.slice(i * SQUAD_SIZE, i * SQUAD_SIZE + SQUAD_SIZE);
+  const draftedRival = loadDraftRival();
+  const usedPlayerIds = new Set(teams.flatMap((t) => t.squad.playerIds));
+  if (draftedRival) {
+    const rivalSquad = draftRivalToSimSquad(draftedRival);
+    const overlap = rivalSquad.playerIds.some((id) => usedPlayerIds.has(id));
+    if (!overlap && rivalSquad.players.length === SQUAD_SIZE) {
+      teams.push({ id: "rival", name: draftedRival.name, squad: rivalSquad });
+      for (const id of rivalSquad.playerIds) usedPlayerIds.add(id);
+    }
+  }
+
+  const available = pool.filter((p) => !usedPlayerIds.has(p.playerId));
+  for (let aiAdded = 0; aiAdded < AI_TEAM_COUNT; aiAdded++) {
+    const start = aiAdded * SQUAD_SIZE;
+    const slice = available.slice(start, start + SQUAD_SIZE);
     if (slice.length < SQUAD_SIZE) break;
     const squadOvr = Math.round(slice.reduce((s, p) => s + p.ovr, 0) / slice.length);
+    const name = `AI ${aiAdded + 1}`;
     teams.push({
-      id: `ai${i}`,
-      name: `AI ${i + 1}`,
+      id: `ai${aiAdded}`,
+      name,
       squad: {
-        name: `AI ${i + 1}`,
+        name,
         playerIds: slice.map((p) => p.playerId),
         players: slice,
         squadOvr,
@@ -113,6 +130,10 @@ export function renderDraftballerMiniLeague(root: HTMLElement, navigate: Navigat
   });
 
   const recentFixtures = result.fixtures.slice(-6).reverse();
+  const yourHighlight =
+    result.fixtures
+      .filter((f) => f.homeTeamId === "you" || f.awayTeamId === "you")
+      .slice(-1)[0]?.matchSummary ?? result.fixtures[result.fixtures.length - 1]?.matchSummary;
 
   root.innerHTML = `
     <div class="shell db-root">
@@ -120,10 +141,13 @@ export function renderDraftballerMiniLeague(root: HTMLElement, navigate: Navigat
       <header class="db-hero">
         <p class="db-hero__label">${mode.title ?? mode.id} · Round Robin</p>
         <h1 class="db-hero__title">MINI LEAGUE</h1>
-        <p class="db-hero__sub">${teams.length} teams · ${result.fixtures.length} fixtures</p>
+        <p class="db-hero__sub">${teams.length} teams · ${result.fixtures.length} fixtures${
+          draftedRival ? ` · includes ${draftedRival.name}` : ""
+        }</p>
         <p style="color:var(--db-gold);margin-top:8px">Champion: <strong>${result.championName}</strong></p>
       </header>
       ${standingsTableHtml(result.standings, result.championName)}
+      ${matchSummaryHtml(yourHighlight, "Latest report")}
       <div class="panel" style="margin-top:12px">
         <strong>Recent results</strong>
         <ul style="color:var(--db-muted);font-size:0.85rem;margin-top:8px;padding-left:1.2rem">

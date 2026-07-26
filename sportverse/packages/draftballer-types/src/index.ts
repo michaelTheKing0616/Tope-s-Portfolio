@@ -229,6 +229,8 @@ export interface SimSquadInput {
   playerIds: string[];
   players: RatedPlayerCard[];
   squadOvr: number;
+  formationId?: string;
+  tacticalIdentity?: import("./sim-types.js").TacticalIdentity;
 }
 
 export type MatchEventType =
@@ -253,6 +255,7 @@ export interface MatchEvent {
   playerName?: string;
   text: string;
   xg?: number;
+  cause?: import("./sim-types.js").ChanceCause;
 }
 
 export interface MatchResult {
@@ -272,6 +275,8 @@ export interface FixtureResult {
   goalsAgainst: number;
   result: "W" | "D" | "L";
   events: MatchEvent[];
+  /** Compact match report when Layer-2 summary was built. */
+  matchSummary?: import("./sim-types.js").MatchSummary;
 }
 
 export interface SeasonSimResult {
@@ -375,6 +380,7 @@ export interface RoundRobinFixture {
   homeGoals: number;
   awayGoals: number;
   events: MatchEvent[];
+  matchSummary?: import("./sim-types.js").MatchSummary;
 }
 
 export interface RoundRobinStanding {

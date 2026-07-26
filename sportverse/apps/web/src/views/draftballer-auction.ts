@@ -11,8 +11,10 @@ import {
   placeAuctionBid,
   PRESET_MODES,
   resolveAuctionLot,
+  saveDraftRival,
   saveSquadForSeason,
   squadRating,
+  vorpAuctionFairPrice,
 } from "@sportverse/draftballer-core";
 import { setAwardsData } from "@sportverse/rating-engine";
 import { getAwards, getIconicMoments } from "@sportverse/sports-db";
@@ -199,11 +201,15 @@ function loadMode(): DraftModeConfig {
   return PRESET_MODES[0]!;
 }
 
-function runBotBids(room: DraftRoomState, onBid: (drafterIndex: number, amount: number) => void): DraftRoomState {
+function runBotBids(
+  room: DraftRoomState,
+  onBid: (drafterIndex: number, amount: number) => void,
+  poolMap?: Map<string, RatedPlayerCard>,
+): DraftRoomState {
   let next = room;
   for (let i = 0; i < next.drafterCount; i++) {
     if (i === 0) continue;
-    const bid = botAuctionBid(next, i);
+    const bid = botAuctionBid(next, i, poolMap);
     if (bid === null) continue;
     const result = placeAuctionBid(next, i, bid);
     if (!result.error) {
@@ -288,12 +294,12 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
       if (nominee && nominatorIndex(room) === 1) {
         room = openAuctionLot(room, nominee, 1);
         syncLotBidLog(room.auctionLot);
-        room = runBotBids(room, pushBid);
+        room = runBotBids(room, pushBid, poolMap);
       }
       return;
     }
 
-    room = runBotBids(room, pushBid);
+    room = runBotBids(room, pushBid, poolMap);
   }
 
   function afterResolve() {
@@ -306,7 +312,10 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
     }
   }
 
-  function bindBidControls(lot: NonNullable<DraftRoomState["auctionLot"]>) {
+  function bindBidControls(
+    lot: NonNullable<DraftRoomState["auctionLot"]>,
+    fairAffordable: number | null = null,
+  ) {
     const maxBid = maxAffordableBid(room, 0);
     const minBid = lot.highBidder === null ? 1 : lot.highBid + 1;
     const slider = root.querySelector("#bid-slider") as HTMLInputElement | null;
@@ -334,6 +343,11 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
       });
     });
 
+    root.querySelector("#fair-bid")?.addEventListener("click", () => {
+      if (fairAffordable == null) return;
+      syncBidDisplay(clampBid(fairAffordable));
+    });
+
     root.querySelector("#bid-btn")?.addEventListener("click", () => {
       const amt = Number(bidAmt?.value ?? minBid);
       const result = placeAuctionBid(room, 0, amt);
@@ -345,7 +359,7 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
       statusMsg = "";
       pushBid(0, amt);
       room = result.room;
-      room = runBotBids(room, pushBid);
+      room = runBotBids(room, pushBid, poolMap);
       draw();
     });
 
@@ -398,6 +412,7 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
           tacticalIdentity: getIdentity(),
           formationId: mode.formationId,
         });
+        saveDraftRival("Rival Bot", room.rosters[1]!, poolMap, botRating, "auction");
         navigate("draftballer", "season");
       });
       root.querySelector("#again")?.addEventListener("click", () => renderDraftballerAuction(root, navigate));
@@ -417,6 +432,17 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
     const minBid = lot && lot.status === "open" ? (lot.highBidder === null ? 1 : lot.highBid + 1) : 1;
     const defaultBid = lot && lot.status === "open" ? Math.min(maxBid, minBid) : minBid;
     const canBid = lot?.status === "open" && maxBid >= minBid;
+    const picked = new Set(room.rosters.flat());
+    const remainingLive = room.poolIds
+      .map((id) => poolMap.get(id))
+      .filter((p): p is RatedPlayerCard => p != null && !picked.has(p.playerId));
+    const totalBudgetPool =
+      (room.budgets ?? []).reduce((s, b) => s + b, 0) || room.squadSize * 100 * room.drafterCount;
+    const fairValue =
+      lot && lot.status === "open" && nominatedCard
+        ? vorpAuctionFairPrice(lot.ovr, nominatedCard.position, remainingLive, totalBudgetPool)
+        : null;
+    const fairAffordable = fairValue != null ? Math.min(fairValue, maxBid) : null;
 
     root.innerHTML = `
       <div class="shell db-root db-auction-page" data-ui="${UI_BUILD}">
@@ -492,16 +518,30 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
                   </div>
                   <input type="range" id="bid-slider" class="db-auction-slider" min="${minBid}" max="${maxBid}" step="1" value="${defaultBid}" ${canBid ? "" : "disabled"} />
                   <input type="hidden" id="bid-amt" value="${defaultBid}" />
+                  ${
+                    fairValue != null
+                      ? `<p class="db-auction-fair" id="fair-chip">Suggested value <strong>~${fairValue}</strong>${
+                          fairAffordable != null && fairAffordable < fairValue
+                            ? ` · max you can pay ${fairAffordable}`
+                            : ""
+                        }</p>`
+                      : ""
+                  }
                   <div class="db-auction-quick-bids">
                     <button type="button" class="db-auction-quick-bids__btn" data-bid-delta="1" ${canBid ? "" : "disabled"}>+1</button>
                     <button type="button" class="db-auction-quick-bids__btn" data-bid-delta="5" ${canBid ? "" : "disabled"}>+5</button>
                     <button type="button" class="db-auction-quick-bids__btn" data-bid-delta="10" ${canBid ? "" : "disabled"}>+10</button>
                     <button type="button" class="db-auction-quick-bids__btn" data-bid-delta="max" ${canBid ? "" : "disabled"}>MAX</button>
+                    ${
+                      fairAffordable != null && fairAffordable >= minBid
+                        ? `<button type="button" class="db-auction-quick-bids__btn" id="fair-bid" ${canBid ? "" : "disabled"}>FAIR ~${fairAffordable}</button>`
+                        : ""
+                    }
                   </div>
                   <button type="button" class="db-btn-pitch db-auction-place-bid db-bid-pulse db-pitch-glow" id="bid-btn" ${canBid ? "" : "disabled"}>PLACE BID</button>
                   <button type="button" class="db-auction-resolve" id="resolve-btn">Resolve lot</button>
                 </div>
-                <p class="db-auction-tip">If a bid is placed in the final 10 seconds, the clock resets. All bids are final and deducted immediately.</p>
+                <p class="db-auction-tip">Suggested value is VORP-anchored (not a guarantee). Final bids deduct immediately.</p>
               </div>
               <div class="db-auction-tactical db-glass">
                 <h3 class="db-label-caps">TACTICAL FIT</h3>
@@ -539,7 +579,7 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
 
     if (lot && lot.status === "open") {
       startTimer();
-      bindBidControls(lot);
+      bindBidControls(lot, fairAffordable);
     } else {
       clearTimer();
     }
@@ -553,7 +593,7 @@ export function renderDraftballerAuction(root: HTMLElement, navigate: Navigate) 
           try {
             room = openAuctionLot(room, card, 0);
             syncLotBidLog(room.auctionLot);
-            room = runBotBids(room, pushBid);
+            room = runBotBids(room, pushBid, poolMap);
             statusMsg = "";
             draw();
           } catch (e) {

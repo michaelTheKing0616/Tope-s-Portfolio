@@ -1,6 +1,7 @@
 import type { RatedPlayerCard, SimSquadInput } from "@sportverse/draftballer-types";
 import { clubDisplayName, listSimClubSeasons, type ClubSeasonKey } from "@sportverse/sports-db";
 import { createRng } from "./rng.js";
+import { withRivalIdentity } from "./rival-identity.js";
 
 const FORMATION: RatedPlayerCard["position"][] = ["GK", "CB", "CB", "FB", "FB", "CM", "CM", "AM", "W", "W", "ST"];
 
@@ -160,7 +161,12 @@ export function generateOpponents(
   // Interleave the double round-robin: shuffle club order per half-season.
   const firstHalf = [...clubs].sort(() => rng() - 0.5);
   const secondHalf = [...clubs].sort(() => rng() - 0.5);
-  return [...firstHalf, ...secondHalf].slice(0, count);
+  const ordered = [...firstHalf, ...secondHalf].slice(0, count);
+  // Each rival gets a shape-aware tactical identity (Layer-2 / style clash only).
+  return ordered.map((club, i) => {
+    const idRng = createRng(`${seed}:identity:${i}:${club.name ?? club.squadOvr}`);
+    return withRivalIdentity(club, idRng);
+  });
 }
 
 function buildHistoricalBestXi(

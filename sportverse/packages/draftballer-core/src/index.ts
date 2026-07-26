@@ -18,6 +18,8 @@ export * from "./player-profile.js";
 export * from "./squad-rules.js";
 export * from "./squad-quality.js";
 export * from "./bot-drafter.js";
+export * from "./draft-equity.js";
+export * from "./draft-rival.js";
 export * from "./chemistry.js";
 export * from "./rng.js";
 export * from "./team-identity.js";

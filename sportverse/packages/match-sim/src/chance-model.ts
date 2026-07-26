@@ -4,6 +4,7 @@
  * and what the spectator feels — without free-running goal totals.
  */
 
+import type { MatchPeriodPulse, MatchPulseStats } from "@sportverse/draftballer-types";
 import type { Rng } from "./rng.js";
 
 export interface MatchPhaseStats {
@@ -89,31 +90,76 @@ export function chaseIntensity(goalDiffForTeam: number, minute: number): number 
   return deficit * 0.06 * late;
 }
 
-export function identityChanceBias(identity: string): number {
+/**
+ * Tactical identity reshapes the phase loop (possession share, chance volume, xG shape),
+ * not Layer-1 λ/μ. Authentic-gameplay philosophy: teams should not all play the same.
+ */
+export interface IdentityPhaseProfile {
+  /** Additive bias in the possession sigmoid. */
+  possessionBias: number;
+  /** Multiplier on open-play chance volume. */
+  chanceVolumeMult: number;
+  /** Additive hidden-xG bias when this side attacks. */
+  xgBias: number;
+  /** Additive bias on set-piece trigger rate. */
+  setPieceBias: number;
+  /** Extra xG for transition-first identities when they win the ball. */
+  transitionXgBonus: number;
+}
+
+export function identityPhaseProfile(identity: string): IdentityPhaseProfile {
   switch (identity) {
-    case "high_press":
-      return 0.03;
-    case "counter":
-      return 0.025;
     case "possession":
-      return 0.01;
+      return {
+        possessionBias: 0.12,
+        chanceVolumeMult: 1.08,
+        xgBias: 0.01,
+        setPieceBias: -0.01,
+        transitionXgBonus: 0,
+      };
+    case "high_press":
+      return {
+        possessionBias: 0.06,
+        chanceVolumeMult: 1.12,
+        xgBias: 0.025,
+        setPieceBias: 0.015,
+        transitionXgBonus: 0.015,
+      };
+    case "counter":
+      return {
+        possessionBias: -0.14,
+        chanceVolumeMult: 0.88,
+        xgBias: 0.02,
+        setPieceBias: 0,
+        transitionXgBonus: 0.05,
+      };
     case "route_one":
-      return 0.02;
+      return {
+        possessionBias: -0.04,
+        chanceVolumeMult: 0.95,
+        xgBias: 0.015,
+        setPieceBias: 0.06,
+        transitionXgBonus: 0.01,
+      };
     default:
-      return 0;
+      return {
+        possessionBias: 0,
+        chanceVolumeMult: 1,
+        xgBias: 0,
+        setPieceBias: 0,
+        transitionXgBonus: 0,
+      };
   }
 }
 
-export function summarizeMatchStats(stats: MatchPhaseStats): {
-  possessionHome: number;
-  possessionAway: number;
-  xGHome: number;
-  xGAway: number;
-  shotsHome: number;
-  shotsAway: number;
-  bigChancesHome: number;
-  bigChancesAway: number;
-} {
+export function identityChanceBias(identity: string): number {
+  return identityPhaseProfile(identity).xgBias;
+}
+
+export function summarizeMatchStats(
+  stats: MatchPhaseStats,
+  periods?: MatchPeriodPulse[],
+): MatchPulseStats {
   const total = Math.max(1, stats.possessionHomePhases + stats.possessionAwayPhases);
   return {
     possessionHome: Math.round((stats.possessionHomePhases / total) * 100),
@@ -124,6 +170,7 @@ export function summarizeMatchStats(stats: MatchPhaseStats): {
     shotsAway: stats.shotsAway,
     bigChancesHome: stats.bigChancesHome,
     bigChancesAway: stats.bigChancesAway,
+    ...(periods?.length ? { periods } : {}),
   };
 }
 

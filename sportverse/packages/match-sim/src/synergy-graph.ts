@@ -161,23 +161,52 @@ export function buildSquadSynergy(players: RatedPlayerCard[]): SquadSynergy {
   const score = Math.min(1, raw / 6.5);
 
   const top = unique[0];
+  const strongCount = unique.filter((l) => l.strength >= 0.7).length;
   const headline = top
     ? unique.filter((l) => l.kind === "partnership" || l.strength >= 0.8).length >= 2
-      ? `${unique.filter((l) => l.strength >= 0.7).length} strong on-pitch links humming`
+      ? `${strongCount} strong on-pitch links humming`
       : `${top.playerAName.split(" ").pop()} ↔ ${top.playerBName.split(" ").pop()} — ${top.label}`
     : undefined;
 
-  // Sanity: ensure names resolve if ids odd
-  for (const link of unique) {
-    if (!byId.has(link.playerAId) || !byId.has(link.playerBId)) continue;
-  }
-
-  return { score, links: unique.slice(0, 12), headline };
+  return {
+    score,
+    links: unique.filter((l) => byId.has(l.playerAId) && byId.has(l.playerBId)).slice(0, 12),
+    headline,
+  };
 }
 
-/** Soft modifier for possession / chance prob — capped so L1 score script stays king. */
+/**
+ * Chemistry → simulation quality channels (not OVR).
+ * All caps are intentional so Dixon–Coles Layer 1 remains the score authority.
+ */
+export interface SynergySimModifiers {
+  /** Additive possession retention in the midfield contest. */
+  retention: number;
+  /** Multiplier term on open-play chance volume (use as 1 + chanceCreation). */
+  chanceCreation: number;
+  /** Additive hidden-xG / chance-quality nudge. */
+  chanceQuality: number;
+  /** Helps keep the ball when the opponent plays high_press. */
+  pressResistance: number;
+}
+
+export function synergySimModifiers(synergy: SquadSynergy): SynergySimModifiers {
+  const s = Math.max(0, Math.min(1, synergy.score));
+  const eliteLinks = synergy.links.filter(
+    (l) => l.kind === "partnership" || l.kind === "style",
+  ).length;
+  const quality = Math.min(1, s + Math.min(0.2, eliteLinks * 0.04));
+  return {
+    retention: Math.min(0.08, quality * 0.09),
+    chanceCreation: Math.min(0.1, quality * 0.11),
+    chanceQuality: Math.min(0.045, quality * 0.05),
+    pressResistance: Math.min(0.1, quality * 0.08 + (eliteLinks > 0 ? 0.02 : 0)),
+  };
+}
+
+/** Chance-volume term only — prefer synergySimModifiers for full chemistry channels. */
 export function synergyChanceBoost(synergy: SquadSynergy): number {
-  return Math.min(0.1, synergy.score * 0.12);
+  return synergySimModifiers(synergy).chanceCreation;
 }
 
 /** Prefer scorers who share a strong link with a creator in the XI. */

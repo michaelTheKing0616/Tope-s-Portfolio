@@ -74,6 +74,8 @@ describe("sim engine v2 — era fit", () => {
     expect(result.goalRateModel).toBeDefined();
     expect(result.homeGoals).toBe(result.goalRateModel!.targetHomeGoals);
     expect(result.awayGoals).toBe(result.goalRateModel!.targetAwayGoals);
+    expect(result.matchStats?.periods?.length).toBe(4);
+    expect(result.matchSummary?.lede).toBeTruthy();
   });
 
   it("prime powers mode skips fit report", () => {

@@ -1,4 +1,7 @@
 import {
+  beatPercentile,
+  cacheDailyLeaderboardOvrs,
+  estimateDailyBeat,
   getPresetMode,
   loadHubProgress,
   loadSquadForSeason,
@@ -8,6 +11,7 @@ import {
 import { platform, resolveApiBase } from "@sportverse/platform";
 import { bindEliteMotion } from "../lib/elite-motion.js";
 import { keepieLoaderHtml } from "../lib/keepie-loader.js";
+import { buildDailyShareCardDataUrl } from "./draftballer-share.js";
 
 type Navigate = (route: string, param?: string) => void;
 
@@ -167,12 +171,13 @@ export async function renderDraftballerDaily(root: HTMLElement, navigate: Naviga
   let countdownTimer: ReturnType<typeof setInterval> | null = null;
 
   function paintLeaderboard(entries: DailyLeaderboardEntry[]) {
+    if (entries.length) cacheDailyLeaderboardOvrs(day, entries.map((e) => e.ovr));
     const panel = root.querySelector("#leaderboard-panel");
     if (!panel) return;
     panel.innerHTML = `
       <div class="db-daily-board__head">
         <h3 class="db-label-caps">Global Leaderboard</h3>
-        <span class="db-daily-board__live db-soft-pulse">LIVE</span>
+        <span class="db-daily-board__live db-soft-pulse">${entries.length ? "LIVE" : "EST"}</span>
       </div>
       <div class="db-daily-board__body">${leaderboardTableHtml(entries, bonusXp)}</div>`;
 
@@ -190,7 +195,7 @@ export async function renderDraftballerDaily(root: HTMLElement, navigate: Naviga
           <span class="db-label-caps">Daily Challenge Live</span>
         </div>
         <h1 class="db-daily-hero__title">Daily Draft: <span class="db-daily-hero__mode db-soft-pulse db-text-glow">${mode.title}</span></h1>
-        <p class="db-daily-hero__sub">Shared challenge for ${day} — same pool for everyone.</p>
+        <p class="db-daily-hero__sub">Shared challenge for ${day} (UTC) — same pool for everyone.</p>
       </section>
 
       <div class="db-daily-grid">
@@ -212,7 +217,9 @@ export async function renderDraftballerDaily(root: HTMLElement, navigate: Naviga
                 ? `<div class="db-daily-submit">
                     <p class="db-daily-submit__ovr">Squad OVR <strong>${saved!.squadOvr}</strong></p>
                     <button class="db-btn-pitch db-daily-submit__btn" id="submit">Submit Score</button>
+                    <button class="btn btn--ghost db-daily-submit__btn" id="share-daily" type="button" style="margin-top:8px;width:100%">Share result card</button>
                     <p class="db-daily-submit__status" id="submit-status"></p>
+                    <p class="db-daily-submit__beat" id="beat-status" hidden></p>
                   </div>`
                 : ""
             }
@@ -231,13 +238,17 @@ export async function renderDraftballerDaily(root: HTMLElement, navigate: Naviga
               <span class="db-daily-progress__label">Best Today</span>
               <span class="db-daily-progress__value">${bestOvr ?? "—"}${bestOvr ? " OVR" : ""}</span>
             </div>
+            <div class="db-daily-progress__row db-daily-progress__row--border">
+              <span class="db-daily-progress__label">Streak</span>
+              <span class="db-daily-progress__value">${progress.dailyStreak > 0 ? `${progress.dailyStreak} day${progress.dailyStreak === 1 ? "" : "s"}` : "—"}</span>
+            </div>
           </div>
         </aside>
       </div>
 
       <div class="db-daily-stats" id="daily-stats">${dailyStatsHtml(apiDaily, leaderboard.length)}</div>
 
-      <p class="db-daily-footer">Scores sync via <code>GET /api/daily</code> · submit after wheel draft</p>
+      <p class="db-daily-footer">Resets midnight UTC · scores sync via API · offline Beat% is estimated</p>
     </div>`;
 
   root.querySelector("#back")?.addEventListener("click", () => {
@@ -261,20 +272,119 @@ export async function renderDraftballerDaily(root: HTMLElement, navigate: Naviga
     navigate("draftballer", `challenge/${wheelSeed}`);
   });
 
+  let lastSubmit: { rank: number; beatPct: number; fieldSize: number; estimated?: boolean } | null =
+    null;
+
+  function resolveBeatForShare(squadOvr: number, board: DailyChallengeResponse | null) {
+    if (lastSubmit) {
+      return {
+        rank: lastSubmit.rank,
+        beatPct: lastSubmit.beatPct,
+        fieldSize: lastSubmit.fieldSize,
+        estimated: Boolean(lastSubmit.estimated),
+      };
+    }
+    if (board?.leaderboard?.length) {
+      cacheDailyLeaderboardOvrs(day, board.leaderboard.map((e) => e.ovr));
+      const idx = board.leaderboard.findIndex(
+        (e) => e.name === profile.displayName && e.ovr === squadOvr,
+      );
+      if (idx >= 0) {
+        const rank = idx + 1;
+        const fieldSize = board.leaderboard.length;
+        return { rank, beatPct: beatPercentile(rank, fieldSize), fieldSize, estimated: false };
+      }
+      const est = estimateDailyBeat(
+        squadOvr,
+        day,
+        board.leaderboard.map((e) => e.ovr),
+      );
+      return { rank: est.rank, beatPct: est.beatPct, fieldSize: est.total, estimated: true };
+    }
+    const est = estimateDailyBeat(squadOvr, day);
+    return { rank: est.rank, beatPct: est.beatPct, fieldSize: est.total, estimated: true };
+  }
+
+  async function shareDailyCard() {
+    if (!saved) return;
+    try {
+      const board = await fetchDailyBoard();
+      const beat = resolveBeatForShare(saved.squadOvr, board);
+      const streakBit = progress.dailyStreak > 1 ? ` · ${progress.dailyStreak}-day streak` : "";
+      const estBit = beat.estimated ? " (estimated)" : "";
+      const dataUrl = buildDailyShareCardDataUrl({
+        day,
+        modeTitle: mode.title,
+        squadOvr: saved.squadOvr,
+        rank: beat.rank,
+        beatPct: beat.beatPct,
+        fieldSize: beat.fieldSize,
+        formationId: saved.formationId ?? mode.formationId,
+        summaryLine: `My Draft ${day}: ${saved.squadOvr} OVR — beat ${beat.beatPct}%${estBit}${streakBit}`,
+      });
+      if (!dataUrl) return;
+      const res = await fetch(dataUrl);
+      const blob = await res.blob();
+      const file = new File([blob], `draftballer-daily-${day}.png`, { type: "image/png" });
+      const shareText = `My Draft ${day}: ${saved.squadOvr} OVR — beat ${beat.beatPct}% of players${estBit}${streakBit}`;
+      if (navigator.share && navigator.canShare?.({ files: [file] })) {
+        await navigator.share({ files: [file], title: "DRAFTBALLER Daily", text: shareText });
+        return;
+      }
+      const a = document.createElement("a");
+      a.href = dataUrl;
+      a.download = `draftballer-daily-${day}.png`;
+      a.click();
+    } catch {
+      /* user dismissed share sheet or clipboard unavailable */
+    }
+  }
+
+  root.querySelector("#share-daily")?.addEventListener("click", () => {
+    void shareDailyCard();
+  });
+
   root.querySelector("#submit")?.addEventListener("click", async () => {
     if (!saved) return;
     const statusEl = root.querySelector("#submit-status");
+    const beatEl = root.querySelector("#beat-status") as HTMLElement | null;
     if (statusEl) {
       statusEl.innerHTML = keepieLoaderHtml({ size: 48, label: "Submitting", className: "db-keepie--inline" });
     }
     const result = await submitDailyScore(profile.displayName, saved.squadOvr);
     if (result.ok) {
-      if (statusEl) statusEl.textContent = `Submitted — rank #${result.rank ?? "?"}`;
-      void refreshLeaderboard();
-    } else if (statusEl) {
-      statusEl.textContent = "Submit failed — API offline?";
+      const board = await fetchDailyBoard();
+      const fieldSize = Math.max(board?.leaderboard?.length ?? 1, result.rank ?? 1);
+      const rank = result.rank ?? fieldSize;
+      const beatPct = beatPercentile(rank, fieldSize);
+      lastSubmit = { rank, beatPct, fieldSize, estimated: false };
+      if (statusEl) statusEl.textContent = `Submitted — rank #${rank}`;
+      if (beatEl) {
+        beatEl.hidden = false;
+        beatEl.textContent = `Beat ${beatPct}% of drafters today`;
+      }
+      paintLeaderboard(board?.leaderboard ?? []);
+    } else {
+      const est = estimateDailyBeat(saved.squadOvr, day);
+      lastSubmit = { rank: est.rank, beatPct: est.beatPct, fieldSize: est.total, estimated: true };
+      if (statusEl) statusEl.textContent = "API offline — local estimate ready";
+      if (beatEl) {
+        beatEl.hidden = false;
+        beatEl.textContent = `Estimated: beat ${est.beatPct}% (offline prior / cache)`;
+      }
     }
   });
+
+  // Pre-compute offline estimate when a daily squad exists but API is quiet.
+  if (isDailySquad && saved && !leaderboard.length) {
+    const est = estimateDailyBeat(saved.squadOvr, day);
+    const beatEl = root.querySelector("#beat-status") as HTMLElement | null;
+    if (beatEl) {
+      beatEl.hidden = false;
+      beatEl.textContent = `Estimated: beat ${est.beatPct}% (offline)`;
+    }
+    lastSubmit = { rank: est.rank, beatPct: est.beatPct, fieldSize: est.total, estimated: true };
+  }
 
   countdownTimer = setInterval(() => {
     const el = root.querySelector("#daily-countdown");

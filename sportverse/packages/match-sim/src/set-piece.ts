@@ -100,6 +100,7 @@ export function resolveSetPiece(opts: {
   );
 
   const events: ExtendedMatchEvent[] = [];
+  const cause = "set_piece" as const;
   const kindLabel = opts.kind === "corner" ? "Corner" : "Free-kick";
   events.push({
     minute: opts.minute,
@@ -107,6 +108,7 @@ export function resolveSetPiece(opts: {
     team: opts.team,
     playerName: taker.name,
     xg,
+    cause,
     text:
       opts.kind === "corner"
         ? `${opts.minute}' ${kindLabel} — ${taker.name} whips it in…`
@@ -121,6 +123,7 @@ export function resolveSetPiece(opts: {
       team: opts.team,
       playerName: taker.name,
       xg,
+      cause,
       text: `${opts.minute}' Poor delivery from ${taker.name} — chance gone.`,
     });
     return { events, scored: false, xg };
@@ -132,6 +135,7 @@ export function resolveSetPiece(opts: {
     team: opts.team,
     playerName: target.name,
     xg,
+    cause,
     text: `${opts.minute}' ${target.name} meets it — ${xg >= 0.28 ? "dangerous" : "half-chance"}!`,
   });
 
@@ -148,6 +152,7 @@ export function resolveSetPiece(opts: {
       team: opts.team,
       playerName: target.name,
       xg,
+      cause,
       text: opts.goalText(target, opts.minute, xg),
     });
     return { events, scored: true, xg, scorer: target };
@@ -160,6 +165,7 @@ export function resolveSetPiece(opts: {
       team: opts.team,
       playerName: target.name,
       xg,
+      cause,
       text: `${opts.minute}' How did ${target.name} miss that from the set piece?!`,
     });
   } else {
@@ -169,6 +175,7 @@ export function resolveSetPiece(opts: {
       team: opts.team,
       playerName: target.name,
       xg,
+      cause,
       text: `${opts.minute}' Keeper claims it — ${target.name} denied from the dead ball.`,
     });
   }

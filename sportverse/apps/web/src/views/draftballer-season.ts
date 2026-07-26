@@ -695,6 +695,11 @@ export function renderDraftballerSeason(root: HTMLElement, navigate: Navigate) {
                 ${resultBadge(f.result)}
                 <span class="db-fixture-score db-fixture-score--tab">${f.home ? "" : "(A) "}${f.goalsFor}–${f.goalsAgainst}</span>
                 <span class="db-fixture-opp">${f.opponent}</span>
+                ${
+                  f.matchSummary?.lede
+                    ? `<span class="db-fixture-report">${f.matchSummary.lede}</span>`
+                    : ""
+                }
               </div>`,
               )
               .join("")}

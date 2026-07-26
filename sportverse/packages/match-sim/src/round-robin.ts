@@ -135,6 +135,7 @@ export function simulateRoundRobin(
       homeGoals: match.homeGoals,
       awayGoals: match.awayGoals,
       events: goalEvents,
+      matchSummary: match.matchSummary,
     });
   });
 
