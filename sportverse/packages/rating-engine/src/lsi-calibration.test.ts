@@ -3,7 +3,12 @@ import { EXPERT_PRIOR_CALIBRATION, setEngineCalibration } from "@sportverse/spor
 import { computePlayerRating } from "./compute.js";
 import type { DraftModeConfig } from "@sportverse/draftballer-types";
 import type { PlayerSeasonStat } from "@sportverse/sports-db";
-import { applyLeagueStrengthBridging, bridgeLeagueZ, scalingFactor } from "./league-strength.js";
+import {
+  applyLeagueStrengthBridging,
+  bridgeLeagueZ,
+  ratingFromGlobalZ,
+  scalingFactor,
+} from "./league-strength.js";
 import type { PlayerAttributes } from "@sportverse/draftballer-types";
 
 const anyLeague: DraftModeConfig = {
@@ -65,10 +70,10 @@ describe("LSI calibration — bounded and fair", () => {
 
   it("identical within-league z (+2.3) stays within design band across LSI 1.15 vs 0.70", () => {
     const z = 2.3;
-    const strongRating = 50 + 20 * Math.tanh(bridgeLeagueZ(z, 1.15, 1) / 1.5);
-    const weakRating = 50 + 20 * Math.tanh(bridgeLeagueZ(z, 0.7, 1) / 1.5);
+    const strongRating = ratingFromGlobalZ(bridgeLeagueZ(z, 1.15, 1));
+    const weakRating = ratingFromGlobalZ(bridgeLeagueZ(z, 0.7, 1));
     expect(strongRating - weakRating).toBeGreaterThan(0);
-    expect(strongRating - weakRating).toBeLessThan(7);
+    expect(strongRating - weakRating).toBeLessThan(10);
   });
 
   it("scaling floor LSI 0.55 retains ≥0.787 effective scale", () => {
@@ -76,8 +81,8 @@ describe("LSI calibration — bounded and fair", () => {
     const attrs: PlayerAttributes = { pac: 80, sho: 85, pas: 70, dri: 78, def: 40, phy: 75 };
     const macroZ = { sho: 2.3, pas: 0.5, dri: 0.8, def: -0.2, pac: 0.3, phy: 0.2 };
     const result = applyLeagueStrengthBridging(attrs, weakStats, anyLeague, "ST", "club", macroZ);
-    const localSho = 50 + 20 * Math.tanh(2.3 / 1.5);
-    const bridgedSho = 50 + 20 * Math.tanh((2.3 * scalingFactor(0.74)) / 1.5);
+    const localSho = ratingFromGlobalZ(2.3);
+    const bridgedSho = ratingFromGlobalZ(2.3 * scalingFactor(0.74));
     expect(result.attrs.sho).toBeCloseTo(bridgedSho, 0);
     expect(result.attrs.sho).toBeGreaterThan(localSho - 8);
     expect(result.leagueContext?.pointSwing ?? 0).toBeGreaterThan(-6);

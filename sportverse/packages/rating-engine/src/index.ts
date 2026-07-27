@@ -1,5 +1,6 @@
 export * from "./position-weights.js";
 export * from "./compute.js";
+export * from "./reconcile-attributes.js";
 export * from "./stats-rating.js";
 export * from "./peak-weighting.js";
 export * from "./lens-blend.js";

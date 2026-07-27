@@ -76,8 +76,22 @@ export function macroZFromMicroAttrs(attrs: PlayerAttributes): Record<MacroKey, 
   return out;
 }
 
+/**
+ * Legacy compact sigmoid (≈30–70). Kept for tests / z tooling.
+ * Card face stats must NOT use this as the final display scale — see ratingFromGlobalZ.
+ */
 export function sigmoidFromZ(z: number): number {
   return clampRating(50 + 20 * Math.tanh(z / 1.5));
+}
+
+/**
+ * Reconstruct card-scale PAC–PHY (≈40–98) from a global macro z-score.
+ * Inverse of macroZFromMicroUnit + attrsFromPillarScores mapping.
+ * Prevents elite pillar attrs from being crushed to ~70 after LSI bridging.
+ */
+export function ratingFromGlobalZ(z: number): number {
+  const unit = clamp(z / 9 + 0.5, 0, 1);
+  return clampRating(40 + unit * 58);
 }
 
 /** Reconstruct display attrs from league-local macro z-scores (consistent reference for pointSwing). */
@@ -88,7 +102,7 @@ export function attrsFromMacroZ(
   const out = { ...fallback };
   for (const key of Object.keys(BRIDGE_SENSITIVITY) as MacroKey[]) {
     if (zScores[key] != null) {
-      out[key] = sigmoidFromZ(zScores[key]!);
+      out[key] = ratingFromGlobalZ(zScores[key]!);
     }
   }
   return out;
@@ -227,7 +241,7 @@ export function applyLeagueStrengthBridging(
     const sens = BRIDGE_SENSITIVITY[key];
     const leagueZ = zScores[key] ?? ratingToLeagueZ(attrs[key]);
     const globalZ = bridgeLeagueZ(leagueZ, lookup.strength, sens);
-    bridged[key] = sigmoidFromZ(globalZ);
+    bridged[key] = ratingFromGlobalZ(globalZ);
   }
 
   const ovrAfterAttrs = ovrFromAttributes(position, bridged);

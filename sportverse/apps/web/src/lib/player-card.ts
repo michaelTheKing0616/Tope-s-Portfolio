@@ -148,7 +148,7 @@ export function playerCardDetailHtml(card: RatedPlayerCard, profile?: PlayerCard
             <li>Weak Foot <strong>${starsHtml(p.weakFoot)}</strong></li>
             <li>Skill Moves <strong>${starsHtml(p.skillMoves)}</strong></li>
             <li>Work Rate <strong>${p.workRate.attack} / ${p.workRate.defense}</strong></li>
-            <li>Fame tier <strong>${card.fameTier}</strong> <span class="db-muted">(visibility only)</span></li>
+            <li>Fame <strong>${card.fameTier}</strong></li>
           </ul>
         </div>
         <div>

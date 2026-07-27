@@ -6,4 +6,4 @@ export const NO_POPULARITY_BONUS_RULE =
  * Bump when OVR math / calibration consumers must invalidate client pool caches
  * (GDD §8 rating snapshot versioning).
  */
-export const RATING_ENGINE_REVISION = "ovr-pipeline-v4.2";
+export const RATING_ENGINE_REVISION = "ovr-pipeline-v4.3-attr-reconcile";

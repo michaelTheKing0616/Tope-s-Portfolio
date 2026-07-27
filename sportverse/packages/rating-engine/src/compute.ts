@@ -13,6 +13,7 @@ import {
   establishedProfessionalFloor,
   getHistoricalRating,
 } from "./historical-ratings.js";
+import { reconcileAttributesToOvr } from "./reconcile-attributes.js";
 
 export interface RatingInput {
   id: string;
@@ -178,9 +179,10 @@ export function mvOvrBlend(
 
 /** Compute OVR for a player under the given draft mode config (rating engine v5). */
 export function computePlayerRating(input: RatingInput, mode: DraftModeConfig): RatedPlayerCard {
-  const eaEntryEarly = !input.manualOvr ? getEaRating(input.id) : undefined;
-  const histEntryEarly =
-    !input.manualOvr && !eaEntryEarly ? getHistoricalRating(input.id) : undefined;
+  // Always resolve EA/historical rows for face-stat shape — even when a legend
+  // manualOvr locks the headline rating (otherwise cards keep mid-pack attrs).
+  const eaEntryEarly = getEaRating(input.id);
+  const histEntryEarly = !eaEntryEarly ? getHistoricalRating(input.id) : undefined;
   // Score with the player's true role — never another position's weights.
   const position = resolveRatingPosition(input.position, eaEntryEarly?.quizPosition);
   const stats = input.seasonStats ?? [];
@@ -220,7 +222,7 @@ export function computePlayerRating(input: RatingInput, mode: DraftModeConfig): 
   const histEntry = histEntryEarly;
   const eaCurrentSnapshot = mode.ratingBasis === "ea_current";
   if (eaEntry) {
-    if (eaEntry.attributes) {
+    if (eaEntry.attributes && !input.manualAttributes) {
       attrs = eaEntry.attributes;
       fabricated = false;
       // Re-score fabricated/fallback OVR with this role's weights + EA face stats.
@@ -239,25 +241,30 @@ export function computePlayerRating(input: RatingInput, mode: DraftModeConfig): 
       };
       fabricated = false;
     }
-    const blended = blendWithEaCalibration(clubOvr, eaEntry, { eaCurrentSnapshot });
-    clubOvr = blended.ovr;
-    eaCalibrationOvr = blended.eaOvr;
-    eaPeakUplift = blended.peakUplift;
-    eaPrimeUpliftPts = blended.primeUplift;
+    // Legend anchors own the OVR; still keep EA face stats as shape above.
+    if (!input.manualOvr) {
+      const blended = blendWithEaCalibration(clubOvr, eaEntry, { eaCurrentSnapshot });
+      clubOvr = blended.ovr;
+      eaCalibrationOvr = blended.eaOvr;
+      eaPeakUplift = blended.peakUplift;
+      eaPrimeUpliftPts = blended.primeUplift;
+    }
   } else if (histEntry) {
-    if (histEntry.attributes) {
+    if (histEntry.attributes && !input.manualAttributes) {
       attrs = histEntry.attributes;
       fabricated = false;
-      if (!clubFromStats && !intlFromStats) {
+      if (!clubFromStats && !intlFromStats && !input.manualOvr) {
         clubOvr = ovrFromAttributes(position, attrs);
       }
     }
-    const blended = blendWithHistoricalCalibration(clubOvr, histEntry, { eaCurrentSnapshot });
-    clubOvr = blended.ovr;
-    historicalPeakOvr = blended.peakOvr;
-    historicalUplift = blended.uplift;
-    historicalPrimeUplift = blended.primeUplift;
-    historicalSource = histEntry.source;
+    if (!input.manualOvr) {
+      const blended = blendWithHistoricalCalibration(clubOvr, histEntry, { eaCurrentSnapshot });
+      clubOvr = blended.ovr;
+      historicalPeakOvr = blended.peakOvr;
+      historicalUplift = blended.uplift;
+      historicalPrimeUplift = blended.primeUplift;
+      historicalSource = histEntry.source;
+    }
   }
 
   if (intlFromStats) {
@@ -335,6 +342,11 @@ export function computePlayerRating(input: RatingInput, mode: DraftModeConfig): 
     const profFloor = establishedProfessionalFloor(stats, histEntry);
     if (profFloor > 0) ovr = Math.max(ovr, profFloor);
   }
+
+  // Final OVR is authoritative for the card face. Rescale PAC–PHY to match so
+  // legend floors / EA floors / LSI compression cannot leave elite OVR with
+  // mid-pack Match Influence bars.
+  attrs = reconcileAttributesToOvr(position, attrs, ovr, stats);
 
   return {
     playerId: input.id,

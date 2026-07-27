@@ -14,6 +14,7 @@ import { gkAttributesFromStats, gkOvrFromAttributes } from "./gk-rating.js";
 import {
   applyLeagueStrengthBridging,
   macroZFromMicroUnit,
+  ratingFromGlobalZ,
   type LeagueContextBreakdown,
 } from "./league-strength.js";
 import { computeRatingConfidence } from "./attribute-confidence.js";
@@ -24,8 +25,9 @@ function clamp(n: number, min = 1, max = 99): number {
   return Math.max(min, Math.min(max, Math.round(n)));
 }
 
+/** Legacy sparse-stat face mapping — card scale (≈40–98), not the old 50±20 crush. */
 function sigmoidScale(z: number): number {
-  return clamp(50 + 20 * Math.tanh(z / 1.5));
+  return ratingFromGlobalZ(z);
 }
 
 function seasonToDecade(seasonLabel: string): string {

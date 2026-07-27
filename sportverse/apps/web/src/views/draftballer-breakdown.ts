@@ -95,8 +95,8 @@ function legendHtml(bd: RatedPlayerCard["breakdown"]): string {
 
 function fameTierChip(card: RatedPlayerCard): string {
   const tier = card.fameTier ?? "obscure";
-  return `<span class="db-fame-chip" title="Fame affects visibility in pools, never this rating">
-    Fame ${tier} (${Math.round(card.fameScore ?? 0)}) — visibility only, never this rating
+  return `<span class="db-fame-chip" title="Fame affects pool visibility only — never this OVR">
+    Fame ${tier}
   </span>`;
 }
 
