@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "fifa-world-cup",
+  "edition": "2022",
+  "format": "group_then_knockout",
+  "groupTeams": 32,
+  "groups": 8,
+  "knockout": {
+    "extraTime": true,
+    "penalties": true,
+    "awayGoals": false
+  },
+  "notes": "Away-goals rule not used in this edition."
+}

@@ -1,0 +1,6 @@
+node_modules/
+packages/*/dist/
+**/*.tsbuildinfo
+data/cache/
+data/snapshots/building/
+*.log

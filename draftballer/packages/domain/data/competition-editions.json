@@ -1,0 +1,32 @@
+[
+  {
+    "id": "eng-premier-league-2023-24",
+    "competitionKey": "eng-premier-league",
+    "displayName": "English top division (2023–24 rules)",
+    "seasonLabel": "2023–24",
+    "rulesFile": "eng-premier-league.json",
+    "rulesVersion": "2023-24",
+    "teamCount": 20,
+    "notes": "Editorial rules profile for played-era axis; not an official Premier League licence."
+  },
+  {
+    "id": "uefa-club-cup-2023-24",
+    "competitionKey": "uefa-club-cup",
+    "displayName": "European club cup (2023–24 rules)",
+    "seasonLabel": "2023–24",
+    "rulesFile": "uefa-club-cup.json",
+    "rulesVersion": "2023-24",
+    "teamCount": 32,
+    "notes": "Descriptive name; knockout format file is versioned separately."
+  },
+  {
+    "id": "fifa-world-cup-2022",
+    "competitionKey": "fifa-world-cup",
+    "displayName": "Men's World Cup 2022",
+    "seasonLabel": "2022",
+    "rulesFile": "fifa-world-cup.json",
+    "rulesVersion": "2022",
+    "teamCount": 32,
+    "notes": "Played-era rules for Qatar 2022 edition."
+  }
+]

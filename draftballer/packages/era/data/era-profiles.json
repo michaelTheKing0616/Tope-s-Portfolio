@@ -1,0 +1,26 @@
+[
+  {
+    "id": "modern-2020s",
+    "label": "2020s club football environment",
+    "editorial": true,
+    "scoringEnvironment": { "goalsPerGame": 2.75 },
+    "pace": "high",
+    "physicality": "high",
+    "notes": "Editorial profile for played-era axis until measured from free results."
+  },
+  {
+    "id": "classic-1990s",
+    "label": "1990s club football environment",
+    "editorial": true,
+    "scoringEnvironment": { "goalsPerGame": 2.55 },
+    "pace": "medium",
+    "physicality": "high"
+  },
+  {
+    "id": "world-cup-2022",
+    "label": "World Cup 2022 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": { "goalsPerGame": 2.64 },
+    "competitionEditionId": "fifa-world-cup-2022"
+  }
+]

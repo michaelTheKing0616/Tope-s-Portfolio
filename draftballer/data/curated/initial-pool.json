@@ -1,0 +1,110 @@
+{
+  "id": "well-known-v1",
+  "description": "Well-known European club seasons from the free-data research sample checks, plus openfootball World Cup editions.",
+  "clubSeasons": [
+    {
+      "clubSeasonId": "fc-barcelona-2008-09",
+      "clubDisplayName": "FC Barcelona",
+      "seasonLabel": "2008–09",
+      "leagueId": "esp-la-liga",
+      "leagueDisplayName": "La Liga",
+      "divisionTier": 1,
+      "wikipediaSeasonTitle": "2008–09 FC Barcelona season"
+    },
+    {
+      "clubSeasonId": "liverpool-1975-76",
+      "clubDisplayName": "Liverpool",
+      "seasonLabel": "1975–76",
+      "leagueId": "eng-first-division",
+      "leagueDisplayName": "English First Division",
+      "divisionTier": 1,
+      "wikipediaSeasonTitle": "1975–76 Liverpool F.C. season"
+    },
+    {
+      "clubSeasonId": "liverpool-2004-05",
+      "clubDisplayName": "Liverpool",
+      "seasonLabel": "2004–05",
+      "leagueId": "eng-premier-league",
+      "leagueDisplayName": "Premier League",
+      "divisionTier": 1,
+      "wikipediaSeasonTitle": "2004–05 Liverpool F.C. season"
+    },
+    {
+      "clubSeasonId": "manchester-united-1998-99",
+      "clubDisplayName": "Manchester United",
+      "seasonLabel": "1998–99",
+      "leagueId": "eng-premier-league",
+      "leagueDisplayName": "Premier League",
+      "divisionTier": 1,
+      "wikipediaSeasonTitle": "1998–99 Manchester United F.C. season"
+    },
+    {
+      "clubSeasonId": "bayern-munich-1999-00",
+      "clubDisplayName": "Bayern Munich",
+      "seasonLabel": "1999–2000",
+      "leagueId": "de-bundesliga",
+      "leagueDisplayName": "Bundesliga",
+      "divisionTier": 1,
+      "wikipediaSeasonTitle": "1999–2000 FC Bayern Munich season"
+    },
+    {
+      "clubSeasonId": "porto-2003-04",
+      "clubDisplayName": "Porto",
+      "seasonLabel": "2003–04",
+      "leagueId": "por-primeira-liga",
+      "leagueDisplayName": "Primeira Liga",
+      "divisionTier": 1,
+      "wikipediaSeasonTitle": "2003–04 FC Porto season"
+    },
+    {
+      "clubSeasonId": "ajax-1994-95",
+      "clubDisplayName": "Ajax",
+      "seasonLabel": "1994–95",
+      "leagueId": "nl-eredivisie",
+      "leagueDisplayName": "Eredivisie",
+      "divisionTier": 1,
+      "wikipediaSeasonTitle": "1994–95 Ajax season"
+    },
+    {
+      "clubSeasonId": "chelsea-2006-07",
+      "clubDisplayName": "Chelsea",
+      "seasonLabel": "2006–07",
+      "leagueId": "eng-premier-league",
+      "leagueDisplayName": "Premier League",
+      "divisionTier": 1,
+      "wikipediaSeasonTitle": "2006–07 Chelsea F.C. season"
+    }
+  ],
+  "internationalTournaments": [
+    {
+      "tournamentId": "world-cup-1970",
+      "displayName": "1970 FIFA World Cup",
+      "openfootballEdition": "1970",
+      "nationCodes": ["bra", "mex", "ita", "frg", "eng", "urs"]
+    },
+    {
+      "tournamentId": "world-cup-2002",
+      "displayName": "2002 FIFA World Cup",
+      "openfootballEdition": "2002",
+      "nationCodes": ["bra", "deu", "tur", "kor"]
+    },
+    {
+      "tournamentId": "world-cup-2010",
+      "displayName": "2010 FIFA World Cup",
+      "openfootballEdition": "2010",
+      "nationCodes": ["esp", "ned", "ger", "uru", "gha", "usa"]
+    }
+  ],
+  "wikipediaInternationalPages": [
+    {
+      "tournamentId": "euro-2004",
+      "wikipediaTitle": "UEFA Euro 2004 squads",
+      "nationFilter": ["greece", "portugal", "czech", "netherlands"]
+    },
+    {
+      "tournamentId": "world-cup-2022",
+      "wikipediaTitle": "2022 FIFA World Cup squads",
+      "nationFilter": ["argentina", "france", "morocco", "croatia"]
+    }
+  ]
+}

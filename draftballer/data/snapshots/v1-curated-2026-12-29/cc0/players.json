@@ -1,0 +1,9453 @@
+[
+  {
+    "playerId": "p-victor-valdes",
+    "wikidataQid": "Q47548",
+    "displayName": "Víctor Valdés",
+    "birthDate": "1982-01-14",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q47548"
+    ]
+  },
+  {
+    "playerId": "p-martin-caceres",
+    "wikidataQid": "Q194107",
+    "displayName": "Martín Cáceres",
+    "birthDate": "1987-04-07",
+    "nationalities": [
+      "Uruguay"
+    ],
+    "positions": [
+      "centre-back",
+      "full-back"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q194107"
+    ]
+  },
+  {
+    "playerId": "p-gerard-pique",
+    "wikidataQid": "Q17507",
+    "displayName": "Gerard Piqué",
+    "birthDate": "1987-02-02",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q17507"
+    ]
+  },
+  {
+    "playerId": "p-rafael-marquez",
+    "wikidataQid": "Q186330",
+    "displayName": "Rafael Márquez",
+    "birthDate": "1979-02-13",
+    "nationalities": [
+      "Mexico"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q186330"
+    ]
+  },
+  {
+    "playerId": "p-carles-puyol",
+    "wikidataQid": "Q17158",
+    "displayName": "Carles Puyol",
+    "birthDate": "1978-04-13",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q17158"
+    ]
+  },
+  {
+    "playerId": "p-xavi",
+    "wikidataQid": "Q127364958",
+    "displayName": "Xavi",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q127364958"
+    ]
+  },
+  {
+    "playerId": "p-ei-ur-gu-johnsen",
+    "wikidataQid": "Q187396",
+    "displayName": "Eiður Guðjohnsen",
+    "birthDate": "1978-09-15",
+    "nationalities": [
+      "Iceland"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 187,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q187396"
+    ]
+  },
+  {
+    "playerId": "p-andres-iniesta",
+    "wikidataQid": "Q43729",
+    "displayName": "Andrés Iniesta",
+    "birthDate": "1984-05-11",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 171,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q43729"
+    ]
+  },
+  {
+    "playerId": "p-samuel-eto-o",
+    "wikidataQid": "Q1255625",
+    "displayName": "Samuel Eto'o",
+    "birthDate": "1981-03-10",
+    "nationalities": [
+      "Cameroon"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1255625"
+    ]
+  },
+  {
+    "playerId": "p-lionel-messi",
+    "wikidataQid": "Q615",
+    "displayName": "Q615",
+    "birthDate": "1987-06-24",
+    "nationalities": [
+      "Argentina"
+    ],
+    "positions": [
+      "midfielder",
+      "forward"
+    ],
+    "heightCm": 169,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q615"
+    ]
+  },
+  {
+    "playerId": "p-bojan",
+    "wikidataQid": "Q11688508",
+    "displayName": "Bojan",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q11688508"
+    ]
+  },
+  {
+    "playerId": "p-jose-manuel-pinto",
+    "wikidataQid": "Q17508",
+    "displayName": "José Manuel Pinto",
+    "birthDate": "1975-11-08",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 186,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q17508"
+    ]
+  },
+  {
+    "playerId": "p-thierry-henry",
+    "wikidataQid": "Q45901",
+    "displayName": "Thierry Henry",
+    "birthDate": "1977-08-17",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 188,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q45901"
+    ]
+  },
+  {
+    "playerId": "p-seydou-keita",
+    "wikidataQid": "Q191080",
+    "displayName": "Seydou Keita",
+    "birthDate": "1980-01-16",
+    "nationalities": [
+      "Mali"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q191080"
+    ]
+  },
+  {
+    "playerId": "p-sylvinho",
+    "wikidataQid": "Q312002",
+    "displayName": "Sylvinho",
+    "birthDate": "1974-04-12",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 173,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q312002"
+    ]
+  },
+  {
+    "playerId": "p-gabriel-milito",
+    "wikidataQid": "Q193221",
+    "displayName": "Gabriel Milito",
+    "birthDate": "1980-09-07",
+    "nationalities": [
+      "Argentina"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 179,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q193221"
+    ]
+  },
+  {
+    "playerId": "p-dani-alves",
+    "wikidataQid": "Q172720",
+    "displayName": "Daniel Alves",
+    "birthDate": "1983-05-06",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "defender",
+      "full-back"
+    ],
+    "heightCm": 172,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q172720"
+    ]
+  },
+  {
+    "playerId": "p-alexander-hleb",
+    "wikidataQid": "Q188542",
+    "displayName": "Aliaksandr Hleb",
+    "birthDate": "1981-05-01",
+    "nationalities": [
+      "Belarus"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q188542"
+    ]
+  },
+  {
+    "playerId": "p-eric-abidal",
+    "wikidataQid": "Q1935",
+    "displayName": "Eric Abidal",
+    "birthDate": "1979-09-11",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "defender",
+      "full-back"
+    ],
+    "heightCm": 186,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1935"
+    ]
+  },
+  {
+    "playerId": "p-yaya-toure",
+    "wikidataQid": "Q184277",
+    "displayName": "Yaya Touré",
+    "birthDate": "1983-05-13",
+    "nationalities": [
+      "Ivory Coast"
+    ],
+    "positions": [
+      "midfielder",
+      "centre-back"
+    ],
+    "heightCm": 189,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q184277"
+    ]
+  },
+  {
+    "playerId": "p-albert-jorquera",
+    "wikidataQid": "Q313687",
+    "displayName": "Albert Jorquera",
+    "birthDate": "1979-03-03",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q313687"
+    ]
+  },
+  {
+    "playerId": "p-pedro",
+    "wikidataQid": "Q15897419",
+    "displayName": "Pedro",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q15897419"
+    ]
+  },
+  {
+    "playerId": "p-sergio-busquets",
+    "wikidataQid": "Q49704",
+    "displayName": "Sergio Busquets",
+    "birthDate": "1988-07-16",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "defensive midfielder"
+    ],
+    "heightCm": 189,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q49704"
+    ]
+  },
+  {
+    "playerId": "p-victor-sanchez",
+    "displayName": "Víctor Sánchez",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-keita",
+    "wikidataQid": "Q520198",
+    "displayName": "Keita",
+    "nationalities": [
+      "Mali"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q520198"
+    ]
+  },
+  {
+    "playerId": "p-pique",
+    "displayName": "Piqué",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-pinto",
+    "wikidataQid": "Q6076324",
+    "displayName": "Pinto",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q6076324"
+    ]
+  },
+  {
+    "playerId": "p-caceres",
+    "wikidataQid": "Q258477",
+    "displayName": "Cáceres",
+    "nationalities": [
+      "Uruguay"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q258477"
+    ]
+  },
+  {
+    "playerId": "p-alves",
+    "wikidataQid": "Q28933884",
+    "displayName": "Alves",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q28933884"
+    ]
+  },
+  {
+    "playerId": "p-hleb",
+    "wikidataQid": "Q1621426",
+    "displayName": "Hleb",
+    "nationalities": [
+      "Belarus"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1621426"
+    ]
+  },
+  {
+    "playerId": "p-henrique",
+    "wikidataQid": "Q30526177",
+    "displayName": "Henrique",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q30526177"
+    ]
+  },
+  {
+    "playerId": "p-busquets",
+    "wikidataQid": "Q30525564",
+    "displayName": "Busquets",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q30525564"
+    ]
+  },
+  {
+    "playerId": "p-edmilson",
+    "wikidataQid": "Q296058",
+    "displayName": "Edmílson",
+    "birthDate": "1976-07-10",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q296058"
+    ]
+  },
+  {
+    "playerId": "p-zambrotta",
+    "displayName": "Zambrotta",
+    "nationalities": [
+      "Italy"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-dos-santos",
+    "displayName": "Dos Santos",
+    "nationalities": [
+      "Mexico"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-thuram",
+    "wikidataQid": "Q21492161",
+    "displayName": "Thuram",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q21492161"
+    ]
+  },
+  {
+    "playerId": "p-ezquerro",
+    "displayName": "Ezquerro",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-deco",
+    "wikidataQid": "Q659634",
+    "displayName": "Deco",
+    "birthDate": "1977-08-27",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 174,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q659634"
+    ]
+  },
+  {
+    "playerId": "p-ronaldinho",
+    "wikidataQid": "Q39444",
+    "displayName": "Ronaldinho",
+    "birthDate": "1980-03-21",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "winger"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q39444"
+    ]
+  },
+  {
+    "playerId": "p-oleguer",
+    "displayName": "Oleguer",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-crosas",
+    "displayName": "Crosas",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-v-valdes",
+    "displayName": "V. Valdés",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-marquez",
+    "wikidataQid": "Q399882",
+    "displayName": "Márquez",
+    "nationalities": [
+      "Mexico"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q399882"
+    ]
+  },
+  {
+    "playerId": "p-puyol",
+    "wikidataQid": "Q41584754",
+    "displayName": "Puyol",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q41584754"
+    ]
+  },
+  {
+    "playerId": "p-abidal",
+    "displayName": "Abidal",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-m-caceres",
+    "displayName": "M. Cáceres",
+    "nationalities": [
+      "Uruguay"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-toure-yaya",
+    "displayName": "Touré Yaya",
+    "nationalities": [
+      "Ivory Coast"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-a-iniesta",
+    "displayName": "A. Iniesta",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-v-sanchez",
+    "displayName": "V. Sánchez",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-eto-o",
+    "displayName": "Eto'o",
+    "nationalities": [
+      "Cameroon"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-henry",
+    "wikidataQid": "Q3477322",
+    "displayName": "Henry",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q3477322"
+    ]
+  },
+  {
+    "playerId": "p-messi",
+    "displayName": "Messi",
+    "nationalities": [
+      "Argentina"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-gudjohnsen",
+    "displayName": "Gudjohnsen",
+    "nationalities": [
+      "Iceland"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-phil-boersma",
+    "wikidataQid": "Q2085601",
+    "displayName": "Phil Boersma",
+    "birthDate": "1949-09-24",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2085601"
+    ]
+  },
+  {
+    "playerId": "p-ian-callaghan",
+    "wikidataQid": "Q540463",
+    "displayName": "Ian Callaghan",
+    "birthDate": "1942-04-10",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q540463"
+    ]
+  },
+  {
+    "playerId": "p-jimmy-case",
+    "wikidataQid": "Q1689331",
+    "displayName": "Jimmy Case",
+    "birthDate": "1954-05-18",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1689331"
+    ]
+  },
+  {
+    "playerId": "p-ray-clemence",
+    "wikidataQid": "Q363148",
+    "displayName": "Ray Clemence",
+    "birthDate": "1948-08-05",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q363148"
+    ]
+  },
+  {
+    "playerId": "p-peter-cormack",
+    "wikidataQid": "Q942811",
+    "displayName": "Peter Cormack",
+    "birthDate": "1946-07-17",
+    "nationalities": [
+      "Scotland"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q942811"
+    ]
+  },
+  {
+    "playerId": "p-david-fairclough",
+    "wikidataQid": "Q1174396",
+    "displayName": "David Fairclough",
+    "birthDate": "1957-01-05",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1174396"
+    ]
+  },
+  {
+    "playerId": "p-brian-hall",
+    "wikidataQid": "Q849612",
+    "displayName": "Brian Hall",
+    "nationalities": [
+      "Scottish Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q849612"
+    ]
+  },
+  {
+    "playerId": "p-steve-heighway",
+    "wikidataQid": "Q1370340",
+    "displayName": "Steve Heighway",
+    "birthDate": "1947-11-25",
+    "nationalities": [
+      "Republic of Ireland"
+    ],
+    "positions": [
+      "midfielder",
+      "wing half"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1370340"
+    ]
+  },
+  {
+    "playerId": "p-emlyn-hughes",
+    "wikidataQid": "Q453337",
+    "displayName": "Emlyn Hughes",
+    "birthDate": "1947-08-28",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q453337"
+    ]
+  },
+  {
+    "playerId": "p-joey-jones",
+    "wikidataQid": "Q1691828",
+    "displayName": "Joey Jones",
+    "birthDate": "1955-03-04",
+    "nationalities": [
+      "Wales"
+    ],
+    "positions": [
+      "defender",
+      "full-back"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1691828"
+    ]
+  },
+  {
+    "playerId": "p-kevin-keegan",
+    "wikidataQid": "Q152832",
+    "displayName": "Kevin Keegan",
+    "birthDate": "1951-02-14",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 173,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q152832"
+    ]
+  },
+  {
+    "playerId": "p-ray-kennedy",
+    "wikidataQid": "Q529254",
+    "displayName": "Ray Kennedy",
+    "birthDate": "1951-07-28",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder",
+      "forward"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q529254"
+    ]
+  },
+  {
+    "playerId": "p-brian-kettle",
+    "wikidataQid": "Q912462",
+    "displayName": "Brian Kettle",
+    "birthDate": "1956-04-22",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q912462"
+    ]
+  },
+  {
+    "playerId": "p-chris-lawler",
+    "wikidataQid": "Q1077461",
+    "displayName": "Chris Lawler",
+    "birthDate": "1943-10-20",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1077461"
+    ]
+  },
+  {
+    "playerId": "p-alec-lindsay",
+    "wikidataQid": "Q951034",
+    "displayName": "Alec Lindsay",
+    "birthDate": "1948-02-27",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q951034"
+    ]
+  },
+  {
+    "playerId": "p-terry-mcdermott",
+    "wikidataQid": "Q536896",
+    "displayName": "Terry McDermott",
+    "birthDate": "1951-12-08",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q536896"
+    ]
+  },
+  {
+    "playerId": "p-phil-neal",
+    "wikidataQid": "Q465956",
+    "displayName": "Phil Neal",
+    "birthDate": "1951-02-20",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q465956"
+    ]
+  },
+  {
+    "playerId": "p-tommy-smith",
+    "wikidataQid": "Q403859",
+    "displayName": "Tommy Smith",
+    "nationalities": [
+      "The Football Association"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q403859"
+    ]
+  },
+  {
+    "playerId": "p-max-thompson",
+    "wikidataQid": "Q6795305",
+    "displayName": "Max Thompson",
+    "nationalities": [
+      "The Football Association"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q6795305"
+    ]
+  },
+  {
+    "playerId": "p-phil-thompson",
+    "wikidataQid": "Q430706",
+    "displayName": "Phil Thompson",
+    "birthDate": "1954-01-21",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "centre-back",
+      "defender"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q430706"
+    ]
+  },
+  {
+    "playerId": "p-john-toshack",
+    "wikidataQid": "Q342989",
+    "displayName": "John Toshack",
+    "birthDate": "1949-03-22",
+    "nationalities": [
+      "Wales"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q342989"
+    ]
+  },
+  {
+    "playerId": "p-auxerre",
+    "wikidataQid": "Q167600",
+    "displayName": "Auxerre",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q167600"
+    ]
+  },
+  {
+    "playerId": "p-malaga",
+    "wikidataQid": "Q8851",
+    "displayName": "Málaga",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q8851"
+    ]
+  },
+  {
+    "playerId": "p-real-madrid",
+    "displayName": "Real Madrid",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-real-sociedad",
+    "wikidataQid": "Q10315",
+    "displayName": "Real Sociedad",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q10315"
+    ]
+  },
+  {
+    "playerId": "p-barcelona",
+    "wikidataQid": "Q1492",
+    "displayName": "Barcelona",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1492"
+    ]
+  },
+  {
+    "playerId": "p-valencia",
+    "wikidataQid": "Q8818",
+    "displayName": "Valencia",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q8818"
+    ]
+  },
+  {
+    "playerId": "p-leeds-united",
+    "displayName": "Leeds United",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-vfb-stuttgart",
+    "wikidataQid": "Q4512",
+    "displayName": "VfB Stuttgart",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q4512"
+    ]
+  },
+  {
+    "playerId": "p-charlton-athletic",
+    "displayName": "Charlton Athletic",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-celtic",
+    "wikidataQid": "Q295147",
+    "displayName": "Celtic",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q295147"
+    ]
+  },
+  {
+    "playerId": "p-24",
+    "wikidataQid": "Q398302",
+    "displayName": "24",
+    "nationalities": [
+      "Poland"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q398302"
+    ]
+  },
+  {
+    "playerId": "p-0",
+    "wikidataQid": "Q204",
+    "displayName": "0",
+    "nationalities": [
+      "Switzerland"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q204"
+    ]
+  },
+  {
+    "playerId": "p-29-4",
+    "displayName": "29 (4)",
+    "nationalities": [
+      "Republic of Ireland"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-32",
+    "wikidataQid": "Q4635004",
+    "displayName": "32",
+    "nationalities": [
+      "Finland"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q4635004"
+    ]
+  },
+  {
+    "playerId": "p-22-4",
+    "displayName": "22 (4)",
+    "nationalities": [
+      "Czech Republic"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-34-3",
+    "displayName": "34 (3)",
+    "nationalities": [
+      "Norway"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-15-3",
+    "displayName": "15 (3)",
+    "nationalities": [
+      "Australia"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-28-2",
+    "displayName": "28 (2)",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-10-6",
+    "displayName": "10 (6)",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-26-3",
+    "displayName": "26 (3)",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-2-8",
+    "displayName": "2 (8)",
+    "nationalities": [
+      "Czech Republic"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-11-1",
+    "displayName": "11 (1)",
+    "nationalities": [
+      "Argentina"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-2-2",
+    "displayName": "2 (2)",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-20-4",
+    "displayName": "20 (4)",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-4-4",
+    "displayName": "4 (4)",
+    "nationalities": [
+      "Senegal"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-23-7",
+    "displayName": "23 (7)",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-13-2",
+    "displayName": "13 (2)",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-8-10",
+    "displayName": "8 (10)",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-12-1",
+    "displayName": "12 (1)",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-4",
+    "wikidataQid": "Q202",
+    "displayName": "4",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q202"
+    ]
+  },
+  {
+    "playerId": "p-18-8",
+    "displayName": "18 (8)",
+    "nationalities": [
+      "Mali"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-10",
+    "wikidataQid": "Q23806",
+    "displayName": "10",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q23806"
+    ]
+  },
+  {
+    "playerId": "p-38",
+    "wikidataQid": "Q1166397",
+    "displayName": "38",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1166397"
+    ]
+  },
+  {
+    "playerId": "p-6-10",
+    "displayName": "6 (10)",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-8-11",
+    "displayName": "8 (11)",
+    "nationalities": [
+      "Croatia"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-11-8",
+    "displayName": "11 (8)",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-0-1",
+    "displayName": "0 (1)",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-2-1",
+    "displayName": "2 (1)",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-6-3",
+    "displayName": "6 (3)",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-0-2",
+    "displayName": "0 (2)",
+    "nationalities": [
+      "Republic of Ireland"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-peter-schmeichel",
+    "wikidataQid": "Q182314",
+    "displayName": "Peter Schmeichel",
+    "birthDate": "1963-11-18",
+    "nationalities": [
+      "Denmark"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 193,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q182314"
+    ]
+  },
+  {
+    "playerId": "p-gary-neville",
+    "wikidataQid": "Q348857",
+    "displayName": "Gary Neville",
+    "birthDate": "1975-02-18",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q348857"
+    ]
+  },
+  {
+    "playerId": "p-denis-irwin",
+    "wikidataQid": "Q317807",
+    "displayName": "Denis Irwin",
+    "birthDate": "1965-10-31",
+    "nationalities": [
+      "Republic of Ireland"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 173,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q317807"
+    ]
+  },
+  {
+    "playerId": "p-david-may",
+    "wikidataQid": "Q1175564",
+    "displayName": "David May",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1175564"
+    ]
+  },
+  {
+    "playerId": "p-ronny-johnsen",
+    "wikidataQid": "Q381460",
+    "displayName": "Ronny Johnsen",
+    "birthDate": "1969-06-10",
+    "nationalities": [
+      "Norway"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 187,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q381460"
+    ]
+  },
+  {
+    "playerId": "p-jaap-stam",
+    "wikidataQid": "Q216917",
+    "displayName": "Jaap Stam",
+    "birthDate": "1972-07-17",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 191,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q216917"
+    ]
+  },
+  {
+    "playerId": "p-david-beckham",
+    "wikidataQid": "Q10520",
+    "displayName": "David Beckham",
+    "birthDate": "1975-05-02",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q10520"
+    ]
+  },
+  {
+    "playerId": "p-nicky-butt",
+    "wikidataQid": "Q295506",
+    "displayName": "Nicky Butt",
+    "birthDate": "1975-01-21",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q295506"
+    ]
+  },
+  {
+    "playerId": "p-andy-cole",
+    "wikidataQid": "Q216928",
+    "displayName": "Andy Cole",
+    "birthDate": "1971-10-15",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q216928"
+    ]
+  },
+  {
+    "playerId": "p-teddy-sheringham",
+    "wikidataQid": "Q234576",
+    "displayName": "Teddy Sheringham",
+    "birthDate": "1966-04-02",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q234576"
+    ]
+  },
+  {
+    "playerId": "p-ryan-giggs",
+    "wikidataQid": "Q10524",
+    "displayName": "Ryan Giggs",
+    "birthDate": "1973-11-29",
+    "nationalities": [
+      "Wales"
+    ],
+    "positions": [
+      "midfielder",
+      "wing half"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q10524"
+    ]
+  },
+  {
+    "playerId": "p-phil-neville",
+    "wikidataQid": "Q218063",
+    "displayName": "Phil Neville",
+    "birthDate": "1977-01-21",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q218063"
+    ]
+  },
+  {
+    "playerId": "p-john-curtis",
+    "wikidataQid": "Q6253810",
+    "displayName": "John R. Curtis",
+    "birthDate": "1960-05-10",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q6253810"
+    ]
+  },
+  {
+    "playerId": "p-jordi-cruyff",
+    "wikidataQid": "Q294593",
+    "displayName": "Jordi Cruyff",
+    "birthDate": "1974-02-09",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "midfielder",
+      "forward"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q294593"
+    ]
+  },
+  {
+    "playerId": "p-jesper-blomqvist",
+    "wikidataQid": "Q342387",
+    "displayName": "Jesper Blomqvist",
+    "birthDate": "1974-02-05",
+    "nationalities": [
+      "Sweden"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 168,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q342387"
+    ]
+  },
+  {
+    "playerId": "p-roy-keane-c",
+    "displayName": "Roy Keane (c)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-raimond-van-der-gouw",
+    "wikidataQid": "Q942051",
+    "displayName": "Raimond van der Gouw",
+    "birthDate": "1963-03-24",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 191,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q942051"
+    ]
+  },
+  {
+    "playerId": "p-paul-scholes",
+    "wikidataQid": "Q45613",
+    "displayName": "Paul Scholes",
+    "birthDate": "1974-11-16",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 168,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q45613"
+    ]
+  },
+  {
+    "playerId": "p-dwight-yorke",
+    "wikidataQid": "Q192175",
+    "displayName": "Dwight Yorke",
+    "birthDate": "1971-11-03",
+    "nationalities": [
+      "Trinidad and Tobago"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q192175"
+    ]
+  },
+  {
+    "playerId": "p-ole-gunnar-solskj-r",
+    "wikidataQid": "Q18976",
+    "displayName": "Ole Gunnar Solskjær",
+    "birthDate": "1973-02-26",
+    "nationalities": [
+      "Norway"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 179,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q18976"
+    ]
+  },
+  {
+    "playerId": "p-henning-berg",
+    "wikidataQid": "Q343093",
+    "displayName": "Henning Berg",
+    "birthDate": "1969-09-01",
+    "nationalities": [
+      "Norway"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q343093"
+    ]
+  },
+  {
+    "playerId": "p-erik-nevland",
+    "wikidataQid": "Q249488",
+    "displayName": "Erik Nevland",
+    "birthDate": "1977-11-10",
+    "nationalities": [
+      "Norway"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 177,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q249488"
+    ]
+  },
+  {
+    "playerId": "p-michael-clegg",
+    "wikidataQid": "Q57964350",
+    "displayName": "Michael Clegg",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q57964350"
+    ]
+  },
+  {
+    "playerId": "p-wes-brown",
+    "wikidataQid": "Q83756",
+    "displayName": "Wes Brown",
+    "birthDate": "1979-10-13",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "centre-back",
+      "defender"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q83756"
+    ]
+  },
+  {
+    "playerId": "p-chris-casper",
+    "wikidataQid": "Q5106114",
+    "displayName": "Chris Casper",
+    "birthDate": "1975-04-28",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q5106114"
+    ]
+  },
+  {
+    "playerId": "p-philip-mulryne",
+    "wikidataQid": "Q7184113",
+    "displayName": "Philip Mulryne",
+    "birthDate": "1978-01-01",
+    "nationalities": [
+      "Northern Ireland"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 172,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q7184113"
+    ]
+  },
+  {
+    "playerId": "p-alex-notman",
+    "wikidataQid": "Q3436320",
+    "displayName": "Alex Notman",
+    "birthDate": "1979-12-10",
+    "nationalities": [
+      "Scotland"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q3436320"
+    ]
+  },
+  {
+    "playerId": "p-ronnie-wallwork",
+    "wikidataQid": "Q518043",
+    "displayName": "Ronnie Wallwork",
+    "birthDate": "1977-09-10",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q518043"
+    ]
+  },
+  {
+    "playerId": "p-nick-culkin",
+    "wikidataQid": "Q3436224",
+    "displayName": "Nick Culkin",
+    "birthDate": "1978-07-06",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q3436224"
+    ]
+  },
+  {
+    "playerId": "p-mark-wilson",
+    "wikidataQid": "Q3849583",
+    "displayName": "Mark Wilson",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q3849583"
+    ]
+  },
+  {
+    "playerId": "p-jonathan-greening",
+    "wikidataQid": "Q355847",
+    "displayName": "Jonathan Greening",
+    "birthDate": "1979-01-02",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q355847"
+    ]
+  },
+  {
+    "playerId": "p-danny-higginbotham",
+    "wikidataQid": "Q437322",
+    "displayName": "Danny Higginbotham",
+    "birthDate": "1978-12-29",
+    "nationalities": [
+      "Gibraltar"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q437322"
+    ]
+  },
+  {
+    "playerId": "p-2",
+    "wikidataQid": "Q200",
+    "displayName": "2",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "—.mw-parser-output .sr-only{border:0;clip:rect(0,0,0,0);clip-path:polygon(0px 0px,0px 0px,0px 0px);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;white-space:nowrap}N/a"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q200"
+    ]
+  },
+  {
+    "playerId": "p-russell-best",
+    "displayName": "Russell Best",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-john-o-shea",
+    "wikidataQid": "Q306351",
+    "displayName": "John O'Shea",
+    "birthDate": "1981-04-30",
+    "nationalities": [
+      "Republic of Ireland"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 192,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q306351"
+    ]
+  },
+  {
+    "playerId": "p-bojan-djordjic",
+    "wikidataQid": "Q833673",
+    "displayName": "Bojan Djordjic",
+    "birthDate": "1982-02-06",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q833673"
+    ]
+  },
+  {
+    "playerId": "p-mark-bosnich",
+    "wikidataQid": "Q350628",
+    "displayName": "Mark Bosnich",
+    "birthDate": "1972-01-13",
+    "nationalities": [
+      "Australia"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q350628"
+    ]
+  },
+  {
+    "playerId": "p-ben-thornley",
+    "wikidataQid": "Q4886568",
+    "displayName": "Ben Thornley",
+    "birthDate": "1975-04-21",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 173,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q4886568"
+    ]
+  },
+  {
+    "playerId": "p-leon-mills",
+    "displayName": "Leon Mills",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-adam-sadler",
+    "wikidataQid": "Q62073073",
+    "displayName": "Adam Sadler",
+    "birthDate": "1980-01-09",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q62073073"
+    ]
+  },
+  {
+    "playerId": "p-gary-pallister",
+    "wikidataQid": "Q380231",
+    "displayName": "Gary Pallister",
+    "birthDate": "1965-06-30",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 193,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q380231"
+    ]
+  },
+  {
+    "playerId": "p-michael-ryan",
+    "wikidataQid": "Q401925",
+    "displayName": "Michael Ryan",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q401925"
+    ]
+  },
+  {
+    "playerId": "p-paul-gibson",
+    "wikidataQid": "Q7150886",
+    "displayName": "Paul Gibson",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q7150886"
+    ]
+  },
+  {
+    "playerId": "p-terry-cooke",
+    "wikidataQid": "Q2035891",
+    "displayName": "Terry Cooke",
+    "birthDate": "1976-08-05",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 170,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2035891"
+    ]
+  },
+  {
+    "playerId": "p-gerard-gaff",
+    "displayName": "Gerard Gaff",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-released",
+    "wikidataQid": "Q7310942",
+    "displayName": "Released",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "Jason Hickson"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q7310942"
+    ]
+  },
+  {
+    "playerId": "p-sporting-cp",
+    "wikidataQid": "Q75729",
+    "displayName": "Sporting CP",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "Peter Schmeichel"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q75729"
+    ]
+  },
+  {
+    "playerId": "p-bayer-leverkusen",
+    "displayName": "Bayer Leverkusen",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "John Thorrington"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-salford-city",
+    "wikidataQid": "Q21755497",
+    "displayName": "Salford City",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "Lee Whiteley"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q21755497"
+    ]
+  },
+  {
+    "playerId": "p-michael-twiss",
+    "wikidataQid": "Q6835001",
+    "displayName": "Michael Twiss",
+    "birthDate": "1977-12-26",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q6835001"
+    ]
+  },
+  {
+    "playerId": "p-jamie-wood",
+    "wikidataQid": "Q2051954",
+    "displayName": "Jamie Wood",
+    "birthDate": "1978-09-21",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2051954"
+    ]
+  },
+  {
+    "playerId": "p-oliver-kahn",
+    "wikidataQid": "Q131261",
+    "displayName": "Oliver Kahn",
+    "birthDate": "1969-06-15",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 188,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q131261"
+    ]
+  },
+  {
+    "playerId": "p-bernd-dreher",
+    "wikidataQid": "Q532511",
+    "displayName": "Bernd Dreher",
+    "birthDate": "1966-11-02",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 187,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q532511"
+    ]
+  },
+  {
+    "playerId": "p-stefan-wessels",
+    "wikidataQid": "Q635412",
+    "displayName": "Stefan Wessels",
+    "birthDate": "1979-02-28",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q635412"
+    ]
+  },
+  {
+    "playerId": "p-markus-babbel",
+    "wikidataQid": "Q61225",
+    "displayName": "Markus Babbel",
+    "birthDate": "1972-09-08",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 190,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q61225"
+    ]
+  },
+  {
+    "playerId": "p-michael-tarnat",
+    "wikidataQid": "Q142283",
+    "displayName": "Michael Tarnat",
+    "birthDate": "1969-10-27",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "left back"
+    ],
+    "heightCm": 186,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q142283"
+    ]
+  },
+  {
+    "playerId": "p-thomas-linke",
+    "wikidataQid": "Q163040",
+    "displayName": "Thomas Linke",
+    "birthDate": "1969-12-26",
+    "nationalities": [
+      "Germany",
+      "East Germany"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q163040"
+    ]
+  },
+  {
+    "playerId": "p-samuel-kuffour",
+    "wikidataQid": "Q951342",
+    "displayName": "Samuel Kuffour",
+    "birthDate": "1976-09-03",
+    "nationalities": [
+      "Ghana"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q951342"
+    ]
+  },
+  {
+    "playerId": "p-bixente-lizarazu",
+    "wikidataQid": "Q44073",
+    "displayName": "Bixente Lizarazu",
+    "birthDate": "1969-12-09",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q44073"
+    ]
+  },
+  {
+    "playerId": "p-patrik-andersson",
+    "wikidataQid": "Q312089",
+    "displayName": "Patrik Andersson",
+    "birthDate": "1971-08-18",
+    "nationalities": [
+      "Sweden"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q312089"
+    ]
+  },
+  {
+    "playerId": "p-nils-eric-johansson",
+    "wikidataQid": "Q699824",
+    "displayName": "Nils-Eric Johansson",
+    "birthDate": "1980-01-13",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 187,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q699824"
+    ]
+  },
+  {
+    "playerId": "p-hasan-salihamidzic",
+    "wikidataQid": "Q153387",
+    "displayName": "Hasan Salihamidžić",
+    "birthDate": "1977-01-01",
+    "nationalities": [
+      "Bosnia and Herzegovina"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 175,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q153387"
+    ]
+  },
+  {
+    "playerId": "p-jens-jeremies",
+    "wikidataQid": "Q167962",
+    "displayName": "Jens Jeremies",
+    "birthDate": "1974-03-05",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 177,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q167962"
+    ]
+  },
+  {
+    "playerId": "p-stefan-effenberg",
+    "wikidataQid": "Q44522",
+    "displayName": "Stefan Effenberg",
+    "birthDate": "1968-08-02",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 188,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q44522"
+    ]
+  },
+  {
+    "playerId": "p-mehmet-scholl",
+    "wikidataQid": "Q154156",
+    "displayName": "Mehmet Scholl",
+    "birthDate": "1970-10-16",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 177,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q154156"
+    ]
+  },
+  {
+    "playerId": "p-thorsten-fink",
+    "wikidataQid": "Q558041",
+    "displayName": "Thorsten Fink",
+    "birthDate": "1967-10-29",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "defensive midfielder"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q558041"
+    ]
+  },
+  {
+    "playerId": "p-michael-wiesinger",
+    "wikidataQid": "Q651506",
+    "displayName": "Michael Wiesinger",
+    "birthDate": "1972-12-27",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 168,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q651506"
+    ]
+  },
+  {
+    "playerId": "p-thomas-strunz",
+    "wikidataQid": "Q60536",
+    "displayName": "Thomas Strunz",
+    "birthDate": "1968-04-25",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q60536"
+    ]
+  },
+  {
+    "playerId": "p-s-awomir-wojciechowski",
+    "wikidataQid": "Q671761",
+    "displayName": "Sławomir Wojciechowski",
+    "birthDate": "1973-09-06",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q671761"
+    ]
+  },
+  {
+    "playerId": "p-andrew-sinkala",
+    "wikidataQid": "Q507479",
+    "displayName": "Andrew Sinkala",
+    "birthDate": "1979-06-18",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q507479"
+    ]
+  },
+  {
+    "playerId": "p-david-jarolim",
+    "wikidataQid": "Q155440",
+    "displayName": "David Jarolím",
+    "birthDate": "1979-05-17",
+    "nationalities": [
+      "Czech Republic"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 174,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q155440"
+    ]
+  },
+  {
+    "playerId": "p-roque-santa-cruz",
+    "wikidataQid": "Q152492",
+    "displayName": "Roque Santa Cruz",
+    "birthDate": "1981-08-16",
+    "nationalities": [
+      "Spain",
+      "Paraguay"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 191,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q152492"
+    ]
+  },
+  {
+    "playerId": "p-paulo-sergio",
+    "wikidataQid": "Q2064066",
+    "displayName": "Paulo Sérgio",
+    "nationalities": [
+      "Brazilian Football Confederation"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2064066"
+    ]
+  },
+  {
+    "playerId": "p-giovane-elber",
+    "wikidataQid": "Q44815",
+    "displayName": "Giovane Élber",
+    "birthDate": "1972-07-23",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q44815"
+    ]
+  },
+  {
+    "playerId": "p-carsten-jancker",
+    "wikidataQid": "Q170150",
+    "displayName": "Carsten Jancker",
+    "birthDate": "1974-08-28",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 194,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q170150"
+    ]
+  },
+  {
+    "playerId": "p-alexander-zickler",
+    "wikidataQid": "Q453242",
+    "displayName": "Alexander Zickler",
+    "birthDate": "1974-02-28",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 188,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q453242"
+    ]
+  },
+  {
+    "playerId": "p-antonio-di-salvo",
+    "wikidataQid": "Q460472",
+    "displayName": "Antonio Di Salvo",
+    "birthDate": "1979-06-05",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 184,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q460472"
+    ]
+  },
+  {
+    "playerId": "p-lothar-matthaus",
+    "wikidataQid": "Q36386",
+    "displayName": "Lothar Matthäus",
+    "birthDate": "1961-03-21",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder",
+      "sweeper"
+    ],
+    "heightCm": 174,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q36386"
+    ]
+  },
+  {
+    "playerId": "p-mario-basler",
+    "wikidataQid": "Q366109",
+    "displayName": "Mario Basler",
+    "birthDate": "1968-12-18",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 186,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q366109"
+    ]
+  },
+  {
+    "playerId": "p-13",
+    "wikidataQid": "Q186642",
+    "displayName": "13",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "Paulo Sérgio"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q186642"
+    ]
+  },
+  {
+    "playerId": "p-14",
+    "wikidataQid": "Q1166351",
+    "displayName": "14",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "Giovane Élber"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1166351"
+    ]
+  },
+  {
+    "playerId": "p-9",
+    "wikidataQid": "Q19108",
+    "displayName": "9",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "Carsten Jancker"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q19108"
+    ]
+  },
+  {
+    "playerId": "p-7",
+    "wikidataQid": "Q23350",
+    "displayName": "7",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "Alexander Zickler"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q23350"
+    ]
+  },
+  {
+    "playerId": "p-6",
+    "wikidataQid": "Q23488",
+    "displayName": "6",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "Mehmet Scholl"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q23488"
+    ]
+  },
+  {
+    "playerId": "p-slawomir-wojciechowski",
+    "displayName": "Slawomir Wojciechowski",
+    "nationalities": [
+      "Poland"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ali-daei",
+    "wikidataQid": "Q159622",
+    "displayName": "Ali Daei",
+    "birthDate": "1969-03-21",
+    "nationalities": [
+      "Iran"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 192,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q159622"
+    ]
+  },
+  {
+    "playerId": "p-thomas-helmer",
+    "wikidataQid": "Q508467",
+    "displayName": "Thomas Helmer",
+    "birthDate": "1965-04-21",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q508467"
+    ]
+  },
+  {
+    "playerId": "p-berkant-goktan",
+    "wikidataQid": "Q637710",
+    "displayName": "Berkant Göktan",
+    "birthDate": "1980-12-12",
+    "nationalities": [
+      "Turkey"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q637710"
+    ]
+  },
+  {
+    "playerId": "p-bruno-vale",
+    "wikidataQid": "Q726056",
+    "displayName": "Bruno Vale",
+    "birthDate": "1983-04-08",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 193,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q726056"
+    ]
+  },
+  {
+    "playerId": "p-jorge-costa",
+    "wikidataQid": "Q465049",
+    "displayName": "Jorge Costa",
+    "birthDate": "1971-10-14",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 188,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q465049"
+    ]
+  },
+  {
+    "playerId": "p-pedro-emanuel",
+    "wikidataQid": "Q933886",
+    "displayName": "Pedro Emanuel",
+    "birthDate": "1975-02-11",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q933886"
+    ]
+  },
+  {
+    "playerId": "p-ricardo-carvalho",
+    "wikidataQid": "Q570811",
+    "displayName": "Ricardo Carvalho",
+    "birthDate": "1978-05-18",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q570811"
+    ]
+  },
+  {
+    "playerId": "p-ricardo-costa",
+    "wikidataQid": "Q1173791",
+    "displayName": "Ricardo Costa",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1173791"
+    ]
+  },
+  {
+    "playerId": "p-costinha",
+    "wikidataQid": "Q311087",
+    "displayName": "Costinha",
+    "birthDate": "1974-12-01",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q311087"
+    ]
+  },
+  {
+    "playerId": "p-carlos-secretario",
+    "wikidataQid": "Q718284",
+    "displayName": "Carlos Secretário",
+    "birthDate": "1970-05-12",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 174,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q718284"
+    ]
+  },
+  {
+    "playerId": "p-nuno-valente",
+    "wikidataQid": "Q311968",
+    "displayName": "Nuno Valente",
+    "birthDate": "1974-09-12",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q311968"
+    ]
+  },
+  {
+    "playerId": "p-edgaras-jankauskas",
+    "wikidataQid": "Q380024",
+    "displayName": "Edgaras Jankauskas",
+    "birthDate": "1975-03-12",
+    "nationalities": [
+      "Lithuania"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 193,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q380024"
+    ]
+  },
+  {
+    "playerId": "p-derlei",
+    "wikidataQid": "Q703983",
+    "displayName": "Derlei",
+    "birthDate": "1975-07-14",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 175,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q703983"
+    ]
+  },
+  {
+    "playerId": "p-nuno",
+    "wikidataQid": "Q2005119",
+    "displayName": "Nuno",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2005119"
+    ]
+  },
+  {
+    "playerId": "p-sergio-conceicao",
+    "wikidataQid": "Q317298",
+    "displayName": "Sérgio Conceição",
+    "birthDate": "1974-11-15",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 174,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q317298"
+    ]
+  },
+  {
+    "playerId": "p-dmitri-alenichev",
+    "wikidataQid": "Q526233",
+    "displayName": "Dmitri Alenichev",
+    "birthDate": "1972-10-20",
+    "nationalities": [
+      "Russia",
+      "Soviet Union"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 170,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q526233"
+    ]
+  },
+  {
+    "playerId": "p-cesar-peixoto",
+    "wikidataQid": "Q981657",
+    "displayName": "César Peixoto",
+    "birthDate": "1980-05-12",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q981657"
+    ]
+  },
+  {
+    "playerId": "p-jose-bosingwa",
+    "wikidataQid": "Q211996",
+    "displayName": "José Bosingwa",
+    "birthDate": "1982-08-24",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q211996"
+    ]
+  },
+  {
+    "playerId": "p-maniche",
+    "wikidataQid": "Q29339",
+    "displayName": "Maniche",
+    "birthDate": "1977-11-11",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 173,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q29339"
+    ]
+  },
+  {
+    "playerId": "p-carlos-alberto",
+    "wikidataQid": "Q20680062",
+    "displayName": "Carlos Alberto",
+    "nationalities": [
+      "Brazilian Football Confederation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q20680062"
+    ]
+  },
+  {
+    "playerId": "p-marco-ferreira",
+    "wikidataQid": "Q140483832",
+    "displayName": "Marco Ferreira",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q140483832"
+    ]
+  },
+  {
+    "playerId": "p-maciel",
+    "wikidataQid": "Q1263265",
+    "displayName": "Maciel",
+    "nationalities": [
+      "Brazilian Football Confederation"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1263265"
+    ]
+  },
+  {
+    "playerId": "p-paulo-ferreira",
+    "wikidataQid": "Q184614",
+    "displayName": "Paulo Ferreira",
+    "birthDate": "1979-01-18",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q184614"
+    ]
+  },
+  {
+    "playerId": "p-pedro-mendes",
+    "wikidataQid": "Q7159770",
+    "displayName": "Pedro Mendes",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q7159770"
+    ]
+  },
+  {
+    "playerId": "p-ricardo-fernandes",
+    "wikidataQid": "Q1318630",
+    "displayName": "Ricardo Fernandes",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1318630"
+    ]
+  },
+  {
+    "playerId": "p-bruno-moraes",
+    "wikidataQid": "Q110728285",
+    "displayName": "Bruno Moraes",
+    "nationalities": [
+      "Brazilian Football Confederation"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q110728285"
+    ]
+  },
+  {
+    "playerId": "p-hugo-almeida",
+    "wikidataQid": "Q105887",
+    "displayName": "Hugo Almeida",
+    "birthDate": "1984-05-23",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 191,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q105887"
+    ]
+  },
+  {
+    "playerId": "p-mario-silva",
+    "wikidataQid": "Q260944",
+    "displayName": "Mário Silva",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q260944"
+    ]
+  },
+  {
+    "playerId": "p-andre-vilas-boas",
+    "wikidataQid": "Q2848785",
+    "displayName": "André Vilas Boas",
+    "birthDate": "1983-06-04",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2848785"
+    ]
+  },
+  {
+    "playerId": "p-benni-mccarthy",
+    "wikidataQid": "Q214233",
+    "displayName": "Benni McCarthy",
+    "birthDate": "1977-11-12",
+    "nationalities": [
+      "South Africa"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q214233"
+    ]
+  },
+  {
+    "playerId": "p-vitor-baia",
+    "wikidataQid": "Q295887",
+    "displayName": "Vítor Baía",
+    "birthDate": "1969-10-15",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 186,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q295887"
+    ]
+  },
+  {
+    "playerId": "p-tiago",
+    "wikidataQid": "Q1128203",
+    "displayName": "Tiago",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1128203"
+    ]
+  },
+  {
+    "playerId": "p-serginho-baiano",
+    "wikidataQid": "Q1440632",
+    "displayName": "Serginho Baiano",
+    "birthDate": "1978-01-05",
+    "nationalities": [
+      "Brazil"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 177,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1440632"
+    ]
+  },
+  {
+    "playerId": "p-fred-grim",
+    "wikidataQid": "Q690923",
+    "displayName": "Fred Grim",
+    "birthDate": "1965-08-17",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 188,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q690923"
+    ]
+  },
+  {
+    "playerId": "p-edwin-van-der-sar",
+    "wikidataQid": "Q482955",
+    "displayName": "Edwin van der Sar",
+    "birthDate": "1970-10-29",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 197,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q482955"
+    ]
+  },
+  {
+    "playerId": "p-danny-blind",
+    "wikidataQid": "Q434702",
+    "displayName": "Danny Blind",
+    "birthDate": "1961-08-01",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q434702"
+    ]
+  },
+  {
+    "playerId": "p-winston-bogarde",
+    "wikidataQid": "Q125796",
+    "displayName": "Winston Bogarde",
+    "birthDate": "1970-10-22",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 190,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q125796"
+    ]
+  },
+  {
+    "playerId": "p-frank-de-boer",
+    "wikidataQid": "Q219657",
+    "displayName": "Frank de Boer",
+    "birthDate": "1970-05-15",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 179,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q219657"
+    ]
+  },
+  {
+    "playerId": "p-michael-reiziger",
+    "wikidataQid": "Q34658",
+    "displayName": "Michael Reiziger",
+    "birthDate": "1973-05-03",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 177,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q34658"
+    ]
+  },
+  {
+    "playerId": "p-sonny-silooy",
+    "wikidataQid": "Q1383680",
+    "displayName": "Sonny Silooy",
+    "birthDate": "1963-08-31",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1383680"
+    ]
+  },
+  {
+    "playerId": "p-ronald-de-boer",
+    "wikidataQid": "Q270075",
+    "displayName": "Ronald de Boer",
+    "birthDate": "1970-05-15",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q270075"
+    ]
+  },
+  {
+    "playerId": "p-edgar-davids",
+    "wikidataQid": "Q185115",
+    "displayName": "Edgar Davids",
+    "birthDate": "1973-03-13",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 168,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q185115"
+    ]
+  },
+  {
+    "playerId": "p-kiki-musampa",
+    "wikidataQid": "Q462340",
+    "displayName": "Kiki Musampa",
+    "birthDate": "1977-07-20",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q462340"
+    ]
+  },
+  {
+    "playerId": "p-tarik-oulida",
+    "wikidataQid": "Q602673",
+    "displayName": "Tarik Oulida",
+    "birthDate": "1974-01-19",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 174,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q602673"
+    ]
+  },
+  {
+    "playerId": "p-martijn-reuser",
+    "wikidataQid": "Q2478028",
+    "displayName": "Martijn Reuser",
+    "birthDate": "1975-02-01",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2478028"
+    ]
+  },
+  {
+    "playerId": "p-frank-rijkaard",
+    "wikidataQid": "Q169098",
+    "displayName": "Frank Rijkaard",
+    "birthDate": "1962-09-30",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "defensive midfielder"
+    ],
+    "heightCm": 190,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q169098"
+    ]
+  },
+  {
+    "playerId": "p-clarence-seedorf",
+    "wikidataQid": "Q484909",
+    "displayName": "Clarence Seedorf",
+    "birthDate": "1976-04-01",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q484909"
+    ]
+  },
+  {
+    "playerId": "p-john-van-den-brom",
+    "wikidataQid": "Q733609",
+    "displayName": "John van den Brom",
+    "birthDate": "1966-10-04",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 190,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q733609"
+    ]
+  },
+  {
+    "playerId": "p-nordin-wooter",
+    "wikidataQid": "Q2146793",
+    "displayName": "Nordin Wooter",
+    "birthDate": "1976-08-24",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 172,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2146793"
+    ]
+  },
+  {
+    "playerId": "p-finidi-george",
+    "wikidataQid": "Q379349",
+    "displayName": "Finidi George",
+    "birthDate": "1971-04-15",
+    "nationalities": [
+      "Nigeria"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 189,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q379349"
+    ]
+  },
+  {
+    "playerId": "p-jari-litmanen",
+    "wikidataQid": "Q209650",
+    "displayName": "Jari Litmanen",
+    "birthDate": "1971-02-20",
+    "nationalities": [
+      "Finland"
+    ],
+    "positions": [
+      "second striker",
+      "attacking midfielder"
+    ],
+    "heightCm": 181,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q209650"
+    ]
+  },
+  {
+    "playerId": "p-marc-overmars",
+    "wikidataQid": "Q219248",
+    "displayName": "Marc Overmars",
+    "birthDate": "1973-03-29",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "midfielder",
+      "wing half"
+    ],
+    "heightCm": 173,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q219248"
+    ]
+  },
+  {
+    "playerId": "p-nwankwo-kanu",
+    "wikidataQid": "Q599675",
+    "displayName": "Nwankwo Kanu",
+    "birthDate": "1976-08-01",
+    "nationalities": [
+      "Nigeria"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 197,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q599675"
+    ]
+  },
+  {
+    "playerId": "p-patrick-kluivert",
+    "wikidataQid": "Q189686",
+    "displayName": "Patrick Kluivert",
+    "birthDate": "1976-07-01",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 187,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q189686"
+    ]
+  },
+  {
+    "playerId": "p-peter-van-vossen",
+    "wikidataQid": "Q705988",
+    "displayName": "Peter van Vossen",
+    "birthDate": "1968-04-21",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q705988"
+    ]
+  },
+  {
+    "playerId": "p-clyde-wijnhard",
+    "wikidataQid": "Q2313462",
+    "displayName": "Clyde Wijnhard",
+    "birthDate": "1973-11-01",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q2313462"
+    ]
+  },
+  {
+    "playerId": "p-van-der-sar",
+    "displayName": "van der Sar",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-reiziger",
+    "displayName": "Reiziger",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-blind",
+    "wikidataQid": "Q352269",
+    "displayName": "Blind",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q352269"
+    ]
+  },
+  {
+    "playerId": "p-f-de-boer",
+    "displayName": "F. de Boer",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-r-de-boer",
+    "displayName": "R. de Boer",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-rijkaard",
+    "displayName": "Rijkaard",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-davids",
+    "wikidataQid": "Q21493417",
+    "displayName": "Davids",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q21493417"
+    ]
+  },
+  {
+    "playerId": "p-seedorf",
+    "wikidataQid": "Q233127",
+    "displayName": "Seedorf",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q233127"
+    ]
+  },
+  {
+    "playerId": "p-litmanen",
+    "displayName": "Litmanen",
+    "nationalities": [
+      "Football Association of Finland"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-overmars",
+    "wikidataQid": "Q21502343",
+    "displayName": "Overmars",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q21502343"
+    ]
+  },
+  {
+    "playerId": "p-grim",
+    "wikidataQid": "Q409718",
+    "displayName": "Grim",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q409718"
+    ]
+  },
+  {
+    "playerId": "p-kluivert",
+    "wikidataQid": "Q27827085",
+    "displayName": "Kluivert",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q27827085"
+    ]
+  },
+  {
+    "playerId": "p-van-vossen",
+    "displayName": "van Vossen",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-kanu",
+    "wikidataQid": "Q1727686",
+    "displayName": "Kanu",
+    "nationalities": [
+      "Nigeria Football Federation"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1727686"
+    ]
+  },
+  {
+    "playerId": "p-van-den-brom",
+    "displayName": "van den Brom",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-bogarde",
+    "wikidataQid": "Q21508519",
+    "displayName": "Bogarde",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q21508519"
+    ]
+  },
+  {
+    "playerId": "p-oulida",
+    "displayName": "Oulida",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-wooter",
+    "wikidataQid": "Q130968657",
+    "displayName": "Wooter",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q130968657"
+    ]
+  },
+  {
+    "playerId": "p-reuser",
+    "displayName": "Reuser",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-silooy",
+    "displayName": "Silooy",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-musampa",
+    "displayName": "Musampa",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-kreek",
+    "wikidataQid": "Q16569394",
+    "displayName": "Kreek",
+    "nationalities": [
+      "Royal Dutch Football Association"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q16569394"
+    ]
+  },
+  {
+    "playerId": "p-petr-cech",
+    "wikidataQid": "Q483137",
+    "displayName": "Petr Čech",
+    "birthDate": "1982-05-20",
+    "nationalities": [
+      "Czech Republic"
+    ],
+    "positions": [
+      "goalkeeper",
+      "goaltender"
+    ],
+    "heightCm": 196,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q483137"
+    ]
+  },
+  {
+    "playerId": "p-ashley-cole",
+    "wikidataQid": "Q133556",
+    "displayName": "Ashley Cole",
+    "birthDate": "1980-12-20",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q133556"
+    ]
+  },
+  {
+    "playerId": "p-claude-makelele",
+    "wikidataQid": "Q184362",
+    "displayName": "Claude Makelélé",
+    "birthDate": "1973-02-18",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "defensive midfielder"
+    ],
+    "heightCm": 174,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q184362"
+    ]
+  },
+  {
+    "playerId": "p-michael-essien",
+    "wikidataQid": "Q969520",
+    "displayName": "Michael Essien",
+    "birthDate": "1982-12-03",
+    "nationalities": [
+      "Ghana"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 177,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q969520"
+    ]
+  },
+  {
+    "playerId": "p-andriy-shevchenko",
+    "wikidataQid": "Q41244",
+    "displayName": "Andriy Shevchenko",
+    "birthDate": "1976-09-29",
+    "nationalities": [
+      "Ukraine"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q41244"
+    ]
+  },
+  {
+    "playerId": "p-frank-lampard",
+    "wikidataQid": "Q41533",
+    "displayName": "Frank Lampard",
+    "birthDate": "1978-06-20",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 184,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q41533"
+    ]
+  },
+  {
+    "playerId": "p-khalid-boulahrouz",
+    "wikidataQid": "Q191848",
+    "displayName": "Khalid Boulahrouz",
+    "birthDate": "1981-12-28",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "centre-back",
+      "full-back"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q191848"
+    ]
+  },
+  {
+    "playerId": "p-joe-cole",
+    "wikidataQid": "Q184946",
+    "displayName": "Joe Cole",
+    "birthDate": "1981-11-08",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder",
+      "wing half"
+    ],
+    "heightCm": 175,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q184946"
+    ]
+  },
+  {
+    "playerId": "p-didier-drogba",
+    "wikidataQid": "Q48892",
+    "displayName": "Didier Drogba",
+    "birthDate": "1978-03-11",
+    "nationalities": [
+      "Ivory Coast"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 189,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q48892"
+    ]
+  },
+  {
+    "playerId": "p-mikel-john-obi",
+    "wikidataQid": "Q166984",
+    "displayName": "Mikel John Obi",
+    "birthDate": "1987-04-22",
+    "nationalities": [
+      "Nigeria"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 188,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q166984"
+    ]
+  },
+  {
+    "playerId": "p-michael-ballack",
+    "wikidataQid": "Q11948",
+    "displayName": "Michael Ballack",
+    "birthDate": "1976-09-26",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 189,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q11948"
+    ]
+  },
+  {
+    "playerId": "p-geremi",
+    "wikidataQid": "Q204230",
+    "displayName": "Geremi",
+    "birthDate": "1978-12-20",
+    "nationalities": [
+      "Cameroon"
+    ],
+    "positions": [
+      "midfielder",
+      "defender",
+      "full-back"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q204230"
+    ]
+  },
+  {
+    "playerId": "p-arjen-robben",
+    "wikidataQid": "Q43913",
+    "displayName": "Arjen Robben",
+    "birthDate": "1984-01-23",
+    "nationalities": [
+      "Netherlands"
+    ],
+    "positions": [
+      "attacking midfielder",
+      "right winger"
+    ],
+    "heightCm": 180,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q43913"
+    ]
+  },
+  {
+    "playerId": "p-wayne-bridge",
+    "wikidataQid": "Q206677",
+    "displayName": "Wayne Bridge",
+    "birthDate": "1980-08-05",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 178,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q206677"
+    ]
+  },
+  {
+    "playerId": "p-lassana-diarra",
+    "wikidataQid": "Q485196",
+    "displayName": "Lassana Diarra",
+    "birthDate": "1985-03-10",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 173,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q485196"
+    ]
+  },
+  {
+    "playerId": "p-salomon-kalou",
+    "wikidataQid": "Q180462",
+    "displayName": "Salomon Kalou",
+    "birthDate": "1985-08-05",
+    "nationalities": [
+      "Ivory Coast"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q180462"
+    ]
+  },
+  {
+    "playerId": "p-carlo-cudicini",
+    "wikidataQid": "Q207806",
+    "displayName": "Carlo Cudicini",
+    "birthDate": "1973-09-06",
+    "nationalities": [
+      "Italy"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q207806"
+    ]
+  },
+  {
+    "playerId": "p-shaun-wright-phillips",
+    "wikidataQid": "Q192747",
+    "displayName": "Shaun Wright-Phillips",
+    "birthDate": "1981-10-25",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder",
+      "wing half"
+    ],
+    "heightCm": 168,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q192747"
+    ]
+  },
+  {
+    "playerId": "p-john-terry",
+    "wikidataQid": "Q83456",
+    "displayName": "John Terry",
+    "birthDate": "1980-12-07",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 187,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q83456"
+    ]
+  },
+  {
+    "playerId": "p-henrique-hilario",
+    "wikidataQid": "Q214751",
+    "displayName": "Henrique Hilário",
+    "birthDate": "1975-10-21",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 189,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q214751"
+    ]
+  },
+  {
+    "playerId": "p-yves-ma-kalambay",
+    "wikidataQid": "Q934207",
+    "displayName": "Yves Ma-Kalambay",
+    "birthDate": "1986-01-31",
+    "nationalities": [
+      "Belgium",
+      "Democratic Republic of the Congo"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 198,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q934207"
+    ]
+  },
+  {
+    "playerId": "p-ben-sahar",
+    "wikidataQid": "Q342364",
+    "displayName": "Ben Sahar",
+    "birthDate": "1989-08-10",
+    "nationalities": [
+      "Israel"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 181,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q342364"
+    ]
+  },
+  {
+    "playerId": "p-michael-woods",
+    "wikidataQid": "Q1403695",
+    "displayName": "Michael Woods",
+    "nationalities": [
+      "The Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1403695"
+    ]
+  },
+  {
+    "playerId": "p-scott-sinclair",
+    "wikidataQid": "Q310402",
+    "displayName": "Scott Sinclair",
+    "birthDate": "1989-03-25",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder",
+      "wing half"
+    ],
+    "heightCm": 175,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q310402"
+    ]
+  },
+  {
+    "playerId": "p-sam-hutchinson",
+    "wikidataQid": "Q312980",
+    "displayName": "Sam Hutchinson",
+    "birthDate": "1989-08-03",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q312980"
+    ]
+  },
+  {
+    "playerId": "p-glen-johnson",
+    "wikidataQid": "Q185208",
+    "displayName": "Glen Johnson",
+    "birthDate": "1984-08-23",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "defender",
+      "full-back"
+    ],
+    "heightCm": 182,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q185208"
+    ]
+  },
+  {
+    "playerId": "p-william-gallas",
+    "wikidataQid": "Q1937",
+    "displayName": "William Gallas",
+    "birthDate": "1977-08-17",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 181,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1937"
+    ]
+  },
+  {
+    "playerId": "p-robert-huth",
+    "wikidataQid": "Q155461",
+    "displayName": "Robert Huth",
+    "birthDate": "1984-08-18",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 191,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q155461"
+    ]
+  },
+  {
+    "playerId": "p-anthony-grant",
+    "wikidataQid": "Q4772616",
+    "displayName": "Anthony Grant",
+    "nationalities": [
+      "The Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q4772616"
+    ]
+  },
+  {
+    "playerId": "p-michael-mancienne",
+    "wikidataQid": "Q315301",
+    "displayName": "Michael Mancienne",
+    "birthDate": "1988-01-08",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 184,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q315301"
+    ]
+  },
+  {
+    "playerId": "p-jimmy-smith",
+    "wikidataQid": "Q530322",
+    "displayName": "Jimmy Smith",
+    "nationalities": [
+      "The Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q530322"
+    ]
+  },
+  {
+    "playerId": "p-adrian-pettigrew",
+    "wikidataQid": "Q4685268",
+    "displayName": "Adrian Pettigrew",
+    "birthDate": "1986-11-12",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "centre-back"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q4685268"
+    ]
+  },
+  {
+    "playerId": "p-harry-worley",
+    "wikidataQid": "Q5673549",
+    "displayName": "Harry Worley",
+    "birthDate": "1988-11-25",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "centre-back",
+      "defender"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q5673549"
+    ]
+  },
+  {
+    "playerId": "p-jack-cork",
+    "wikidataQid": "Q438025",
+    "displayName": "Jack Cork",
+    "birthDate": "1989-06-25",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q438025"
+    ]
+  },
+  {
+    "playerId": "p-cardiff-city",
+    "displayName": "Cardiff City",
+    "nationalities": [
+      "The Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-magnus-hedman",
+    "wikidataQid": "Q342214",
+    "displayName": "Magnus Hedman",
+    "birthDate": "1973-03-19",
+    "nationalities": [
+      "Sweden"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 196,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q342214"
+    ]
+  },
+  {
+    "playerId": "p-nuno-morais",
+    "wikidataQid": "Q704822",
+    "displayName": "Nuno Morais",
+    "birthDate": "1984-01-29",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 185,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q704822"
+    ]
+  },
+  {
+    "playerId": "p-jonas-elmer",
+    "wikidataQid": "Q670493",
+    "displayName": "Jonas Elmer",
+    "birthDate": "1988-02-28",
+    "nationalities": [
+      "Switzerland"
+    ],
+    "positions": [
+      "defender"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q670493"
+    ]
+  },
+  {
+    "playerId": "p-ryan-bertrand",
+    "wikidataQid": "Q296391",
+    "displayName": "Ryan Bertrand",
+    "birthDate": "1989-08-05",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "full-back"
+    ],
+    "heightCm": 179,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q296391"
+    ]
+  },
+  {
+    "playerId": "p-lee-sawyer",
+    "wikidataQid": "Q603728",
+    "displayName": "Lee Sawyer",
+    "birthDate": "1989-09-10",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q603728"
+    ]
+  },
+  {
+    "playerId": "p-rhys-taylor",
+    "wikidataQid": "Q1361619",
+    "displayName": "Rhys Taylor",
+    "birthDate": "1990-04-07",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "heightCm": 188,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q1361619"
+    ]
+  },
+  {
+    "playerId": "p-james-russell",
+    "wikidataQid": "Q6142521",
+    "displayName": "James Russell",
+    "nationalities": [
+      "Football Association of Ireland"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q6142521"
+    ]
+  },
+  {
+    "playerId": "p-james-simmonds",
+    "displayName": "James Simmonds",
+    "nationalities": [
+      "The Football Association"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-fabio-ferreira",
+    "wikidataQid": "Q5427813",
+    "displayName": "Fábio Ferreira",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q5427813"
+    ]
+  },
+  {
+    "playerId": "p-lenny-pidgeley",
+    "wikidataQid": "Q839035",
+    "displayName": "Lenny Pidgeley",
+    "birthDate": "1984-02-07",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "goalkeeper"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q839035"
+    ]
+  },
+  {
+    "playerId": "p-jiri-jarosik",
+    "wikidataQid": "Q454196",
+    "displayName": "Jiří Jarošík",
+    "birthDate": "1977-10-27",
+    "nationalities": [
+      "Czech Republic"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 193,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q454196"
+    ]
+  },
+  {
+    "playerId": "p-carlton-cole",
+    "wikidataQid": "Q158618",
+    "displayName": "Carlton Cole",
+    "birthDate": "1983-10-12",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "forward"
+    ],
+    "heightCm": 191,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q158618"
+    ]
+  },
+  {
+    "playerId": "p-damien-duff",
+    "wikidataQid": "Q192971",
+    "displayName": "Damien Duff",
+    "birthDate": "1979-03-02",
+    "nationalities": [
+      "Republic of Ireland"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q192971"
+    ]
+  },
+  {
+    "playerId": "p-asier-del-horno",
+    "wikidataQid": "Q312120",
+    "displayName": "Asier del Horno",
+    "birthDate": "1981-01-19",
+    "nationalities": [
+      "Spain"
+    ],
+    "positions": [
+      "centre-back",
+      "full-back"
+    ],
+    "heightCm": 2,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q312120"
+    ]
+  },
+  {
+    "playerId": "p-felix",
+    "displayName": "Félix",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-ado",
+    "displayName": "Ado",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-leao",
+    "displayName": "Leão",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-brito",
+    "displayName": "Brito",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-marco-antonio",
+    "displayName": "Marco Antônio",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-baldocchi",
+    "displayName": "Baldocchi",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-fontana",
+    "displayName": "Fontana",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-everaldo",
+    "displayName": "Everaldo",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-joel",
+    "displayName": "Joel",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-ze-maria",
+    "displayName": "Zé Maria",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-piazza",
+    "displayName": "Piazza",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-clodoaldo",
+    "displayName": "Clodoaldo",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-jairzinho",
+    "displayName": "Jairzinho",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-gerson",
+    "displayName": "Gérson",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-rivellino",
+    "displayName": "Rivellino",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-paulo-cezar",
+    "displayName": "Paulo Cézar",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-tostao",
+    "displayName": "Tostão",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-pele",
+    "displayName": "Pelé",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-roberto",
+    "displayName": "Roberto",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-edu",
+    "displayName": "Edu",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-dario",
+    "displayName": "Dario",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-gordon-banks",
+    "displayName": "Gordon Banks",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-peter-bonetti",
+    "displayName": "Peter Bonetti",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-alex-stepney",
+    "displayName": "Alex Stepney",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-keith-newton",
+    "displayName": "Keith Newton",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-terry-cooper",
+    "displayName": "Terry Cooper",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-brian-labone",
+    "displayName": "Brian Labone",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-bobby-moore",
+    "displayName": "Bobby Moore",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-tommy-wright",
+    "displayName": "Tommy Wright",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-nobby-stiles",
+    "displayName": "Nobby Stiles",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-jack-charlton",
+    "displayName": "Jack Charlton",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-norman-hunter",
+    "displayName": "Norman Hunter",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-alan-mullery",
+    "displayName": "Alan Mullery",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-alan-ball",
+    "displayName": "Alan Ball",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-bobby-charlton",
+    "displayName": "Bobby Charlton",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-martin-peters",
+    "displayName": "Martin Peters",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-colin-bell",
+    "displayName": "Colin Bell",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-francis-lee",
+    "displayName": "Francis Lee",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-geoff-hurst",
+    "displayName": "Geoff Hurst",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-peter-osgood",
+    "displayName": "Peter Osgood",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-allan-clarke",
+    "displayName": "Allan Clarke",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-jeff-astle",
+    "displayName": "Jeff Astle",
+    "nationalities": [
+      "ENG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-sepp-maier",
+    "displayName": "Sepp Maier",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-manfred-manglitz",
+    "displayName": "Manfred Manglitz",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-horst-wolter",
+    "displayName": "Horst Wolter",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-horst-dieter-hottges",
+    "displayName": "Horst-Dieter Höttges",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-karl-heinz-schnellinger",
+    "displayName": "Karl-Heinz Schnellinger",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-willi-schulz",
+    "displayName": "Willi Schulz",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-berti-vogts",
+    "displayName": "Berti Vogts",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-klaus-fichtel",
+    "displayName": "Klaus Fichtel",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-bernd-patzke",
+    "displayName": "Bernd Patzke",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-klaus-dieter-sieloff",
+    "displayName": "Klaus-Dieter Sieloff",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-franz-beckenbauer",
+    "displayName": "Franz Beckenbauer",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-wolfgang-weber",
+    "displayName": "Wolfgang Weber",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-wolfgang-overath",
+    "displayName": "Wolfgang Overath",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-max-lorenz",
+    "displayName": "Max Lorenz",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-peter-dietrich",
+    "displayName": "Peter Dietrich",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-helmut-haller",
+    "displayName": "Helmut Haller",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-uwe-seeler",
+    "displayName": "Uwe Seeler",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-sigfried-held",
+    "displayName": "Sigfried Held",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-gerd-muller",
+    "displayName": "Gerd Müller",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-reinhard-libuda",
+    "displayName": "Reinhard Libuda",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-hannes-lohr",
+    "displayName": "Hannes Löhr",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-jurgen-grabowski",
+    "displayName": "Jürgen Grabowski",
+    "nationalities": [
+      "FRG"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-enrico-albertosi",
+    "displayName": "Enrico Albertosi",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-dino-zoff",
+    "displayName": "Dino Zoff",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-lido-vieri",
+    "displayName": "Lido Vieri",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-tarcisio-burgnich",
+    "displayName": "Tarcisio Burgnich",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-giacinto-facchetti",
+    "displayName": "Giacinto Facchetti",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-fabrizio-poletti",
+    "displayName": "Fabrizio Poletti",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-pierluigi-cera",
+    "displayName": "Pierluigi Cera",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-mario-bertini",
+    "displayName": "Mario Bertini",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-antonio-juliano",
+    "displayName": "Antonio Juliano",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-giuseppe-furino",
+    "displayName": "Giuseppe Furino",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-ugo-ferrante",
+    "displayName": "Ugo Ferrante",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-comunardo-niccolai",
+    "displayName": "Comunardo Niccolai",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-roberto-rosato",
+    "displayName": "Roberto Rosato",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-giorgio-puia",
+    "displayName": "Giorgio Puia",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-gianni-rivera",
+    "displayName": "Gianni Rivera",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-sandro-mazzola",
+    "displayName": "Sandro Mazzola",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-giancarlo-de-sisti",
+    "displayName": "Giancarlo De Sisti",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-luigi-riva",
+    "displayName": "Luigi Riva",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-angelo-domenghini",
+    "displayName": "Angelo Domenghini",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-sergio-gori",
+    "displayName": "Sergio Gori",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-roberto-boninsegna",
+    "displayName": "Roberto Boninsegna",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-pierino-prati",
+    "displayName": "Pierino Prati",
+    "nationalities": [
+      "ITA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-leonid-shmuts",
+    "displayName": "Leonid Shmuts",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-anzor-kavazashvili",
+    "displayName": "Anzor Kavazashvili",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-lev-yashin",
+    "displayName": "Lev Yashin",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-valentin-afonin",
+    "displayName": "Valentin Afonin",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-revaz-dzodzuashvili",
+    "displayName": "Revaz Dzodzuashvili",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-vladimir-kaplichny",
+    "displayName": "Vladimir Kaplichny",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-evgeny-lovchev",
+    "displayName": "Evgeny Lovchev",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-gennady-logofet",
+    "displayName": "Gennady Logofet",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-murtaz-khurtsilava",
+    "displayName": "Murtaz Khurtsilava",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-albert-shesternyov",
+    "displayName": "Albert Shesternyov",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-valery-zikov",
+    "displayName": "Valery Zikov",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-kakhi-asatiani",
+    "displayName": "Kakhi Asatiani",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-nikolay-kiselyov",
+    "displayName": "Nikolay Kiselyov",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-vladimir-muntyan",
+    "displayName": "Vladimir Muntyan",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-viktor-serebryanikov",
+    "displayName": "Viktor Serebryanikov",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-anatoliy-byshovets",
+    "displayName": "Anatoliy Byshovets",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-gennady-yevriuzhikin",
+    "displayName": "Gennady Yevriuzhikin",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-slava-metreveli",
+    "displayName": "Slava Metreveli",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-givi-nodia",
+    "displayName": "Givi Nodia",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-anatoliy-puzach",
+    "displayName": "Anatoliy Puzach",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-vitaly-khmelnitsky",
+    "displayName": "Vitaly Khmelnitsky",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-valeriy-porkujan",
+    "displayName": "Valeriy Porkujan",
+    "nationalities": [
+      "URS"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-1970"
+    ]
+  },
+  {
+    "playerId": "p-marcos",
+    "displayName": "Marcos",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-dida",
+    "displayName": "Dida",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-rogerio-ceni",
+    "displayName": "Rogério Ceni",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-cafu",
+    "displayName": "Cafu",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-lucio",
+    "displayName": "Lúcio",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-roque-junior",
+    "displayName": "Roque Júnior",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-roberto-carlos",
+    "displayName": "Roberto Carlos",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-juliano-belletti",
+    "displayName": "Juliano Belletti",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-anderson-polga",
+    "displayName": "Ânderson Polga",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-junior",
+    "displayName": "Júnior",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-ricardinho",
+    "displayName": "Ricardinho",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-gilberto-silva",
+    "displayName": "Gilberto Silva",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-rivaldo",
+    "displayName": "Rivaldo",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-kleberson",
+    "displayName": "Kléberson",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-vampeta",
+    "displayName": "Vampeta",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-juninho",
+    "displayName": "Juninho",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-kaka",
+    "displayName": "Kaká",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-ronaldo",
+    "displayName": "Ronaldo",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-denilson",
+    "displayName": "Denílson",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-edilson",
+    "displayName": "Edílson",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-luizao",
+    "displayName": "Luizão",
+    "nationalities": [
+      "BRA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-lee-woon-jae",
+    "displayName": "Lee Woon-Jae",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-kim-byung-ji",
+    "displayName": "Kim Byung-Ji",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-choi-eun-sung",
+    "displayName": "Choi Eun-Sung",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-hyun-young-min",
+    "displayName": "Hyun Young-Min",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-choi-jin-cheul",
+    "displayName": "Choi Jin-Cheul",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-yoo-sang-chul",
+    "displayName": "Yoo Sang-Chul",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-kim-tae-young",
+    "displayName": "Kim Tae-Young",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-lee-young-pyo",
+    "displayName": "Lee Young-Pyo",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-lee-min-sung",
+    "displayName": "Lee Min-Sung",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-hong-myung-bo",
+    "displayName": "Hong Myung-Bo",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-choi-sung-yong",
+    "displayName": "Choi Sung-Yong",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-kim-nam-il",
+    "displayName": "Kim Nam-Il",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-choi-tae-uk",
+    "displayName": "Choi Tae-Uk",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-lee-eul-yong",
+    "displayName": "Lee Eul-Yong",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-yoon-jung-hwan",
+    "displayName": "Yoon Jung-Hwan",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-ahn-jung-hwan",
+    "displayName": "Ahn Jung-Hwan",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-park-ji-sung",
+    "displayName": "Park Ji-Sung",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-song-chong-gug",
+    "displayName": "Song Chong-Gug",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-seol-ki-hyeon",
+    "displayName": "Seol Ki-Hyeon",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-choi-yong-soo",
+    "displayName": "Choi Yong-Soo",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-lee-chun-soo",
+    "displayName": "Lee Chun-Soo",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-cha-du-ri",
+    "displayName": "Cha Du-Ri",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-hwang-sun-hong",
+    "displayName": "Hwang Sun-Hong",
+    "nationalities": [
+      "KOR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-rustu-recber",
+    "displayName": "Rüştü Reçber",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-omer-catk-c",
+    "displayName": "Ömer Çatkıç",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-zafer-ozgultekin",
+    "displayName": "Zafer Özgültekin",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-emre-as-k",
+    "displayName": "Emre Aşık",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-bulent-korkmaz",
+    "displayName": "Bülent Korkmaz",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-fatih-akyel",
+    "displayName": "Fatih Akyel",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-alpay-ozalan",
+    "displayName": "Alpay Özalan",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-umit-ozat",
+    "displayName": "Ümit Özat",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-hakan-unsal",
+    "displayName": "Hakan Ünsal",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-okan-buruk",
+    "displayName": "Okan Buruk",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-tugay-kerimoglu",
+    "displayName": "Tugay Kerimoğlu",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-y-ld-ray-basturk",
+    "displayName": "Yıldıray Baştürk",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-mustafa-izzet",
+    "displayName": "Mustafa İzzet",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-tayfur-havutcu",
+    "displayName": "Tayfur Havutçu",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-ergun-penbe",
+    "displayName": "Ergün Penbe",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-abdullah-ercan",
+    "displayName": "Abdullah Ercan",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-emre-belozoglu",
+    "displayName": "Emre Belözoğlu",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-arif-erdem",
+    "displayName": "Arif Erdem",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-hakan-sukur",
+    "displayName": "Hakan Şükür",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-hasan-sas",
+    "displayName": "Hasan Şaş",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-nihat-kahveci",
+    "displayName": "Nihat Kahveci",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-ilhan-mans-z",
+    "displayName": "İlhan Mansız",
+    "nationalities": [
+      "TUR"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2002"
+    ]
+  },
+  {
+    "playerId": "p-manuel-neuer",
+    "displayName": "Manuel Neuer",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-tim-wiese",
+    "displayName": "Tim Wiese",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-hans-jorg-butt",
+    "displayName": "Hans-Jörg Butt",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-marcell-jansen",
+    "displayName": "Marcell Jansen",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-arne-friedrich",
+    "displayName": "Arne Friedrich",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-dennis-aogo",
+    "displayName": "Dennis Aogo",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-serdar-tasci",
+    "displayName": "Serdar Tasci",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-holger-badstuber",
+    "displayName": "Holger Badstuber",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-philipp-lahm",
+    "displayName": "Philipp Lahm",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-per-mertesacker",
+    "displayName": "Per Mertesacker",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jerome-boateng",
+    "displayName": "Jérôme Boateng",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-sami-khedira",
+    "displayName": "Sami Khedira",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-bastian-schweinsteiger",
+    "displayName": "Bastian Schweinsteiger",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-mesut-ozil",
+    "displayName": "Mesut Özil",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-lukas-podolski",
+    "displayName": "Lukas Podolski",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-thomas-muller",
+    "displayName": "Thomas Müller",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-piotr-trochowski",
+    "displayName": "Piotr Trochowski",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-toni-kroos",
+    "displayName": "Toni Kroos",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-marko-marin",
+    "displayName": "Marko Marin",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-stefan-kie-ling",
+    "displayName": "Stefan Kießling",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-miroslav-klose",
+    "displayName": "Miroslav Klose",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-cacau",
+    "displayName": "Cacau",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-mario-gomez",
+    "displayName": "Mario Gómez",
+    "nationalities": [
+      "GER"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-iker-casillas",
+    "displayName": "Iker Casillas",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-pepe-reina",
+    "displayName": "Pepe Reina",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-raul-albiol",
+    "displayName": "Raúl Albiol",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-carlos-marchena",
+    "displayName": "Carlos Marchena",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-joan-capdevila",
+    "displayName": "Joan Capdevila",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-sergio-ramos",
+    "displayName": "Sergio Ramos",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-alvaro-arbeloa",
+    "displayName": "Álvaro Arbeloa",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-cesc-fabregas",
+    "displayName": "Cesc Fàbregas",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-juan-mata",
+    "displayName": "Juan Mata",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-xabi-alonso",
+    "displayName": "Xabi Alonso",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-javi-martinez",
+    "displayName": "Javi Martínez",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-david-silva",
+    "displayName": "David Silva",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jesus-navas",
+    "displayName": "Jesús Navas",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-david-villa",
+    "displayName": "David Villa",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-fernando-torres",
+    "displayName": "Fernando Torres",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-fernando-llorente",
+    "displayName": "Fernando Llorente",
+    "nationalities": [
+      "ESP"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-daniel-adjei",
+    "displayName": "Daniel Adjei",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-stephen-ahorlu",
+    "displayName": "Stephen Ahorlu",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-richard-kingson",
+    "displayName": "Richard Kingson",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-hans-sarpei",
+    "displayName": "Hans Sarpei",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-john-paintsil",
+    "displayName": "John Paintsil",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-john-mensah",
+    "displayName": "John Mensah",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-samuel-inkoom",
+    "displayName": "Samuel Inkoom",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jonathan-mensah",
+    "displayName": "Jonathan Mensah",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-isaac-vorsah",
+    "displayName": "Isaac Vorsah",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-abdul-rahim-ayew",
+    "displayName": "Abdul Rahim Ayew",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-lee-addy",
+    "displayName": "Lee Addy",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-anthony-annan",
+    "displayName": "Anthony Annan",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-derek-boateng",
+    "displayName": "Derek Boateng",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-stephen-appiah",
+    "displayName": "Stephen Appiah",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-sulley-muntari",
+    "displayName": "Sulley Muntari",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-andre-ayew",
+    "displayName": "André Ayew",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-quincy-owusu-abeyie",
+    "displayName": "Quincy Owusu-Abeyie",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-kwadwo-asamoah",
+    "displayName": "Kwadwo Asamoah",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-kevin-prince-boateng",
+    "displayName": "Kevin-Prince Boateng",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-asamoah-gyan",
+    "displayName": "Asamoah Gyan",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-prince-tagoe",
+    "displayName": "Prince Tagoe",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-matthew-amoah",
+    "displayName": "Matthew Amoah",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-dominic-adiyiah",
+    "displayName": "Dominic Adiyiah",
+    "nationalities": [
+      "GHA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-maarten-stekelenburg",
+    "displayName": "Maarten Stekelenburg",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-michel-vorm",
+    "displayName": "Michel Vorm",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-sander-boschker",
+    "displayName": "Sander Boschker",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-gregory-van-der-wiel",
+    "displayName": "Gregory van der Wiel",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-john-heitinga",
+    "displayName": "John Heitinga",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-joris-mathijsen",
+    "displayName": "Joris Mathijsen",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-giovanni-van-bronckhorst",
+    "displayName": "Giovanni van Bronckhorst",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-andre-ooijer",
+    "displayName": "André Ooijer",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-edson-braafheid",
+    "displayName": "Edson Braafheid",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-mark-van-bommel",
+    "displayName": "Mark van Bommel",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-nigel-de-jong",
+    "displayName": "Nigel de Jong",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-wesley-sneijder",
+    "displayName": "Wesley Sneijder",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-demy-de-zeeuw",
+    "displayName": "Demy de Zeeuw",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-stijn-schaars",
+    "displayName": "Stijn Schaars",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-ibrahim-afellay",
+    "displayName": "Ibrahim Afellay",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-rafael-van-der-vaart",
+    "displayName": "Rafael van der Vaart",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-dirk-kuyt",
+    "displayName": "Dirk Kuyt",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-robin-van-persie",
+    "displayName": "Robin van Persie",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-eljero-elia",
+    "displayName": "Eljero Elia",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-ryan-babel",
+    "displayName": "Ryan Babel",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-klaas-jan-huntelaar",
+    "displayName": "Klaas-Jan Huntelaar",
+    "nationalities": [
+      "NED"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-tim-howard",
+    "displayName": "Tim Howard",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-brad-guzan",
+    "displayName": "Brad Guzan",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-marcus-hahnemann",
+    "displayName": "Marcus Hahnemann",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jonathan-spector",
+    "displayName": "Jonathan Spector",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-carlos-bocanegra",
+    "displayName": "Carlos Bocanegra",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-oguchi-onyewu",
+    "displayName": "Oguchi Onyewu",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-steve-cherundolo",
+    "displayName": "Steve Cherundolo",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jonathan-bornstein",
+    "displayName": "Jonathan Bornstein",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jay-demerit",
+    "displayName": "Jay DeMerit",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-clarence-goodson",
+    "displayName": "Clarence Goodson",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-michael-bradley",
+    "displayName": "Michael Bradley",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-damarcus-beasley",
+    "displayName": "DaMarcus Beasley",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-clint-dempsey",
+    "displayName": "Clint Dempsey",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-landon-donovan",
+    "displayName": "Landon Donovan",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-stuart-holden",
+    "displayName": "Stuart Holden",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-ricardo-clark",
+    "displayName": "Ricardo Clark",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jose-francisco-torres",
+    "displayName": "José Francisco Torres",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-maurice-edu",
+    "displayName": "Maurice Edu",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-benny-feilhaber",
+    "displayName": "Benny Feilhaber",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-herculez-gomez",
+    "displayName": "Herculez Gomez",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-edson-buddle",
+    "displayName": "Edson Buddle",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jozy-altidore",
+    "displayName": "Jozy Altidore",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-robbie-findley",
+    "displayName": "Robbie Findley",
+    "nationalities": [
+      "USA"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-fernando-muslera",
+    "displayName": "Fernando Muslera",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-juan-castillo",
+    "displayName": "Juan Castillo",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-martin-silva",
+    "displayName": "Martín Silva",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-diego-lugano",
+    "displayName": "Diego Lugano",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-diego-godin",
+    "displayName": "Diego Godín",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-jorge-fucile",
+    "displayName": "Jorge Fucile",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-mauricio-victorino",
+    "displayName": "Mauricio Victorino",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-maxi-pereira",
+    "displayName": "Maxi Pereira",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-andres-scotti",
+    "displayName": "Andrés Scotti",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-walter-gargano",
+    "displayName": "Walter Gargano",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-sebastian-eguren",
+    "displayName": "Sebastián Eguren",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-alvaro-pereira",
+    "displayName": "Álvaro Pereira",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-nicolas-lodeiro",
+    "displayName": "Nicolás Lodeiro",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-diego-perez",
+    "displayName": "Diego Pérez",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-egidio-arevalo-rios",
+    "displayName": "Egidio Arévalo Ríos",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-ignacio-gonzalez",
+    "displayName": "Ignacio González",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-alvaro-fernandez",
+    "displayName": "Álvaro Fernández",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-edinson-cavani",
+    "displayName": "Edinson Cavani",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-luis-suarez",
+    "displayName": "Luis Suárez",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-diego-forlan",
+    "displayName": "Diego Forlán",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-sebastian-abreu",
+    "displayName": "Sebastián Abreu",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  },
+  {
+    "playerId": "p-sebastian-fernandez",
+    "displayName": "Sebastián Fernández",
+    "nationalities": [
+      "URU"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "openfootball:world-cup-2010"
+    ]
+  }
+]

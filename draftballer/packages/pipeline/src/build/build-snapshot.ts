@@ -1,0 +1,421 @@
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import type {
+  ClubSeasonCatalogueEntry,
+  ClubSeasonMemberCcBySa,
+  InternationalSquadMember,
+  PlayerClubContext,
+  PlayerIdentityCc0,
+  PlayerInternationalContext,
+  SnapshotManifest,
+} from "../build/snapshot-types.js";
+import {
+  FORBIDDEN_SOURCE_PATTERNS,
+  evaluateIdentityGates,
+  GATE_MAX_BLANK_NAME_RATE,
+  GATE_MAX_MISSING_COUNTRY_RATE,
+} from "@draftballer/data";
+import { playerIdFromName } from "../util/slug.js";
+import {
+  extractInternationalSquadsFromHtml,
+  extractSquadRowsFromSeasonHtml,
+  fetchWikidataQidsForTitles,
+  fetchWikipediaHtml,
+  resolveWikipediaTitle,
+} from "../sources/wikipedia.js";
+import { fetchIdentitiesForQids } from "../sources/wikidata.js";
+import {
+  ensureWorldCupRepo,
+  loadWorldCupSquads,
+  worldCupResultsCoverage,
+} from "../sources/openfootball.js";
+import {
+  countCsvRows,
+  countSchochasticsResultArtifacts,
+  ensureMartj42,
+  ensureSchochastics,
+  leagueResultsCoverage,
+} from "../sources/results-repos.js";
+import {
+  buildingSnapshotDir,
+  cacheDir,
+  curatedPoolPath,
+  draftballerRoot,
+  finalizeSnapshotDir,
+} from "../config/paths.js";
+
+type CuratedPool = {
+  id: string;
+  clubSeasons: Array<{
+    clubSeasonId: string;
+    clubDisplayName: string;
+    seasonLabel: string;
+    leagueId: string;
+    leagueDisplayName: string;
+    divisionTier: number;
+    wikipediaSeasonTitle: string;
+  }>;
+  internationalTournaments: Array<{
+    tournamentId: string;
+    displayName: string;
+    openfootballEdition: string;
+    nationCodes: string[];
+  }>;
+  wikipediaInternationalPages: Array<{
+    tournamentId: string;
+    wikipediaTitle: string;
+    nationFilter?: string[];
+  }>;
+};
+
+function writeJson(p: string, value: unknown): void {
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+}
+
+function seasonEndYear(label: string): number {
+  const m = label.match(/(\d{4})[–-](\d{2,4})/);
+  if (!m) return 2000;
+  const end = m[2]!.length === 2 ? 2000 + parseInt(m[2]!, 10) : parseInt(m[2]!, 10);
+  return end;
+}
+
+function leagueFileHint(leagueId: string): string {
+  if (leagueId.startsWith("eng")) return "england";
+  if (leagueId.startsWith("esp")) return "spain";
+  if (leagueId.startsWith("de")) return "germany";
+  if (leagueId.startsWith("it")) return "italy";
+  if (leagueId.startsWith("nl")) return "netherlands";
+  return leagueId;
+}
+
+export async function runPipeline(options?: { snapshotId?: string }): Promise<string> {
+  const root = draftballerRoot();
+  const curated: CuratedPool = JSON.parse(
+    fs.readFileSync(curatedPoolPath(root), "utf8"),
+  ) as CuratedPool;
+  const snapshotId =
+    options?.snapshotId ??
+    `v1-${new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19)}Z`;
+  const outDir = buildingSnapshotDir(root);
+  const cache = cacheDir(root);
+  fs.rmSync(outDir, { recursive: true, force: true });
+  fs.mkdirSync(cache, { recursive: true });
+
+  const wcRepo = ensureWorldCupRepo(cache);
+  const martjDir = ensureMartj42(cache);
+  const schochDir = ensureSchochastics(cache);
+  const martjRows = countCsvRows(path.join(martjDir, "results.csv"));
+  const schochMatchFiles = countSchochasticsResultArtifacts(schochDir);
+
+  const clubMembers: ClubSeasonMemberCcBySa[] = [];
+  const catalogue: ClubSeasonCatalogueEntry[] = [];
+  const attributionCcBySa: Array<{
+    pageTitle: string;
+    pageUrl: string;
+    licence: "CC-BY-SA-4.0";
+    usedFor: string;
+  }> = [];
+
+  const wikiTitlesForQid: string[] = [];
+
+  for (const cs of curated.clubSeasons) {
+    const resolvedTitle = await resolveWikipediaTitle(cs.wikipediaSeasonTitle);
+    const { meta, html } = await fetchWikipediaHtml(resolvedTitle);
+    attributionCcBySa.push({
+      pageTitle: meta.title,
+      pageUrl: meta.pageUrl,
+      licence: "CC-BY-SA-4.0",
+      usedFor: `club-season squad ${cs.clubSeasonId}`,
+    });
+    const squadRows = extractSquadRowsFromSeasonHtml(html);
+    const withStats = squadRows.filter(
+      (r) => r.appearances !== undefined || r.goals !== undefined,
+    ).length;
+    const playingTime: "complete" | "partial" | "missing" =
+      squadRows.length === 0
+        ? "missing"
+        : withStats / squadRows.length >= 0.5
+          ? withStats / squadRows.length >= 0.8
+            ? "complete"
+            : "partial"
+          : "missing";
+    const squadStatus: "complete" | "partial" | "missing" =
+      squadRows.length >= 11 ? "complete" : squadRows.length > 0 ? "partial" : "missing";
+    const endYear = seasonEndYear(cs.seasonLabel);
+    const results = leagueResultsCoverage(schochDir, leagueFileHint(cs.leagueId), endYear);
+
+    catalogue.push({
+      clubSeasonId: cs.clubSeasonId,
+      clubDisplayName: cs.clubDisplayName,
+      seasonLabel: cs.seasonLabel,
+      leagueId: cs.leagueId,
+      leagueDisplayName: cs.leagueDisplayName,
+      divisionTier: cs.divisionTier,
+      wikipediaSeasonTitle: meta.title,
+      inInitialCuratedPool: true,
+      squadCount: squadRows.length,
+      completeness: {
+        squad: squadStatus,
+        playingTime,
+        results,
+        lineup: "missing",
+      },
+      notes:
+        playingTime === "missing"
+          ? "Wikipedia season page had squad list without per-season apps/goals for many rows."
+          : undefined,
+    });
+
+    for (const row of squadRows) {
+      const playerId = playerIdFromName(row.displayName);
+      wikiTitlesForQid.push(row.displayName);
+      clubMembers.push({
+        playerId,
+        clubSeasonId: cs.clubSeasonId,
+        displayName: row.displayName,
+        shirtNumber: row.shirtNumber,
+        positions: row.positions.length ? row.positions : ["unknown"],
+        nationality: row.nationality,
+        ageAtSeasonStart: row.age,
+        appearances: row.appearances,
+        goals: row.goals,
+        starts: row.starts,
+        statsIncomplete: row.statsIncomplete,
+        licence: "CC-BY-SA-4.0",
+        wikipediaPageTitle: row.displayName,
+        wikipediaRevisionId: meta.revisionId,
+        wikipediaPageUrl: meta.pageUrl,
+      });
+    }
+  }
+
+  const internationalSquads: InternationalSquadMember[] = [];
+  const playerIntlContext: PlayerInternationalContext[] = [];
+
+  for (const t of curated.internationalTournaments) {
+    const players = loadWorldCupSquads(wcRepo, t.openfootballEdition, t.nationCodes);
+    void worldCupResultsCoverage(wcRepo, t.openfootballEdition);
+    for (const p of players) {
+      const playerId = playerIdFromName(p.name);
+      internationalSquads.push({
+        playerId,
+        tournamentId: t.tournamentId,
+        nationCode: p.nationCode,
+        displayName: p.name,
+        position: p.position,
+        birthDate: p.birthDate,
+        clubAtTournament: p.club,
+        capsAtTournament: p.caps,
+        licence: "CC0",
+        openfootballPath: `${t.openfootballEdition}/squads`,
+      });
+      playerIntlContext.push({
+        playerId,
+        tournamentId: t.tournamentId,
+        nationCode: p.nationCode,
+        capsAtTournament: p.caps,
+      });
+    }
+  }
+
+  for (const page of curated.wikipediaInternationalPages) {
+    const title = await resolveWikipediaTitle(page.wikipediaTitle);
+    const { meta, html } = await fetchWikipediaHtml(title);
+    attributionCcBySa.push({
+      pageTitle: meta.title,
+      pageUrl: meta.pageUrl,
+      licence: "CC-BY-SA-4.0",
+      usedFor: `international squads ${page.tournamentId}`,
+    });
+    const sections = extractInternationalSquadsFromHtml(html, page.nationFilter);
+    for (const section of sections) {
+      const nationLabel = section.nationHeading.replace(/\s*\(.*\)\s*$/, "").trim();
+      for (const row of section.rows) {
+        const playerId = playerIdFromName(row.displayName);
+        internationalSquads.push({
+          playerId,
+          tournamentId: page.tournamentId,
+          nationCode: nationLabel.slice(0, 3).toLowerCase(),
+          displayName: row.displayName,
+          position: row.positions[0],
+          licence: "CC-BY-SA-4.0",
+          wikipediaPageTitle: row.displayName,
+          wikipediaPageUrl: meta.pageUrl,
+        });
+        playerIntlContext.push({
+          playerId,
+          tournamentId: page.tournamentId,
+          nationCode: nationLabel.slice(0, 3).toLowerCase(),
+          internationalGoals: row.goals,
+        });
+      }
+    }
+  }
+
+  const titleToQid = await fetchWikidataQidsForTitles([...new Set(wikiTitlesForQid)]);
+  const qids = [...new Set([...titleToQid.values()])];
+  const wikidataMap = await fetchIdentitiesForQids(qids);
+
+  const playersCc0: PlayerIdentityCc0[] = [];
+  const seenPlayers = new Set<string>();
+  for (const m of clubMembers) {
+    if (seenPlayers.has(m.playerId)) continue;
+    seenPlayers.add(m.playerId);
+    const qid = titleToQid.get(m.displayName);
+    const wd = qid ? wikidataMap.get(qid) : undefined;
+    playersCc0.push({
+      playerId: m.playerId,
+      wikidataQid: qid,
+      displayName: wd?.displayName ?? m.displayName,
+      birthDate: wd?.birthDate,
+      nationalities: wd?.nationalities?.length
+        ? wd.nationalities
+        : m.nationality
+          ? [m.nationality]
+          : ["Unknown"],
+      positions: wd?.positions?.length ? wd.positions : m.positions,
+      heightCm: wd?.heightCm,
+      licence: "CC0",
+      sourceIds: qid ? [`wikidata:${qid}`] : ["wikipedia:name-only"],
+    });
+  }
+
+  for (const s of internationalSquads) {
+    if (seenPlayers.has(s.playerId)) continue;
+    seenPlayers.add(s.playerId);
+    const nationality = s.nationCode ? s.nationCode.toUpperCase() : undefined;
+    if (!nationality) {
+      throw new Error(`International squad member ${s.playerId} missing nation code`);
+    }
+    playersCc0.push({
+      playerId: s.playerId,
+      displayName: s.displayName,
+      birthDate: "birthDate" in s ? s.birthDate : undefined,
+      nationalities: [nationality],
+      positions: s.position ? [s.position] : [],
+      licence: "CC0",
+      sourceIds:
+        s.licence === "CC0"
+          ? [`openfootball:${s.tournamentId}`]
+          : ["wikipedia:international-squad"],
+    });
+  }
+
+  const playerClubContext: PlayerClubContext[] = clubMembers.map((m) => ({
+    playerId: m.playerId,
+    clubSeasonId: m.clubSeasonId,
+    appearances: m.appearances,
+    goals: m.goals,
+    starts: m.starts,
+  }));
+
+  const gates = evaluateIdentityGates(playersCc0);
+  const draftPool = {
+    snapshotId,
+    clubSeasonIds: catalogue.map((c) => c.clubSeasonId),
+    tournamentIds: [
+      ...curated.internationalTournaments.map((t) => t.tournamentId),
+      ...curated.wikipediaInternationalPages.map((p) => p.tournamentId),
+    ],
+    playerIds: playersCc0.map((p) => p.playerId),
+  };
+
+  let pipelineGitSha: string | undefined;
+  try {
+    pipelineGitSha = execFileSync("git", ["rev-parse", "HEAD"], {
+      cwd: root,
+      encoding: "utf8",
+    }).trim();
+  } catch {
+    pipelineGitSha = undefined;
+  }
+
+  const manifest: SnapshotManifest = {
+    schemaVersion: 1,
+    snapshotId,
+    builtAt: new Date().toISOString(),
+    pipelineGitSha,
+    curatedPoolId: curated.id,
+    sources: [
+      {
+        id: "wikidata",
+        name: "Wikidata",
+        licence: "CC0",
+        url: "https://www.wikidata.org/",
+        retrievalMethod: "SPARQL over HTTPS",
+      },
+      {
+        id: "wikipedia-en",
+        name: "English Wikipedia",
+        licence: "CC-BY-SA-4.0",
+        url: "https://en.wikipedia.org/",
+        retrievalMethod: "MediaWiki API action=parse",
+      },
+      {
+        id: "openfootball-worldcup",
+        name: "openfootball worldcup",
+        licence: "CC0",
+        url: "https://github.com/openfootball/worldcup",
+        retrievalMethod: "shallow git clone",
+      },
+      {
+        id: "martj42-international",
+        name: "martj42 international_results",
+        licence: "CC0",
+        url: "https://github.com/martj42/international_results",
+        retrievalMethod: "shallow git clone",
+      },
+      {
+        id: "schochastics-football-data",
+        name: "schochastics football-data",
+        licence: "ODC-BY",
+        url: "https://github.com/schochastics/football-data",
+        retrievalMethod: "shallow git clone",
+      },
+    ],
+    forbiddenSourcePatterns: [...FORBIDDEN_SOURCE_PATTERNS],
+    rowCounts: {
+      playersCc0: playersCc0.length,
+      clubSeasonMembersCcBySa: clubMembers.length,
+      clubSeasonCatalogue: catalogue.length,
+      internationalSquads: internationalSquads.length,
+      martj42ResultsRows: martjRows,
+      schochasticsMatchCsvFiles: schochMatchFiles,
+    },
+    gates: {
+      maxBlankNameRate: GATE_MAX_BLANK_NAME_RATE,
+      maxMissingCountryRate: GATE_MAX_MISSING_COUNTRY_RATE,
+      blankNameRate: gates.blankNameRate,
+      missingCountryRate: gates.missingCountryRate,
+      passed: gates.passed,
+    },
+  };
+
+  if (!gates.passed) {
+    throw new Error(`Identity gates failed: ${gates.errors.join("; ")}`);
+  }
+
+  writeJson(path.join(outDir, "manifest.json"), manifest);
+  writeJson(path.join(outDir, "cc0/players.json"), playersCc0);
+  writeJson(path.join(outDir, "cc-by-sa/club-season-members.json"), clubMembers);
+  writeJson(path.join(outDir, "catalogue/club-seasons.json"), catalogue);
+  writeJson(path.join(outDir, "international/squads.json"), internationalSquads);
+  writeJson(path.join(outDir, "context/club.json"), playerClubContext);
+  writeJson(path.join(outDir, "context/international.json"), playerIntlContext);
+  writeJson(path.join(outDir, "draft-pool.json"), draftPool);
+  writeJson(path.join(outDir, "attribution/cc-by-sa.json"), attributionCcBySa);
+  writeJson(path.join(outDir, "attribution/odc-by.json"), [
+    {
+      name: "schochastics football-data",
+      url: "https://github.com/schochastics/football-data",
+      licence: "ODC-BY",
+    },
+  ]);
+
+  const finalDir = finalizeSnapshotDir(root, snapshotId);
+  fs.rmSync(finalDir, { recursive: true, force: true });
+  fs.renameSync(outDir, finalDir);
+  return snapshotId;
+}
