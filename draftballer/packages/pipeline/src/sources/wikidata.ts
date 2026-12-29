@@ -1,6 +1,16 @@
+import fs from "node:fs";
+import path from "node:path";
+import { draftballerRoot } from "../config/paths.js";
 import { fetchJson } from "../util/http.js";
+import {
+  isHumanQid,
+  loadWikidataFixture,
+  titleToQidFromFixture,
+  type WikidataFixtureBundle,
+} from "./wikidata-fixture.js";
 
 const SPARQL_ENDPOINT = "https://query.wikidata.org/sparql";
+const WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php";
 
 export type WikidataIdentity = {
   qid: string;
@@ -23,10 +33,26 @@ async function runSparql(query: string): Promise<SparqlBindings["results"]["bind
   return data.results.bindings;
 }
 
+function identitiesFromFixture(
+  qids: string[],
+  fixture: WikidataFixtureBundle,
+): Map<string, WikidataIdentity> {
+  const map = new Map<string, WikidataIdentity>();
+  for (const qid of qids) {
+    const row = fixture.identitiesByQid[qid];
+    if (row) map.set(qid, row);
+  }
+  return map;
+}
+
 export async function fetchIdentitiesForQids(qids: string[]): Promise<Map<string, WikidataIdentity>> {
   const map = new Map<string, WikidataIdentity>();
   if (!qids.length) return map;
   const unique = [...new Set(qids)];
+  const fixture = loadWikidataFixture();
+  if (fixture) {
+    return identitiesFromFixture(unique, fixture);
+  }
   const chunkSize = 80;
   for (let i = 0; i < unique.length; i += chunkSize) {
     const chunk = unique.slice(i, i + chunkSize);
@@ -66,10 +92,50 @@ SELECT ?player ?playerLabel ?birth ?countryLabel ?positionLabel ?height WHERE {
         row.positions.push(b.positionLabel.value);
       }
     }
-    for (const [q, v] of byQ) {
+    for (const [, v] of byQ) {
       if (!v.nationalities.length) v.nationalities = ["Unknown"];
-      map.set(q, v);
+      map.set(v.qid, v);
     }
   }
   return map;
+}
+
+export async function fetchWikidataQidsForTitles(titles: string[]): Promise<Map<string, string>> {
+  const map = new Map<string, string>();
+  if (!titles.length) return map;
+  const fixture = loadWikidataFixture();
+  if (fixture) {
+    for (const t of titles) {
+      const qid = titleToQidFromFixture(t, fixture);
+      if (qid) map.set(t, qid);
+    }
+    return map;
+  }
+  const chunkSize = 40;
+  for (let i = 0; i < titles.length; i += chunkSize) {
+    const chunk = titles.slice(i, i + chunkSize);
+    const url = `${WIKIPEDIA_API}?action=query&prop=pageprops&ppprop=wikibase_item&titles=${chunk.map((t) => encodeURIComponent(t)).join("|")}&format=json&origin=*`;
+    const data = await fetchJson<{
+      query?: { pages?: Record<string, { title?: string; pageprops?: { wikibase_item?: string } }> };
+    }>(url, "wikipedia wikibase_item");
+    for (const p of Object.values(data.query?.pages ?? {})) {
+      const qid = p.pageprops?.wikibase_item;
+      if (p.title && qid) map.set(p.title, qid);
+    }
+  }
+  return map;
+}
+
+export function humanCheckForQid(qid: string | undefined): boolean | "unknown" {
+  if (!qid) return "unknown";
+  return isHumanQid(qid);
+}
+
+export function writeWikidataFixtureBundle(
+  bundle: WikidataFixtureBundle,
+  root = draftballerRoot(),
+): void {
+  const p = path.join(root, "data", "fixtures", "wikidata", "pipeline-build.json");
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, `${JSON.stringify(bundle, null, 2)}\n`, "utf8");
 }

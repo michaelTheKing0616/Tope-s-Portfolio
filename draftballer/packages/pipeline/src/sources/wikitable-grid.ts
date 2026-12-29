@@ -1,0 +1,331 @@
+import type { Cheerio, CheerioAPI } from "cheerio";
+import type { Element } from "domhandler";
+
+export type StatMetric = "apps" | "goals" | "starts" | "discipline" | "other";
+
+export type ColumnDescriptor = {
+  competition: string;
+  metric: StatMetric;
+};
+
+export type ParsedAppearanceStat = {
+  appearances: number;
+  substituteAppearances?: number;
+};
+
+export function parseAppearanceStat(raw: string | undefined): ParsedAppearanceStat | undefined {
+  if (!raw?.trim()) return undefined;
+  const t = raw.trim().replace(/\[[\d]+\]/g, "");
+  if (t === "—" || t === "–" || t.toLowerCase() === "n/a") return undefined;
+
+  const plus = t.match(/^(\d+)\s*\+\s*(\d+)/);
+  if (plus) {
+    const a = parseInt(plus[1]!, 10);
+    const subs = parseInt(plus[2]!, 10);
+    if (!Number.isFinite(a) || !Number.isFinite(subs)) return undefined;
+    return { appearances: a + subs, substituteAppearances: subs };
+  }
+
+  const paren = t.match(/^(\d+)\s*\((\d+)\)/);
+  if (paren) {
+    const apps = parseInt(paren[1]!, 10);
+    const subs = parseInt(paren[2]!, 10);
+    if (!Number.isFinite(apps) || !Number.isFinite(subs)) return undefined;
+    return { appearances: apps, substituteAppearances: subs };
+  }
+
+  const plain = t.match(/^(\d+)/);
+  if (!plain) return undefined;
+  const n = parseInt(plain[1]!, 10);
+  return Number.isFinite(n) ? { appearances: n } : undefined;
+}
+
+export function parseGoalsStat(raw: string | undefined): number | undefined {
+  if (!raw?.trim()) return undefined;
+  const t = raw.trim().replace(/\[[\d]+\]/g, "");
+  if (t === "—" || t === "–") return undefined;
+  const m = t.match(/^(\d+)/);
+  if (!m) return undefined;
+  const n = parseInt(m[1]!, 10);
+  return Number.isFinite(n) ? n : undefined;
+}
+
+function normalizeHeaderLabel(text: string): string {
+  return text
+    .replace(/\[[\d]+\]/g, "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+}
+
+function metricFromHeader(label: string): StatMetric {
+  if (/\b(app|appear)/.test(label)) return "apps";
+  if (/\b(goal|gls)/.test(label)) return "goals";
+  if (/\b(sts|start)/.test(label)) return "starts";
+  if (/\b(discipline|book|card)/.test(label)) return "discipline";
+  return "other";
+}
+
+function competitionFromHeader(label: string): string {
+  const cleaned = label.replace(/\[[\d]+\]/g, "").trim();
+  return cleaned || "unknown";
+}
+
+/** Expand wikitable header rows into one descriptor per logical data column. */
+export function buildColumnDescriptors(
+  $: CheerioAPI,
+  table: Cheerio<Element>,
+): ColumnDescriptor[] | null {
+  const headerRows: Cheerio<Element>[] = [];
+  let sawDataRow = false;
+  table.find("tr").each((__, tr) => {
+    if (sawDataRow) return false;
+    const cells = $(tr).find("th,td");
+    const hasTd = cells.filter("td").length > 0;
+    if (hasTd) {
+      sawDataRow = true;
+      return false;
+    }
+    if (cells.length) headerRows.push($(tr));
+  });
+  if (!headerRows.length) return null;
+
+  const grid: string[][] = [];
+  const rowSpanRemain = new Map<string, string>();
+
+  for (let r = 0; r < headerRows.length; r++) {
+    const row: string[] = [];
+    let col = 0;
+    headerRows[r]!.find("th,td").each((__, cell) => {
+      const $cell = $(cell);
+      while (rowSpanRemain.has(`${r},${col}`)) {
+        row.push(rowSpanRemain.get(`${r},${col}`)!);
+        rowSpanRemain.delete(`${r},${col}`);
+        col++;
+      }
+      const text = normalizeHeaderLabel($cell.text());
+      const colspan = parseInt($cell.attr("colspan") ?? "1", 10) || 1;
+      const rowspan = parseInt($cell.attr("rowspan") ?? "1", 10) || 1;
+      for (let c = 0; c < colspan; c++) {
+        row.push(text);
+        if (rowspan > 1) {
+          for (let dr = 1; dr < rowspan; dr++) {
+            rowSpanRemain.set(`${r + dr},${col}`, text);
+          }
+        }
+        col++;
+      }
+    });
+    while (rowSpanRemain.has(`${r},${col}`)) {
+      row.push(rowSpanRemain.get(`${r},${col}`)!);
+      rowSpanRemain.delete(`${r},${col}`);
+      col++;
+    }
+    grid.push(row);
+  }
+
+  const width = Math.max(...grid.map((row) => row.length), 0);
+  if (width === 0) return null;
+
+  const descriptors: ColumnDescriptor[] = [];
+  for (let c = 0; c < width; c++) {
+    const parts = grid.map((row) => row[c] ?? "").filter(Boolean);
+    const top = parts[0] ?? "";
+    const sub = parts[parts.length - 1] ?? "";
+    let competition = competitionFromHeader(top);
+    let metric = metricFromHeader(sub || top);
+    if (metric === "other" && metricFromHeader(top) !== "other") {
+      metric = metricFromHeader(top);
+    }
+    if (/^total$/i.test(competition) || top === "total") {
+      competition = "Total";
+    }
+    if (!parts.some((p) => /app|goal|start|discipline|book/.test(p))) {
+      descriptors.push({ competition: competition || "info", metric: "other" });
+    } else {
+      descriptors.push({ competition, metric });
+    }
+  }
+  return descriptors;
+}
+
+export function extractRowCellTexts($: CheerioAPI, tr: Cheerio<Element>): string[] {
+  const out: string[] = [];
+  tr.find("td, th[scope='row']").each((__, cell) => {
+    out.push($(cell).text().replace(/\s+/g, " ").trim());
+  });
+  return out;
+}
+
+export type RowCompetitionStats = {
+  competition: string;
+  appearances?: number;
+  substituteAppearances?: number;
+  goals?: number;
+};
+
+/** Locate Total apps/goals cells in a multi-competition squad statistics row. */
+export function findTotalAppsGoalsColumnIndices(
+  $: CheerioAPI,
+  table: Cheerio<Element>,
+): { appsIdx: number; goalsIdx: number } | null {
+  const headerRows: Cheerio<Element>[] = [];
+  table.find("tr").each((__, tr) => {
+    if ($(tr).find("td").length) return false;
+    headerRows.push($(tr));
+  });
+  if (!headerRows.length) return null;
+  const row1 = headerRows[0]!;
+
+  let identityCols = 0;
+  let compIndex = 0;
+  let totalCompIndex = -1;
+
+  row1.find("th").each((__, th) => {
+    const $th = $(th);
+    const colspan = parseInt($th.attr("colspan") ?? "1", 10) || 1;
+    const label = normalizeHeaderLabel($th.text());
+
+    if (colspan === 1 && /^(no\.|no|pos\.|pos|name|nat\.|nat|player)/.test(label)) {
+      identityCols++;
+      return;
+    }
+    if (label === "total" || /\btotal\b/.test(label)) {
+      totalCompIndex = compIndex;
+    }
+    if (colspan >= 2) compIndex++;
+  });
+
+  if (totalCompIndex < 0) return null;
+  const appsIdx = identityCols + totalCompIndex * 2;
+  const goalsIdx = appsIdx + 1;
+  return { appsIdx, goalsIdx };
+}
+
+export function sumCompetitionColumns(
+  $: CheerioAPI,
+  table: Cheerio<Element>,
+  cellTexts: string[],
+  identityCols: number,
+): RowCompetitionStats[] {
+  const headerRows: Cheerio<Element>[] = [];
+  table.find("tr").each((__, tr) => {
+    if ($(tr).find("td").length) return false;
+    headerRows.push($(tr));
+  });
+  if (headerRows.length < 2) return [];
+  const row1 = headerRows[0]!;
+  const row2 = headerRows[headerRows.length - 1]!;
+
+  const competitions: string[] = [];
+  row1.find("th").each((__, th) => {
+    const $th = $(th);
+    const colspan = parseInt($th.attr("colspan") ?? "1", 10) || 1;
+    const label = competitionFromHeader($th.text());
+    if (colspan >= 2 && !/^total$/i.test(label)) {
+      competitions.push(label);
+    }
+  });
+
+  const subLabels: string[] = [];
+  row2.find("th").each((__, th) => {
+    subLabels.push(normalizeHeaderLabel($(th).text()));
+  });
+
+  const stats: RowCompetitionStats[] = [];
+  for (let c = 0; c < competitions.length; c++) {
+    const appsIdx = identityCols + c * 2;
+    const goalsIdx = appsIdx + 1;
+    const appsRaw = cellTexts[appsIdx];
+    const goalsRaw = cellTexts[goalsIdx];
+    const parsedApps = parseAppearanceStat(appsRaw);
+    const entry: RowCompetitionStats = {
+      competition: competitions[c]!,
+      appearances: parsedApps?.appearances,
+      substituteAppearances: parsedApps?.substituteAppearances,
+      goals: parseGoalsStat(goalsRaw),
+    };
+    if (
+      entry.appearances !== undefined ||
+      entry.goals !== undefined ||
+      entry.substituteAppearances !== undefined
+    ) {
+      stats.push(entry);
+    }
+  }
+  return stats;
+}
+
+export function identityColumnCountFromTable($: CheerioAPI, table: Cheerio<Element>): number {
+  const row1 = table.find("tr").first();
+  let count = 0;
+  row1.find("th").each((__, th) => {
+    const colspan = parseInt($(th).attr("colspan") ?? "1", 10) || 1;
+    const label = normalizeHeaderLabel($(th).text());
+    if (colspan === 1 && /^(no\.|no|pos\.|pos|name|nat\.|nat|player)/.test(label)) {
+      count++;
+    }
+  });
+  return count || 3;
+}
+
+export function statsFromRowByDescriptors(
+  cellTexts: string[],
+  descriptors: ColumnDescriptor[],
+  identityColumnCount: number,
+): {
+  byCompetition: RowCompetitionStats[];
+  total?: { appearances?: number; substituteAppearances?: number; goals?: number };
+} {
+  const byCompetition: RowCompetitionStats[] = [];
+  const compMap = new Map<string, RowCompetitionStats>();
+
+  for (let i = identityColumnCount; i < descriptors.length && i < cellTexts.length; i++) {
+    const desc = descriptors[i]!;
+    const raw = cellTexts[i] ?? "";
+    if (desc.metric === "discipline" || desc.metric === "other") continue;
+
+    let entry = compMap.get(desc.competition);
+    if (!entry) {
+      entry = { competition: desc.competition };
+      compMap.set(desc.competition, entry);
+      byCompetition.push(entry);
+    }
+
+    if (desc.metric === "apps") {
+      const parsed = parseAppearanceStat(raw);
+      if (parsed) {
+        entry.appearances = (entry.appearances ?? 0) + parsed.appearances;
+        entry.substituteAppearances =
+          (entry.substituteAppearances ?? 0) + (parsed.substituteAppearances ?? 0);
+      }
+    } else if (desc.metric === "goals") {
+      const g = parseGoalsStat(raw);
+      if (g !== undefined) entry.goals = (entry.goals ?? 0) + g;
+    }
+  }
+
+  let total = compMap.get("Total");
+  if (!total) {
+    const comps = byCompetition.filter((c) => c.competition !== "Total" && c.competition !== "Discipline");
+    if (comps.length) {
+      total = {
+        competition: "Total",
+        appearances: comps.reduce((s, c) => s + (c.appearances ?? 0), 0),
+        substituteAppearances: comps.reduce((s, c) => s + (c.substituteAppearances ?? 0), 0),
+        goals: comps.reduce((s, c) => s + (c.goals ?? 0), 0),
+      };
+    }
+  }
+
+  return {
+    byCompetition,
+    total: total
+      ? {
+          appearances: total.appearances,
+          substituteAppearances: total.substituteAppearances,
+          goals: total.goals,
+        }
+      : undefined,
+  };
+}

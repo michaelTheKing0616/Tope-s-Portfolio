@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import {
   extractInternationalSquadsFromHtml,
   extractSquadRowsFromSeasonHtml,
+  listPlayerLinksInSquadSections,
 } from "./wikipedia.js";
 
 const draftballerRoot = path.resolve(import.meta.dirname, "../../../..");
@@ -76,6 +77,13 @@ function assertFullClubSquad(fixtureRelPath: string): void {
   const parsed = extractSquadRowsFromSeasonHtml(html).map(normalizeClubRow);
   const expected = loadExpectedClub(dir);
   expect(parsed).toEqual(expected);
+  const linked = listPlayerLinksInSquadSections(html);
+  const parsedTitles = new Set(
+    parsed.map((r) => r.wikipediaPlayerTitle).filter((t): t is string => Boolean(t)),
+  );
+  for (const title of linked) {
+    expect(parsedTitles.has(title), `missing squad output for ${title}`).toBe(true);
+  }
 }
 
 function assertFullIntlSquads(fixtureRelPath: string): void {

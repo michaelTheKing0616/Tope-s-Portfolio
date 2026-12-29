@@ -1,156 +1,128 @@
 [
   {
     "playerId": "p-abraham-gonzalez-footballer",
-    "wikidataQid": "Q3772947",
-    "displayName": "Abraham González Casanova",
-    "birthDate": "1985-07-16",
+    "displayName": "Abraham González (footballer)",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 174,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q3772947"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-albert-jorquera",
-    "wikidataQid": "Q313687",
     "displayName": "Albert Jorquera",
-    "birthDate": "1979-03-03",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q313687"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-alberto-botia",
-    "wikidataQid": "Q470415",
     "displayName": "Alberto Botía",
-    "birthDate": "1989-01-27",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 187,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q470415"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-alexander-hleb",
-    "wikidataQid": "Q188542",
-    "displayName": "Aliaksandr Hleb",
-    "birthDate": "1981-05-01",
+    "displayName": "Alexander Hleb",
     "nationalities": [
       "Belarus"
     ],
     "positions": [
-      "wing half"
+      "MF"
     ],
-    "heightCm": 185,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q188542"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-andres-iniesta",
-    "wikidataQid": "Q43729",
     "displayName": "Andrés Iniesta",
-    "birthDate": "1984-05-11",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 171,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q43729"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-bojan-krkic",
-    "wikidataQid": "Q179172",
     "displayName": "Bojan Krkić",
-    "birthDate": "1990-08-28",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 170,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q179172"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-carles-puyol",
-    "wikidataQid": "Q17158",
     "displayName": "Carles Puyol",
-    "birthDate": "1978-04-13",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q17158"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-dani-alves",
-    "wikidataQid": "Q172720",
-    "displayName": "Daniel Alves",
-    "birthDate": "1983-05-06",
+    "displayName": "Dani Alves",
     "nationalities": [
       "Brazil"
     ],
     "positions": [
-      "defender",
-      "full-back"
+      "DF"
     ],
-    "heightCm": 172,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q172720"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-deco",
-    "wikidataQid": "Q659634",
     "displayName": "Deco",
-    "birthDate": "1977-08-27",
     "nationalities": [
       "Portugal"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 174,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q659634"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -169,483 +141,394 @@
   },
   {
     "playerId": "p-ei-ur-gu-johnsen",
-    "wikidataQid": "Q187396",
     "displayName": "Eiður Guðjohnsen",
-    "birthDate": "1978-09-15",
     "nationalities": [
       "Iceland"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 187,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q187396"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-eric-abidal",
-    "wikidataQid": "Q1935",
     "displayName": "Eric Abidal",
-    "birthDate": "1979-09-11",
     "nationalities": [
       "France"
     ],
     "positions": [
-      "defender",
-      "full-back"
+      "DF"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1935"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-gabriel-milito",
-    "wikidataQid": "Q193221",
     "displayName": "Gabriel Milito",
-    "birthDate": "1980-09-07",
     "nationalities": [
       "Argentina"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 179,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q193221"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-gerard-pique",
-    "wikidataQid": "Q17507",
     "displayName": "Gerard Piqué",
-    "birthDate": "1987-02-02",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q17507"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-gianluca-zambrotta",
-    "wikidataQid": "Q182907",
     "displayName": "Gianluca Zambrotta",
-    "birthDate": "1977-02-19",
     "nationalities": [
       "Italy"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 181,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q182907"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-giovani-dos-santos",
-    "wikidataQid": "Q562337",
     "displayName": "Giovani dos Santos",
-    "birthDate": "1989-05-11",
     "nationalities": [
       "Mexico"
     ],
     "positions": [
-      "attacking midfielder"
+      "FW"
     ],
-    "heightCm": 174,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q562337"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-henrique-footballer-born-october-1986",
-    "wikidataQid": "Q313576",
-    "displayName": "Henrique",
-    "birthDate": "1986-10-14",
+    "displayName": "Henrique (footballer, born October 1986)",
     "nationalities": [
       "Brazil"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 185,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q313576"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jeffren-suarez",
-    "wikidataQid": "Q275405",
     "displayName": "Jeffrén Suárez",
-    "birthDate": "1988-01-20",
     "nationalities": [
-      "Unknown"
+      "Venezuela"
     ],
     "positions": [
-      "midfielder",
-      "wing half"
+      "FW"
     ],
-    "heightCm": 175,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q275405"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jose-manuel-pinto",
-    "wikidataQid": "Q17508",
     "displayName": "José Manuel Pinto",
-    "birthDate": "1975-11-08",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q17508"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-lilian-thuram",
-    "wikidataQid": "Q180326",
     "displayName": "Lilian Thuram",
-    "birthDate": "1972-01-01",
     "nationalities": [
       "France"
     ],
     "positions": [
-      "centre-back",
-      "full-back"
+      "DF"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q180326"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-lionel-messi",
-    "wikidataQid": "Q615",
-    "displayName": "Q615",
-    "birthDate": "1987-06-24",
+    "displayName": "Lionel Messi",
     "nationalities": [
       "Argentina"
     ],
     "positions": [
-      "midfielder",
-      "forward"
+      "FW"
     ],
-    "heightCm": 169,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q615"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-marc-crosas",
-    "wikidataQid": "Q335613",
     "displayName": "Marc Crosas",
-    "birthDate": "1988-01-09",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 173,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q335613"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-marc-muniesa",
-    "wikidataQid": "Q313111",
     "displayName": "Marc Muniesa",
-    "birthDate": "1992-03-27",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 181,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q313111"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-martin-caceres",
-    "wikidataQid": "Q194107",
     "displayName": "Martín Cáceres",
-    "birthDate": "1987-04-07",
     "nationalities": [
       "Uruguay"
     ],
     "positions": [
-      "centre-back",
-      "full-back"
+      "DF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q194107"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-oier-olazabal",
-    "wikidataQid": "Q367872",
     "displayName": "Oier Olazábal",
-    "birthDate": "1989-09-14",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q367872"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-oleguer-presas",
-    "wikidataQid": "Q313682",
     "displayName": "Oleguer Presas",
-    "birthDate": "1980-02-02",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 187,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q313682"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-pedro-footballer-born-1987",
-    "wikidataQid": "Q179773",
-    "displayName": "Pedro",
-    "birthDate": "1987-07-28",
+    "displayName": "Pedro (footballer, born 1987)",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 169,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q179773"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-rafael-marquez",
-    "wikidataQid": "Q186330",
     "displayName": "Rafael Márquez",
-    "birthDate": "1979-02-13",
     "nationalities": [
       "Mexico"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q186330"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ronaldinho",
-    "wikidataQid": "Q39444",
     "displayName": "Ronaldinho",
-    "birthDate": "1980-03-21",
     "nationalities": [
       "Brazil"
     ],
     "positions": [
-      "winger"
+      "FW"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q39444"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-samuel-eto-o",
-    "wikidataQid": "Q1255625",
     "displayName": "Samuel Eto'o",
-    "birthDate": "1981-03-10",
     "nationalities": [
       "Cameroon"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1255625"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-santiago-ezquerro",
-    "wikidataQid": "Q311972",
     "displayName": "Santiago Ezquerro",
-    "birthDate": "1976-12-14",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q311972"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-sergio-busquets",
-    "wikidataQid": "Q49704",
     "displayName": "Sergio Busquets",
-    "birthDate": "1988-07-16",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "defensive midfielder"
+      "MF"
     ],
-    "heightCm": 189,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q49704"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-seydou-keita",
-    "wikidataQid": "Q191080",
     "displayName": "Seydou Keita",
-    "birthDate": "1980-01-16",
     "nationalities": [
       "Mali"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q191080"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-sylvinho",
-    "wikidataQid": "Q312002",
     "displayName": "Sylvinho",
-    "birthDate": "1974-04-12",
     "nationalities": [
       "Brazil"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 173,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q312002"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-thiago-alcantara",
-    "wikidataQid": "Q17493",
     "displayName": "Thiago Alcântara",
-    "birthDate": "1991-04-11",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 174,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q17493"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-thierry-henry",
-    "wikidataQid": "Q45901",
     "displayName": "Thierry Henry",
-    "birthDate": "1977-08-17",
     "nationalities": [
       "France"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 188,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q45901"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-victor-sanchez-footballer-born-1987",
-    "wikidataQid": "Q316487",
-    "displayName": "Víctor Sánchez Mata",
-    "birthDate": "1987-09-08",
+    "displayName": "Víctor Sánchez (footballer, born 1987)",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "midfielder"
+      "DF"
     ],
-    "heightCm": 174,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q316487"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-victor-valdes",
-    "wikidataQid": "Q47548",
     "displayName": "Víctor Valdés",
-    "birthDate": "1982-01-14",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q47548"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -664,425 +547,352 @@
   },
   {
     "playerId": "p-xavi-footballer-born-1980",
-    "wikidataQid": "Q17500",
-    "displayName": "Q17500",
-    "birthDate": "1980-01-25",
+    "displayName": "Xavi (footballer, born 1980)",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 170,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q17500"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-xavi-torres",
-    "wikidataQid": "Q1147102",
     "displayName": "Xavi Torres",
-    "birthDate": "1986-11-21",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 184,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1147102"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-yaya-toure",
-    "wikidataQid": "Q184277",
     "displayName": "Yaya Touré",
-    "birthDate": "1983-05-13",
     "nationalities": [
       "Ivory Coast"
     ],
     "positions": [
-      "midfielder",
-      "centre-back"
+      "MF"
     ],
-    "heightCm": 189,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q184277"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-alec-lindsay",
-    "wikidataQid": "Q951034",
     "displayName": "Alec Lindsay",
-    "birthDate": "1948-02-27",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q951034"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-brian-hall-footballer-born-1946",
-    "wikidataQid": "Q180134",
-    "displayName": "Brian Hall",
-    "birthDate": "1946-11-22",
+    "displayName": "Brian Hall (footballer, born 1946)",
     "nationalities": [
-      "Unknown"
+      "Scottish Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q180134"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-brian-kettle",
-    "wikidataQid": "Q912462",
     "displayName": "Brian Kettle",
-    "birthDate": "1956-04-22",
     "nationalities": [
-      "Unknown"
+      "The Football Association"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q912462"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-chris-lawler",
-    "wikidataQid": "Q1077461",
     "displayName": "Chris Lawler",
-    "birthDate": "1943-10-20",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1077461"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-david-fairclough",
-    "wikidataQid": "Q1174396",
     "displayName": "David Fairclough",
-    "birthDate": "1957-01-05",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1174396"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-emlyn-hughes",
-    "wikidataQid": "Q453337",
     "displayName": "Emlyn Hughes",
-    "birthDate": "1947-08-28",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q453337"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ian-callaghan",
-    "wikidataQid": "Q540463",
     "displayName": "Ian Callaghan",
-    "birthDate": "1942-04-10",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q540463"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jimmy-case",
-    "wikidataQid": "Q1689331",
     "displayName": "Jimmy Case",
-    "birthDate": "1954-05-18",
     "nationalities": [
-      "Unknown"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1689331"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-joey-jones",
-    "wikidataQid": "Q1691828",
     "displayName": "Joey Jones",
-    "birthDate": "1955-03-04",
     "nationalities": [
-      "Wales"
+      "Football Association of Wales"
     ],
     "positions": [
-      "defender",
-      "full-back"
+      "DF"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1691828"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-john-toshack",
-    "wikidataQid": "Q342989",
     "displayName": "John Toshack",
-    "birthDate": "1949-03-22",
     "nationalities": [
-      "Wales"
+      "Football Association of Wales"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 185,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q342989"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-kevin-keegan",
-    "wikidataQid": "Q152832",
     "displayName": "Kevin Keegan",
-    "birthDate": "1951-02-14",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 173,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q152832"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-max-thompson-footballer-born-1956",
-    "wikidataQid": "Q3378431",
-    "displayName": "Max Thompson",
-    "birthDate": "1956-12-31",
+    "displayName": "Max Thompson (footballer, born 1956)",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q3378431"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-peter-cormack",
-    "wikidataQid": "Q942811",
     "displayName": "Peter Cormack",
-    "birthDate": "1946-07-17",
     "nationalities": [
-      "Scotland"
+      "Scottish Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q942811"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-phil-boersma",
-    "wikidataQid": "Q2085601",
     "displayName": "Phil Boersma",
-    "birthDate": "1949-09-24",
     "nationalities": [
-      "Unknown"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder"
+      "FW"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q2085601"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-phil-neal",
-    "wikidataQid": "Q465956",
     "displayName": "Phil Neal",
-    "birthDate": "1951-02-20",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q465956"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-phil-thompson",
-    "wikidataQid": "Q430706",
     "displayName": "Phil Thompson",
-    "birthDate": "1954-01-21",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "centre-back",
-      "defender"
+      "DF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q430706"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ray-clemence",
-    "wikidataQid": "Q363148",
     "displayName": "Ray Clemence",
-    "birthDate": "1948-08-05",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q363148"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ray-kennedy",
-    "wikidataQid": "Q529254",
     "displayName": "Ray Kennedy",
-    "birthDate": "1951-07-28",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder",
-      "forward"
+      "MF"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q529254"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-steve-heighway",
-    "wikidataQid": "Q1370340",
     "displayName": "Steve Heighway",
-    "birthDate": "1947-11-25",
     "nationalities": [
-      "Republic of Ireland"
+      "Football Association of Ireland"
     ],
     "positions": [
-      "midfielder",
-      "wing half"
+      "MF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1370340"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-terry-mcdermott",
-    "wikidataQid": "Q536896",
     "displayName": "Terry McDermott",
-    "birthDate": "1951-12-08",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q536896"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-tommy-smith-footballer-born-1945",
-    "wikidataQid": "Q1179411",
-    "displayName": "Tommy Smith",
-    "birthDate": "1945-04-05",
+    "displayName": "Tommy Smith (footballer, born 1945)",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1179411"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-anthony-le-tallec",
-    "wikidataQid": "Q128895",
     "displayName": "Anthony Le Tallec",
-    "birthDate": "1984-10-03",
     "nationalities": [
       "France"
     ],
     "positions": [
-      "midfielder",
-      "forward"
+      "MF"
     ],
-    "heightCm": 184,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q128895"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -1101,736 +911,604 @@
   },
   {
     "playerId": "p-chris-kirkland",
-    "wikidataQid": "Q314235",
     "displayName": "Chris Kirkland",
-    "birthDate": "1981-05-02",
     "nationalities": [
       "England"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 191,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q314235"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-darren-potter",
-    "wikidataQid": "Q978628",
     "displayName": "Darren Potter",
-    "birthDate": "1984-12-21",
     "nationalities": [
       "Republic of Ireland"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q978628"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-david-raven-footballer",
-    "wikidataQid": "Q4402204",
-    "displayName": "David Raven",
-    "birthDate": "1985-03-10",
+    "displayName": "David Raven (footballer)",
     "nationalities": [
       "England"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q4402204"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-dietmar-hamann",
-    "wikidataQid": "Q155903",
     "displayName": "Dietmar Hamann",
-    "birthDate": "1973-08-27",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 191,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q155903"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-djibril-cisse",
-    "wikidataQid": "Q1936",
     "displayName": "Djibril Cissé",
-    "birthDate": "1981-08-12",
     "nationalities": [
       "France"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1936"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-djimi-traore",
-    "wikidataQid": "Q250978",
     "displayName": "Djimi Traoré",
-    "birthDate": "1980-03-01",
     "nationalities": [
       "Mali"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 191,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q250978"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-fernando-morientes",
-    "wikidataQid": "Q45567",
     "displayName": "Fernando Morientes",
-    "birthDate": "1976-04-05",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q45567"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-florent-sinama-pongolle",
-    "wikidataQid": "Q342690",
     "displayName": "Florent Sinama Pongolle",
-    "birthDate": "1984-10-20",
     "nationalities": [
       "France"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 176,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q342690"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-harry-kewell",
-    "wikidataQid": "Q204429",
     "displayName": "Harry Kewell",
-    "birthDate": "1978-09-22",
     "nationalities": [
       "Australia"
     ],
     "positions": [
-      "midfielder",
-      "forward",
-      "wing half"
+      "FW"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q204429"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-igor-biscan",
-    "wikidataQid": "Q434432",
     "displayName": "Igor Bišćan",
-    "birthDate": "1978-05-04",
     "nationalities": [
       "Croatia"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 190,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q434432"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jamie-carragher",
-    "wikidataQid": "Q172211",
     "displayName": "Jamie Carragher",
-    "birthDate": "1978-01-28",
     "nationalities": [
       "England"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 185,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q172211"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jerzy-dudek",
-    "wikidataQid": "Q190651",
     "displayName": "Jerzy Dudek",
-    "birthDate": "1973-03-23",
     "nationalities": [
       "Poland"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 187,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q190651"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-john-arne-riise",
-    "wikidataQid": "Q189827",
     "displayName": "John Arne Riise",
-    "birthDate": "1980-09-24",
     "nationalities": [
       "Norway"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 185,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q189827"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-john-welsh-english-footballer",
-    "wikidataQid": "Q1386748",
-    "displayName": "John Welsh",
-    "birthDate": "1984-01-10",
+    "displayName": "John Welsh (English footballer)",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 170,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1386748"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-josemi",
-    "wikidataQid": "Q358214",
     "displayName": "Josemi",
-    "birthDate": "1979-11-15",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q358214"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-luis-garcia-footballer-born-1978",
-    "wikidataQid": "Q295416",
-    "displayName": "Luis García",
-    "birthDate": "1978-06-24",
+    "displayName": "Luis García (footballer, born 1978)",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "wing half"
+      "MF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q295416"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-mark-smyth",
-    "wikidataQid": "Q4424874",
     "displayName": "Mark Smyth",
-    "birthDate": "1985-01-09",
     "nationalities": [
       "England"
     ],
     "positions": [
-      "midfielder",
-      "forward"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q4424874"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-mauricio-pellegrino",
-    "wikidataQid": "Q313131",
     "displayName": "Mauricio Pellegrino",
-    "birthDate": "1971-10-05",
     "nationalities": [
       "Argentina"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 193,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q313131"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-milan-baros",
-    "wikidataQid": "Q180581",
     "displayName": "Milan Baroš",
-    "birthDate": "1981-10-28",
     "nationalities": [
       "Czech Republic"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 184,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q180581"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-neil-mellor",
-    "wikidataQid": "Q2469707",
     "displayName": "Neil Mellor",
-    "birthDate": "1982-11-04",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 184,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q2469707"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-salif-diao",
-    "wikidataQid": "Q350785",
     "displayName": "Salif Diao",
-    "birthDate": "1977-02-10",
     "nationalities": [
       "Senegal"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q350785"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-sami-hyypia",
-    "wikidataQid": "Q192840",
     "displayName": "Sami Hyypiä",
-    "birthDate": "1973-10-07",
     "nationalities": [
       "Finland"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 195,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q192840"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-scott-carson",
-    "wikidataQid": "Q295627",
     "displayName": "Scott Carson",
-    "birthDate": "1985-09-03",
     "nationalities": [
       "England"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 190,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q295627"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-stephane-henchoz",
-    "wikidataQid": "Q313137",
     "displayName": "Stéphane Henchoz",
-    "birthDate": "1974-09-07",
     "nationalities": [
       "Switzerland"
     ],
     "positions": [
-      "centre-back",
-      "defender"
+      "DF"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q313137"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-stephen-warnock",
-    "wikidataQid": "Q241321",
     "displayName": "Stephen Warnock",
-    "birthDate": "1981-12-12",
     "nationalities": [
       "England"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 170,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q241321"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-steve-finnan",
-    "wikidataQid": "Q239914",
     "displayName": "Steve Finnan",
-    "birthDate": "1976-04-24",
     "nationalities": [
       "Republic of Ireland"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q239914"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-steven-gerrard",
-    "wikidataQid": "Q459830",
     "displayName": "Steven Gerrard",
-    "birthDate": "1980-05-30",
     "nationalities": [
       "England"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 185,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q459830"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-vladimir-smicer",
-    "wikidataQid": "Q311342",
     "displayName": "Vladimír Šmicer",
-    "birthDate": "1973-05-24",
     "nationalities": [
-      "Czech Republic",
-      "Czechoslovakia"
+      "Czech Republic"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q311342"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-xabi-alonso",
-    "wikidataQid": "Q208104",
     "displayName": "Xabi Alonso",
-    "birthDate": "1981-11-25",
     "nationalities": [
       "Spain"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q208104"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-zak-whitbread",
-    "wikidataQid": "Q144579",
     "displayName": "Zak Whitbread",
-    "birthDate": "1984-03-04",
     "nationalities": [
-      "Unknown"
+      "United States"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 188,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q144579"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-alex-notman",
-    "wikidataQid": "Q3436320",
     "displayName": "Alex Notman",
-    "birthDate": "1979-12-10",
     "nationalities": [
-      "Scotland"
+      "Unknown"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q3436320"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-andy-cole",
-    "wikidataQid": "Q216928",
     "displayName": "Andy Cole",
-    "birthDate": "1971-10-15",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q216928"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-chris-casper",
-    "wikidataQid": "Q5106114",
     "displayName": "Chris Casper",
-    "birthDate": "1975-04-28",
     "nationalities": [
       "Unknown"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q5106114"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-danny-higginbotham",
-    "wikidataQid": "Q437322",
     "displayName": "Danny Higginbotham",
-    "birthDate": "1978-12-29",
-    "nationalities": [
-      "Gibraltar"
-    ],
-    "positions": [
-      "centre-back"
-    ],
-    "heightCm": 185,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q437322"
-    ]
-  },
-  {
-    "playerId": "p-david-beckham",
-    "wikidataQid": "Q10520",
-    "displayName": "David Beckham",
-    "birthDate": "1975-05-02",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "midfielder"
-    ],
-    "heightCm": 183,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q10520"
-    ]
-  },
-  {
-    "playerId": "p-david-may-footballer",
-    "wikidataQid": "Q574121",
-    "displayName": "David May",
-    "birthDate": "1970-06-24",
     "nationalities": [
       "Unknown"
     ],
     "positions": [
-      "centre-back",
-      "full-back"
+      "DF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q574121"
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-david-beckham",
+    "displayName": "David Beckham",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-david-may-footballer",
+    "displayName": "David May (footballer)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-denis-irwin",
-    "wikidataQid": "Q317807",
     "displayName": "Denis Irwin",
-    "birthDate": "1965-10-31",
     "nationalities": [
-      "Republic of Ireland"
+      "Unknown"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 173,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q317807"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-dwight-yorke",
-    "wikidataQid": "Q192175",
     "displayName": "Dwight Yorke",
-    "birthDate": "1971-11-03",
     "nationalities": [
-      "Trinidad and Tobago"
+      "Unknown"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q192175"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-erik-nevland",
-    "wikidataQid": "Q249488",
     "displayName": "Erik Nevland",
-    "birthDate": "1977-11-10",
     "nationalities": [
-      "Norway"
+      "Unknown"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 177,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q249488"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-gary-neville",
-    "wikidataQid": "Q348857",
     "displayName": "Gary Neville",
-    "birthDate": "1975-02-18",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q348857"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-henning-berg",
-    "wikidataQid": "Q343093",
     "displayName": "Henning Berg",
-    "birthDate": "1969-09-01",
     "nationalities": [
-      "Norway"
+      "Unknown"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q343093"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jaap-stam",
-    "wikidataQid": "Q216917",
     "displayName": "Jaap Stam",
-    "birthDate": "1972-07-17",
     "nationalities": [
-      "Netherlands"
+      "Unknown"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 191,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q216917"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jesper-blomqvist",
-    "wikidataQid": "Q342387",
     "displayName": "Jesper Blomqvist",
-    "birthDate": "1974-02-05",
     "nationalities": [
-      "Sweden"
+      "Unknown"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 168,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q342387"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -1849,582 +1527,478 @@
   },
   {
     "playerId": "p-jonathan-greening",
-    "wikidataQid": "Q355847",
     "displayName": "Jonathan Greening",
-    "birthDate": "1979-01-02",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q355847"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jordi-cruyff",
-    "wikidataQid": "Q294593",
     "displayName": "Jordi Cruyff",
-    "birthDate": "1974-02-09",
     "nationalities": [
-      "Netherlands"
+      "Unknown"
     ],
     "positions": [
-      "midfielder",
-      "forward"
+      "MF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q294593"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-mark-wilson-english-footballer",
-    "wikidataQid": "Q1993337",
-    "displayName": "Mark Wilson",
-    "birthDate": "1979-02-09",
+    "displayName": "Mark Wilson (English footballer)",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1993337"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michael-clegg-footballer",
-    "wikidataQid": "Q363332",
-    "displayName": "Michael Clegg",
-    "birthDate": "1977-07-03",
+    "displayName": "Michael Clegg (footballer)",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q363332"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-nick-culkin",
-    "wikidataQid": "Q3436224",
     "displayName": "Nick Culkin",
-    "birthDate": "1978-07-06",
     "nationalities": [
       "Unknown"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q3436224"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-nicky-butt",
-    "wikidataQid": "Q295506",
     "displayName": "Nicky Butt",
-    "birthDate": "1975-01-21",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q295506"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ole-gunnar-solskj-r",
-    "wikidataQid": "Q18976",
     "displayName": "Ole Gunnar Solskjær",
-    "birthDate": "1973-02-26",
     "nationalities": [
-      "Norway"
+      "Unknown"
     ],
     "positions": [
-      "wing half"
+      "FW"
     ],
-    "heightCm": 179,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q18976"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-paul-scholes",
-    "wikidataQid": "Q45613",
     "displayName": "Paul Scholes",
-    "birthDate": "1974-11-16",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 168,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q45613"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-peter-schmeichel",
-    "wikidataQid": "Q182314",
     "displayName": "Peter Schmeichel",
-    "birthDate": "1963-11-18",
     "nationalities": [
-      "Denmark"
+      "Unknown"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 193,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q182314"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-phil-neville",
-    "wikidataQid": "Q218063",
     "displayName": "Phil Neville",
-    "birthDate": "1977-01-21",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q218063"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-philip-mulryne",
-    "wikidataQid": "Q7184113",
     "displayName": "Philip Mulryne",
-    "birthDate": "1978-01-01",
     "nationalities": [
-      "Northern Ireland"
+      "Unknown"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 172,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q7184113"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-raimond-van-der-gouw",
-    "wikidataQid": "Q942051",
     "displayName": "Raimond van der Gouw",
-    "birthDate": "1963-03-24",
     "nationalities": [
       "Unknown"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 191,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q942051"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ronnie-wallwork",
-    "wikidataQid": "Q518043",
     "displayName": "Ronnie Wallwork",
-    "birthDate": "1977-09-10",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "defender"
-    ],
-    "heightCm": 178,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q518043"
-    ]
-  },
-  {
-    "playerId": "p-ronny-johnsen",
-    "wikidataQid": "Q381460",
-    "displayName": "Ronny Johnsen",
-    "birthDate": "1969-06-10",
-    "nationalities": [
-      "Norway"
-    ],
-    "positions": [
-      "defender"
-    ],
-    "heightCm": 187,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q381460"
-    ]
-  },
-  {
-    "playerId": "p-roy-keane",
-    "wikidataQid": "Q188632",
-    "displayName": "Roy Keane",
-    "birthDate": "1971-08-10",
-    "nationalities": [
-      "Republic of Ireland"
-    ],
-    "positions": [
-      "midfielder"
-    ],
-    "heightCm": 178,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q188632"
-    ]
-  },
-  {
-    "playerId": "p-ryan-giggs",
-    "wikidataQid": "Q10524",
-    "displayName": "Ryan Giggs",
-    "birthDate": "1973-11-29",
-    "nationalities": [
-      "Wales"
-    ],
-    "positions": [
-      "midfielder",
-      "wing half"
-    ],
-    "heightCm": 180,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q10524"
-    ]
-  },
-  {
-    "playerId": "p-teddy-sheringham",
-    "wikidataQid": "Q234576",
-    "displayName": "Teddy Sheringham",
-    "birthDate": "1966-04-02",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "forward"
-    ],
-    "heightCm": 185,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q234576"
-    ]
-  },
-  {
-    "playerId": "p-wes-brown",
-    "wikidataQid": "Q83756",
-    "displayName": "Wes Brown",
-    "birthDate": "1979-10-13",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "centre-back",
-      "defender"
-    ],
-    "heightCm": 185,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q83756"
-    ]
-  },
-  {
-    "playerId": "p-alexander-zickler",
-    "wikidataQid": "Q453242",
-    "displayName": "Alexander Zickler",
-    "birthDate": "1974-02-28",
-    "nationalities": [
-      "Germany"
-    ],
-    "positions": [
-      "forward"
-    ],
-    "heightCm": 188,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q453242"
-    ]
-  },
-  {
-    "playerId": "p-ali-daei",
-    "wikidataQid": "Q159622",
-    "displayName": "Ali Daei",
-    "birthDate": "1969-03-21",
-    "nationalities": [
-      "Iran"
-    ],
-    "positions": [
-      "forward"
-    ],
-    "heightCm": 192,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q159622"
-    ]
-  },
-  {
-    "playerId": "p-berkant-goktan",
-    "wikidataQid": "Q637710",
-    "displayName": "Berkant Göktan",
-    "birthDate": "1980-12-12",
-    "nationalities": [
-      "Turkey"
-    ],
-    "positions": [
-      "forward"
-    ],
-    "heightCm": 176,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q637710"
-    ]
-  },
-  {
-    "playerId": "p-bixente-lizarazu",
-    "wikidataQid": "Q44073",
-    "displayName": "Bixente Lizarazu",
-    "birthDate": "1969-12-09",
     "nationalities": [
       "Unknown"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q44073"
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ronny-johnsen",
+    "displayName": "Ronny Johnsen",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-roy-keane",
+    "displayName": "Roy Keane",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ryan-giggs",
+    "displayName": "Ryan Giggs",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-teddy-sheringham",
+    "displayName": "Teddy Sheringham",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-wes-brown",
+    "displayName": "Wes Brown",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-alexander-zickler",
+    "displayName": "Alexander Zickler",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ali-daei",
+    "displayName": "Ali Daei",
+    "nationalities": [
+      "Iran"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-berkant-goktan",
+    "displayName": "Berkant Göktan",
+    "nationalities": [
+      "Turkey"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-bixente-lizarazu",
+    "displayName": "Bixente Lizarazu",
+    "nationalities": [
+      "France"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-carsten-jancker",
-    "wikidataQid": "Q170150",
     "displayName": "Carsten Jancker",
-    "birthDate": "1974-08-28",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 194,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q170150"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-giovane-elber",
-    "wikidataQid": "Q44815",
     "displayName": "Giovane Élber",
-    "birthDate": "1972-07-23",
     "nationalities": [
       "Brazil"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q44815"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-hasan-salihamidzic",
-    "wikidataQid": "Q153387",
     "displayName": "Hasan Salihamidžić",
-    "birthDate": "1977-01-01",
     "nationalities": [
       "Bosnia and Herzegovina"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 175,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q153387"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jens-jeremies",
-    "wikidataQid": "Q167962",
     "displayName": "Jens Jeremies",
-    "birthDate": "1974-03-05",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 177,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q167962"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-lothar-matthaus",
-    "wikidataQid": "Q36386",
     "displayName": "Lothar Matthäus",
-    "birthDate": "1961-03-21",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "midfielder",
-      "sweeper"
+      "DF"
     ],
-    "heightCm": 174,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q36386"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-mario-basler",
-    "wikidataQid": "Q366109",
     "displayName": "Mario Basler",
-    "birthDate": "1968-12-18",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q366109"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-markus-babbel",
-    "wikidataQid": "Q61225",
     "displayName": "Markus Babbel",
-    "birthDate": "1972-09-08",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 190,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q61225"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-mehmet-scholl",
-    "wikidataQid": "Q154156",
     "displayName": "Mehmet Scholl",
-    "birthDate": "1970-10-16",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 177,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q154156"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michael-tarnat",
-    "wikidataQid": "Q142283",
     "displayName": "Michael Tarnat",
-    "birthDate": "1969-10-27",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "left back"
+      "DF"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q142283"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michael-wiesinger",
-    "wikidataQid": "Q651506",
     "displayName": "Michael Wiesinger",
-    "birthDate": "1972-12-27",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 168,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q651506"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-oliver-kahn",
-    "wikidataQid": "Q131261",
     "displayName": "Oliver Kahn",
-    "birthDate": "1969-06-15",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 188,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q131261"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-patrik-andersson",
-    "wikidataQid": "Q312089",
     "displayName": "Patrik Andersson",
-    "birthDate": "1971-08-18",
     "nationalities": [
       "Sweden"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 185,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q312089"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -2443,37 +2017,30 @@
   },
   {
     "playerId": "p-roque-santa-cruz",
-    "wikidataQid": "Q152492",
     "displayName": "Roque Santa Cruz",
-    "birthDate": "1981-08-16",
     "nationalities": [
-      "Spain",
       "Paraguay"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 191,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q152492"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-samuel-kuffour",
-    "wikidataQid": "Q951342",
     "displayName": "Samuel Kuffour",
-    "birthDate": "1976-09-03",
     "nationalities": [
       "Ghana"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q951342"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -2492,88 +2059,72 @@
   },
   {
     "playerId": "p-stefan-effenberg",
-    "wikidataQid": "Q44522",
     "displayName": "Stefan Effenberg",
-    "birthDate": "1968-08-02",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 188,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q44522"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-thomas-helmer",
-    "wikidataQid": "Q508467",
     "displayName": "Thomas Helmer",
-    "birthDate": "1965-04-21",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 2,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q508467"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-thomas-linke",
-    "wikidataQid": "Q163040",
     "displayName": "Thomas Linke",
-    "birthDate": "1969-12-26",
     "nationalities": [
-      "Germany",
-      "East Germany"
+      "Germany"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q163040"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-thomas-strunz",
-    "wikidataQid": "Q60536",
     "displayName": "Thomas Strunz",
-    "birthDate": "1968-04-25",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q60536"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-thorsten-fink",
-    "wikidataQid": "Q558041",
     "displayName": "Thorsten Fink",
-    "birthDate": "1967-10-29",
     "nationalities": [
       "Germany"
     ],
     "positions": [
-      "defensive midfielder"
+      "MF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q558041"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -2592,53 +2143,44 @@
   },
   {
     "playerId": "p-benni-mccarthy",
-    "wikidataQid": "Q214233",
     "displayName": "Benni McCarthy",
-    "birthDate": "1977-11-12",
     "nationalities": [
-      "South Africa"
+      "South African Football Association"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q214233"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-bruno-moraes-footballer-born-1984",
-    "wikidataQid": "Q850284",
-    "displayName": "Bruno Moraes",
-    "birthDate": "1984-07-07",
+    "displayName": "Bruno Moraes (footballer, born 1984)",
     "nationalities": [
-      "Brazil"
+      "Brazilian Football Confederation"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q850284"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-bruno-vale",
-    "wikidataQid": "Q726056",
     "displayName": "Bruno Vale",
-    "birthDate": "1983-04-08",
     "nationalities": [
-      "Unknown"
+      "Portuguese Football Federation"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 193,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q726056"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -2657,122 +2199,100 @@
   },
   {
     "playerId": "p-carlos-secretario",
-    "wikidataQid": "Q718284",
     "displayName": "Carlos Secretário",
-    "birthDate": "1970-05-12",
     "nationalities": [
-      "Portugal"
+      "Portuguese Football Federation"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 174,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q718284"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-cesar-peixoto",
-    "wikidataQid": "Q981657",
     "displayName": "César Peixoto",
-    "birthDate": "1980-05-12",
     "nationalities": [
-      "Unknown"
+      "Portuguese Football Federation"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q981657"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-costinha",
-    "wikidataQid": "Q311087",
     "displayName": "Costinha",
-    "birthDate": "1974-12-01",
     "nationalities": [
-      "Portugal"
+      "Portuguese Football Federation"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q311087"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-derlei",
-    "wikidataQid": "Q703983",
     "displayName": "Derlei",
-    "birthDate": "1975-07-14",
     "nationalities": [
-      "Brazil"
+      "Brazilian Football Confederation"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 175,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q703983"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-dmitri-alenichev",
-    "wikidataQid": "Q526233",
     "displayName": "Dmitri Alenichev",
-    "birthDate": "1972-10-20",
     "nationalities": [
-      "Russia",
-      "Soviet Union"
+      "Russian Football Union"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 170,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q526233"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-edgaras-jankauskas",
-    "wikidataQid": "Q380024",
     "displayName": "Edgaras Jankauskas",
-    "birthDate": "1975-03-12",
     "nationalities": [
-      "Lithuania"
+      "Lithuanian Football Federation"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 193,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q380024"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-hugo-almeida",
-    "wikidataQid": "Q105887",
     "displayName": "Hugo Almeida",
-    "birthDate": "1984-05-23",
     "nationalities": [
-      "Portugal"
+      "Portuguese Football Federation"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 191,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q105887"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -2791,19 +2311,16 @@
   },
   {
     "playerId": "p-jose-bosingwa",
-    "wikidataQid": "Q211996",
     "displayName": "José Bosingwa",
-    "birthDate": "1982-08-24",
     "nationalities": [
-      "Portugal"
+      "Portuguese Football Federation"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q211996"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -2822,228 +2339,7 @@
   },
   {
     "playerId": "p-maniche",
-    "wikidataQid": "Q29339",
     "displayName": "Maniche",
-    "birthDate": "1977-11-11",
-    "nationalities": [
-      "Portugal"
-    ],
-    "positions": [
-      "midfielder"
-    ],
-    "heightCm": 173,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q29339"
-    ]
-  },
-  {
-    "playerId": "p-marco-ferreira-footballer",
-    "wikidataQid": "Q3137992",
-    "displayName": "Marco Ferreira",
-    "birthDate": "1966-02-28",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "wing half"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q3137992"
-    ]
-  },
-  {
-    "playerId": "p-mario-silva-footballer",
-    "wikidataQid": "Q3054646",
-    "displayName": "Mário Silva",
-    "birthDate": "1977-04-24",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "defender"
-    ],
-    "heightCm": 179,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q3054646"
-    ]
-  },
-  {
-    "playerId": "p-nuno-espirito-santo",
-    "wikidataQid": "Q372372",
-    "displayName": "Nuno Espírito Santo",
-    "birthDate": "1974-01-25",
-    "nationalities": [
-      "Portugal"
-    ],
-    "positions": [
-      "goalkeeper"
-    ],
-    "heightCm": 188,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q372372"
-    ]
-  },
-  {
-    "playerId": "p-nuno-valente",
-    "wikidataQid": "Q311968",
-    "displayName": "Nuno Valente",
-    "birthDate": "1974-09-12",
-    "nationalities": [
-      "Portugal"
-    ],
-    "positions": [
-      "full-back"
-    ],
-    "heightCm": 182,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q311968"
-    ]
-  },
-  {
-    "playerId": "p-paulo-ferreira",
-    "wikidataQid": "Q184614",
-    "displayName": "Paulo Ferreira",
-    "birthDate": "1979-01-18",
-    "nationalities": [
-      "Portugal"
-    ],
-    "positions": [
-      "defender"
-    ],
-    "heightCm": 183,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q184614"
-    ]
-  },
-  {
-    "playerId": "p-pedro-emanuel",
-    "wikidataQid": "Q933886",
-    "displayName": "Pedro Emanuel",
-    "birthDate": "1975-02-11",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "defender"
-    ],
-    "heightCm": 180,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q933886"
-    ]
-  },
-  {
-    "playerId": "p-pedro-mendes-footballer-born-1979",
-    "wikidataQid": "Q318520",
-    "displayName": "Pedro Mendes",
-    "birthDate": "1979-02-26",
-    "nationalities": [
-      "Portugal"
-    ],
-    "positions": [
-      "midfielder"
-    ],
-    "heightCm": 177,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q318520"
-    ]
-  },
-  {
-    "playerId": "p-ricardo-carvalho",
-    "wikidataQid": "Q570811",
-    "displayName": "Ricardo Carvalho",
-    "birthDate": "1978-05-18",
-    "nationalities": [
-      "Portugal"
-    ],
-    "positions": [
-      "centre-back"
-    ],
-    "heightCm": 182,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q570811"
-    ]
-  },
-  {
-    "playerId": "p-ricardo-costa-footballer-born-1981",
-    "wikidataQid": "Q154390",
-    "displayName": "Ricardo Costa",
-    "birthDate": "1981-05-16",
-    "nationalities": [
-      "Portugal"
-    ],
-    "positions": [
-      "full-back"
-    ],
-    "heightCm": 183,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q154390"
-    ]
-  },
-  {
-    "playerId": "p-ricardo-fernandes-footballer-born-april-1978",
-    "wikidataQid": "Q2470278",
-    "displayName": "Ricardo Ribeiro Fernandes",
-    "birthDate": "1978-04-21",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "midfielder"
-    ],
-    "heightCm": 174,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q2470278"
-    ]
-  },
-  {
-    "playerId": "p-serginho-baiano",
-    "wikidataQid": "Q1440632",
-    "displayName": "Serginho Baiano",
-    "birthDate": "1978-01-05",
-    "nationalities": [
-      "Brazil"
-    ],
-    "positions": [
-      "wing half"
-    ],
-    "heightCm": 177,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q1440632"
-    ]
-  },
-  {
-    "playerId": "p-sergio-conceicao",
-    "wikidataQid": "Q317298",
-    "displayName": "Sérgio Conceição",
-    "birthDate": "1974-11-15",
-    "nationalities": [
-      "Portugal"
-    ],
-    "positions": [
-      "wing half"
-    ],
-    "heightCm": 174,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q317298"
-    ]
-  },
-  {
-    "playerId": "p-u-d-leiria",
-    "wikidataQid": "Q211401",
-    "displayName": "U.D. Leiria",
     "nationalities": [
       "Portuguese Football Federation"
     ],
@@ -3052,517 +2348,595 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q211401"
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-marco-ferreira-footballer",
+    "displayName": "Marco Ferreira (footballer)",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-mario-silva-footballer",
+    "displayName": "Mário Silva (footballer)",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-nuno-espirito-santo",
+    "displayName": "Nuno Espírito Santo",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-nuno-valente",
+    "displayName": "Nuno Valente",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-paulo-ferreira",
+    "displayName": "Paulo Ferreira",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-pedro-emanuel",
+    "displayName": "Pedro Emanuel",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-pedro-mendes-footballer-born-1979",
+    "displayName": "Pedro Mendes (footballer, born 1979)",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ricardo-carvalho",
+    "displayName": "Ricardo Carvalho",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ricardo-costa-footballer-born-1981",
+    "displayName": "Ricardo Costa (footballer, born 1981)",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ricardo-fernandes-footballer-born-april-1978",
+    "displayName": "Ricardo Fernandes (footballer, born April 1978)",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-serginho-baiano",
+    "displayName": "Serginho Baiano",
+    "nationalities": [
+      "Brazilian Football Confederation"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-sergio-conceicao",
+    "displayName": "Sérgio Conceição",
+    "nationalities": [
+      "Portuguese Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-vitor-baia",
-    "wikidataQid": "Q295887",
     "displayName": "Vítor Baía",
-    "birthDate": "1969-10-15",
     "nationalities": [
-      "Portugal"
+      "Portuguese Football Federation"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q295887"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-clarence-seedorf",
-    "wikidataQid": "Q484909",
     "displayName": "Clarence Seedorf",
-    "birthDate": "1976-04-01",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "wing half"
+      "MF"
     ],
-    "heightCm": 176,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q484909"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-clyde-wijnhard",
-    "wikidataQid": "Q2313462",
     "displayName": "Clyde Wijnhard",
-    "birthDate": "1973-11-01",
     "nationalities": [
-      "Unknown"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q2313462"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-dan-petersen",
-    "wikidataQid": "Q677511",
     "displayName": "Dan Petersen",
-    "birthDate": "1972-05-06",
     "nationalities": [
       "Unknown"
     ],
     "positions": [
-      "forward"
+      "DF"
     ],
-    "heightCm": 186,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q677511"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-danny-blind",
-    "wikidataQid": "Q434702",
     "displayName": "Danny Blind",
-    "birthDate": "1961-08-01",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 176,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q434702"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-edgar-davids",
-    "wikidataQid": "Q185115",
     "displayName": "Edgar Davids",
-    "birthDate": "1973-03-13",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 168,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q185115"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-edwin-van-der-sar",
-    "wikidataQid": "Q482955",
     "displayName": "Edwin van der Sar",
-    "birthDate": "1970-10-29",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 197,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q482955"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-finidi-george",
-    "wikidataQid": "Q379349",
     "displayName": "Finidi George",
-    "birthDate": "1971-04-15",
     "nationalities": [
-      "Nigeria"
+      "Nigeria Football Federation"
     ],
     "positions": [
-      "wing half"
+      "FW"
     ],
-    "heightCm": 189,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q379349"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-frank-de-boer",
-    "wikidataQid": "Q219657",
     "displayName": "Frank de Boer",
-    "birthDate": "1970-05-15",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 179,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q219657"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-frank-rijkaard",
-    "wikidataQid": "Q169098",
     "displayName": "Frank Rijkaard",
-    "birthDate": "1962-09-30",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "defensive midfielder"
+      "MF"
     ],
-    "heightCm": 190,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q169098"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-fred-grim",
-    "wikidataQid": "Q690923",
     "displayName": "Fred Grim",
-    "birthDate": "1965-08-17",
     "nationalities": [
-      "Unknown"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 188,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q690923"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jari-litmanen",
-    "wikidataQid": "Q209650",
     "displayName": "Jari Litmanen",
-    "birthDate": "1971-02-20",
     "nationalities": [
-      "Finland"
+      "Football Association of Finland"
     ],
     "positions": [
-      "second striker",
-      "attacking midfielder"
+      "FW"
     ],
-    "heightCm": 181,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q209650"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-john-van-den-brom",
-    "wikidataQid": "Q733609",
     "displayName": "John van den Brom",
-    "birthDate": "1966-10-04",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "defender"
+      "MF"
     ],
-    "heightCm": 190,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q733609"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-kiki-musampa",
-    "wikidataQid": "Q462340",
     "displayName": "Kiki Musampa",
-    "birthDate": "1977-07-20",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "wing half"
+      "MF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q462340"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-marc-overmars",
-    "wikidataQid": "Q219248",
     "displayName": "Marc Overmars",
-    "birthDate": "1973-03-29",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "midfielder",
-      "wing half"
+      "FW"
     ],
-    "heightCm": 173,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q219248"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-martijn-reuser",
-    "wikidataQid": "Q2478028",
     "displayName": "Martijn Reuser",
-    "birthDate": "1975-02-01",
     "nationalities": [
-      "Unknown"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q2478028"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michael-reiziger",
-    "wikidataQid": "Q34658",
     "displayName": "Michael Reiziger",
-    "birthDate": "1973-05-03",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 177,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q34658"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michel-kreek",
-    "wikidataQid": "Q2439009",
     "displayName": "Michel Kreek",
-    "birthDate": "1971-01-16",
     "nationalities": [
       "Unknown"
     ],
     "positions": [
-      "defender"
+      "MF"
     ],
-    "heightCm": 184,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q2439009"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-nordin-wooter",
-    "wikidataQid": "Q2146793",
     "displayName": "Nordin Wooter",
-    "birthDate": "1976-08-24",
     "nationalities": [
-      "Unknown"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "wing half"
+      "MF"
     ],
-    "heightCm": 172,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q2146793"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-nwankwo-kanu",
-    "wikidataQid": "Q599675",
     "displayName": "Nwankwo Kanu",
-    "birthDate": "1976-08-01",
     "nationalities": [
-      "Nigeria"
+      "Nigeria Football Federation"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 197,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q599675"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-patrick-kluivert",
-    "wikidataQid": "Q189686",
     "displayName": "Patrick Kluivert",
-    "birthDate": "1976-07-01",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 187,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q189686"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-peter-van-vossen",
-    "wikidataQid": "Q705988",
     "displayName": "Peter van Vossen",
-    "birthDate": "1968-04-21",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q705988"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ronald-de-boer",
-    "wikidataQid": "Q270075",
     "displayName": "Ronald de Boer",
-    "birthDate": "1970-05-15",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q270075"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-sonny-silooy",
-    "wikidataQid": "Q1383680",
     "displayName": "Sonny Silooy",
-    "birthDate": "1963-08-31",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1383680"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-stanley-menzo",
-    "wikidataQid": "Q945295",
     "displayName": "Stanley Menzo",
-    "birthDate": "1963-10-15",
     "nationalities": [
-      "Netherlands"
+      "Unknown"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 187,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q945295"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-stefan-pettersson-footballer",
-    "wikidataQid": "Q764704",
-    "displayName": "Stefan Pettersson",
-    "birthDate": "1963-03-22",
+    "displayName": "Stefan Pettersson (footballer)",
     "nationalities": [
-      "Sweden"
+      "Unknown"
     ],
     "positions": [
-      "forward"
+      "MF"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q764704"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-tarik-oulida",
-    "wikidataQid": "Q602673",
     "displayName": "Tarik Oulida",
-    "birthDate": "1974-01-19",
     "nationalities": [
-      "Unknown"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 174,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q602673"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-winston-bogarde",
-    "wikidataQid": "Q125796",
     "displayName": "Winston Bogarde",
-    "birthDate": "1970-10-22",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 190,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q125796"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-adrian-pettigrew",
-    "wikidataQid": "Q4685268",
     "displayName": "Adrian Pettigrew",
-    "birthDate": "1986-11-12",
     "nationalities": [
-      "Unknown"
+      "The Football Association"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q4685268"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-andriy-shevchenko",
-    "wikidataQid": "Q41244",
     "displayName": "Andriy Shevchenko",
-    "birthDate": "1976-09-29",
     "nationalities": [
-      "Ukraine"
+      "Ukrainian Association of Football"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q41244"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -3581,60 +2955,91 @@
   },
   {
     "playerId": "p-arjen-robben",
-    "wikidataQid": "Q43913",
     "displayName": "Arjen Robben",
-    "birthDate": "1984-01-23",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "attacking midfielder",
-      "right winger"
+      "MF"
     ],
-    "heightCm": 180,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q43913"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ashley-cole",
-    "wikidataQid": "Q133556",
     "displayName": "Ashley Cole",
-    "birthDate": "1980-12-20",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 176,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q133556"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-ben-sahar",
-    "wikidataQid": "Q342364",
     "displayName": "Ben Sahar",
-    "birthDate": "1989-08-10",
     "nationalities": [
-      "Israel"
+      "Israel Football Association"
     ],
     "positions": [
-      "forward"
+      "FW"
     ],
-    "heightCm": 181,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q342364"
+      "wikipedia:name-only"
     ]
   },
   {
-    "playerId": "p-cardiff-city-f-c",
-    "wikidataQid": "Q18662",
-    "displayName": "Cardiff City F.C.",
+    "playerId": "p-carlo-cudicini",
+    "displayName": "Carlo Cudicini",
+    "nationalities": [
+      "Italian Football Federation"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-claude-makelele",
+    "displayName": "Claude Makélélé",
+    "nationalities": [
+      "French Football Federation"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-didier-drogba",
+    "displayName": "Didier Drogba",
+    "nationalities": [
+      "Ivorian Football Federation"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-frank-lampard",
+    "displayName": "Frank Lampard",
     "nationalities": [
       "The Football Association"
     ],
@@ -3643,75 +3048,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q18662"
-    ]
-  },
-  {
-    "playerId": "p-carlo-cudicini",
-    "wikidataQid": "Q207806",
-    "displayName": "Carlo Cudicini",
-    "birthDate": "1973-09-06",
-    "nationalities": [
-      "Italy"
-    ],
-    "positions": [
-      "goalkeeper"
-    ],
-    "heightCm": 185,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q207806"
-    ]
-  },
-  {
-    "playerId": "p-claude-makelele",
-    "wikidataQid": "Q184362",
-    "displayName": "Claude Makelélé",
-    "birthDate": "1973-02-18",
-    "nationalities": [
-      "France"
-    ],
-    "positions": [
-      "defensive midfielder"
-    ],
-    "heightCm": 174,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q184362"
-    ]
-  },
-  {
-    "playerId": "p-didier-drogba",
-    "wikidataQid": "Q48892",
-    "displayName": "Didier Drogba",
-    "birthDate": "1978-03-11",
-    "nationalities": [
-      "Ivory Coast"
-    ],
-    "positions": [
-      "forward"
-    ],
-    "heightCm": 189,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q48892"
-    ]
-  },
-  {
-    "playerId": "p-frank-lampard",
-    "wikidataQid": "Q41533",
-    "displayName": "Frank Lampard",
-    "birthDate": "1978-06-20",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "midfielder"
-    ],
-    "heightCm": 184,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q41533"
+      "wikipedia:name-only"
     ]
   },
   {
@@ -3744,380 +3081,310 @@
   },
   {
     "playerId": "p-harry-worley",
-    "wikidataQid": "Q5673549",
     "displayName": "Harry Worley",
-    "birthDate": "1988-11-25",
     "nationalities": [
-      "Unknown"
+      "The Football Association"
     ],
     "positions": [
-      "centre-back",
-      "defender"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q5673549"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-henrique-hilario",
-    "wikidataQid": "Q214751",
     "displayName": "Henrique Hilário",
-    "birthDate": "1975-10-21",
     "nationalities": [
-      "Portugal"
+      "Portuguese Football Federation"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 189,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q214751"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jack-cork",
-    "wikidataQid": "Q438025",
     "displayName": "Jack Cork",
-    "birthDate": "1989-06-25",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q438025"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-jimmy-smith-footballer-born-1987",
-    "wikidataQid": "Q764582",
-    "displayName": "Jimmy Smith",
-    "birthDate": "1987-01-07",
+    "displayName": "Jimmy Smith (footballer, born 1987)",
     "nationalities": [
-      "Unknown"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q764582"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-joe-cole",
-    "wikidataQid": "Q184946",
     "displayName": "Joe Cole",
-    "birthDate": "1981-11-08",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder",
-      "wing half"
+      "MF"
     ],
-    "heightCm": 175,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q184946"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-john-terry",
-    "wikidataQid": "Q83456",
     "displayName": "John Terry",
-    "birthDate": "1980-12-07",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 187,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q83456"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-khalid-boulahrouz",
-    "wikidataQid": "Q191848",
     "displayName": "Khalid Boulahrouz",
-    "birthDate": "1981-12-28",
     "nationalities": [
-      "Netherlands"
+      "Royal Dutch Football Association"
     ],
     "positions": [
-      "centre-back",
-      "full-back"
+      "DF"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q191848"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-lassana-diarra",
-    "wikidataQid": "Q485196",
     "displayName": "Lassana Diarra",
-    "birthDate": "1985-03-10",
     "nationalities": [
-      "France"
+      "French Football Federation"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 173,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q485196"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michael-ballack",
-    "wikidataQid": "Q11948",
     "displayName": "Michael Ballack",
-    "birthDate": "1976-09-26",
     "nationalities": [
-      "Germany"
+      "German Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 189,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q11948"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michael-essien",
-    "wikidataQid": "Q969520",
     "displayName": "Michael Essien",
-    "birthDate": "1982-12-03",
     "nationalities": [
-      "Ghana"
+      "Ghana Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 177,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q969520"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michael-mancienne",
-    "wikidataQid": "Q315301",
     "displayName": "Michael Mancienne",
-    "birthDate": "1988-01-08",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 184,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q315301"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-michael-woods-footballer-born-1990",
-    "wikidataQid": "Q3267081",
-    "displayName": "Michael Woods",
-    "birthDate": "1990-04-06",
+    "displayName": "Michael Woods (footballer, born 1990)",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q3267081"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-mikel-john-obi",
-    "wikidataQid": "Q166984",
     "displayName": "Mikel John Obi",
-    "birthDate": "1987-04-22",
     "nationalities": [
-      "Nigeria"
+      "Nigeria Football Federation"
     ],
     "positions": [
-      "midfielder"
+      "MF"
     ],
-    "heightCm": 188,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q166984"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-petr-cech",
-    "wikidataQid": "Q483137",
     "displayName": "Petr Čech",
-    "birthDate": "1982-05-20",
     "nationalities": [
-      "Czech Republic"
+      "Football Association of the Czech Republic"
     ],
     "positions": [
-      "goalkeeper",
-      "goaltender"
+      "GK"
     ],
-    "heightCm": 196,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q483137"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-robert-huth",
-    "wikidataQid": "Q155461",
     "displayName": "Robert Huth",
-    "birthDate": "1984-08-18",
     "nationalities": [
-      "Germany"
+      "German Football Association"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 191,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q155461"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-salomon-kalou",
-    "wikidataQid": "Q180462",
     "displayName": "Salomon Kalou",
-    "birthDate": "1985-08-05",
     "nationalities": [
-      "Ivory Coast"
+      "Ivorian Football Federation"
     ],
     "positions": [
-      "wing half"
+      "FW"
     ],
-    "heightCm": 183,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q180462"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-sam-hutchinson",
-    "wikidataQid": "Q312980",
     "displayName": "Sam Hutchinson",
-    "birthDate": "1989-08-03",
     "nationalities": [
-      "Unknown"
+      "The Football Association"
     ],
     "positions": [
-      "centre-back"
+      "DF"
     ],
-    "heightCm": 182,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q312980"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-scott-sinclair",
-    "wikidataQid": "Q310402",
     "displayName": "Scott Sinclair",
-    "birthDate": "1989-03-25",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder",
-      "wing half"
+      "FW"
     ],
-    "heightCm": 175,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q310402"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-shaun-wright-phillips",
-    "wikidataQid": "Q192747",
     "displayName": "Shaun Wright-Phillips",
-    "birthDate": "1981-10-25",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "midfielder",
-      "wing half"
+      "MF"
     ],
-    "heightCm": 168,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q192747"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-wayne-bridge",
-    "wikidataQid": "Q206677",
     "displayName": "Wayne Bridge",
-    "birthDate": "1980-08-05",
     "nationalities": [
-      "England"
+      "The Football Association"
     ],
     "positions": [
-      "full-back"
+      "DF"
     ],
-    "heightCm": 178,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q206677"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-william-gallas",
-    "wikidataQid": "Q1937",
     "displayName": "William Gallas",
-    "birthDate": "1977-08-17",
     "nationalities": [
-      "France"
+      "French Football Federation"
     ],
     "positions": [
-      "defender"
+      "DF"
     ],
-    "heightCm": 181,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q1937"
+      "wikipedia:name-only"
     ]
   },
   {
     "playerId": "p-yves-ma-kalambay",
-    "wikidataQid": "Q934207",
     "displayName": "Yves Ma-Kalambay",
-    "birthDate": "1986-01-31",
     "nationalities": [
-      "Belgium",
-      "Democratic Republic of the Congo"
+      "Royal Belgian Football Association"
     ],
     "positions": [
-      "goalkeeper"
+      "GK"
     ],
-    "heightCm": 198,
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q934207"
+      "wikipedia:name-only"
     ]
   },
   {

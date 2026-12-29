@@ -5,11 +5,23 @@ const NUMERIC_NAME_RE = /^\d+$/;
 
 export function isLikelyClubArticleTitle(title: string): boolean {
   const t = title.trim();
-  if (/\b(F\.C\.|FC|CF|SC|AC|BC|United|City|Athletic|Sporting)\b/.test(t)) {
-    if (!/\bfootballer\b/i.test(t) && !/\(born/i.test(t)) return true;
+  if (/\bfootballer\b/i.test(t) || /\(born/i.test(t)) return false;
+  if (
+    /(F\.C\.|FC|CF|SC|AC|BC|U\.D\.|UD|S\.D\.|SD|S\.C\.|C\.F\.|A\.F\.C\.|AFC|B\.C\.)/.test(t)
+  ) {
+    return true;
   }
-  if (/\bFootball Club\b/i.test(t)) return true;
+  if (/\b(Football Club|Futbol Club|Futbol Clube|Sport Club|Sporting Club)\b/i.test(t)) {
+    return true;
+  }
+  if (/\bUnited\b/i.test(t) && /\b(F\.C\.|FC|A\.F\.C\.|AFC|City|Town|County)\b/i.test(t)) {
+    return true;
+  }
+  if (/\b(City|Town|County|Wanderers|Rovers|Albion)\b/.test(t) && /\bF\.?C\.?\b/i.test(t)) {
+    return true;
+  }
   if (/\bseason\b/i.test(t)) return true;
+  if (/\b(national football team|football association)\b/i.test(t)) return true;
   return false;
 }
 
@@ -17,7 +29,8 @@ export function isPlausiblePlayerName(name: string): boolean {
   const t = name.trim();
   if (t.length < 2) return false;
   if (NUMERIC_NAME_RE.test(t)) return false;
-  return /[a-zA-ZÀ-ž]/.test(t);
+  const normalized = t.normalize("NFC");
+  return /\p{L}/u.test(normalized);
 }
 
 export function parseIntLoose(raw: string | undefined): number | undefined {
@@ -69,6 +82,7 @@ export function wikiPlayerTitleFromCell(
       const titleFromHref = href?.includes("/wiki/") ? decodeWikiHref(href) : undefined;
       if (isFlagOnlyWikiLink($el)) return;
       if (titleFromHref && isLikelyClubArticleTitle(titleFromHref)) return;
+      if (/captain \(association football\)/i.test(titleFromHref ?? "")) return;
       pick = $el;
       return false;
     });
@@ -78,10 +92,11 @@ export function wikiPlayerTitleFromCell(
   if (href?.includes("/wiki/")) {
     wikipediaPlayerTitle = decodeWikiHref(href);
   }
+  const primaryText = pick.length ? pick.text().replace(/\s+/g, " ").trim() : "";
   const displayName =
     (pick.attr("title")?.trim() ||
-      pick.text().trim() ||
-      cell.text().replace(/\[[\d]+\]/g, "").trim()) ??
+      primaryText ||
+      cell.clone().children("small").remove().end().text().replace(/\[[\d]+\]/g, "").trim()) ??
     "";
   return { displayName, wikipediaPlayerTitle };
 }

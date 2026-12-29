@@ -7,9 +7,15 @@ export type WikipediaLockEntry = {
   revisionId: number;
 };
 
+export type GitLockEntry = {
+  url: string;
+  commitSha: string;
+};
+
 export type SourcesLockFile = {
   schemaVersion: 1;
   wikipedia: Record<string, WikipediaLockEntry>;
+  git?: Record<string, GitLockEntry>;
 };
 
 export function sourcesLockPath(root: string): string {

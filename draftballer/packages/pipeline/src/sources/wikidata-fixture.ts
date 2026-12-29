@@ -1,0 +1,43 @@
+import fs from "node:fs";
+import path from "node:path";
+import { draftballerRoot } from "../config/paths.js";
+import type { WikidataIdentity } from "./wikidata.js";
+
+export type WikidataFixtureBundle = {
+  schemaVersion: 1;
+  titleToQid: Record<string, string>;
+  identitiesByQid: Record<string, WikidataIdentity>;
+  humanQids: string[];
+  nonHumanQids: string[];
+};
+
+let cached: WikidataFixtureBundle | undefined;
+
+export function wikidataFixturePath(root = draftballerRoot()): string {
+  return path.join(root, "data", "fixtures", "wikidata", "pipeline-build.json");
+}
+
+export function loadWikidataFixture(root = draftballerRoot()): WikidataFixtureBundle | undefined {
+  if (cached) return cached;
+  const p = wikidataFixturePath(root);
+  if (!fs.existsSync(p)) return undefined;
+  cached = JSON.parse(fs.readFileSync(p, "utf8")) as WikidataFixtureBundle;
+  return cached;
+}
+
+export function isHumanQid(qid: string, fixture?: WikidataFixtureBundle): boolean | "unknown" {
+  const f = fixture ?? loadWikidataFixture();
+  if (!f) return "unknown";
+  if (f.humanQids.includes(qid)) return true;
+  if (f.nonHumanQids.includes(qid)) return false;
+  return "unknown";
+}
+
+export function titleToQidFromFixture(
+  title: string,
+  fixture?: WikidataFixtureBundle,
+): string | undefined {
+  const f = fixture ?? loadWikidataFixture();
+  if (!f) return undefined;
+  return f.titleToQid[title] ?? f.titleToQid[title.replace(/ /g, "_")];
+}

@@ -58,6 +58,7 @@ export const ClubSeasonMemberCcBySaSchema = z.object({
   nationality: z.string().optional(),
   ageAtSeasonStart: z.number().optional(),
   appearances: z.number().optional(),
+  substituteAppearances: z.number().optional(),
   goals: z.number().optional(),
   starts: z.number().optional(),
   statsIncomplete: z.boolean().optional(),

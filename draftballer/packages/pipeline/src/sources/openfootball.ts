@@ -15,9 +15,9 @@ export type WorldCupSquadRow = OpenFootballSquadPlayer & { nationCode: string };
 
 const WORLDCUP_REPO = "https://github.com/openfootball/worldcup.git";
 
-export function ensureWorldCupRepo(cacheRoot: string): string {
+export function ensureWorldCupRepo(cacheRoot: string, commitSha?: string): string {
   const dest = path.join(cacheRoot, "openfootball-worldcup");
-  ensureGitClone(WORLDCUP_REPO, dest);
+  ensureGitClone(WORLDCUP_REPO, dest, { commitSha });
   return dest;
 }
 

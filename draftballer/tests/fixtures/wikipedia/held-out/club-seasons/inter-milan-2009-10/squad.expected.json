@@ -8,7 +8,7 @@
       ],
       "nationality": "Swiss Football Association",
       "shirtNumber": 28,
-      "appearances": 0,
+      "appearances": 2,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -34,7 +34,7 @@
       ],
       "nationality": "Brazilian Football Confederation",
       "shirtNumber": 30,
-      "appearances": 1,
+      "appearances": 7,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -47,8 +47,8 @@
       ],
       "nationality": "Romanian Football Federation",
       "shirtNumber": 26,
-      "appearances": 72,
-      "goals": 0,
+      "appearances": 31,
+      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -73,7 +73,7 @@
       ],
       "nationality": "National Autonomous Federation of Football of Honduras",
       "shirtNumber": 18,
-      "appearances": 1,
+      "appearances": 2,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -86,7 +86,7 @@
       ],
       "nationality": "Italian Football Federation",
       "shirtNumber": 39,
-      "appearances": 1,
+      "appearances": 15,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -99,8 +99,8 @@
       ],
       "nationality": "Football Association of Serbia",
       "shirtNumber": 5,
-      "appearances": 84,
-      "goals": 2,
+      "appearances": 42,
+      "goals": 5,
       "starts": null,
       "statsIncomplete": false
     },
@@ -125,8 +125,8 @@
       ],
       "nationality": "Argentine Football Association",
       "shirtNumber": 22,
-      "appearances": 11,
-      "goals": 6,
+      "appearances": 50,
+      "goals": 29,
       "starts": null,
       "statsIncomplete": false
     },
@@ -138,8 +138,8 @@
       ],
       "nationality": "Argentine Football Association",
       "shirtNumber": 19,
-      "appearances": 111,
-      "goals": 1,
+      "appearances": 45,
+      "goals": 4,
       "starts": null,
       "statsIncomplete": false
     },
@@ -149,12 +149,12 @@
       "positions": [
         "GK"
       ],
-      "nationality": "Italy",
+      "nationality": "Italian Football Federation",
       "shirtNumber": 1,
-      "appearances": null,
+      "appearances": 3,
       "goals": null,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Giulio Donati",
@@ -164,10 +164,10 @@
       ],
       "nationality": "Italian Football Federation",
       "shirtNumber": 29,
-      "appearances": null,
-      "goals": null,
+      "appearances": 1,
+      "goals": 0,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Goran Pandev",
@@ -177,8 +177,8 @@
       ],
       "nationality": "Football Federation of Macedonia",
       "shirtNumber": 27,
-      "appearances": 51,
-      "goals": 0,
+      "appearances": 27,
+      "goals": 3,
       "starts": null,
       "statsIncomplete": false
     },
@@ -190,7 +190,7 @@
       ],
       "nationality": "Colombian Football Federation",
       "shirtNumber": 2,
-      "appearances": 2,
+      "appearances": 24,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -216,7 +216,7 @@
       ],
       "nationality": "Argentine Football Association",
       "shirtNumber": 4,
-      "appearances": 13,
+      "appearances": 53,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -229,8 +229,8 @@
       ],
       "nationality": "Brazilian Football Confederation",
       "shirtNumber": 12,
-      "appearances": 13,
-      "goals": -9,
+      "appearances": 52,
+      "goals": null,
       "starts": null,
       "statsIncomplete": false
     },
@@ -255,8 +255,8 @@
       ],
       "nationality": "Brazilian Football Confederation",
       "shirtNumber": 6,
-      "appearances": 12,
-      "goals": 0,
+      "appearances": 47,
+      "goals": 2,
       "starts": null,
       "statsIncomplete": false
     },
@@ -268,8 +268,8 @@
       ],
       "nationality": "Brazilian Football Confederation",
       "shirtNumber": 13,
-      "appearances": 13,
-      "goals": 1,
+      "appearances": 50,
+      "goals": 7,
       "starts": null,
       "statsIncomplete": false
     },
@@ -307,7 +307,7 @@
       ],
       "nationality": "Italian Football Federation",
       "shirtNumber": 23,
-      "appearances": 13,
+      "appearances": 19,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -320,8 +320,8 @@
       ],
       "nationality": "Italian Football Federation",
       "shirtNumber": 45,
-      "appearances": 26,
-      "goals": 1,
+      "appearances": 38,
+      "goals": 11,
       "starts": null,
       "statsIncomplete": false
     },
@@ -333,7 +333,7 @@
       ],
       "nationality": "Austrian Football Association",
       "shirtNumber": 89,
-      "appearances": 0,
+      "appearances": 3,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -359,7 +359,7 @@
       ],
       "nationality": "Football Kenya Federation",
       "shirtNumber": 17,
-      "appearances": 3,
+      "appearances": 13,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -385,8 +385,8 @@
       ],
       "nationality": "French Football Federation",
       "shirtNumber": 14,
-      "appearances": 2,
-      "goals": 0,
+      "appearances": 15,
+      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -396,12 +396,12 @@
       "positions": [
         "MF"
       ],
-      "nationality": "Slovenia",
+      "nationality": "Football Association of Slovenia",
       "shirtNumber": 15,
-      "appearances": null,
-      "goals": null,
+      "appearances": 5,
+      "goals": 0,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Ricardo Quaresma",
@@ -411,7 +411,7 @@
       ],
       "nationality": "Portuguese Football Federation",
       "shirtNumber": 7,
-      "appearances": 2,
+      "appearances": 13,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -424,8 +424,8 @@
       ],
       "nationality": "Cameroonian Football Federation",
       "shirtNumber": 9,
-      "appearances": 13,
-      "goals": 2,
+      "appearances": 46,
+      "goals": 15,
       "starts": null,
       "statsIncomplete": false
     },
@@ -450,8 +450,8 @@
       ],
       "nationality": "Ghana Football Association",
       "shirtNumber": 11,
-      "appearances": 27,
-      "goals": 0,
+      "appearances": 40,
+      "goals": 2,
       "starts": null,
       "statsIncomplete": false
     },
@@ -476,8 +476,8 @@
       ],
       "nationality": "Brazilian Football Confederation",
       "shirtNumber": 8,
-      "appearances": 71,
-      "goals": 0,
+      "appearances": 38,
+      "goals": 4,
       "starts": null,
       "statsIncomplete": false
     },
@@ -502,8 +502,8 @@
       ],
       "nationality": "Argentine Football Association",
       "shirtNumber": 25,
-      "appearances": 13,
-      "goals": 1,
+      "appearances": 41,
+      "goals": 4,
       "starts": null,
       "statsIncomplete": false
     },
@@ -515,8 +515,8 @@
       ],
       "nationality": "Royal Dutch Football Association",
       "shirtNumber": 10,
-      "appearances": 11,
-      "goals": 3,
+      "appearances": 40,
+      "goals": 8,
       "starts": null,
       "statsIncomplete": false
     }

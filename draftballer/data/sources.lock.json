@@ -41,5 +41,19 @@
       "title": "2022 FIFA World Cup squads",
       "revisionId": 1384209849
     }
+  },
+  "git": {
+    "openfootball-worldcup": {
+      "url": "https://github.com/openfootball/worldcup.git",
+      "commitSha": "9f8030519648f00184f888d634263cf13035c07a"
+    },
+    "martj42-international_results": {
+      "url": "https://github.com/martj42/international_results.git",
+      "commitSha": "ca84241bb3eed854a1956a2fab442fe4daad40dd"
+    },
+    "schochastics-football-data": {
+      "url": "https://github.com/schochastics/football-data.git",
+      "commitSha": "6ba5e7e8f8657b6ccdeb0e89778765423f8d5aaf"
+    }
   }
 }

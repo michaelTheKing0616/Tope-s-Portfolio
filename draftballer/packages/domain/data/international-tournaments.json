@@ -1,0 +1,32 @@
+[
+  {
+    "tournamentId": "euro-2004",
+    "displayName": "UEFA Euro 2004",
+    "teamCount": 16
+  },
+  {
+    "tournamentId": "euro-2016",
+    "displayName": "UEFA Euro 2016",
+    "teamCount": 24
+  },
+  {
+    "tournamentId": "world-cup-2022",
+    "displayName": "2022 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "world-cup-2018",
+    "displayName": "2018 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "copa-america-2019",
+    "displayName": "2019 Copa América",
+    "teamCount": 12
+  },
+  {
+    "tournamentId": "afcon-2023",
+    "displayName": "2023 Africa Cup of Nations",
+    "teamCount": 24
+  }
+]

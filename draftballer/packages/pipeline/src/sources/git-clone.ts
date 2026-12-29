@@ -5,13 +5,25 @@ import { execFileSync } from "node:child_process";
 export function ensureGitClone(
   repoUrl: string,
   dest: string,
-  depth = 1,
+  options?: { depth?: number; commitSha?: string },
 ): void {
-  if (fs.existsSync(path.join(dest, ".git"))) return;
-  fs.mkdirSync(path.dirname(dest), { recursive: true });
-  execFileSync(
-    "git",
-    ["clone", "--depth", String(depth), repoUrl, dest],
-    { stdio: "pipe" },
-  );
+  const depth = options?.depth ?? 1;
+  const commitSha = options?.commitSha;
+  if (!fs.existsSync(path.join(dest, ".git"))) {
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    const cloneArgs = ["clone"];
+    if (commitSha) {
+      cloneArgs.push("--depth", "1", repoUrl, dest);
+    } else {
+      cloneArgs.push("--depth", String(depth), repoUrl, dest);
+    }
+    execFileSync("git", cloneArgs, { stdio: "pipe" });
+  }
+  if (commitSha) {
+    execFileSync("git", ["fetch", "origin", commitSha, "--depth", "1"], {
+      cwd: dest,
+      stdio: "pipe",
+    });
+    execFileSync("git", ["checkout", "--detach", commitSha], { cwd: dest, stdio: "pipe" });
+  }
 }

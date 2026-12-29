@@ -5,15 +5,15 @@ import { ensureGitClone } from "./git-clone.js";
 const MARTJ42 = "https://github.com/martj42/international_results.git";
 const SCHOCHASTICS = "https://github.com/schochastics/football-data.git";
 
-export function ensureMartj42(cacheRoot: string): string {
+export function ensureMartj42(cacheRoot: string, commitSha?: string): string {
   const dest = path.join(cacheRoot, "martj42-international_results");
-  ensureGitClone(MARTJ42, dest);
+  ensureGitClone(MARTJ42, dest, { commitSha });
   return dest;
 }
 
-export function ensureSchochastics(cacheRoot: string): string {
+export function ensureSchochastics(cacheRoot: string, commitSha?: string): string {
   const dest = path.join(cacheRoot, "schochastics-football-data");
-  ensureGitClone(SCHOCHASTICS, dest);
+  ensureGitClone(SCHOCHASTICS, dest, { commitSha });
   return dest;
 }
 

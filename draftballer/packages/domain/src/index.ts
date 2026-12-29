@@ -3,6 +3,11 @@ export {
   getCompetitionEdition,
   type CompetitionEdition,
 } from "./competition-editions.js";
+export {
+  INTERNATIONAL_TOURNAMENTS,
+  getInternationalTournament,
+  type InternationalTournamentMeta,
+} from "./international-tournaments.js";
 
 import { getCompetitionEdition } from "./competition-editions.js";
 import engPremRules from "../data/rules/eng-premier-league.json" with { type: "json" };

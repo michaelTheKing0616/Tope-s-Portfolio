@@ -18,14 +18,18 @@ import {
   GATE_MAX_MISSING_COUNTRY_RATE,
 } from "@draftballer/data";
 import { playerIdFromWikiTitle } from "../util/player-id.js";
+import { getInternationalTournament } from "@draftballer/domain";
 import {
   extractInternationalSquadsFromHtml,
   extractSquadRowsFromSeasonHtml,
-  fetchWikidataQidsForTitles,
   fetchWikipediaHtml,
   resolveWikipediaTitle,
 } from "../sources/wikipedia.js";
-import { fetchIdentitiesForQids } from "../sources/wikidata.js";
+import {
+  fetchIdentitiesForQids,
+  fetchWikidataQidsForTitles,
+  humanCheckForQid,
+} from "../sources/wikidata.js";
 import {
   ensureWorldCupRepo,
   loadWorldCupSquads,
@@ -110,9 +114,13 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
   fs.mkdirSync(cache, { recursive: true });
 
   const sourcesLock = loadSourcesLock(root);
-  const wcRepo = ensureWorldCupRepo(cache);
-  const martjDir = ensureMartj42(cache);
-  const schochDir = ensureSchochastics(cache);
+  const gitLock = sourcesLock?.git ?? {};
+  const wcRepo = ensureWorldCupRepo(cache, gitLock["openfootball-worldcup"]?.commitSha);
+  const martjDir = ensureMartj42(cache, gitLock["martj42-international_results"]?.commitSha);
+  const schochDir = ensureSchochastics(
+    cache,
+    gitLock["schochastics-football-data"]?.commitSha,
+  );
   const martjRows = countCsvRows(path.join(martjDir, "results.csv"));
   const schochMatchFiles = countSchochasticsResultArtifacts(schochDir);
 
@@ -142,14 +150,27 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
       usedFor: `club-season squad ${cs.clubSeasonId}`,
     });
     const squadRows = extractSquadRowsFromSeasonHtml(html);
+    const wikiTitlesClub = squadRows
+      .map((r) => r.wikipediaPlayerTitle)
+      .filter((t): t is string => Boolean(t));
+    const titleToQidClub = await fetchWikidataQidsForTitles([...new Set(wikiTitlesClub)]);
     assertSquadRowsValid(
       cs.clubSeasonId,
-      squadRows.map((r) => ({
-        displayName: r.displayName,
-        positions: r.positions.length ? r.positions : ["unknown"],
-        wikipediaPlayerTitle: r.wikipediaPlayerTitle,
-        shirtNumber: r.shirtNumber,
-      })),
+      squadRows.map((r) => {
+        const qid = r.wikipediaPlayerTitle
+          ? titleToQidClub.get(r.wikipediaPlayerTitle)
+          : undefined;
+        const human = humanCheckForQid(qid);
+        return {
+          displayName: r.displayName,
+          positions: r.positions.length ? r.positions : ["unknown"],
+          wikipediaPlayerTitle: r.wikipediaPlayerTitle,
+          shirtNumber: r.shirtNumber,
+          appearances: r.appearances,
+          goals: r.goals,
+          wikidataIsHuman: human,
+        };
+      }),
       { clubDisplayName: cs.clubDisplayName },
     );
     const withStats = squadRows.filter(
@@ -203,6 +224,7 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
         nationality: row.nationality,
         ageAtSeasonStart: row.age,
         appearances: row.appearances,
+        substituteAppearances: row.substituteAppearances,
         goals: row.goals,
         starts: row.starts,
         statsIncomplete: row.statsIncomplete,
@@ -254,7 +276,10 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
       licence: "CC-BY-SA-4.0",
       usedFor: `international squads ${page.tournamentId}`,
     });
-    const sections = extractInternationalSquadsFromHtml(html);
+    const tournamentMeta = getInternationalTournament(page.tournamentId);
+    const sections = extractInternationalSquadsFromHtml(html, {
+      expectedTeamCount: tournamentMeta?.teamCount,
+    });
     if (sections.reduce((n, s) => n + s.rows.length, 0) === 0) {
       throw new Error(
         `Wikipedia international squads page produced zero rows for ${page.tournamentId} (${meta.title})`,
@@ -302,6 +327,14 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
   const titleToQid = await fetchWikidataQidsForTitles([...new Set(wikiTitlesForQid)]);
   const qids = [...new Set([...titleToQid.values()])];
   const wikidataMap = await fetchIdentitiesForQids(qids);
+
+  for (const m of clubMembers) {
+    if (m.nationality) continue;
+    const qid = m.wikipediaPlayerTitle ? titleToQid.get(m.wikipediaPlayerTitle) : undefined;
+    const wd = qid ? wikidataMap.get(qid) : undefined;
+    const nat = wd?.nationalities?.find((n) => n && n !== "Unknown");
+    if (nat) m.nationality = nat;
+  }
 
   const playersCc0: PlayerIdentityCc0[] = [];
   const seenPlayers = new Set<string>();
