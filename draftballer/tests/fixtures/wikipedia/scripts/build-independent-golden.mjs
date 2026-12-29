@@ -670,7 +670,9 @@ for (const base of bases) {
   for (const id of fs.readdirSync(full)) {
     const dir = path.join(full, id);
     if (!fs.statSync(dir).isDirectory()) continue;
-    const html = fs.readFileSync(path.join(dir, "page.html"), "utf8");
+    const htmlPath = path.join(dir, "page.html");
+    if (!fs.existsSync(htmlPath)) continue;
+    const html = fs.readFileSync(htmlPath, "utf8");
     const out = path.join(dir, "squad.expected.json");
     if (base.includes("tournaments")) {
       const sections = extractIntl(html);

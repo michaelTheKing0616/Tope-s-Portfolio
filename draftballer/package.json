@@ -10,14 +10,15 @@
   "scripts": {
     "typecheck": "tsc -b",
     "lint": "eslint .",
-    "pretest": "tsc -b",
+    "pretest": "tsc -b && node --test scripts/snapshot-drift.test.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "build": "tsc -b",
     "pipeline": "npm run build && tsx packages/pipeline/src/cli/run-pipeline.ts",
     "pipeline:clean": "rm -rf data/cache/raw data/snapshots/building && mkdir -p data/snapshots/building",
     "data-quality": "npm run build && node scripts/data-quality.mjs",
-    "snapshot-drift": "npm run build && node scripts/snapshot-drift.mjs"
+    "snapshot-drift": "npm run build && node scripts/snapshot-drift.mjs",
+    "test:snapshot-drift": "node --test scripts/snapshot-drift.test.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^9.17.0",

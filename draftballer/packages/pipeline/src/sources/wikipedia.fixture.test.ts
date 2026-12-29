@@ -70,6 +70,9 @@ const GOLDEN_TOURNAMENT = [
 const HELD_OUT_TOURNAMENT = [
   "held-out/tournaments/copa-america-2019",
   "held-out/tournaments/afcon-2023",
+  "held-out/tournaments/gold-cup-2019",
+  "held-out/tournaments/world-cup-1990",
+  "held-out/tournaments/euro-1992",
 ];
 
 function assertFullClubSquad(fixtureRelPath: string): void {

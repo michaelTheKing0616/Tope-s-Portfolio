@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "snapshotId": "v1-curated-2026-12-29-m1review",
-  "builtAt": "2026-12-29T19:18:13.290Z",
-  "pipelineGitSha": "c0d95583d8071acad0d1b0fec7905dbeff00fe02",
+  "builtAt": "2026-12-29T19:50:57.589Z",
+  "pipelineGitSha": "9f604d4c9e2b8d41829ffee4607c434f622b4721",
   "curatedPoolId": "well-known-v1",
   "sources": [
     {
@@ -52,15 +52,15 @@
     "eafc26"
   ],
   "rowCounts": {
-    "playersCc0": 1672,
-    "clubSeasonMembersCcBySa": 237,
+    "playersCc0": 1674,
+    "clubSeasonMembersCcBySa": 239,
     "clubSeasonCatalogue": 8,
     "internationalSquads": 1515,
     "martj42ResultsRows": 50093,
     "schochasticsMatchCsvFiles": 1,
-    "clubNationalityNullBeforeWikidata": 118,
-    "clubNationalityNullAfterWikidata": 27,
-    "clubMembersMissingWikidataQid": 18
+    "clubNationalityNullBeforeWikidata": 70,
+    "clubNationalityNullAfterWikidata": 20,
+    "clubMembersMissingWikidataQid": 0
   },
   "gates": {
     "maxBlankNameRate": 0,

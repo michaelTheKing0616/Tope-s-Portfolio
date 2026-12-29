@@ -31,6 +31,8 @@ const CLUB_HELD_OUT = [
   ["celtic-1966-67", "1966–67 Celtic F.C. season"],
   ["santos-1962", "1962 Santos FC season"],
   ["aston-villa-1981-82", "1981–82 Aston Villa F.C. season"],
+  ["fulham-2009-10", "2009–10 Fulham F.C. season"],
+  ["chelsea-1965-66", "1965–66 Chelsea F.C. season"],
 ];
 const TOURNAMENT_GOLDEN = [
   ["euro-2004", "UEFA Euro 2004 squads"],
@@ -39,6 +41,9 @@ const TOURNAMENT_GOLDEN = [
 const TOURNAMENT_HELD_OUT = [
   ["copa-america-2019", "2019 Copa América squads"],
   ["afcon-2023", "2023 Africa Cup of Nations squads"],
+  ["gold-cup-2019", "2019 CONCACAF Gold Cup squads"],
+  ["world-cup-1990", "1990 FIFA World Cup squads"],
+  ["euro-1992", "UEFA Euro 1992 squads"],
 ];
 
 async function resolveTitle(title) {

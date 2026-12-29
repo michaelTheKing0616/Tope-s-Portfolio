@@ -13,6 +13,11 @@
     { "path": "held-out/club-seasons/benfica-1960-61", "minRows": 10 },
     { "path": "held-out/club-seasons/celtic-1966-67", "minRows": 10 },
     { "path": "held-out/club-seasons/santos-1962", "minRows": 10 },
-    { "path": "held-out/club-seasons/aston-villa-1981-82", "minRows": 10 }
+    { "path": "held-out/club-seasons/aston-villa-1981-82", "minRows": 10 },
+    {
+      "path": "held-out/club-seasons/chelsea-1965-66",
+      "expectNoSquad": true,
+      "note": "Locked page lists match results only; no squad table"
+    }
   ]
 }

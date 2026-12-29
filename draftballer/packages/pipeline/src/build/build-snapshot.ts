@@ -101,7 +101,11 @@ function leagueFileHint(leagueId: string): string {
   return leagueId;
 }
 
-export async function runPipeline(options?: { snapshotId?: string }): Promise<string> {
+export async function runPipeline(options?: {
+  snapshotId?: string;
+  /** When set, write the finished snapshot here instead of data/snapshots/ under the repo root. */
+  snapshotOutputParentDir?: string;
+}): Promise<string> {
   const root = draftballerRoot();
   const curated: CuratedPool = JSON.parse(
     fs.readFileSync(curatedPoolPath(root), "utf8"),
@@ -511,7 +515,12 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
     },
   ]);
 
-  const finalDir = finalizeSnapshotDir(root, snapshotId);
+  const finalDir = options?.snapshotOutputParentDir
+    ? path.join(options.snapshotOutputParentDir, snapshotId)
+    : finalizeSnapshotDir(root, snapshotId);
+  if (options?.snapshotOutputParentDir) {
+    fs.mkdirSync(options.snapshotOutputParentDir, { recursive: true });
+  }
   fs.rmSync(finalDir, { recursive: true, force: true });
   fs.renameSync(outDir, finalDir);
   return snapshotId;

@@ -28,5 +28,20 @@
     "tournamentId": "afcon-2023",
     "displayName": "2023 Africa Cup of Nations",
     "teamCount": 24
+  },
+  {
+    "tournamentId": "gold-cup-2019",
+    "displayName": "2019 CONCACAF Gold Cup",
+    "teamCount": 16
+  },
+  {
+    "tournamentId": "world-cup-1990",
+    "displayName": "1990 FIFA World Cup",
+    "teamCount": 24
+  },
+  {
+    "tournamentId": "euro-1992",
+    "displayName": "UEFA Euro 1992",
+    "teamCount": 8
   }
 ]

@@ -13,9 +13,11 @@ import {
   isSquadStatisticsCaption,
   isInTableSquadSubsectionEnd,
   isTransferOrStaffTable,
+  isAllowedSquadPosition,
   normalizePositionLabel,
   parseIntLoose,
   sanitizeNationalityLabel,
+  posColumnLooksLikeSquadNumbers,
   shirtNumberColumnIndex,
   wikiPlayerTitleFromCell,
 } from "./wikipedia-table-utils.js";
@@ -91,21 +93,76 @@ export async function fetchWikipediaHtml(
   return result;
 }
 
-export async function resolveWikipediaTitle(title: string): Promise<string> {
-  const url = `${API}?action=query&titles=${encodeURIComponent(title)}&format=json&origin=*`;
+function seasonYearToken(title: string): string | null {
+  const m = title.match(/(19|20)\d{2}[–-](\d{2}|(19|20)\d{2})/);
+  return m ? m[0].replace(/-/g, "–") : null;
+}
+
+function wikipediaTitleVariants(title: string): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  const push = (t: string) => {
+    const k = t.trim();
+    if (!k || seen.has(k)) return;
+    seen.add(k);
+    out.push(k);
+  };
+  push(title);
+  push(title.replace(/(\d{4})-(\d{2}|\d{4})/g, "$1–$2"));
+  push(title.replace(/(\d{4})–(\d{2}|\d{4})/g, "$1-$2"));
+  push(title.replace(/\bF\.C\./g, "FC"));
+  push(title.replace(/\bFC\b/g, "F.C."));
+  return out;
+}
+
+async function queryWikipediaTitleExists(
+  title: string,
+): Promise<{ found: boolean; resolved?: string }> {
+  const url = `${API}?action=query&redirects&titles=${encodeURIComponent(title)}&format=json&origin=*`;
   const data = await fetchJson<{
-    query?: { pages?: Record<string, { missing?: string; title?: string }> };
+    query?: {
+      pages?: Record<string, { missing?: string; title?: string }>;
+    };
   }>(url, `wikipedia exists ${title}`);
   const pages = data.query?.pages ?? {};
-  const page = Object.values(pages)[0];
-  if (page?.missing !== undefined) {
-    const searchUrl = `${API}?action=query&list=search&srsearch=${encodeURIComponent(title)}&srlimit=1&format=json&origin=*`;
-    const search = await fetchJson<WikiSearchResponse>(searchUrl, `wikipedia search ${title}`);
-    const hit = search.query?.search?.[0];
-    if (!hit) throw new Error(`Wikipedia page not found: ${title}`);
-    return hit.title;
+  const page = Object.values(pages).find((p) => p?.missing === undefined) ?? Object.values(pages)[0];
+  if (page?.missing !== undefined) return { found: false };
+  return { found: true, resolved: page?.title ?? title };
+}
+
+export async function resolveWikipediaTitle(title: string): Promise<string> {
+  for (const candidate of wikipediaTitleVariants(title)) {
+    const hit = await queryWikipediaTitleExists(candidate);
+    if (hit.found && hit.resolved) return hit.resolved;
   }
-  return page?.title ?? title;
+
+  const year = seasonYearToken(title);
+  const clubHint = title
+    .replace(/^[\d–-]+\s*/, "")
+    .replace(/\s+season$/i, "")
+    .trim();
+  const searchUrl = `${API}?action=query&list=search&srsearch=${encodeURIComponent(
+    year && clubHint ? `intitle:"${year}" ${clubHint} season` : title,
+  )}&srlimit=5&format=json&origin=*`;
+  const search = await fetchJson<WikiSearchResponse>(searchUrl, `wikipedia search ${title}`);
+  const hits = search.query?.search ?? [];
+  const match =
+    hits.find((h) => year && h.title.replace(/-/g, "–").includes(year)) ??
+    hits.find(
+      (h) =>
+        /season$/i.test(h.title) &&
+        (!clubHint ||
+          h.title.toLowerCase().includes(clubHint.split(/\s+/).slice(-2)[0]?.toLowerCase() ?? "")),
+    );
+  if (match) {
+    const verify = await queryWikipediaTitleExists(match.title);
+    if (verify.found && verify.resolved) {
+      if (!year || verify.resolved.replace(/-/g, "–").includes(year.split("–")[0] ?? "")) {
+        return verify.resolved;
+      }
+    }
+  }
+  throw new Error(`Wikipedia page not found: ${title}`);
 }
 
 export type ParsedSquadRow = {
@@ -128,7 +185,7 @@ export type ParsedSquadRow = {
 const SQUAD_SECTION_ANCHOR =
   /id="(First[-_]team_squad|Squad_statistics|Squad_stats|Squad_information|First_team_squad|Squad|Players)"/gi;
 const SQUAD_SECTION_HEADING =
-  /^(first[- ]team squad|squad statistics|squad stats|squad information|squad|players|players used|players? statistics|appearances|squad list|roster|senior squad|team squad|first team)\s*$/i;
+  /^(first[- ]team squad|squad statistics|squad stats|squad information|squad|players|players used|players? statistics|appearances(?:\s+and\s+goals)?|squad list|roster|senior squad|team squad|first team)\s*$/i;
 
 const SQUAD_TABLE_SELECTOR =
   "table.wikitable, table.sortable, table.fb-goal, table.flagicon, table.nowrap";
@@ -370,6 +427,7 @@ function parseSquadTable(
   const multiCompStats = tableLooksLikeMultiCompetitionStats($, table);
   const identityCols = multiCompStats ? identityColumnCountFromTable($, table) : 0;
   const totalCols = multiCompStats ? findTotalAppsGoalsColumnIndices($, table) : null;
+  let lastRolePosition = "unknown";
   let headerIdxs: {
     nameIdx: number;
     posIdx: number;
@@ -393,11 +451,18 @@ function parseSquadTable(
         posIdx: headerIndex(headers, "pos"),
         natIdx: headerIndex(headers, "nat"),
         ageIdx: headerIndex(headers, "age"),
-        appsIdx: headerIndex(headers, "app", "appear"),
+        appsIdx: headerIndex(headers, "app", "appear", "total"),
         goalsIdx: headerIndex(headers, "goal", "gls"),
         startsIdx: headerIndex(headers, "start", "sts"),
         noIdx: shirtNumberColumnIndex(headers),
       };
+      if (
+        headerIdxs.posIdx >= 0 &&
+        posColumnLooksLikeSquadNumbers($, table, headerIdxs.posIdx)
+      ) {
+        if (headerIdxs.noIdx < 0) headerIdxs.noIdx = headerIdxs.posIdx;
+        headerIdxs.posIdx = -1;
+      }
       return;
     }
     if (!headerIdxs) return;
@@ -424,15 +489,17 @@ function parseSquadTable(
     if (
       !displayName ||
       !isPlausiblePlayerName(displayName) ||
-      displayName.toLowerCase() === "own goal"
+      /^own\s+goals?$/i.test(displayName.trim())
     ) {
       return;
     }
     if (isOrganizationSquadRow(displayName, wikipediaPlayerTitle)) return;
 
-  const posRaw =
+  let posRaw =
     headerIdxs.posIdx >= 0 ? positionTextFromCell($, $(cells[headerIdxs.posIdx])) : "";
+  if (posRaw.trim() === "=" && lastRolePosition !== "unknown") posRaw = lastRolePosition;
   const positions = [normalizePositionLabel(posRaw)];
+  if (positions[0] !== "unknown") lastRolePosition = positions[0];
   const nationality =
     headerIdxs.natIdx >= 0 ? nationalityFromCell($, $(cells[headerIdxs.natIdx])) : undefined;
   let appearances: number | undefined;
@@ -667,9 +734,11 @@ function dedupeSquadRows(rows: ParsedSquadRow[]): ParsedSquadRow[] {
       });
       return;
     }
-    const prevScore = (prev.appearances ?? 0) + (prev.goals ?? 0);
-    const nextScore = (r.appearances ?? 0) + (r.goals ?? 0);
-    if (nextScore >= prevScore) byKey.set(key, r);
+    const rowQuality = (row: ParsedSquadRow) =>
+      (row.positions.some((p) => isAllowedSquadPosition(p)) ? 10_000 : 0) +
+      (row.appearances ?? 0) +
+      (row.goals ?? 0);
+    if (rowQuality(r) >= rowQuality(prev)) byKey.set(key, r);
   };
   const multi = rows.filter((r) => r.fromMultiCompGrid);
   const roster = rows.filter((r) => !r.fromMultiCompGrid);

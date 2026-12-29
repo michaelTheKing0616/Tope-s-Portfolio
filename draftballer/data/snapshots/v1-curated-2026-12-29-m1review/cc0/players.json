@@ -482,6 +482,7 @@
   },
   {
     "playerId": "p-victor-vazquez-solsona",
+    "wikidataQid": "Q584357",
     "displayName": "Víctor Vázquez Solsona",
     "nationalities": [
       "Spain"
@@ -491,7 +492,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q584357"
     ]
   },
   {
@@ -919,6 +920,7 @@
   },
   {
     "playerId": "p-antonio-nunez-tena",
+    "wikidataQid": "Q603918",
     "displayName": "Antonio Núñez Tena",
     "nationalities": [
       "Spain"
@@ -928,7 +930,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q603918"
     ]
   },
   {
@@ -1667,6 +1669,7 @@
   },
   {
     "playerId": "p-john-curtis-footballer-born-1978",
+    "wikidataQid": "Q372619",
     "displayName": "John Curtis (footballer born 1978)",
     "nationalities": [
       "Unknown"
@@ -1676,7 +1679,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q372619"
     ]
   },
   {
@@ -2005,6 +2008,7 @@
   },
   {
     "playerId": "p-andrew-sinkala",
+    "wikidataQid": "Q507479",
     "displayName": "Andrew Sinkala",
     "nationalities": [
       "Zambia"
@@ -2014,11 +2018,12 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q507479"
     ]
   },
   {
     "playerId": "p-antonio-di-salvo",
+    "wikidataQid": "Q460472",
     "displayName": "Antonio Di Salvo",
     "nationalities": [
       "Italy"
@@ -2028,11 +2033,12 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q460472"
     ]
   },
   {
     "playerId": "p-bernd-dreher",
+    "wikidataQid": "Q532511",
     "displayName": "Bernd Dreher",
     "nationalities": [
       "Germany"
@@ -2042,7 +2048,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q532511"
     ]
   },
   {
@@ -2081,6 +2087,7 @@
   },
   {
     "playerId": "p-david-jarolim",
+    "wikidataQid": "Q155440",
     "displayName": "David Jarolím",
     "nationalities": [
       "Czech Republic"
@@ -2090,7 +2097,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q155440"
     ]
   },
   {
@@ -2163,6 +2170,23 @@
     ]
   },
   {
+    "playerId": "p-mario-basler",
+    "wikidataQid": "Q366109",
+    "displayName": "Mario Basler",
+    "birthDate": "1968-12-18",
+    "nationalities": [
+      "Germany"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 186,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q366109"
+    ]
+  },
+  {
     "playerId": "p-markus-babbel",
     "wikidataQid": "Q61225",
     "displayName": "Markus Babbel",
@@ -2232,6 +2256,7 @@
   },
   {
     "playerId": "p-nils-eric-johansson",
+    "wikidataQid": "Q699824",
     "displayName": "Nils-Eric Johansson",
     "nationalities": [
       "Sweden"
@@ -2241,7 +2266,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q699824"
     ]
   },
   {
@@ -2280,6 +2305,7 @@
   },
   {
     "playerId": "p-paulo-sergio-silvestre-do-nascimento",
+    "wikidataQid": "Q316229",
     "displayName": "Paulo Sérgio Silvestre do Nascimento",
     "nationalities": [
       "Brazil"
@@ -2289,7 +2315,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q316229"
     ]
   },
   {
@@ -2329,6 +2355,7 @@
   },
   {
     "playerId": "p-s-awomir-wojciechowski",
+    "wikidataQid": "Q671761",
     "displayName": "Sławomir Wojciechowski",
     "nationalities": [
       "Poland"
@@ -2338,7 +2365,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q671761"
     ]
   },
   {
@@ -2360,6 +2387,7 @@
   },
   {
     "playerId": "p-stefan-wessels",
+    "wikidataQid": "Q635412",
     "displayName": "Stefan Wessels",
     "nationalities": [
       "Germany"
@@ -2369,7 +2397,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q635412"
     ]
   },
   {
@@ -2426,6 +2454,7 @@
   },
   {
     "playerId": "p-andre-vilas-boas-footballer",
+    "wikidataQid": "Q2848785",
     "displayName": "André Vilas Boas (footballer)",
     "nationalities": [
       "Unknown"
@@ -2435,7 +2464,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q2848785"
     ]
   },
   {
@@ -2491,6 +2520,7 @@
   },
   {
     "playerId": "p-carlos-alberto-de-jesus",
+    "wikidataQid": "Q723936",
     "displayName": "Carlos Alberto de Jesus",
     "nationalities": [
       "Brazilian Football Confederation"
@@ -2500,7 +2530,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q723936"
     ]
   },
   {
@@ -2642,6 +2672,7 @@
   },
   {
     "playerId": "p-jorge-costa-footballer",
+    "wikidataQid": "Q465049",
     "displayName": "Jorge Costa (footballer)",
     "nationalities": [
       "Unknown"
@@ -2651,7 +2682,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q465049"
     ]
   },
   {
@@ -2673,6 +2704,7 @@
   },
   {
     "playerId": "p-maciel-lima-barbosa-da-cunha",
+    "wikidataQid": "Q6724095",
     "displayName": "Maciel Lima Barbosa da Cunha",
     "nationalities": [
       "Brazilian Football Confederation"
@@ -2682,7 +2714,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q6724095"
     ]
   },
   {
@@ -3417,6 +3449,7 @@
   },
   {
     "playerId": "p-anthony-grant-english-footballer",
+    "wikidataQid": "Q328656",
     "displayName": "Anthony Grant (English footballer)",
     "nationalities": [
       "Unknown"
@@ -3426,7 +3459,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q328656"
     ]
   },
   {
@@ -3551,20 +3584,22 @@
   },
   {
     "playerId": "p-geremi-njitap",
+    "wikidataQid": "Q204230",
     "displayName": "Geremi Njitap",
     "nationalities": [
-      "Unknown"
+      "Cameroon"
     ],
     "positions": [
       "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q204230"
     ]
   },
   {
     "playerId": "p-glen-johnson-english-footballer",
+    "wikidataQid": "Q185208",
     "displayName": "Glen Johnson (English footballer)",
     "nationalities": [
       "Unknown"
@@ -3574,7 +3609,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:name-only"
+      "wikidata:Q185208"
     ]
   },
   {
@@ -3796,6 +3831,21 @@
     "licence": "CC0",
     "sourceIds": [
       "wikidata:Q166984"
+    ]
+  },
+  {
+    "playerId": "p-nuno-morais",
+    "wikidataQid": "Q704822",
+    "displayName": "Nuno Morais",
+    "nationalities": [
+      "Portugal"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q704822"
     ]
   },
   {

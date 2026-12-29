@@ -24,6 +24,7 @@ describe("held-out layout fixes (Review 3)", () => {
       "Roque Santa Cruz",
       "Slawomir Wojciechowski",
       "Sławomir Wojciechowski",
+      "Mario Basler",
     ]) {
       expect(names.has(accentFold(need)), need).toBe(true);
     }

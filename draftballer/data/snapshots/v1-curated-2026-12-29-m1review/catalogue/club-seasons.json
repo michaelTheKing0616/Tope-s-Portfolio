@@ -76,7 +76,7 @@
     "divisionTier": 1,
     "wikipediaSeasonTitle": "1999–2000 FC Bayern Munich season",
     "inInitialCuratedPool": true,
-    "squadCount": 27,
+    "squadCount": 28,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -114,11 +114,10 @@
     "squadCount": 27,
     "completeness": {
       "squad": "complete",
-      "playingTime": "missing",
+      "playingTime": "complete",
       "results": "partial",
       "lineup": "missing"
-    },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    }
   },
   {
     "clubSeasonId": "chelsea-2006-07",
@@ -129,13 +128,12 @@
     "divisionTier": 1,
     "wikipediaSeasonTitle": "2006–07 Chelsea F.C. season",
     "inInitialCuratedPool": true,
-    "squadCount": 36,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
-      "playingTime": "missing",
+      "playingTime": "partial",
       "results": "partial",
       "lineup": "missing"
-    },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    }
   }
 ]

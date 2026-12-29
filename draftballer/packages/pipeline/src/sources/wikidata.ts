@@ -119,14 +119,38 @@ export async function fetchWikidataQidsForTitles(titles: string[]): Promise<Map<
   const chunkSize = 40;
   for (let i = 0; i < titles.length; i += chunkSize) {
     const chunk = titles.slice(i, i + chunkSize);
-    const url = `${WIKIPEDIA_API}?action=query&prop=pageprops&ppprop=wikibase_item&titles=${chunk.map((t) => encodeURIComponent(t)).join("|")}&format=json&origin=*`;
+    const url = `${WIKIPEDIA_API}?action=query&redirects&prop=pageprops&ppprop=wikibase_item&titles=${chunk.map((t) => encodeURIComponent(t)).join("|")}&format=json&origin=*`;
     const data = await fetchJson<{
-      query?: { pages?: Record<string, { title?: string; pageprops?: { wikibase_item?: string } }> };
+      query?: {
+        redirects?: Array<{ from: string; to: string }>;
+        normalized?: Array<{ from: string; to: string }>;
+        pages?: Record<string, { title?: string; pageprops?: { wikibase_item?: string } }>;
+      };
     }>(url, "wikipedia wikibase_item");
+    const titleToCanonical = new Map<string, string>();
+    for (const r of data.query?.redirects ?? []) {
+      titleToCanonical.set(r.from, r.to);
+    }
+    for (const n of data.query?.normalized ?? []) {
+      titleToCanonical.set(n.from, n.to);
+      titleToCanonical.set(n.from.replace(/ /g, "_"), n.to);
+    }
     for (const p of Object.values(data.query?.pages ?? {})) {
       const qid = p.pageprops?.wikibase_item;
       if (p.title && qid) map.set(p.title, qid);
     }
+    for (const requested of chunk) {
+      if (map.has(requested)) continue;
+      const viaRedirect =
+        titleToCanonical.get(requested) ??
+        titleToCanonical.get(requested.replace(/ /g, "_"));
+      if (viaRedirect && map.get(viaRedirect)) map.set(requested, map.get(viaRedirect)!);
+    }
+  }
+  for (const t of titles) {
+    if (map.has(t)) continue;
+    const underscored = t.replace(/ /g, "_");
+    if (map.has(underscored)) map.set(t, map.get(underscored)!);
   }
   return map;
 }

@@ -8,9 +8,12 @@ const wiki = path.resolve(import.meta.dirname, "../../../..", "tests/fixtures/wi
 
 const FIXTURE_BY_TOURNAMENT_ID: Record<string, string> = {
   "euro-2004": "golden/tournaments/euro-2004",
+  "euro-1992": "held-out/tournaments/euro-1992",
   "world-cup-2022": "golden/tournaments/world-cup-2022",
+  "world-cup-1990": "held-out/tournaments/world-cup-1990",
   "copa-america-2019": "held-out/tournaments/copa-america-2019",
   "afcon-2023": "held-out/tournaments/afcon-2023",
+  "gold-cup-2019": "held-out/tournaments/gold-cup-2019",
 };
 
 describe("international squads — expectedTeamCount (locked tournaments)", () => {

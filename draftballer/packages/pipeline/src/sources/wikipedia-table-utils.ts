@@ -61,6 +61,27 @@ export function shirtNumberColumnIndex(headers: string[]): number {
   return headerIndex(headers, "shirt", "number");
 }
 
+/** Some legacy "Players used" tables label the squad number column "Pos." */
+export function posColumnLooksLikeSquadNumbers(
+  $: CheerioAPI,
+  table: Cheerio<Element>,
+  posIdx: number,
+): boolean {
+  if (posIdx < 0) return false;
+  let checked = 0;
+  let numeric = 0;
+  table.find("tr").each((_idx: number, tr: Element) => {
+    if (checked >= 8) return false;
+    const cells = $(tr).find("td, th[scope='row']");
+    if (!cells.length || cells.filter("td").length === 0) return;
+    const raw = $(cells[posIdx]).text().replace(/\s+/g, " ").trim();
+    if (!raw) return;
+    checked += 1;
+    if (/^\d{1,2}$/.test(raw)) numeric += 1;
+  });
+  return checked >= 3 && numeric === checked;
+}
+
 function decodeWikiHref(href: string): string | undefined {
   const part = href.split("/wiki/")[1]?.split("#")[0];
   if (!part) return undefined;
@@ -108,10 +129,47 @@ export function wikiPlayerTitleFromCell(
   return { displayName, wikipediaPlayerTitle };
 }
 
+const ALLOWED_SQUAD_POSITIONS = new Set(["GK", "DF", "MF", "FW"]);
+
+export function isAllowedSquadPosition(pos: string): boolean {
+  return ALLOWED_SQUAD_POSITIONS.has(pos);
+}
+
+const DEFENDER_ABBREVS = new Set([
+  "CB",
+  "LB",
+  "RB",
+  "LWB",
+  "RWB",
+  "WB",
+  "SW",
+  "FB",
+  "DF",
+]);
+const MIDFIELDER_ABBREVS = new Set([
+  "CM",
+  "DM",
+  "AM",
+  "CDM",
+  "CAM",
+  "RM",
+  "LM",
+  "MF",
+]);
+const FORWARD_ABBREVS = new Set(["FW", "ST", "CF", "SS", "LW", "RW", "W"]);
+
 export function normalizePositionLabel(raw: string): string {
   const t = raw.trim().replace(/^\d+/, "").trim();
-  if (!t) return "unknown";
-  if (/^[a-z]{2,3}$/i.test(t)) return t.toUpperCase();
+  if (!t || t === "=" || t === "—" || t === "-") return "unknown";
+  if (/^w$/i.test(t)) return "FW";
+  if (/^[a-z]{2,3}$/i.test(t)) {
+    const up = t.toUpperCase();
+    if (isAllowedSquadPosition(up)) return up;
+    if (DEFENDER_ABBREVS.has(up)) return "DF";
+    if (MIDFIELDER_ABBREVS.has(up)) return "MF";
+    if (FORWARD_ABBREVS.has(up)) return "FW";
+    return "unknown";
+  }
   const lower = t.toLowerCase();
   if (lower.includes("goalkeeper") || lower === "gk") return "GK";
   if (lower.includes("defender") || lower.includes("back") || lower === "df") return "DF";
@@ -121,7 +179,8 @@ export function normalizePositionLabel(raw: string): string {
   if (lower.includes("forward") || lower.includes("striker") || lower === "fw" || lower === "st") {
     return "FW";
   }
-  return t.length <= 4 ? t.toUpperCase() : "unknown";
+  const up = t.toUpperCase();
+  return isAllowedSquadPosition(up) ? up : "unknown";
 }
 
 export function isFixtureOrResultsTable(headers: string[]): boolean {
@@ -132,9 +191,16 @@ export function isFixtureOrResultsTable(headers: string[]): boolean {
 }
 
 /** Narrative subsection inside a combined squad/stats table (not a standalone transfer grid). */
+/** Mid-season departures that still have per-competition apps in the same stats grid. */
+export function isMidSeasonDepartureStatsSubsection(headers: string[]): boolean {
+  const h = headers.join(" ");
+  return /\b(sold|loaned)\s+out\b/i.test(h) && /\bafter\b/i.test(h);
+}
+
 export function isInTableSquadSubsectionEnd(headers: string[]): boolean {
   if (headers.length === 0) return false;
   const h = headers.join(" ");
+  if (isMidSeasonDepartureStatsSubsection(headers)) return false;
   if (
     headers.length <= 2 &&
     /\b(players sold|players loaned|loaned out|departures|left the club|transferred out)\b/i.test(h)
@@ -193,9 +259,21 @@ export function isTransferOrStaffTable(headers: string[]): boolean {
   return false;
 }
 
+/** Goal ranking grids use a "Position" column for scorer rank, not football role. */
+export function isGoalscorersRankingTable(headers: string[]): boolean {
+  const joined = headers.join(" ");
+  if (!/\bpremier league\b/.test(joined)) return false;
+  const hasRankPosition = headers.some((h) => h === "position");
+  const hasShirtNumber = headers.some((h) => h === "number");
+  const hasNation = headers.some((h) => h === "nation" || h.includes("nat"));
+  const hasName = headers.some((h) => h.includes("name") || h.includes("player"));
+  return hasRankPosition && hasShirtNumber && hasNation && hasName;
+}
+
 export function isSquadLikeTable(headers: string[]): boolean {
   if (isFixtureOrResultsTable(headers)) return false;
   if (isTransferOrStaffTable(headers)) return false;
+  if (isGoalscorersRankingTable(headers)) return false;
   const h = headers.join(" ");
   if (/\b(moving to|transfer fee|transfer window)\b/.test(h) && headers.some((x) => x.includes("name") || x.includes("player"))) {
     return false;

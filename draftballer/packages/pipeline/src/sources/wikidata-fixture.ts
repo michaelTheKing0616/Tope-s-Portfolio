@@ -39,5 +39,11 @@ export function titleToQidFromFixture(
 ): string | undefined {
   const f = fixture ?? loadWikidataFixture();
   if (!f) return undefined;
-  return f.titleToQid[title] ?? f.titleToQid[title.replace(/ /g, "_")];
+  const direct = f.titleToQid[title] ?? f.titleToQid[title.replace(/ /g, "_")];
+  if (direct) return direct;
+  const lower = title.toLowerCase();
+  for (const [k, v] of Object.entries(f.titleToQid)) {
+    if (k.toLowerCase() === lower) return v;
+  }
+  return undefined;
 }
