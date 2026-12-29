@@ -26,10 +26,15 @@
     "tsx": "^4.19.2",
     "typescript": "^5.6.3",
     "typescript-eslint": "^8.18.2",
-    "vitest": "^3.2.7"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=20"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "parse5": "8.1.1",
+    "parse5-htmlparser2-tree-adapter": "8.0.0",
+    "parse5-parser-stream": "8.0.0"
+  }
 }

@@ -2,7 +2,7 @@ import type { z } from "zod";
 import type {
   ClubSeasonCatalogueEntrySchema,
   ClubSeasonMemberCcBySaSchema,
-  InternationalSquadMemberSchema,
+  InternationalSquadMember,
   PlayerClubContextSchema,
   PlayerIdentityCc0Schema,
   PlayerInternationalContextSchema,
@@ -13,7 +13,7 @@ export type { SnapshotManifest };
 
 export type ClubSeasonCatalogueEntry = z.infer<typeof ClubSeasonCatalogueEntrySchema>;
 export type ClubSeasonMemberCcBySa = z.infer<typeof ClubSeasonMemberCcBySaSchema>;
-export type InternationalSquadMember = z.infer<typeof InternationalSquadMemberSchema>;
+export type { InternationalSquadMember };
 export type PlayerClubContext = z.infer<typeof PlayerClubContextSchema>;
 export type PlayerIdentityCc0 = z.infer<typeof PlayerIdentityCc0Schema>;
 export type PlayerInternationalContext = z.infer<

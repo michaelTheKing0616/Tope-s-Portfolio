@@ -14,6 +14,7 @@ import {
   isTransferOrStaffTable,
   normalizePositionLabel,
   parseIntLoose,
+  shirtNumberColumnIndex,
   wikiPlayerTitleFromCell,
 } from "./wikipedia-table-utils.js";
 import {
@@ -110,6 +111,8 @@ export type ParsedSquadRow = {
   starts?: number;
   competitionStats?: RowCompetitionStats[];
   statsIncomplete: boolean;
+  /** True when the row came from a multi-competition squad statistics grid. */
+  fromMultiCompGrid?: boolean;
 };
 
 const SQUAD_SECTION_ANCHOR =
@@ -162,6 +165,12 @@ function collectSquadSectionSlices(html: string): string[] {
   return slices;
 }
 
+function positionTextFromCell(_$: cheerio.CheerioAPI, cell: cheerio.Cheerio<Element>): string {
+  const abbrText = cell.find("a abbr").first().text().trim();
+  const raw = abbrText || cell.text().trim();
+  return raw.split("/")[0]?.trim() ?? "";
+}
+
 function playerNameFromDataRow($: cheerio.CheerioAPI, tr: cheerio.Cheerio<Element>): {
   displayName: string;
   wikipediaPlayerTitle?: string;
@@ -204,7 +213,22 @@ function tableLooksLikeMultiCompetitionStats(
   return appsHeaderCount >= 3;
 }
 
-function parseSquadTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<Element>): ParsedSquadRow[] {
+function htmlHasMultiCompetitionStatsGrid(searchHtml: string): boolean {
+  const $ = cheerio.load(searchHtml);
+  let found = false;
+  $("table.wikitable, table.sortable").each((_, table) => {
+    if (found) return false;
+    if (tableLooksLikeMultiCompetitionStats($, $(table))) found = true;
+  });
+  return found;
+}
+
+function parseSquadTable(
+  $: cheerio.CheerioAPI,
+  table: cheerio.Cheerio<Element>,
+  options?: { pageMultiGrid?: boolean },
+): ParsedSquadRow[] {
+  const pageMultiGrid = options?.pageMultiGrid ?? false;
   const rows: ParsedSquadRow[] = [];
   const multiCompStats = tableLooksLikeMultiCompetitionStats($, table);
   const identityCols = multiCompStats ? identityColumnCountFromTable($, table) : 0;
@@ -232,7 +256,7 @@ function parseSquadTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<Element>)
         appsIdx: headerIndex(headers, "app", "appear"),
         goalsIdx: headerIndex(headers, "goal", "gls"),
         startsIdx: headerIndex(headers, "start", "sts"),
-        noIdx: headerIndex(headers, "no.", "no ", "number", "shirt"),
+        noIdx: shirtNumberColumnIndex(headers),
       };
       return;
     }
@@ -267,7 +291,7 @@ function parseSquadTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<Element>)
     if (isOrganizationSquadRow(displayName, wikipediaPlayerTitle)) return;
 
   const posRaw =
-    headerIdxs.posIdx >= 0 ? $(cells[headerIdxs.posIdx]).text().trim() : "";
+    headerIdxs.posIdx >= 0 ? positionTextFromCell($, $(cells[headerIdxs.posIdx])) : "";
   const positions = [normalizePositionLabel(posRaw)];
   const nationality =
     headerIdxs.natIdx >= 0 ? nationalityFromCell($, $(cells[headerIdxs.natIdx])) : undefined;
@@ -299,7 +323,7 @@ function parseSquadTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<Element>)
       substituteAppearances = summed.substituteAppearances;
       goals = summed.goals;
     }
-  } else {
+  } else if (!pageMultiGrid) {
     if (headerIdxs.appsIdx >= 0) {
       const parsedApps = parseAppearanceStat($(cells[headerIdxs.appsIdx]).text());
       appearances = parsedApps?.appearances;
@@ -310,7 +334,9 @@ function parseSquadTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<Element>)
     }
   }
   const starts =
-    headerIdxs.startsIdx >= 0 ? parseIntLoose($(cells[headerIdxs.startsIdx]).text()) : undefined;
+    !pageMultiGrid && headerIdxs.startsIdx >= 0
+      ? parseIntLoose($(cells[headerIdxs.startsIdx]).text())
+      : undefined;
   const shirtNumber =
     headerIdxs.noIdx >= 0 ? parseIntLoose($(cells[headerIdxs.noIdx]).text()) : undefined;
   const age = headerIdxs.ageIdx >= 0 ? parseIntLoose($(cells[headerIdxs.ageIdx]).text()) : undefined;
@@ -328,51 +354,10 @@ function parseSquadTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<Element>)
     starts,
     competitionStats,
     statsIncomplete: appearances === undefined && goals === undefined && starts === undefined,
+    fromMultiCompGrid: multiCompStats || undefined,
   });
   });
   return rows;
-}
-
-function buildNationalityRosterMap(html: string): Map<string, string> {
-  const map = new Map<string, string>();
-  for (const slice of collectSquadSectionSlices(html)) {
-    const $$ = cheerio.load(slice);
-    $$("table.wikitable, table.sortable").each((_, table) => {
-      const $table = $$(table);
-      let nameIdx = -1;
-      let natIdx = -1;
-      $table.find("tr").each((__, tr) => {
-        const headers = headerTexts($$, $$(tr));
-        if (nameIdx < 0 && isSquadLikeTable(headers)) {
-          nameIdx = headerIndex(headers, "player", "name");
-          natIdx = headerIndex(headers, "nat");
-        }
-      });
-      if (nameIdx < 0 || natIdx < 0) return;
-      $table.find("tr").each((__, tr) => {
-        const cells = $$(tr).find("td, th[scope='row']");
-        if (!cells.length) return;
-        const { displayName, wikipediaPlayerTitle } = wikiPlayerTitleFromCell(
-          $$,
-          $$(cells[nameIdx]),
-        );
-        const nat = nationalityFromCell($$, $$(cells[natIdx]));
-        if (!displayName || !nat) return;
-        map.set((wikipediaPlayerTitle ?? displayName).toLowerCase(), nat);
-        map.set(displayName.toLowerCase(), nat);
-      });
-    });
-  }
-  return map;
-}
-
-function applyNationalityRoster(rows: ParsedSquadRow[], roster: Map<string, string>): void {
-  for (const r of rows) {
-    if (r.nationality) continue;
-    const key = (r.wikipediaPlayerTitle ?? r.displayName).toLowerCase();
-    const nat = roster.get(key) ?? roster.get(r.displayName.toLowerCase());
-    if (nat) r.nationality = nat;
-  }
 }
 
 function tableShouldBeParsedAsSquad(
@@ -448,16 +433,33 @@ function parseSquadStatsMap(html: string): Map<string, { appearances?: number; g
   return stats;
 }
 
-function mergeStats(rows: ParsedSquadRow[], statsMap: Map<string, { appearances?: number; goals?: number; starts?: number }>): void {
+function mergeStats(
+  rows: ParsedSquadRow[],
+  statsMap: Map<string, { appearances?: number; goals?: number; starts?: number }>,
+  pageMultiGrid = false,
+): void {
   for (const r of rows) {
     const key =
       r.wikipediaPlayerTitle?.toLowerCase() ??
       r.displayName.toLowerCase();
     const stat = statsMap.get(key);
     if (!stat) continue;
+  const fillOnly = pageMultiGrid || Boolean(r.competitionStats?.length);
+  if (fillOnly) {
+    if (r.appearances === undefined && stat.appearances !== undefined) {
+      r.appearances = stat.appearances;
+    }
+    if (r.goals === undefined && stat.goals !== undefined) {
+      r.goals = stat.goals;
+    }
+    if (r.starts === undefined && stat.starts !== undefined) {
+      r.starts = stat.starts;
+    }
+  } else {
     r.appearances = stat.appearances ?? r.appearances;
     r.goals = stat.goals ?? r.goals;
     r.starts = stat.starts ?? r.starts;
+  }
     r.statsIncomplete =
       r.appearances === undefined && r.goals === undefined && r.starts === undefined;
   }
@@ -465,36 +467,77 @@ function mergeStats(rows: ParsedSquadRow[], statsMap: Map<string, { appearances?
 
 function dedupeSquadRows(rows: ParsedSquadRow[]): ParsedSquadRow[] {
   const byKey = new Map<string, ParsedSquadRow>();
-  for (const r of rows) {
+  const put = (r: ParsedSquadRow, rosterOverlay: boolean) => {
     const key = (r.wikipediaPlayerTitle ?? r.displayName).toLowerCase();
+    const fromMulti = Boolean(r.fromMultiCompGrid);
     const prev = byKey.get(key);
     if (!prev) {
       byKey.set(key, r);
-      continue;
+      return;
+    }
+    const prevMulti = Boolean(prev.fromMultiCompGrid);
+    if (rosterOverlay && prevMulti && !fromMulti) {
+      byKey.set(key, {
+        ...r,
+        shirtNumber: r.shirtNumber ?? undefined,
+        appearances: prev.appearances,
+        goals: prev.goals,
+        starts: prev.starts,
+        substituteAppearances: prev.substituteAppearances,
+        competitionStats: prev.competitionStats,
+        statsIncomplete: prev.statsIncomplete,
+        fromMultiCompGrid: true,
+      });
+      return;
+    }
+    if (fromMulti && !prevMulti) {
+      byKey.set(key, r);
+      return;
+    }
+    if (!fromMulti && prevMulti) {
+      byKey.set(key, {
+        ...r,
+        shirtNumber: r.shirtNumber ?? undefined,
+        appearances: prev.appearances,
+        goals: prev.goals,
+        starts: prev.starts,
+        substituteAppearances: prev.substituteAppearances,
+        competitionStats: prev.competitionStats,
+        statsIncomplete: prev.statsIncomplete,
+        fromMultiCompGrid: true,
+      });
+      return;
     }
     const prevScore = (prev.appearances ?? 0) + (prev.goals ?? 0);
     const nextScore = (r.appearances ?? 0) + (r.goals ?? 0);
-    if (nextScore > prevScore) byKey.set(key, r);
-  }
-  return [...byKey.values()].sort((a, b) =>
-    a.displayName.localeCompare(b.displayName),
-  );
+    if (nextScore >= prevScore) byKey.set(key, r);
+  };
+  const multi = rows.filter((r) => r.fromMultiCompGrid);
+  const roster = rows.filter((r) => !r.fromMultiCompGrid);
+  for (const r of multi) put(r, false);
+  for (const r of roster) put(r, true);
+  return [...byKey.values()]
+    .map((r) => {
+      const { fromMultiCompGrid: _drop, ...rest } = r;
+      return rest;
+    })
+    .sort((a, b) => a.displayName.localeCompare(b.displayName));
 }
 
 export function extractSquadRowsFromSeasonHtml(html: string): ParsedSquadRow[] {
   const slices = collectSquadSectionSlices(html);
   const searchHtml = slices.length ? slices.join("\n") : html;
+  const pageMultiGrid = htmlHasMultiCompetitionStatsGrid(searchHtml);
   const $ = cheerio.load(searchHtml);
-  const roster = buildNationalityRosterMap(html);
   const rows: ParsedSquadRow[] = [];
   $("table.wikitable, table.sortable").each((_, table) => {
     const $table = $(table);
     if (!tableShouldBeParsedAsSquad($, $table)) return;
-    rows.push(...parseSquadTable($, $table));
+    rows.push(...parseSquadTable($, $table, { pageMultiGrid }));
   });
-  mergeStats(rows, parseSquadStatsMap(html));
-  applyNationalityRoster(rows, roster);
-  return dedupeSquadRows(rows);
+  const deduped = dedupeSquadRows(rows);
+  mergeStats(deduped, parseSquadStatsMap(html), pageMultiGrid);
+  return deduped;
 }
 
 /** Player article titles linked from squad-like tables in squad sections (for coverage checks). */
@@ -571,6 +614,10 @@ function parseInternationalTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<E
     }
     if (!displayName || /^\(\d{4}-\d{2}-\d{2}\)/.test(displayName.trim())) return;
     const posRaw = headerIdxs.posIdx >= 0 ? $(cells[headerIdxs.posIdx]).text().trim() : "";
+    if (!isPlausiblePlayerName(displayName)) return;
+    if (!wikipediaPlayerTitle && normalizePositionLabel(posRaw) === "unknown") {
+      return;
+    }
     rows.push({
       displayName,
       wikipediaPlayerTitle,
@@ -585,7 +632,7 @@ function parseInternationalTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<E
 }
 
 const SKIP_INTL_HEADINGS =
-  /^(contents|references|external links|see also|navigation|squads|player representation|coaches|team officials|legend)$/i;
+  /^(contents|references|external links|see also|navigation|squads|player representation|coaches|team officials|legend|by club nationality|by club|captains|goalkeepers|defenders|midfielders|forwards|players|age)$/i;
 
 const INTL_HEADING_NOISE =
   /\b(provisional|stand-?by|reserve|did not qualify|expansion|overview|qualification)\b/i;

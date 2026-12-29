@@ -54,6 +54,13 @@ export function headerIndex(headers: string[], ...needles: string[]): number {
   return -1;
 }
 
+/** Shirt/squad number column — avoids matching headings like "squad no." */
+export function shirtNumberColumnIndex(headers: string[]): number {
+  const exact = headers.findIndex((h) => /^(no\.?|n)$/.test(h));
+  if (exact >= 0) return exact;
+  return headerIndex(headers, "shirt", "number");
+}
+
 function decodeWikiHref(href: string): string | undefined {
   const part = href.split("/wiki/")[1]?.split("#")[0];
   if (!part) return undefined;
@@ -104,29 +111,16 @@ export function wikiPlayerTitleFromCell(
 export function normalizePositionLabel(raw: string): string {
   const t = raw.trim().replace(/^\d+/, "").trim();
   if (!t) return "unknown";
+  if (/^[a-z]{2,3}$/i.test(t)) return t.toUpperCase();
   const lower = t.toLowerCase();
   if (lower.includes("goalkeeper") || lower === "gk") return "GK";
   if (lower.includes("defender") || lower.includes("back") || lower === "df") return "DF";
-  if (
-    lower.includes("midfielder") ||
-    lower.includes("midfield") ||
-    lower === "mf" ||
-    lower === "dm" ||
-    lower === "cm" ||
-    lower === "am"
-  ) {
+  if (lower.includes("midfielder") || lower.includes("midfield") || lower === "mf") {
     return "MF";
   }
-  if (
-    lower.includes("forward") ||
-    lower.includes("striker") ||
-    lower === "fw" ||
-    lower === "st" ||
-    lower === "w"
-  ) {
+  if (lower.includes("forward") || lower.includes("striker") || lower === "fw" || lower === "st") {
     return "FW";
   }
-  if (/^[A-Z]{2,3}$/.test(t)) return t.toUpperCase();
   return t.length <= 4 ? t.toUpperCase() : "unknown";
 }
 
@@ -147,6 +141,12 @@ export function isTransferOrStaffTable(headers: string[]): boolean {
   if (/\b(transferred from|transferred to|from club|to club)\b/.test(h) && hasName) {
     return true;
   }
+  if (hasName && headers.some((x) => x === "from" || x === "moving from")) {
+    return true;
+  }
+  if (hasName && /\bfee\b/.test(h) && /\bfrom\b/.test(h)) {
+    return true;
+  }
   if (
     hasName &&
     headers.some((x) => x === "date" || /^date$/.test(x)) &&
@@ -164,7 +164,7 @@ export function isSquadLikeTable(headers: string[]): boolean {
   if (isFixtureOrResultsTable(headers)) return false;
   if (isTransferOrStaffTable(headers)) return false;
   const hasName = headers.some((h) => h.includes("player") || h.includes("name"));
-  const hasPos = headers.some((h) => h.includes("pos"));
+  const hasPos = headers.some((h) => h.includes("pos") || h === "p");
   return hasName && hasPos;
 }
 

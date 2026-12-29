@@ -170,6 +170,31 @@ export type SnapshotBundle = z.infer<typeof SnapshotBundleSchema>;
 export type PlayerIdentityCc0 = z.infer<typeof PlayerIdentityCc0Schema>;
 export type ClubSeasonMemberCcBySa = z.infer<typeof ClubSeasonMemberCcBySaSchema>;
 export type ClubSeasonCatalogueEntry = z.infer<typeof ClubSeasonCatalogueEntrySchema>;
-export type InternationalSquadMember = z.infer<typeof InternationalSquadMemberSchema>;
+export type InternationalSquadMember =
+  | {
+      playerId: string;
+      tournamentId: string;
+      nationCode: string;
+      displayName: string;
+      position?: string;
+      birthDate?: string;
+      clubAtTournament?: string;
+      capsAtTournament?: number;
+      licence: "CC0";
+      openfootballPath?: string;
+    }
+  | {
+      playerId: string;
+      tournamentId: string;
+      nationCode: string;
+      displayName: string;
+      position?: string;
+      birthDate?: string;
+      clubAtTournament?: string;
+      internationalGoals?: number;
+      licence: "CC-BY-SA-4.0";
+      wikipediaPlayerTitle?: string;
+      wikipediaPageUrl: string;
+    };
 export type PlayerClubContext = z.infer<typeof PlayerClubContextSchema>;
 export type PlayerInternationalContext = z.infer<typeof PlayerInternationalContextSchema>;

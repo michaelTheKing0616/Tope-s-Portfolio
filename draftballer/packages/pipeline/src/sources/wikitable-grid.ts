@@ -177,7 +177,6 @@ export function findTotalAppsGoalsColumnIndices(
   if (!headerRows.length) return null;
   const row1 = headerRows[0]!;
 
-  let identityCols = 0;
   let compIndex = 0;
   let totalCompIndex = -1;
 
@@ -186,10 +185,6 @@ export function findTotalAppsGoalsColumnIndices(
     const colspan = parseInt($th.attr("colspan") ?? "1", 10) || 1;
     const label = normalizeHeaderLabel($th.text());
 
-    if (colspan === 1 && /^(no\.|no|pos\.|pos|name|nat\.|nat|player)/.test(label)) {
-      identityCols++;
-      return;
-    }
     if (label === "total" || /\btotal\b/.test(label)) {
       totalCompIndex = compIndex;
     }
@@ -197,6 +192,7 @@ export function findTotalAppsGoalsColumnIndices(
   });
 
   if (totalCompIndex < 0) return null;
+  const identityCols = identityColumnCountFromTable($, table);
   const appsIdx = identityCols + totalCompIndex * 2;
   const goalsIdx = appsIdx + 1;
   return { appsIdx, goalsIdx };

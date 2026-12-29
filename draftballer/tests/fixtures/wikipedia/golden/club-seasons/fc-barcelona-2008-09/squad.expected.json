@@ -20,9 +20,9 @@
         "GK"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 25,
       "appearances": 1,
-      "goals": 0,
+      "goals": null,
       "starts": 1,
       "statsIncomplete": false
     },
@@ -46,9 +46,9 @@
         "MF"
       ],
       "nationality": "Belarus",
-      "shirtNumber": null,
+      "shirtNumber": 21,
       "appearances": 36,
-      "goals": 0,
+      "goals": null,
       "starts": 19,
       "statsIncomplete": false
     },
@@ -59,7 +59,7 @@
         "MF"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 8,
       "appearances": 43,
       "goals": 5,
       "starts": 38,
@@ -72,7 +72,7 @@
         "FW"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 11,
       "appearances": 42,
       "goals": 10,
       "starts": 18,
@@ -85,7 +85,7 @@
         "DF"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 5,
       "appearances": 45,
       "goals": 1,
       "starts": 41,
@@ -98,7 +98,7 @@
         "DF"
       ],
       "nationality": "Brazil",
-      "shirtNumber": null,
+      "shirtNumber": 20,
       "appearances": 54,
       "goals": 5,
       "starts": 52,
@@ -137,7 +137,7 @@
         "FW"
       ],
       "nationality": "Iceland",
-      "shirtNumber": null,
+      "shirtNumber": 7,
       "appearances": 34,
       "goals": 4,
       "starts": 17,
@@ -150,9 +150,9 @@
         "DF"
       ],
       "nationality": "France",
-      "shirtNumber": null,
+      "shirtNumber": 22,
       "appearances": 32,
-      "goals": 0,
+      "goals": null,
       "starts": 31,
       "statsIncomplete": false
     },
@@ -163,11 +163,11 @@
         "DF"
       ],
       "nationality": "Argentina",
-      "shirtNumber": null,
-      "appearances": 27,
-      "goals": 1,
+      "shirtNumber": 18,
+      "appearances": null,
+      "goals": null,
       "starts": null,
-      "statsIncomplete": false
+      "statsIncomplete": true
     },
     {
       "displayName": "Gerard Piqué",
@@ -176,7 +176,7 @@
         "DF"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 3,
       "appearances": 45,
       "goals": 3,
       "starts": 44,
@@ -241,9 +241,9 @@
         "GK"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 13,
       "appearances": 11,
-      "goals": 0,
+      "goals": null,
       "starts": 11,
       "statsIncomplete": false
     },
@@ -267,7 +267,7 @@
         "FW"
       ],
       "nationality": "Argentina",
-      "shirtNumber": null,
+      "shirtNumber": 10,
       "appearances": 51,
       "goals": 38,
       "starts": 41,
@@ -306,9 +306,9 @@
         "DF"
       ],
       "nationality": "Uruguay",
-      "shirtNumber": null,
+      "shirtNumber": 2,
       "appearances": 23,
-      "goals": 0,
+      "goals": null,
       "starts": 16,
       "statsIncomplete": false
     },
@@ -345,9 +345,9 @@
         "FW"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 27,
       "appearances": 14,
-      "goals": 0,
+      "goals": null,
       "starts": 6,
       "statsIncomplete": false
     },
@@ -358,7 +358,7 @@
         "DF"
       ],
       "nationality": "Mexico",
-      "shirtNumber": null,
+      "shirtNumber": 4,
       "appearances": 37,
       "goals": 3,
       "starts": 36,
@@ -384,7 +384,7 @@
         "FW"
       ],
       "nationality": "Cameroon",
-      "shirtNumber": null,
+      "shirtNumber": 9,
       "appearances": 52,
       "goals": 36,
       "starts": 46,
@@ -410,7 +410,7 @@
         "MF"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 28,
       "appearances": 41,
       "goals": 3,
       "starts": 31,
@@ -423,7 +423,7 @@
         "MF"
       ],
       "nationality": "Mali",
-      "shirtNumber": null,
+      "shirtNumber": 15,
       "appearances": 46,
       "goals": 6,
       "starts": 29,
@@ -436,7 +436,7 @@
         "DF"
       ],
       "nationality": "Brazil",
-      "shirtNumber": null,
+      "shirtNumber": 16,
       "appearances": 30,
       "goals": 1,
       "starts": 22,
@@ -462,7 +462,7 @@
         "FW"
       ],
       "nationality": "France",
-      "shirtNumber": null,
+      "shirtNumber": 14,
       "appearances": 42,
       "goals": 26,
       "starts": 36,
@@ -472,12 +472,12 @@
       "displayName": "Víctor Sánchez (footballer, born 1987)",
       "wikipediaPlayerTitle": "Víctor Sánchez (footballer, born 1987)",
       "positions": [
-        "DF"
+        "MF"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 29,
       "appearances": 12,
-      "goals": 0,
+      "goals": null,
       "starts": 6,
       "statsIncomplete": false
     },
@@ -488,9 +488,9 @@
         "GK"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 1,
       "appearances": 49,
-      "goals": 0,
+      "goals": null,
       "starts": 49,
       "statsIncomplete": false
     },
@@ -514,7 +514,7 @@
         "MF"
       ],
       "nationality": "Spain",
-      "shirtNumber": null,
+      "shirtNumber": 6,
       "appearances": 54,
       "goals": 10,
       "starts": 49,
@@ -540,7 +540,7 @@
         "MF"
       ],
       "nationality": "Ivory Coast",
-      "shirtNumber": null,
+      "shirtNumber": 24,
       "appearances": 43,
       "goals": 3,
       "starts": 39,
