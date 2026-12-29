@@ -3,6 +3,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import type {
   ClubSeasonCatalogueEntry,
+  LeagueSeasonCatalogueEntry,
   ClubSeasonMemberCcBySa,
   InternationalSquadMember,
   PlayerClubContext,
@@ -13,9 +14,11 @@ import type {
 import {
   FORBIDDEN_SOURCE_PATTERNS,
   assertSquadRowsValid,
+  evaluateClubPlayingTimeCoverage,
   evaluateIdentityGates,
   GATE_MAX_BLANK_NAME_RATE,
   GATE_MAX_MISSING_COUNTRY_RATE,
+  isClubSeasonCoverageEligible,
 } from "@draftballer/data";
 import { playerIdFromWikiTitle } from "../util/player-id.js";
 import { getInternationalTournament } from "@draftballer/domain";
@@ -50,6 +53,21 @@ import {
   draftballerRoot,
   finalizeSnapshotDir,
 } from "../config/paths.js";
+import {
+  loadM1CoverageConfig,
+  mergedClubSeasonSpecs,
+  m1CoverageEnabled,
+  type M1ClubSeasonSpec,
+} from "../config/m1-coverage.js";
+import {
+  computeStandings,
+  loadLeagueResultsFixture,
+  pointsRuleForLeague,
+} from "../sources/league-results.js";
+import {
+  leagueTablesMatch,
+  parseLeagueFinalTable,
+} from "../sources/wikipedia-league-table.js";
 import {
   loadSourcesLock,
   wikipediaLockForClubSeason,
@@ -92,6 +110,15 @@ function seasonEndYear(label: string): number {
   return end;
 }
 
+function normalizeTeamLabel(label: string): string {
+  return label
+    .toLowerCase()
+    .replace(/\s*\([^)]*\)\s*/g, " ")
+    .replace(/\bfc\b/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
 function leagueFileHint(leagueId: string): string {
   if (leagueId.startsWith("eng")) return "england";
   if (leagueId.startsWith("esp")) return "spain";
@@ -131,6 +158,14 @@ export async function runPipeline(options?: {
 
   const clubMembers: ClubSeasonMemberCcBySa[] = [];
   const catalogue: ClubSeasonCatalogueEntry[] = [];
+  const leagueSeasonCatalogue: LeagueSeasonCatalogueEntry[] = [];
+  const m1Config = m1CoverageEnabled(root) ? loadM1CoverageConfig(root) : null;
+  const initialClubSpecs: M1ClubSeasonSpec[] = curated.clubSeasons.map((cs) => ({
+    ...cs,
+    inInitialCuratedPool: true,
+  }));
+  const m1ClubSpecs = m1Config ? m1Config.leagueSeasons.flatMap((ls) => ls.clubs) : [];
+  const clubSeasonsToIngest = mergedClubSeasonSpecs(initialClubSpecs, m1ClubSpecs);
   const attributionCcBySa: Array<{
     pageTitle: string;
     pageUrl: string;
@@ -140,7 +175,7 @@ export async function runPipeline(options?: {
 
   const wikiTitlesForQid: string[] = [];
 
-  for (const cs of curated.clubSeasons) {
+  for (const cs of clubSeasonsToIngest) {
     const locked = wikipediaLockForClubSeason(
       sourcesLock,
       cs.clubSeasonId,
@@ -195,7 +230,22 @@ export async function runPipeline(options?: {
     const squadStatus: "complete" | "partial" | "missing" =
       squadRows.length >= 11 ? "complete" : squadRows.length > 0 ? "partial" : "missing";
     const endYear = seasonEndYear(cs.seasonLabel);
-    const results = leagueResultsCoverage(schochDir, leagueFileHint(cs.leagueId), endYear);
+    const resultsFixture = cs.leagueSeasonId
+      ? loadLeagueResultsFixture(cs.leagueSeasonId)
+      : undefined;
+    const results =
+      resultsFixture && resultsFixture.matches.length > 0
+        ? "complete"
+        : leagueResultsCoverage(schochDir, leagueFileHint(cs.leagueId), endYear);
+    const playingCov = evaluateClubPlayingTimeCoverage(
+      squadRows.map((r) => ({ appearances: r.appearances, starts: r.starts })),
+    );
+    const leagueResultsJoined = Boolean(resultsFixture && resultsFixture.matches.length > 0);
+    const coverageEligible = isClubSeasonCoverageEligible({
+      ...playingCov,
+      hasSquad: squadRows.length >= 11,
+      leagueResultsJoined,
+    });
 
     catalogue.push({
       clubSeasonId: cs.clubSeasonId,
@@ -205,7 +255,8 @@ export async function runPipeline(options?: {
       leagueDisplayName: cs.leagueDisplayName,
       divisionTier: cs.divisionTier,
       wikipediaSeasonTitle: meta.title,
-      inInitialCuratedPool: true,
+      inInitialCuratedPool: cs.inInitialCuratedPool,
+      leagueSeasonId: cs.leagueSeasonId,
       squadCount: squadRows.length,
       completeness: {
         squad: squadStatus,
@@ -213,6 +264,15 @@ export async function runPipeline(options?: {
         results,
         lineup: "missing",
       },
+      coverage: cs.leagueSeasonId
+        ? {
+            eligible: coverageEligible,
+            appearanceCoverageRate: playingCov.rate,
+            playersWithPlayingTime: playingCov.playersWithAppearancesOrStarts,
+            playersInSquad: playingCov.playersInSquad,
+            leagueResultsJoined,
+          }
+        : undefined,
       notes:
         playingTime === "missing"
           ? "Wikipedia season page had squad list without per-season apps/goals for many rows."
@@ -402,6 +462,63 @@ export async function runPipeline(options?: {
     });
   }
 
+  if (m1Config) {
+    for (const ls of m1Config.leagueSeasons) {
+      const bundle = loadLeagueResultsFixture(ls.leagueSeasonId);
+      const matchCount = bundle?.matches.length ?? 0;
+      const endYear = seasonEndYear(ls.seasonLabel);
+      const standings = bundle
+        ? computeStandings(bundle.matches, pointsRuleForLeague(ls.leagueId, endYear))
+        : [];
+      let finalTableMatchesSource = false;
+      if (bundle && matchCount > 0) {
+        const locked = sourcesLock?.wikipedia[ls.leagueSeasonId];
+        const leagueTitle = await resolveWikipediaTitle(
+          locked?.title ?? ls.wikipediaLeagueSeasonTitle,
+        );
+        const { meta: leagueMeta, html: leagueHtml } = await fetchWikipediaHtml(
+          leagueTitle,
+          locked?.revisionId,
+        );
+        attributionCcBySa.push({
+          pageTitle: leagueMeta.title,
+          pageUrl: leagueMeta.pageUrl,
+          licence: "CC-BY-SA-4.0",
+          usedFor: `league-season results validation ${ls.leagueSeasonId}`,
+        });
+        const wikiTable = parseLeagueFinalTable(leagueHtml);
+        finalTableMatchesSource = leagueTablesMatch(
+          standings.map((s) => ({
+            teamIdent: s.teamIdent,
+            points: s.points,
+            goalsFor: s.goalsFor,
+            goalsAgainst: s.goalsAgainst,
+          })),
+          wikiTable,
+          normalizeTeamLabel,
+        );
+      }
+      const clubsInLeague = catalogue.filter((c) => c.leagueSeasonId === ls.leagueSeasonId);
+      const eligibleClubCount = clubsInLeague.filter((c) => c.coverage?.eligible).length;
+      leagueSeasonCatalogue.push({
+        leagueSeasonId: ls.leagueSeasonId,
+        leagueId: ls.leagueId,
+        leagueDisplayName: ls.leagueDisplayName,
+        seasonLabel: ls.seasonLabel,
+        wikipediaLeagueSeasonTitle: ls.wikipediaLeagueSeasonTitle,
+        clubCount: clubsInLeague.length,
+        eligibleClubCount,
+        complete: eligibleClubCount === clubsInLeague.length && clubsInLeague.length > 0,
+        resultsMatchCount: matchCount,
+        finalTableMatchesSource,
+        notes:
+          eligibleClubCount < clubsInLeague.length
+            ? `Only ${eligibleClubCount}/${clubsInLeague.length} club-seasons met the 90% playing-time + results gate.`
+            : undefined,
+      });
+    }
+  }
+
   const playerClubContext: PlayerClubContext[] = clubMembers.map((m) => ({
     playerId: m.playerId,
     clubSeasonId: m.clubSeasonId,
@@ -479,6 +596,7 @@ export async function runPipeline(options?: {
       playersCc0: playersCc0.length,
       clubSeasonMembersCcBySa: clubMembers.length,
       clubSeasonCatalogue: catalogue.length,
+      leagueSeasonCatalogue: leagueSeasonCatalogue.length,
       internationalSquads: internationalSquads.length,
       martj42ResultsRows: martjRows,
       schochasticsMatchCsvFiles: schochMatchFiles,
@@ -503,6 +621,9 @@ export async function runPipeline(options?: {
   writeJson(path.join(outDir, "cc0/players.json"), playersCc0);
   writeJson(path.join(outDir, "cc-by-sa/club-season-members.json"), clubMembers);
   writeJson(path.join(outDir, "catalogue/club-seasons.json"), catalogue);
+  if (leagueSeasonCatalogue.length) {
+    writeJson(path.join(outDir, "catalogue/league-seasons.json"), leagueSeasonCatalogue);
+  }
   writeJson(path.join(outDir, "international/squads.json"), internationalSquads);
   writeJson(path.join(outDir, "context/club.json"), playerClubContext);
   writeJson(path.join(outDir, "context/international.json"), playerIntlContext);

@@ -24,6 +24,7 @@ const build = spawnSync("npm", ["run", "pipeline", "--", SNAPSHOT_ID], {
     ...process.env,
     DRAFTBALLER_ROOT: draftballerRoot,
     DRAFTBALLER_SNAPSHOT_OUTPUT_PARENT: rebuiltParent,
+    DRAFTBALLER_M1_COVERAGE: process.env.DRAFTBALLER_M1_COVERAGE ?? "0",
   },
 });
 if (build.status !== 0) {

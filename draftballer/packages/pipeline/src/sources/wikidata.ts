@@ -1,6 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { filterKnownCountries } from "@draftballer/data";
+import {
+  containsDisallowedUk,
+  resolveUkFootballNationality,
+  type UkNationalityHints,
+} from "./uk-football-nationality.js";
 import { draftballerRoot } from "../config/paths.js";
 import { fetchJson, fetchText } from "../util/http.js";
 import {
@@ -72,12 +77,47 @@ async function runSparql(query: string): Promise<SparqlBindings["results"]["bind
   return data.results.bindings;
 }
 
+function getHintsStore(row: WikidataIdentity & { _ukHints?: UkNationalityHints }): UkNationalityHints {
+  if (!row._ukHints) {
+    row._ukHints = { sportCountries: [], nationalTeamLabels: [], birthCountryLabels: [] };
+  }
+  return row._ukHints;
+}
+
+function applyUkFootballNationalityResolution(row: WikidataIdentity & { _ukHints?: UkNationalityHints }): void {
+  if (!containsDisallowedUk(row.nationalities) && !row.nationalities.includes("United Kingdom")) {
+    delete row._ukHints;
+    return;
+  }
+  const hints = row._ukHints ?? {
+    sportCountries: [],
+    nationalTeamLabels: [],
+    birthCountryLabels: [],
+  };
+  const resolved = resolveUkFootballNationality(hints);
+  const kept = row.nationalities.filter(
+    (n) => n && n !== "Unknown" && !/^(United Kingdom|UK|Great Britain)$/i.test(n.trim()),
+  );
+  row.nationalities = filterKnownCountries([...kept, ...resolved]);
+  delete row._ukHints;
+}
+
 function mergeBindingIntoIdentity(
-  row: WikidataIdentity,
+  row: WikidataIdentity & { _ukHints?: UkNationalityHints },
   b: Record<string, { value?: string }>,
 ): void {
   const sportLabel = b.countrySportLabel?.value;
   const citizenLabel = b.citizenshipLabel?.value;
+  const hints = getHintsStore(row);
+  if (sportLabel && !hints.sportCountries.includes(sportLabel)) {
+    hints.sportCountries.push(sportLabel);
+  }
+  if (b.teamLabel?.value && !hints.nationalTeamLabels.includes(b.teamLabel.value)) {
+    hints.nationalTeamLabels.push(b.teamLabel.value);
+  }
+  if (b.birthCountryLabel?.value && !hints.birthCountryLabels.includes(b.birthCountryLabel.value)) {
+    hints.birthCountryLabels.push(b.birthCountryLabel.value);
+  }
   for (const countryVal of [sportLabel, citizenLabel]) {
     if (countryVal && !row.nationalities.includes(countryVal)) {
       row.nationalities.push(countryVal);
@@ -107,7 +147,7 @@ export async function fetchIdentitiesForQidsFromLive(
     const chunk = unique.slice(i, i + chunkSize);
     const values = chunk.map((q) => `wd:${q}`).join(" ");
     const query = `
-SELECT ?player ?playerLabel ?birth ?countrySport ?countrySportLabel ?citizenship ?citizenshipLabel WHERE {
+SELECT ?player ?playerLabel ?birth ?countrySport ?countrySportLabel ?citizenship ?citizenshipLabel ?teamLabel ?birthCountryLabel WHERE {
   VALUES ?player { ${values} }
   OPTIONAL { ?player rdfs:label ?playerLabel. FILTER(LANG(?playerLabel) = "en") }
   OPTIONAL { ?player wdt:P569 ?birth. }
@@ -118,6 +158,18 @@ SELECT ?player ?playerLabel ?birth ?countrySport ?countrySportLabel ?citizenship
   OPTIONAL {
     ?player wdt:P27 ?citizenship.
     OPTIONAL { ?citizenship rdfs:label ?citizenshipLabel. FILTER(LANG(?citizenshipLabel) = "en") }
+  }
+  OPTIONAL {
+    ?player wdt:P54 ?team.
+    ?team rdfs:label ?teamLabel.
+    FILTER(LANG(?teamLabel) = "en")
+    FILTER(CONTAINS(LCASE(?teamLabel), "national"))
+  }
+  OPTIONAL {
+    ?player wdt:P19 ?birthPlace.
+    ?birthPlace wdt:P17 ?birthCountry.
+    ?birthCountry rdfs:label ?birthCountryLabel.
+    FILTER(LANG(?birthCountryLabel) = "en")
   }
 }`;
     const bindings = await runSparql(query);
@@ -143,8 +195,9 @@ SELECT ?player ?playerLabel ?birth ?countrySport ?countrySportLabel ?citizenship
     }
     await appendP27Nationalities(byQ, chunk);
     for (const [, v] of byQ) {
+      applyUkFootballNationalityResolution(v);
       v.nationalities = filterKnownCountries(v.nationalities);
-      map.set(v.qid, v);
+      map.set(v.qid, { qid: v.qid, displayName: v.displayName, nationalities: v.nationalities, positions: v.positions, birthDate: v.birthDate, heightCm: v.heightCm });
     }
     if (i + chunkSize < unique.length) {
       await new Promise((r) => setTimeout(r, 400));

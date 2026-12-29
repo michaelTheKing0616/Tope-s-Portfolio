@@ -129,7 +129,6 @@ const KNOWN = new Set([
   "Tunisia",
   "Turkey",
   "Ukraine",
-  "United Kingdom",
   "United Arab Emirates",
   "United States",
   "Uruguay",
@@ -221,11 +220,24 @@ export function isKnownCountryLabel(label: string | undefined | null): boolean {
   return canonicalCountryLabel(label) !== undefined;
 }
 
+const DISALLOWED_FOOTBALL_NATIONALITIES = new Set(["United Kingdom", "UK", "Great Britain"]);
+
+export function isDisallowedFootballNationality(label: string): boolean {
+  const t = label.trim().toLowerCase();
+  return (
+    DISALLOWED_FOOTBALL_NATIONALITIES.has(label.trim()) ||
+    t === "united kingdom" ||
+    t === "uk" ||
+    t === "great britain"
+  );
+}
+
 export function filterKnownCountries(labels: string[]): string[] {
   const out: string[] = [];
   for (const n of labels) {
+    if (isDisallowedFootballNationality(n)) continue;
     const c = canonicalCountryLabel(n);
-    if (c && !out.includes(c)) out.push(c);
+    if (c && !isDisallowedFootballNationality(c) && !out.includes(c)) out.push(c);
   }
   return out;
 }

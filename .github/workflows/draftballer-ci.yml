@@ -43,6 +43,7 @@ jobs:
         run: npm run snapshot-drift
         env:
           DRAFTBALLER_ROOT: ${{ github.workspace }}/draftballer
+          DRAFTBALLER_M1_COVERAGE: "0"
 
   sportverse-known-failures:
     runs-on: ubuntu-latest

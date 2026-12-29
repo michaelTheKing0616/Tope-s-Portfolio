@@ -211,9 +211,9 @@ export type ParsedSquadRow = {
 };
 
 const SQUAD_SECTION_ANCHOR =
-  /id="(First[-_]team_squad|Squad_statistics|Squad_stats|Squad_information|First_team_squad|Squad|Players)"/gi;
+  /id="(Current_squad|First[-_]team_squad|Squad_statistics|Squad_stats|Squad_information|First_team_squad|Squad|Players)"/gi;
 const SQUAD_SECTION_HEADING =
-  /^(first[- ]team squad|squad statistics|squad stats|squad information|squad|players|players used|players? statistics|appearances(?:\s+and\s+goals)?|squad list|roster|senior squad|team squad|first team)\s*$/i;
+  /^(current squad|first[- ]team squad|squad statistics|squad stats|squad information|squad|players|players used|players? statistics|appearances(?:\s+and\s+goals)?|squad list|roster|senior squad|team squad|first team)\s*$/i;
 
 const SQUAD_TABLE_SELECTOR =
   "table.wikitable, table.sortable, table.fb-goal, table.flagicon, table.nowrap";
@@ -554,6 +554,7 @@ function parseSquadTable(
       return;
     }
     if (isOrganizationSquadRow(displayName, wikipediaPlayerTitle)) return;
+    if (multiCompStats && !wikipediaPlayerTitle) return;
 
   let posRaw =
     headerIdxs.posIdx >= 0 ? positionTextFromCell($, $(cells[headerIdxs.posIdx])) : "";
@@ -751,6 +752,11 @@ function dedupeSquadRows(rows: ParsedSquadRow[]): ParsedSquadRow[] {
     const fromMulti = Boolean(r.fromMultiCompGrid);
     const prev = byKey.get(key);
     if (!prev) {
+      byKey.set(key, r);
+      return;
+    }
+    if (!r.wikipediaPlayerTitle && prev.wikipediaPlayerTitle) return;
+    if (r.wikipediaPlayerTitle && !prev.wikipediaPlayerTitle) {
       byKey.set(key, r);
       return;
     }

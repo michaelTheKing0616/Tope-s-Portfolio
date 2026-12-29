@@ -86,6 +86,30 @@ export const ClubSeasonCatalogueEntrySchema = z.object({
     lineup: z.enum(["complete", "partial", "missing"]),
   }),
   notes: z.string().optional(),
+  leagueSeasonId: z.string().optional(),
+  coverage: z
+    .object({
+      eligible: z.boolean(),
+      appearanceCoverageRate: z.number(),
+      playersWithPlayingTime: z.number(),
+      playersInSquad: z.number(),
+      leagueResultsJoined: z.boolean(),
+    })
+    .optional(),
+});
+
+export const LeagueSeasonCatalogueEntrySchema = z.object({
+  leagueSeasonId: z.string(),
+  leagueId: z.string(),
+  leagueDisplayName: z.string(),
+  seasonLabel: z.string(),
+  wikipediaLeagueSeasonTitle: z.string(),
+  clubCount: z.number().int().nonnegative(),
+  eligibleClubCount: z.number().int().nonnegative(),
+  complete: z.boolean(),
+  resultsMatchCount: z.number().int().nonnegative(),
+  finalTableMatchesSource: z.boolean(),
+  notes: z.string().optional(),
 });
 
 export const InternationalSquadMemberSchema = z.discriminatedUnion("licence", [
