@@ -57,6 +57,7 @@ export function readGitJson(repoRoot, draftballerRel, snapshotId, relInSnapshot,
   const text = execFileSync("git", ["show", `${ref}:${gitPath}`], {
     cwd: repoRoot,
     encoding: "utf8",
+    maxBuffer: 128 * 1024 * 1024,
   });
   return JSON.parse(text);
 }
