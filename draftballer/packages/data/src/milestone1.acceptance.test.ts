@@ -3,6 +3,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   assertDraftPoolLoadsFromSnapshot,
+  assertSnapshotIntegrity,
   assertSnapshotFreeOfForbiddenSources,
   evaluateIdentityGates,
   findForbiddenTokens,
@@ -36,6 +37,10 @@ describe("Milestone 1 acceptance — shipped snapshot", () => {
   it("draft pool loads from the snapshot", () => {
     assertDraftPoolLoadsFromSnapshot(bundle);
     expect(bundle.draftPool.clubSeasonIds.length).toBe(bundle.clubSeasonCatalogue.length);
+  });
+
+  it("validation gate passes for every squad in the shipped snapshot", () => {
+    assertSnapshotIntegrity(bundle);
   });
 
   it("forbidden sources are absent from public artifact JSON", () => {

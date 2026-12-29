@@ -62,7 +62,8 @@ export const ClubSeasonMemberCcBySaSchema = z.object({
   starts: z.number().optional(),
   statsIncomplete: z.boolean().optional(),
   licence: z.literal("CC-BY-SA-4.0"),
-  wikipediaPageTitle: z.string(),
+  wikipediaPlayerTitle: z.string().optional(),
+  wikipediaSeasonPageTitle: z.string(),
   wikipediaRevisionId: z.number().optional(),
   wikipediaPageUrl: z.string().url(),
 });
@@ -109,7 +110,7 @@ export const InternationalSquadMemberSchema = z.discriminatedUnion("licence", [
     clubAtTournament: z.string().optional(),
     internationalGoals: z.number().optional(),
     licence: z.literal("CC-BY-SA-4.0"),
-    wikipediaPageTitle: z.string(),
+    wikipediaPlayerTitle: z.string().optional(),
     wikipediaPageUrl: z.string().url(),
   }),
 ]);

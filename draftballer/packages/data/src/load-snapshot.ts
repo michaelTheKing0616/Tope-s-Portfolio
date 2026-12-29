@@ -16,6 +16,35 @@ export function readJsonFile<T>(filePath: string): T {
   return JSON.parse(raw) as T;
 }
 
+type LegacyClubMember = SnapshotBundle["clubSeasonMembersCcBySa"][number] & {
+  wikipediaPageTitle?: string;
+};
+
+function migrateSnapshotForSchema(bundle: Omit<SnapshotBundle, never>): void {
+  const seasonTitleByClub = new Map(
+    bundle.clubSeasonCatalogue.map((c) => [c.clubSeasonId, c.wikipediaSeasonTitle ?? ""]),
+  );
+  bundle.clubSeasonMembersCcBySa = (
+    bundle.clubSeasonMembersCcBySa as LegacyClubMember[]
+  ).map((m) => {
+    const legacyPlayerTitle = m.wikipediaPageTitle;
+    const wikipediaPlayerTitle = m.wikipediaPlayerTitle ?? legacyPlayerTitle;
+    const wikipediaSeasonPageTitle =
+      m.wikipediaSeasonPageTitle ?? seasonTitleByClub.get(m.clubSeasonId) ?? "";
+    const { wikipediaPageTitle: _drop, ...rest } = m;
+    void _drop;
+    return { ...rest, wikipediaPlayerTitle, wikipediaSeasonPageTitle };
+  });
+  bundle.internationalSquads = bundle.internationalSquads.map((s) => {
+    if (s.licence !== "CC-BY-SA-4.0") return s;
+    const legacy = s as typeof s & { wikipediaPageTitle?: string };
+  return {
+      ...s,
+      wikipediaPlayerTitle: legacy.wikipediaPlayerTitle ?? legacy.wikipediaPageTitle,
+    };
+  });
+}
+
 export function loadSnapshotFromDir(dir: string): SnapshotBundle {
   const read = (name: string) => readJsonFile<unknown>(path.join(dir, name));
   const bundle: SnapshotBundle = {
@@ -38,6 +67,7 @@ export function loadSnapshotFromDir(dir: string): SnapshotBundle {
     attributionCcBySa: read("attribution/cc-by-sa.json") as SnapshotBundle["attributionCcBySa"],
     attributionOdcBy: read("attribution/odc-by.json") as SnapshotBundle["attributionOdcBy"],
   };
+  migrateSnapshotForSchema(bundle);
   return SnapshotBundleSchema.parse(bundle);
 }
 

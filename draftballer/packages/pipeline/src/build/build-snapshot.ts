@@ -12,11 +12,12 @@ import type {
 } from "../build/snapshot-types.js";
 import {
   FORBIDDEN_SOURCE_PATTERNS,
+  assertSquadRowsValid,
   evaluateIdentityGates,
   GATE_MAX_BLANK_NAME_RATE,
   GATE_MAX_MISSING_COUNTRY_RATE,
 } from "@draftballer/data";
-import { playerIdFromName } from "../util/slug.js";
+import { playerIdFromWikiTitle } from "../util/player-id.js";
 import {
   extractInternationalSquadsFromHtml,
   extractSquadRowsFromSeasonHtml,
@@ -44,6 +45,11 @@ import {
   draftballerRoot,
   finalizeSnapshotDir,
 } from "../config/paths.js";
+import {
+  loadSourcesLock,
+  wikipediaLockForClubSeason,
+  wikipediaLockForTournament,
+} from "../config/sources-lock.js";
 
 type CuratedPool = {
   id: string;
@@ -103,6 +109,7 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(cache, { recursive: true });
 
+  const sourcesLock = loadSourcesLock(root);
   const wcRepo = ensureWorldCupRepo(cache);
   const martjDir = ensureMartj42(cache);
   const schochDir = ensureSchochastics(cache);
@@ -121,8 +128,13 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
   const wikiTitlesForQid: string[] = [];
 
   for (const cs of curated.clubSeasons) {
-    const resolvedTitle = await resolveWikipediaTitle(cs.wikipediaSeasonTitle);
-    const { meta, html } = await fetchWikipediaHtml(resolvedTitle);
+    const locked = wikipediaLockForClubSeason(
+      sourcesLock,
+      cs.clubSeasonId,
+      cs.wikipediaSeasonTitle,
+    );
+    const resolvedTitle = await resolveWikipediaTitle(locked?.title ?? cs.wikipediaSeasonTitle);
+    const { meta, html } = await fetchWikipediaHtml(resolvedTitle, locked?.revisionId);
     attributionCcBySa.push({
       pageTitle: meta.title,
       pageUrl: meta.pageUrl,
@@ -130,6 +142,16 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
       usedFor: `club-season squad ${cs.clubSeasonId}`,
     });
     const squadRows = extractSquadRowsFromSeasonHtml(html);
+    assertSquadRowsValid(
+      cs.clubSeasonId,
+      squadRows.map((r) => ({
+        displayName: r.displayName,
+        positions: r.positions.length ? r.positions : ["unknown"],
+        wikipediaPlayerTitle: r.wikipediaPlayerTitle,
+        shirtNumber: r.shirtNumber,
+      })),
+      { clubDisplayName: cs.clubDisplayName },
+    );
     const withStats = squadRows.filter(
       (r) => r.appearances !== undefined || r.goals !== undefined,
     ).length;
@@ -169,8 +191,9 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
     });
 
     for (const row of squadRows) {
-      const playerId = playerIdFromName(row.displayName);
-      wikiTitlesForQid.push(row.displayName);
+      const playerId = playerIdFromWikiTitle(row.wikipediaPlayerTitle, row.displayName);
+      const wikiTitle = row.wikipediaPlayerTitle ?? row.displayName;
+      wikiTitlesForQid.push(wikiTitle);
       clubMembers.push({
         playerId,
         clubSeasonId: cs.clubSeasonId,
@@ -184,7 +207,8 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
         starts: row.starts,
         statsIncomplete: row.statsIncomplete,
         licence: "CC-BY-SA-4.0",
-        wikipediaPageTitle: row.displayName,
+        wikipediaPlayerTitle: row.wikipediaPlayerTitle,
+        wikipediaSeasonPageTitle: meta.title,
         wikipediaRevisionId: meta.revisionId,
         wikipediaPageUrl: meta.pageUrl,
       });
@@ -198,7 +222,7 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
     const players = loadWorldCupSquads(wcRepo, t.openfootballEdition, t.nationCodes);
     void worldCupResultsCoverage(wcRepo, t.openfootballEdition);
     for (const p of players) {
-      const playerId = playerIdFromName(p.name);
+      const playerId = playerIdFromWikiTitle(undefined, p.name);
       internationalSquads.push({
         playerId,
         tournamentId: t.tournamentId,
@@ -221,33 +245,54 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
   }
 
   for (const page of curated.wikipediaInternationalPages) {
-    const title = await resolveWikipediaTitle(page.wikipediaTitle);
-    const { meta, html } = await fetchWikipediaHtml(title);
+    const locked = wikipediaLockForTournament(sourcesLock, page.tournamentId, page.wikipediaTitle);
+    const title = await resolveWikipediaTitle(locked?.title ?? page.wikipediaTitle);
+    const { meta, html } = await fetchWikipediaHtml(title, locked?.revisionId);
     attributionCcBySa.push({
       pageTitle: meta.title,
       pageUrl: meta.pageUrl,
       licence: "CC-BY-SA-4.0",
       usedFor: `international squads ${page.tournamentId}`,
     });
-    const sections = extractInternationalSquadsFromHtml(html, page.nationFilter);
+    const sections = extractInternationalSquadsFromHtml(html);
+    if (sections.reduce((n, s) => n + s.rows.length, 0) === 0) {
+      throw new Error(
+        `Wikipedia international squads page produced zero rows for ${page.tournamentId} (${meta.title})`,
+      );
+    }
     for (const section of sections) {
+      if (section.rows.length < 11) continue;
       const nationLabel = section.nationHeading.replace(/\s*\(.*\)\s*$/, "").trim();
+      const nationCode =
+        nationLabel
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, "")
+          .slice(0, 12) || "unknown";
+      assertSquadRowsValid(
+        `${page.tournamentId}:${nationLabel}`,
+        section.rows.map((r) => ({
+          displayName: r.displayName,
+          positions: r.positions.length ? r.positions : ["unknown"],
+          wikipediaPlayerTitle: r.wikipediaPlayerTitle,
+        })),
+      );
       for (const row of section.rows) {
-        const playerId = playerIdFromName(row.displayName);
+        const playerId = playerIdFromWikiTitle(row.wikipediaPlayerTitle, row.displayName);
         internationalSquads.push({
           playerId,
           tournamentId: page.tournamentId,
-          nationCode: nationLabel.slice(0, 3).toLowerCase(),
+          nationCode,
           displayName: row.displayName,
           position: row.positions[0],
           licence: "CC-BY-SA-4.0",
-          wikipediaPageTitle: row.displayName,
+          wikipediaPlayerTitle: row.wikipediaPlayerTitle,
           wikipediaPageUrl: meta.pageUrl,
         });
         playerIntlContext.push({
           playerId,
           tournamentId: page.tournamentId,
-          nationCode: nationLabel.slice(0, 3).toLowerCase(),
+          nationCode,
           internationalGoals: row.goals,
         });
       }
@@ -263,7 +308,7 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
   for (const m of clubMembers) {
     if (seenPlayers.has(m.playerId)) continue;
     seenPlayers.add(m.playerId);
-    const qid = titleToQid.get(m.displayName);
+    const qid = titleToQid.get(m.wikipediaPlayerTitle ?? m.displayName);
     const wd = qid ? wikidataMap.get(qid) : undefined;
     playersCc0.push({
       playerId: m.playerId,

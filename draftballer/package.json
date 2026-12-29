@@ -14,7 +14,8 @@
     "test:watch": "vitest",
     "build": "tsc -b",
     "pipeline": "npm run build && tsx packages/pipeline/src/cli/run-pipeline.ts",
-    "pipeline:clean": "rm -rf data/cache/raw data/snapshots/building && mkdir -p data/snapshots/building"
+    "pipeline:clean": "rm -rf data/cache/raw data/snapshots/building && mkdir -p data/snapshots/building",
+    "data-quality": "npm run build && node scripts/data-quality.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^9.17.0",

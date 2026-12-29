@@ -35,6 +35,10 @@ jobs:
         run: npm test
         env:
           DRAFTBALLER_ROOT: ${{ github.workspace }}/draftballer
+      - name: Data quality (snapshot integrity, offline)
+        run: npm run data-quality
+        env:
+          DRAFTBALLER_ROOT: ${{ github.workspace }}/draftballer
 
   sportverse-known-failures:
     runs-on: ubuntu-latest
