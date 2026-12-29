@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import { canonicalCountryLabel } from "./known-countries.js";
 import type { ClubSeasonMemberCcBySa, SnapshotBundle } from "./schemas.js";
 import {
   clubMembersToSquadRows,
@@ -77,8 +79,78 @@ export function validateSnapshotSquads(bundle: SnapshotBundle): IntegrityIssue[]
   return issues;
 }
 
-export function assertSnapshotIntegrity(bundle: SnapshotBundle): void {
-  const issues = validateSnapshotSquads(bundle);
+export function validateSnapshotNationalities(bundle: SnapshotBundle): IntegrityIssue[] {
+  const issues: IntegrityIssue[] = [];
+  for (const m of bundle.clubSeasonMembersCcBySa) {
+    if (m.nationality && !canonicalCountryLabel(m.nationality)) {
+      issues.push({
+        code: "INVALID_CLUB_NATIONALITY",
+        message: `club member ${m.displayName} (${m.clubSeasonId}) has non-country nationality ${JSON.stringify(m.nationality)}`,
+      });
+    }
+  }
+  for (const p of bundle.playersCc0) {
+    for (const n of p.nationalities) {
+      if (n !== "Unknown" && !canonicalCountryLabel(n)) {
+        issues.push({
+          code: "INVALID_PLAYER_NATIONALITY",
+          message: `player ${p.playerId} has non-country nationality ${JSON.stringify(n)}`,
+        });
+      }
+    }
+  }
+  return issues;
+}
+
+export function validateWikidataIdentityFixture(
+  bundle: SnapshotBundle,
+  fixturePath: string,
+): IntegrityIssue[] {
+  const issues: IntegrityIssue[] = [];
+  if (!fs.existsSync(fixturePath)) {
+    issues.push({
+      code: "WIKIDATA_FIXTURE_MISSING",
+      message: `Wikidata fixture missing at ${fixturePath}`,
+    });
+    return issues;
+  }
+  const fixture = JSON.parse(fs.readFileSync(fixturePath, "utf8")) as {
+    identitiesByQid?: Record<string, { qid: string; nationalities?: string[] }>;
+  };
+  const byQid = fixture.identitiesByQid ?? {};
+  for (const p of bundle.playersCc0) {
+    const qid = p.wikidataQid;
+    if (!qid) continue;
+    const row = byQid[qid];
+    if (!row) {
+      issues.push({
+        code: "WIKIDATA_IDENTITY_MISSING",
+        message: `playersCc0 entry ${p.playerId} references ${qid} with no identitiesByQid row in fixture`,
+      });
+      continue;
+    }
+    const nats = (row.nationalities ?? []).filter((n) => n && n !== "Unknown");
+    if (!nats.length) {
+      issues.push({
+        code: "WIKIDATA_IDENTITY_STUB",
+        message: `identitiesByQid[${qid}] has no known nationalities`,
+      });
+    }
+  }
+  return issues;
+}
+
+export function assertSnapshotIntegrity(
+  bundle: SnapshotBundle,
+  options?: { wikidataFixturePath?: string },
+): void {
+  const issues = [
+    ...validateSnapshotSquads(bundle),
+    ...validateSnapshotNationalities(bundle),
+    ...(options?.wikidataFixturePath
+      ? validateWikidataIdentityFixture(bundle, options.wikidataFixturePath)
+      : []),
+  ];
   if (issues.length) {
     throw new Error(
       `Snapshot integrity failed: ${issues.map((i) => i.message).join("; ")}`,

@@ -1,3 +1,4 @@
+import { canonicalCountryLabel } from "@draftballer/data";
 import type { Cheerio, CheerioAPI } from "cheerio";
 import type { Element } from "domhandler";
 
@@ -59,6 +60,14 @@ export function shirtNumberColumnIndex(headers: string[]): number {
   const exact = headers.findIndex((h) => /^(no\.?|n)$/.test(h));
   if (exact >= 0) return exact;
   return headerIndex(headers, "shirt", "number");
+}
+
+/** Goals column for legacy grids where the goals header is icon-only after a Total apps column. */
+export function goalsColumnIndex(headers: string[], appsIdx: number): number {
+  const explicit = headerIndex(headers, "goal", "gls");
+  if (explicit >= 0) return explicit;
+  if (appsIdx >= 0 && appsIdx + 1 < headers.length) return appsIdx + 1;
+  return -1;
 }
 
 /** Some legacy "Players used" tables label the squad number column "Pos." */
@@ -270,10 +279,19 @@ export function isGoalscorersRankingTable(headers: string[]): boolean {
   return hasRankPosition && hasShirtNumber && hasNation && hasName;
 }
 
+/** "Top scorer" / "Most appearances" subtables on legacy season pages (ranked lists, not full squads). */
+export function isSeasonStatRankingTable(headers: string[]): boolean {
+  const hasRank = headers.some((h) => h === "p." || h === "p");
+  const hasRolePosition = headers.some((h) => h === "position");
+  const hasGoalsCol = headers.some((h) => h.includes("goal") || h === "gls");
+  return hasRank && hasRolePosition && !hasGoalsCol;
+}
+
 export function isSquadLikeTable(headers: string[]): boolean {
   if (isFixtureOrResultsTable(headers)) return false;
   if (isTransferOrStaffTable(headers)) return false;
   if (isGoalscorersRankingTable(headers)) return false;
+  if (isSeasonStatRankingTable(headers)) return false;
   const h = headers.join(" ");
   if (/\b(moving to|transfer fee|transfer window)\b/.test(h) && headers.some((x) => x.includes("name") || x.includes("player"))) {
     return false;
@@ -295,7 +313,9 @@ export function sanitizeNationalityLabel(raw: string | undefined): string | unde
   if (!t || /^flag of /i.test(t)) return undefined;
   if (FA_OR_CLUB_NAT_RE.test(t)) return undefined;
   if (isLikelyClubArticleTitle(t)) return undefined;
-  return t;
+  const canon = canonicalCountryLabel(t);
+  if (!canon) return undefined;
+  return canon;
 }
 
 export function isSquadStatisticsCaption(caption: string): boolean {

@@ -1,16 +1,14 @@
 import fs from "node:fs";
 import path from "node:path";
+import { filterKnownCountries } from "@draftballer/data";
 import { draftballerRoot } from "../config/paths.js";
-import { fetchJson } from "../util/http.js";
+import { fetchJson, fetchText } from "../util/http.js";
 import {
   isHumanQid,
   loadWikidataFixture,
   titleToQidFromFixture,
   type WikidataFixtureBundle,
 } from "./wikidata-fixture.js";
-
-const SPARQL_ENDPOINT = "https://query.wikidata.org/sparql";
-const WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php";
 
 export type WikidataIdentity = {
   qid: string;
@@ -21,55 +19,112 @@ export type WikidataIdentity = {
   heightCm?: number;
 };
 
+const SPARQL_ENDPOINT = "https://query.wikidata.org/sparql";
+const WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php";
+
 type SparqlBindings = {
   results: {
     bindings: Array<Record<string, { value: string }>>;
   };
 };
 
+export function isStubWikidataIdentity(row: WikidataIdentity | undefined): boolean {
+  if (!row) return true;
+  const nats = row.nationalities.filter((n) => n && n !== "Unknown");
+  return nats.length === 0;
+}
+
+async function appendP27Nationalities(
+  byQ: Map<string, WikidataIdentity>,
+  chunk: string[],
+): Promise<void> {
+  const values = chunk.map((q) => `wd:${q}`).join(" ");
+  const query = `
+SELECT ?player ?citizenshipLabel WHERE {
+  VALUES ?player { ${values} }
+  ?player wdt:P27 ?citizenship .
+  ?citizenship rdfs:label ?citizenshipLabel .
+  FILTER(LANG(?citizenshipLabel) = "en")
+}`;
+  const bindings = await runSparql(query);
+  for (const b of bindings) {
+    const qid = b.player?.value?.split("/").pop();
+    const label = b.citizenshipLabel?.value;
+    if (!qid || !label) continue;
+    const row = byQ.get(qid);
+    if (!row) continue;
+    if (!row.nationalities.includes(label)) row.nationalities.push(label);
+  }
+}
+
 async function runSparql(query: string): Promise<SparqlBindings["results"]["bindings"]> {
-  const url = `${SPARQL_ENDPOINT}?format=json&query=${encodeURIComponent(query)}`;
-  const data = await fetchJson<SparqlBindings>(url, "wikidata sparql");
+  const text = await fetchText(SPARQL_ENDPOINT, {
+    method: "POST",
+    label: "wikidata sparql",
+    headers: {
+      accept: "application/sparql-results+json",
+      "content-type": "application/x-www-form-urlencoded",
+      "user-agent": "DraftBallerDataPipeline/0.1 (research snapshot; https://github.com/michaelTheKing0616/Tope-s-Portfolio)",
+    },
+    body: new URLSearchParams({ format: "json", query }).toString(),
+  });
+  const data = JSON.parse(text) as SparqlBindings;
   return data.results.bindings;
 }
 
-function identitiesFromFixture(
-  qids: string[],
-  fixture: WikidataFixtureBundle,
-): Map<string, WikidataIdentity> {
-  const map = new Map<string, WikidataIdentity>();
-  for (const qid of qids) {
-    const row = fixture.identitiesByQid[qid];
-    if (row) map.set(qid, row);
+function mergeBindingIntoIdentity(
+  row: WikidataIdentity,
+  b: Record<string, { value?: string }>,
+): void {
+  const sportLabel = b.countrySportLabel?.value;
+  const citizenLabel = b.citizenshipLabel?.value;
+  for (const countryVal of [sportLabel, citizenLabel]) {
+    if (countryVal && !row.nationalities.includes(countryVal)) {
+      row.nationalities.push(countryVal);
+    }
   }
-  return map;
+  if (b.positionLabel?.value && !row.positions.includes(b.positionLabel.value)) {
+    row.positions.push(b.positionLabel.value);
+  }
+  if (b.birth?.value && !row.birthDate) row.birthDate = b.birth.value.slice(0, 10);
+  if (b.height?.value && row.heightCm === undefined) {
+    row.heightCm = Math.round(parseFloat(b.height.value));
+  }
+  if (b.playerLabel?.value && b.playerLabel.value !== row.qid) {
+    row.displayName = b.playerLabel.value;
+  }
 }
 
-export async function fetchIdentitiesForQids(qids: string[]): Promise<Map<string, WikidataIdentity>> {
+export async function fetchIdentitiesForQidsFromLive(
+  qids: string[],
+  options?: { chunkSize?: number },
+): Promise<Map<string, WikidataIdentity>> {
   const map = new Map<string, WikidataIdentity>();
   if (!qids.length) return map;
   const unique = [...new Set(qids)];
-  const fixture = loadWikidataFixture();
-  if (fixture) {
-    return identitiesFromFixture(unique, fixture);
-  }
-  const chunkSize = 80;
+  const chunkSize = options?.chunkSize ?? 8;
   for (let i = 0; i < unique.length; i += chunkSize) {
     const chunk = unique.slice(i, i + chunkSize);
     const values = chunk.map((q) => `wd:${q}`).join(" ");
     const query = `
-SELECT ?player ?playerLabel ?birth ?countrySport ?citizenship ?position ?height WHERE {
+SELECT ?player ?playerLabel ?birth ?countrySport ?countrySportLabel ?citizenship ?citizenshipLabel WHERE {
   VALUES ?player { ${values} }
-  ?player wdt:P31 wd:Q5 .
+  OPTIONAL { ?player rdfs:label ?playerLabel. FILTER(LANG(?playerLabel) = "en") }
   OPTIONAL { ?player wdt:P569 ?birth. }
-  OPTIONAL { ?player wdt:P1532 ?countrySport. }
-  OPTIONAL { ?player wdt:P27 ?citizenship. }
-  OPTIONAL { ?player wdt:P413 ?position. }
-  OPTIONAL { ?player wdt:P2048 ?height. }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+  OPTIONAL {
+    ?player wdt:P1532 ?countrySport.
+    OPTIONAL { ?countrySport rdfs:label ?countrySportLabel. FILTER(LANG(?countrySportLabel) = "en") }
+  }
+  OPTIONAL {
+    ?player wdt:P27 ?citizenship.
+    OPTIONAL { ?citizenship rdfs:label ?citizenshipLabel. FILTER(LANG(?citizenshipLabel) = "en") }
+  }
 }`;
     const bindings = await runSparql(query);
     const byQ = new Map<string, WikidataIdentity>();
+    for (const qid of chunk) {
+      byQ.set(qid, { qid, displayName: qid, nationalities: [], positions: [] });
+    }
     for (const b of bindings) {
       const iri = b.player?.value;
       if (!iri) continue;
@@ -79,27 +134,59 @@ SELECT ?player ?playerLabel ?birth ?countrySport ?citizenship ?position ?height 
         row = {
           qid,
           displayName: b.playerLabel?.value ?? qid,
-          birthDate: b.birth?.value?.slice(0, 10),
           nationalities: [],
           positions: [],
-          heightCm: b.height?.value ? Math.round(parseFloat(b.height.value)) : undefined,
         };
         byQ.set(qid, row);
       }
-      const sportLabel = (b as Record<string, { value?: string }>).countrySportLabel?.value;
-      const citizenLabel = (b as Record<string, { value?: string }>).citizenshipLabel?.value;
-      for (const countryVal of [sportLabel, citizenLabel]) {
-        if (countryVal && !row.nationalities.includes(countryVal)) {
-          row.nationalities.push(countryVal);
-        }
-      }
-      if (b.positionLabel?.value && !row.positions.includes(b.positionLabel.value)) {
-        row.positions.push(b.positionLabel.value);
-      }
+      mergeBindingIntoIdentity(row, b);
     }
+    await appendP27Nationalities(byQ, chunk);
     for (const [, v] of byQ) {
-      if (!v.nationalities.length) v.nationalities = ["Unknown"];
+      v.nationalities = filterKnownCountries(v.nationalities);
       map.set(v.qid, v);
+    }
+    if (i + chunkSize < unique.length) {
+      await new Promise((r) => setTimeout(r, 400));
+    }
+  }
+  return map;
+}
+
+function identitiesFromFixture(
+  qids: string[],
+  fixture: WikidataFixtureBundle,
+): Map<string, WikidataIdentity> {
+  const map = new Map<string, WikidataIdentity>();
+  for (const qid of qids) {
+    const row = fixture.identitiesByQid[qid];
+    if (row && !isStubWikidataIdentity(row)) {
+      map.set(qid, {
+        ...row,
+        nationalities: filterKnownCountries(row.nationalities.filter((n) => n !== "Unknown")),
+      });
+    }
+  }
+  return map;
+}
+
+export async function fetchIdentitiesForQids(qids: string[]): Promise<Map<string, WikidataIdentity>> {
+  if (!qids.length) return new Map();
+  const unique = [...new Set(qids)];
+  const fixture = loadWikidataFixture();
+  const map = fixture ? identitiesFromFixture(unique, fixture) : new Map<string, WikidataIdentity>();
+  const needLive = unique.filter((q) => !map.has(q) || isStubWikidataIdentity(map.get(q)));
+  if (needLive.length) {
+    const live = await fetchIdentitiesForQidsFromLive(needLive);
+    for (const [qid, row] of live) {
+      if (!isStubWikidataIdentity(row)) map.set(qid, row);
+    }
+  }
+  if (!fixture && map.size < unique.length) {
+    const still = unique.filter((q) => !map.has(q));
+    if (still.length) {
+      const live = await fetchIdentitiesForQidsFromLive(still);
+      for (const [qid, row] of live) map.set(qid, row);
     }
   }
   return map;
@@ -166,5 +253,12 @@ export function writeWikidataFixtureBundle(
 ): void {
   const p = path.join(root, "data", "fixtures", "wikidata", "pipeline-build.json");
   fs.mkdirSync(path.dirname(p), { recursive: true });
+  for (const [qid, row] of Object.entries(bundle.identitiesByQid)) {
+    if (isStubWikidataIdentity(row)) {
+      delete bundle.identitiesByQid[qid];
+    } else {
+      row.nationalities = filterKnownCountries(row.nationalities.filter((n) => n !== "Unknown"));
+    }
+  }
   fs.writeFileSync(p, `${JSON.stringify(bundle, null, 2)}\n`, "utf8");
 }

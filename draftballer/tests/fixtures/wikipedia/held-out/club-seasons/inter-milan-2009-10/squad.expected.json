@@ -253,12 +253,12 @@
       "positions": [
         "DF"
       ],
-      "nationality": "Brazil",
+      "nationality": null,
       "shirtNumber": 13,
-      "appearances": null,
+      "appearances": 7,
       "goals": null,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Mancini (Brazilian footballer)",
@@ -422,12 +422,12 @@
       "positions": [
         "MF"
       ],
-      "nationality": "Ghana",
+      "nationality": null,
       "shirtNumber": 11,
-      "appearances": null,
+      "appearances": 1,
       "goals": null,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Thiago Motta",

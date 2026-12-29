@@ -343,12 +343,13 @@ export async function runPipeline(options?: {
 
   const clubNatNullBeforeWd = clubMembers.filter((m) => !m.nationality).length;
   for (const m of clubMembers) {
-    if (m.nationality) continue;
+    if (m.nationality && sanitizeNationalityLabel(m.nationality)) continue;
+    if (m.nationality && !sanitizeNationalityLabel(m.nationality)) {
+      m.nationality = undefined;
+    }
     const qid = m.wikipediaPlayerTitle ? titleToQid.get(m.wikipediaPlayerTitle) : undefined;
     const wd = qid ? wikidataMap.get(qid) : undefined;
-    const nat = wd?.nationalities?.find(
-      (n) => n && n !== "Unknown" && sanitizeNationalityLabel(n),
-    );
+    const nat = wd?.nationalities?.find((n) => sanitizeNationalityLabel(n));
     if (nat) m.nationality = sanitizeNationalityLabel(nat);
   }
   const clubNatNullAfterWd = clubMembers.filter((m) => !m.nationality).length;

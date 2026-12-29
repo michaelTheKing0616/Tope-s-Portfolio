@@ -40,7 +40,11 @@ describe("Milestone 1 acceptance — shipped snapshot", () => {
   });
 
   it("validation gate passes for every squad in the shipped snapshot", () => {
-    assertSnapshotIntegrity(bundle);
+    const wikidataFixturePath = path.join(
+      root,
+      "data/fixtures/wikidata/pipeline-build.json",
+    );
+    assertSnapshotIntegrity(bundle, { wikidataFixturePath });
   });
 
   it("forbidden sources are absent from public artifact JSON", () => {

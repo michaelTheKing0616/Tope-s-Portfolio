@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "snapshotId": "v1-curated-2026-12-29-m1review",
-  "builtAt": "2026-12-29T19:50:57.589Z",
-  "pipelineGitSha": "9f604d4c9e2b8d41829ffee4607c434f622b4721",
+  "builtAt": "2026-12-29T21:33:07.535Z",
+  "pipelineGitSha": "9d8bacf20b41a3ab916f0c07b7467ac88d2c891b",
   "curatedPoolId": "well-known-v1",
   "sources": [
     {
@@ -59,7 +59,7 @@
     "martj42ResultsRows": 50093,
     "schochasticsMatchCsvFiles": 1,
     "clubNationalityNullBeforeWikidata": 70,
-    "clubNationalityNullAfterWikidata": 20,
+    "clubNationalityNullAfterWikidata": 0,
     "clubMembersMissingWikidataQid": 0
   },
   "gates": {

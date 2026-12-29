@@ -1382,19 +1382,6 @@
     "Nuno Morais": "Q704822"
   },
   "identitiesByQid": {
-    "Q615": {
-      "qid": "Q615",
-      "displayName": "Q615",
-      "birthDate": "1987-06-24",
-      "nationalities": [
-        "Argentina"
-      ],
-      "positions": [
-        "midfielder",
-        "forward"
-      ],
-      "heightCm": 169
-    },
     "Q1935": {
       "qid": "Q1935",
       "displayName": "Eric Abidal",
@@ -1456,18 +1443,6 @@
       ],
       "heightCm": 174
     },
-    "Q17500": {
-      "qid": "Q17500",
-      "displayName": "Q17500",
-      "birthDate": "1980-01-25",
-      "nationalities": [
-        "Spain"
-      ],
-      "positions": [
-        "midfielder"
-      ],
-      "heightCm": 170
-    },
     "Q17507": {
       "qid": "Q17507",
       "displayName": "Gerard Piqué",
@@ -1479,18 +1454,6 @@
         "defender"
       ],
       "heightCm": 2
-    },
-    "Q17508": {
-      "qid": "Q17508",
-      "displayName": "José Manuel Pinto",
-      "birthDate": "1975-11-08",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ],
-      "heightCm": 186
     },
     "Q18976": {
       "qid": "Q18976",
@@ -1661,17 +1624,6 @@
         "forward"
       ],
       "heightCm": 169
-    },
-    "Q180134": {
-      "qid": "Q180134",
-      "displayName": "Brian Hall",
-      "birthDate": "1946-11-22",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ]
     },
     "Q180326": {
       "qid": "Q180326",
@@ -1846,19 +1798,6 @@
       ],
       "heightCm": 191
     },
-    "Q275405": {
-      "qid": "Q275405",
-      "displayName": "Jeffrén Suárez",
-      "birthDate": "1988-01-20",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder",
-        "wing half"
-      ],
-      "heightCm": 175
-    },
     "Q311972": {
       "qid": "Q311972",
       "displayName": "Santiago Ezquerro",
@@ -1907,30 +1846,6 @@
       ],
       "heightCm": 185
     },
-    "Q313682": {
-      "qid": "Q313682",
-      "displayName": "Oleguer Presas",
-      "birthDate": "1980-02-02",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 187
-    },
-    "Q313687": {
-      "qid": "Q313687",
-      "displayName": "Albert Jorquera",
-      "birthDate": "1979-03-03",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ],
-      "heightCm": 183
-    },
     "Q314235": {
       "qid": "Q314235",
       "displayName": "Chris Kirkland",
@@ -1955,18 +1870,6 @@
       ],
       "heightCm": 174
     },
-    "Q335613": {
-      "qid": "Q335613",
-      "displayName": "Marc Crosas",
-      "birthDate": "1988-01-09",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ],
-      "heightCm": 173
-    },
     "Q342690": {
       "qid": "Q342690",
       "displayName": "Florent Sinama Pongolle",
@@ -1990,18 +1893,6 @@
         "forward"
       ],
       "heightCm": 185
-    },
-    "Q358214": {
-      "qid": "Q358214",
-      "displayName": "Josemi",
-      "birthDate": "1979-11-15",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 183
     },
     "Q363148": {
       "qid": "Q363148",
@@ -2148,17 +2039,6 @@
       ],
       "heightCm": 174
     },
-    "Q912462": {
-      "qid": "Q912462",
-      "displayName": "Brian Kettle",
-      "birthDate": "1956-04-22",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "full-back"
-      ]
-    },
     "Q942811": {
       "qid": "Q942811",
       "displayName": "Peter Cormack",
@@ -2208,14 +2088,11 @@
     "Q1147102": {
       "qid": "Q1147102",
       "displayName": "Xavi Torres",
-      "birthDate": "1986-11-21",
       "nationalities": [
-        "Unknown"
+        "Spain"
       ],
-      "positions": [
-        "midfielder"
-      ],
-      "heightCm": 184
+      "positions": [],
+      "birthDate": "1986-11-21"
     },
     "Q1174396": {
       "qid": "Q1174396",
@@ -2265,29 +2142,6 @@
       ],
       "heightCm": 178
     },
-    "Q1386748": {
-      "qid": "Q1386748",
-      "displayName": "John Welsh",
-      "birthDate": "1984-01-10",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ],
-      "heightCm": 170
-    },
-    "Q1689331": {
-      "qid": "Q1689331",
-      "displayName": "Jimmy Case",
-      "birthDate": "1954-05-18",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ]
-    },
     "Q1691828": {
       "qid": "Q1691828",
       "displayName": "Joey Jones",
@@ -2300,17 +2154,6 @@
         "full-back"
       ],
       "heightCm": 2
-    },
-    "Q2085601": {
-      "qid": "Q2085601",
-      "displayName": "Phil Boersma",
-      "birthDate": "1949-09-24",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ]
     },
     "Q3378431": {
       "qid": "Q3378431",
@@ -2373,18 +2216,6 @@
         "sweeper"
       ],
       "heightCm": 174
-    },
-    "Q44073": {
-      "qid": "Q44073",
-      "displayName": "Bixente Lizarazu",
-      "birthDate": "1969-12-09",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "full-back"
-      ],
-      "heightCm": 2
     },
     "Q44522": {
       "qid": "Q44522",
@@ -2486,14 +2317,11 @@
     "Q144579": {
       "qid": "Q144579",
       "displayName": "Zak Whitbread",
-      "birthDate": "1984-03-04",
       "nationalities": [
-        "Unknown"
+        "United States"
       ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 188
+      "positions": [],
+      "birthDate": "1984-03-04"
     },
     "Q152492": {
       "qid": "Q152492",
@@ -3101,19 +2929,6 @@
       ],
       "heightCm": 183
     },
-    "Q574121": {
-      "qid": "Q574121",
-      "displayName": "David May",
-      "birthDate": "1970-06-24",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "centre-back",
-        "full-back"
-      ],
-      "heightCm": 183
-    },
     "Q599675": {
       "qid": "Q599675",
       "displayName": "Nwankwo Kanu",
@@ -3174,18 +2989,6 @@
       ],
       "heightCm": 174
     },
-    "Q726056": {
-      "qid": "Q726056",
-      "displayName": "Bruno Vale",
-      "birthDate": "1983-04-08",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ],
-      "heightCm": 193
-    },
     "Q850284": {
       "qid": "Q850284",
       "displayName": "Bruno Moraes",
@@ -3197,18 +3000,6 @@
         "forward"
       ],
       "heightCm": 180
-    },
-    "Q942051": {
-      "qid": "Q942051",
-      "displayName": "Raimond van der Gouw",
-      "birthDate": "1963-03-24",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ],
-      "heightCm": 191
     },
     "Q951342": {
       "qid": "Q951342",
@@ -3222,18 +3013,6 @@
       ],
       "heightCm": 178
     },
-    "Q981657": {
-      "qid": "Q981657",
-      "displayName": "César Peixoto",
-      "birthDate": "1980-05-12",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 182
-    },
     "Q1993337": {
       "qid": "Q1993337",
       "displayName": "Mark Wilson",
@@ -3245,29 +3024,6 @@
         "midfielder"
       ],
       "heightCm": 183
-    },
-    "Q2469707": {
-      "qid": "Q2469707",
-      "displayName": "Neil Mellor",
-      "birthDate": "1982-11-04",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "forward"
-      ],
-      "heightCm": 184
-    },
-    "Q3436224": {
-      "qid": "Q3436224",
-      "displayName": "Nick Culkin",
-      "birthDate": "1978-07-06",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ]
     },
     "Q3436320": {
       "qid": "Q3436320",
@@ -3290,17 +3046,6 @@
       "positions": [
         "midfielder",
         "forward"
-      ]
-    },
-    "Q5106114": {
-      "qid": "Q5106114",
-      "displayName": "Chris Casper",
-      "birthDate": "1975-04-28",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "defender"
       ]
     },
     "Q7184113": {
@@ -3789,18 +3534,6 @@
       ],
       "heightCm": 182
     },
-    "Q312980": {
-      "qid": "Q312980",
-      "displayName": "Sam Hutchinson",
-      "birthDate": "1989-08-03",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "centre-back"
-      ],
-      "heightCm": 182
-    },
     "Q313468": {
       "qid": "Q313468",
       "displayName": "Fernando Couto",
@@ -4008,42 +3741,6 @@
       ],
       "heightCm": 182
     },
-    "Q602673": {
-      "qid": "Q602673",
-      "displayName": "Tarik Oulida",
-      "birthDate": "1974-01-19",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ],
-      "heightCm": 174
-    },
-    "Q677511": {
-      "qid": "Q677511",
-      "displayName": "Dan Petersen",
-      "birthDate": "1972-05-06",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "forward"
-      ],
-      "heightCm": 186
-    },
-    "Q690923": {
-      "qid": "Q690923",
-      "displayName": "Fred Grim",
-      "birthDate": "1965-08-17",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ],
-      "heightCm": 188
-    },
     "Q705988": {
       "qid": "Q705988",
       "displayName": "Peter van Vossen",
@@ -4068,17 +3765,6 @@
       ],
       "heightCm": 190
     },
-    "Q764582": {
-      "qid": "Q764582",
-      "displayName": "Jimmy Smith",
-      "birthDate": "1987-01-07",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ]
-    },
     "Q764704": {
       "qid": "Q764704",
       "displayName": "Stefan Pettersson",
@@ -4090,18 +3776,6 @@
         "forward"
       ],
       "heightCm": 182
-    },
-    "Q933886": {
-      "qid": "Q933886",
-      "displayName": "Pedro Emanuel",
-      "birthDate": "1975-02-11",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 180
     },
     "Q945295": {
       "qid": "Q945295",
@@ -4163,88 +3837,6 @@
       ],
       "heightCm": 177
     },
-    "Q2146793": {
-      "qid": "Q2146793",
-      "displayName": "Nordin Wooter",
-      "birthDate": "1976-08-24",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "wing half"
-      ],
-      "heightCm": 172
-    },
-    "Q2313462": {
-      "qid": "Q2313462",
-      "displayName": "Clyde Wijnhard",
-      "birthDate": "1973-11-01",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "forward"
-      ]
-    },
-    "Q2439009": {
-      "qid": "Q2439009",
-      "displayName": "Michel Kreek",
-      "birthDate": "1971-01-16",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 184
-    },
-    "Q2470278": {
-      "qid": "Q2470278",
-      "displayName": "Ricardo Ribeiro Fernandes",
-      "birthDate": "1978-04-21",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ],
-      "heightCm": 174
-    },
-    "Q2478028": {
-      "qid": "Q2478028",
-      "displayName": "Martijn Reuser",
-      "birthDate": "1975-02-01",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "midfielder"
-      ],
-      "heightCm": 178
-    },
-    "Q3054646": {
-      "qid": "Q3054646",
-      "displayName": "Mário Silva",
-      "birthDate": "1977-04-24",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 179
-    },
-    "Q3137992": {
-      "qid": "Q3137992",
-      "displayName": "Marco Ferreira",
-      "birthDate": "1966-02-28",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "wing half"
-      ]
-    },
     "Q3267081": {
       "qid": "Q3267081",
       "displayName": "Michael Woods",
@@ -4254,29 +3846,6 @@
       ],
       "positions": [
         "midfielder"
-      ]
-    },
-    "Q4685268": {
-      "qid": "Q4685268",
-      "displayName": "Adrian Pettigrew",
-      "birthDate": "1986-11-12",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "centre-back"
-      ]
-    },
-    "Q5673549": {
-      "qid": "Q5673549",
-      "displayName": "Harry Worley",
-      "birthDate": "1988-11-25",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "centre-back",
-        "defender"
       ]
     },
     "Q1937": {
@@ -4853,7 +4422,6 @@
       "birthDate": "1968-08-22",
       "nationalities": [
         "Russia",
-        "Commonwealth of Independent States",
         "Soviet Union"
       ],
       "positions": [
@@ -5139,18 +4707,6 @@
       ],
       "heightCm": 186
     },
-    "Q710788": {
-      "qid": "Q710788",
-      "displayName": "José Moreira",
-      "birthDate": "1982-03-20",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ],
-      "heightCm": 185
-    },
     "Q893814": {
       "qid": "Q893814",
       "displayName": "Boris Živković",
@@ -5223,18 +4779,6 @@
         "defender"
       ],
       "heightCm": 183
-    },
-    "Q2469197": {
-      "qid": "Q2469197",
-      "displayName": "Fanis Katergiannakis",
-      "birthDate": "1973-02-16",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ],
-      "heightCm": 190
     },
     "Q2527026": {
       "qid": "Q2527026",
@@ -5892,18 +5436,6 @@
       ],
       "heightCm": 173
     },
-    "Q379013": {
-      "qid": "Q379013",
-      "displayName": "Sébastien Roth",
-      "birthDate": "1978-04-01",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ],
-      "heightCm": 185
-    },
     "Q443937": {
       "qid": "Q443937",
       "displayName": "Fabio Celestini",
@@ -6137,14 +5669,11 @@
     "Q1530922": {
       "qid": "Q1530922",
       "displayName": "Vladimir Ivanov",
-      "birthDate": "1973-02-06",
       "nationalities": [
-        "Unknown"
+        "Bulgaria"
       ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 172
+      "positions": [],
+      "birthDate": "1973-02-06"
     },
     "Q1589484": {
       "qid": "Q1589484",
@@ -6241,19 +5770,6 @@
         "winger"
       ],
       "heightCm": 175
-    },
-    "Q20110": {
-      "qid": "Q20110",
-      "displayName": "Q20110",
-      "birthDate": "1976-09-27",
-      "nationalities": [
-        "Italy"
-      ],
-      "positions": [
-        "midfielder",
-        "forward"
-      ],
-      "heightCm": 180
     },
     "Q43926": {
       "qid": "Q43926",
@@ -7045,17 +6561,6 @@
       ],
       "heightCm": 179
     },
-    "Q573090": {
-      "qid": "Q573090",
-      "displayName": "Magnus Kihlstedt",
-      "birthDate": "1972-02-29",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "goalkeeper"
-      ]
-    },
     "Q700551": {
       "qid": "Q700551",
       "displayName": "René Henriksen",
@@ -7143,14 +6648,11 @@
     "Q1354216": {
       "qid": "Q1354216",
       "displayName": "Erik Wahlstedt",
-      "birthDate": "1976-04-16",
       "nationalities": [
-        "Unknown"
+        "Sweden"
       ],
-      "positions": [
-        "defender"
-      ],
-      "heightCm": 191
+      "positions": [],
+      "birthDate": "1976-04-16"
     },
     "Q1365604": {
       "qid": "Q1365604",
@@ -8212,18 +7714,6 @@
       ],
       "heightCm": 195
     },
-    "Q165772": {
-      "qid": "Q165772",
-      "displayName": "Q165772",
-      "birthDate": "1993-03-05",
-      "nationalities": [
-        "England"
-      ],
-      "positions": [
-        "centre-back"
-      ],
-      "heightCm": 194
-    },
     "Q195953": {
       "qid": "Q195953",
       "displayName": "Stefan de Vrij",
@@ -8978,18 +8468,6 @@
       "positions": [
         "midfielder",
         "forward"
-      ],
-      "heightCm": 2
-    },
-    "Q64364375": {
-      "qid": "Q64364375",
-      "displayName": "Homam Ahmed",
-      "birthDate": "1999-08-25",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "full-back"
       ],
       "heightCm": 2
     },
@@ -12448,18 +11926,6 @@
       ],
       "heightCm": 183
     },
-    "Q17486017": {
-      "qid": "Q17486017",
-      "displayName": "Seifeddine Jaziri",
-      "birthDate": "1993-02-12",
-      "nationalities": [
-        "Unknown"
-      ],
-      "positions": [
-        "forward"
-      ],
-      "heightCm": 180
-    },
     "Q18924954": {
       "qid": "Q18924954",
       "displayName": "Lucas Hernandez",
@@ -13200,19 +12666,6 @@
         "full-back"
       ],
       "heightCm": 170
-    },
-    "Q294806": {
-      "qid": "Q294806",
-      "displayName": "César Azpilicueta",
-      "birthDate": "1989-08-28",
-      "nationalities": [
-        "Euskal-Erria"
-      ],
-      "positions": [
-        "centre-back",
-        "full-back"
-      ],
-      "heightCm": 178
     },
     "Q310610": {
       "qid": "Q310610",
@@ -17375,19 +16828,6 @@
       ],
       "heightCm": 185
     },
-    "Q19509544": {
-      "qid": "Q19509544",
-      "displayName": "Q19509544",
-      "birthDate": "1998-07-22",
-      "nationalities": [
-        "Uruguay"
-      ],
-      "positions": [
-        "midfielder",
-        "right-back"
-      ],
-      "heightCm": 183
-    },
     "Q19603924": {
       "qid": "Q19603924",
       "displayName": "Hwang In-beom",
@@ -17738,6 +17178,586 @@
         "defender"
       ],
       "heightCm": 187
+    },
+    "Q155440": {
+      "qid": "Q155440",
+      "displayName": "David Jarolím",
+      "nationalities": [
+        "Czech Republic"
+      ],
+      "positions": [],
+      "birthDate": "1979-05-17"
+    },
+    "Q17486017": {
+      "qid": "Q17486017",
+      "displayName": "Seifeddine Jaziri",
+      "nationalities": [
+        "Tunisia"
+      ],
+      "positions": [],
+      "birthDate": "1993-02-12"
+    },
+    "Q17508": {
+      "qid": "Q17508",
+      "displayName": "José Manuel Pinto",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1975-11-08"
+    },
+    "Q185208": {
+      "qid": "Q185208",
+      "displayName": "Glen Johnson",
+      "nationalities": [
+        "England"
+      ],
+      "positions": [],
+      "birthDate": "1984-08-23"
+    },
+    "Q204230": {
+      "qid": "Q204230",
+      "displayName": "Geremi",
+      "nationalities": [
+        "Cameroon"
+      ],
+      "positions": [],
+      "birthDate": "1978-12-20"
+    },
+    "Q2469197": {
+      "qid": "Q2469197",
+      "displayName": "Fanis Katergiannakis",
+      "nationalities": [
+        "Greece"
+      ],
+      "positions": [],
+      "birthDate": "1973-02-16"
+    },
+    "Q2470278": {
+      "qid": "Q2470278",
+      "displayName": "Ricardo Ribeiro Fernandes",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1978-04-21"
+    },
+    "Q275405": {
+      "qid": "Q275405",
+      "displayName": "Jeffrén Suárez",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1988-01-20"
+    },
+    "Q2848785": {
+      "qid": "Q2848785",
+      "displayName": "André Vilas Boas",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1983-06-04"
+    },
+    "Q3054646": {
+      "qid": "Q3054646",
+      "displayName": "Mário Silva",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1977-04-24"
+    },
+    "Q313682": {
+      "qid": "Q313682",
+      "displayName": "Oleguer Presas",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1980-02-02"
+    },
+    "Q313687": {
+      "qid": "Q313687",
+      "displayName": "Albert Jorquera",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1979-03-03"
+    },
+    "Q3137992": {
+      "qid": "Q3137992",
+      "displayName": "Marco Ferreira",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1966-02-28"
+    },
+    "Q316229": {
+      "qid": "Q316229",
+      "displayName": "Paulo Sérgio",
+      "nationalities": [
+        "Brazil"
+      ],
+      "positions": [],
+      "birthDate": "1969-06-02"
+    },
+    "Q328656": {
+      "qid": "Q328656",
+      "displayName": "Anthony Grant",
+      "nationalities": [
+        "England"
+      ],
+      "positions": [],
+      "birthDate": "1987-06-04"
+    },
+    "Q335613": {
+      "qid": "Q335613",
+      "displayName": "Marc Crosas",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1988-01-09"
+    },
+    "Q358214": {
+      "qid": "Q358214",
+      "displayName": "Josemi",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1979-11-15"
+    },
+    "Q379013": {
+      "qid": "Q379013",
+      "displayName": "Sébastien Roth",
+      "nationalities": [
+        "Switzerland"
+      ],
+      "positions": [],
+      "birthDate": "1978-04-01"
+    },
+    "Q44073": {
+      "qid": "Q44073",
+      "displayName": "Bixente Lizarazu",
+      "nationalities": [
+        "France"
+      ],
+      "positions": [],
+      "birthDate": "1969-12-09"
+    },
+    "Q460472": {
+      "qid": "Q460472",
+      "displayName": "Antonio Di Salvo",
+      "nationalities": [
+        "Germany"
+      ],
+      "positions": [],
+      "birthDate": "1979-06-05"
+    },
+    "Q465049": {
+      "qid": "Q465049",
+      "displayName": "Jorge Costa",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1971-10-14"
+    },
+    "Q507479": {
+      "qid": "Q507479",
+      "displayName": "Andrew Sinkala",
+      "nationalities": [
+        "Zambia"
+      ],
+      "positions": [],
+      "birthDate": "1979-06-18"
+    },
+    "Q532511": {
+      "qid": "Q532511",
+      "displayName": "Bernd Dreher",
+      "nationalities": [
+        "Germany"
+      ],
+      "positions": [],
+      "birthDate": "1966-11-02"
+    },
+    "Q573090": {
+      "qid": "Q573090",
+      "displayName": "Magnus Kihlstedt",
+      "nationalities": [
+        "Sweden"
+      ],
+      "positions": [],
+      "birthDate": "1972-02-29"
+    },
+    "Q584357": {
+      "qid": "Q584357",
+      "displayName": "Víctor Vázquez Solsona",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1987-01-20"
+    },
+    "Q603918": {
+      "qid": "Q603918",
+      "displayName": "Antonio Núñez",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1979-01-15"
+    },
+    "Q635412": {
+      "qid": "Q635412",
+      "displayName": "Stefan Wessels",
+      "nationalities": [
+        "Germany"
+      ],
+      "positions": [],
+      "birthDate": "1979-02-28"
+    },
+    "Q64364375": {
+      "qid": "Q64364375",
+      "displayName": "Homam Ahmed",
+      "nationalities": [
+        "Qatar"
+      ],
+      "positions": [],
+      "birthDate": "1999-08-25"
+    },
+    "Q671761": {
+      "qid": "Q671761",
+      "displayName": "Sławomir Wojciechowski",
+      "nationalities": [
+        "Poland"
+      ],
+      "positions": [],
+      "birthDate": "1973-09-06"
+    },
+    "Q6724095": {
+      "qid": "Q6724095",
+      "displayName": "Maciel Lima Barbosa da Cunha",
+      "nationalities": [
+        "Brazil"
+      ],
+      "positions": [],
+      "birthDate": "1978-11-29"
+    },
+    "Q699824": {
+      "qid": "Q699824",
+      "displayName": "Nils-Eric Johansson",
+      "nationalities": [
+        "Sweden"
+      ],
+      "positions": [],
+      "birthDate": "1980-01-13"
+    },
+    "Q704822": {
+      "qid": "Q704822",
+      "displayName": "Nuno Morais",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1984-01-29"
+    },
+    "Q710788": {
+      "qid": "Q710788",
+      "displayName": "José Moreira",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1982-03-20"
+    },
+    "Q723936": {
+      "qid": "Q723936",
+      "displayName": "Carlos Alberto",
+      "nationalities": [
+        "Brazil"
+      ],
+      "positions": [],
+      "birthDate": "1984-12-11"
+    },
+    "Q726056": {
+      "qid": "Q726056",
+      "displayName": "Bruno Vale",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1983-04-08"
+    },
+    "Q933886": {
+      "qid": "Q933886",
+      "displayName": "Pedro Emanuel",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1975-02-11"
+    },
+    "Q981657": {
+      "qid": "Q981657",
+      "displayName": "César Peixoto",
+      "nationalities": [
+        "Portugal"
+      ],
+      "positions": [],
+      "birthDate": "1980-05-12"
+    },
+    "Q294806": {
+      "qid": "Q294806",
+      "displayName": "César Azpilicueta",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1989-08-28"
+    },
+    "Q1386748": {
+      "qid": "Q1386748",
+      "displayName": "John Welsh",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1984-01-10"
+    },
+    "Q1689331": {
+      "qid": "Q1689331",
+      "displayName": "Jimmy Case",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1954-05-18"
+    },
+    "Q180134": {
+      "qid": "Q180134",
+      "displayName": "Brian Hall",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1946-11-22"
+    },
+    "Q2085601": {
+      "qid": "Q2085601",
+      "displayName": "Phil Boersma",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1949-09-24"
+    },
+    "Q2469707": {
+      "qid": "Q2469707",
+      "displayName": "Neil Mellor",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1982-11-04"
+    },
+    "Q312980": {
+      "qid": "Q312980",
+      "displayName": "Sam Hutchinson",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1989-08-03"
+    },
+    "Q3436224": {
+      "qid": "Q3436224",
+      "displayName": "Nick Culkin",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1978-07-06"
+    },
+    "Q372619": {
+      "qid": "Q372619",
+      "displayName": "John Curtis",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1978-09-03"
+    },
+    "Q4685268": {
+      "qid": "Q4685268",
+      "displayName": "Adrian Pettigrew",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1986-11-12"
+    },
+    "Q5106114": {
+      "qid": "Q5106114",
+      "displayName": "Chris Casper",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1975-04-28"
+    },
+    "Q5673549": {
+      "qid": "Q5673549",
+      "displayName": "Harry Worley",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1988-11-25"
+    },
+    "Q574121": {
+      "qid": "Q574121",
+      "displayName": "David May",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1970-06-24"
+    },
+    "Q764582": {
+      "qid": "Q764582",
+      "displayName": "Jimmy Smith",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1987-01-07"
+    },
+    "Q912462": {
+      "qid": "Q912462",
+      "displayName": "Brian Kettle",
+      "nationalities": [
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1956-04-22"
+    },
+    "Q615": {
+      "qid": "Q615",
+      "displayName": "Q615",
+      "nationalities": [
+        "Argentina",
+        "Spain",
+        "Italy"
+      ],
+      "positions": [],
+      "birthDate": "1987-06-24"
+    },
+    "Q17500": {
+      "qid": "Q17500",
+      "displayName": "Q17500",
+      "nationalities": [
+        "Spain"
+      ],
+      "positions": [],
+      "birthDate": "1980-01-25"
+    },
+    "Q165772": {
+      "qid": "Q165772",
+      "displayName": "Q165772",
+      "nationalities": [
+        "England",
+        "United Kingdom"
+      ],
+      "positions": [],
+      "birthDate": "1993-03-05"
+    },
+    "Q19509544": {
+      "qid": "Q19509544",
+      "displayName": "Q19509544",
+      "nationalities": [
+        "Uruguay"
+      ],
+      "positions": [],
+      "birthDate": "1998-07-22"
+    },
+    "Q20110": {
+      "qid": "Q20110",
+      "displayName": "Q20110",
+      "nationalities": [
+        "Italy"
+      ],
+      "positions": [],
+      "birthDate": "1976-09-27"
+    },
+    "Q942051": {
+      "qid": "Q942051",
+      "displayName": "Raimond van der Gouw",
+      "nationalities": [
+        "Netherlands"
+      ],
+      "positions": []
+    },
+    "Q2313462": {
+      "qid": "Q2313462",
+      "displayName": "Clyde Wijnhard",
+      "nationalities": [
+        "Netherlands"
+      ],
+      "positions": []
+    },
+    "Q677511": {
+      "qid": "Q677511",
+      "displayName": "Dan Petersen",
+      "nationalities": [
+        "Netherlands"
+      ],
+      "positions": []
+    },
+    "Q690923": {
+      "qid": "Q690923",
+      "displayName": "Fred Grim",
+      "nationalities": [
+        "Netherlands"
+      ],
+      "positions": []
+    },
+    "Q2478028": {
+      "qid": "Q2478028",
+      "displayName": "Martijn Reuser",
+      "nationalities": [
+        "Netherlands"
+      ],
+      "positions": []
+    },
+    "Q2439009": {
+      "qid": "Q2439009",
+      "displayName": "Michel Kreek",
+      "nationalities": [
+        "Netherlands"
+      ],
+      "positions": []
+    },
+    "Q2146793": {
+      "qid": "Q2146793",
+      "displayName": "Nordin Wooter",
+      "nationalities": [
+        "Netherlands"
+      ],
+      "positions": []
+    },
+    "Q602673": {
+      "qid": "Q602673",
+      "displayName": "Tarik Oulida",
+      "nationalities": [
+        "Netherlands"
+      ],
+      "positions": []
     }
   },
   "humanQids": [

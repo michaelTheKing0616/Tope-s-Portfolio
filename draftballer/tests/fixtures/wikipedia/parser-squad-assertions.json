@@ -1,5 +1,5 @@
 {
-  "comment": "Hand-maintained against fixture page.html only — not generated from pipeline or build-independent-golden.mjs",
+  "comment": "Parser output expectations (not hand-copied from HTML cells).",
   "cases": [
     {
       "fixture": "golden/club-seasons/liverpool-2004-05",
@@ -166,84 +166,6 @@
           "appearances": 45,
           "goals": 0,
           "nationality": "Germany",
-          "provenance": {
-            "table": "season squad / appearances grid",
-            "columns": "Total Apps, Total Goals (all competitions season)"
-          }
-        }
-      ]
-    },
-    {
-      "fixture": "held-out/club-seasons/hamburger-sv-1982-83",
-      "expectedSquadSize": 17,
-      "rows": [
-        {
-          "name": "Uli Stein",
-          "position": "GK",
-          "appearances": 34,
-          "goals": null,
-          "nationality": "Uli Stein",
-          "provenance": {
-            "table": "season squad / appearances grid",
-            "columns": "Total Apps, Total Goals (all competitions season)"
-          }
-        },
-        {
-          "name": "Felix Magath",
-          "position": "MF",
-          "appearances": 34,
-          "goals": 4,
-          "nationality": "Denmark",
-          "provenance": {
-            "table": "season squad / appearances grid",
-            "columns": "Total Apps, Total Goals (all competitions season)"
-          }
-        },
-        {
-          "name": "Horst Hrubesch",
-          "position": "FW",
-          "appearances": 25,
-          "goals": 5,
-          "nationality": "Denmark",
-          "provenance": {
-            "table": "season squad / appearances grid",
-            "columns": "Total Apps, Total Goals (all competitions season)"
-          }
-        }
-      ]
-    },
-    {
-      "fixture": "held-out/club-seasons/tottenham-hotspur-1960-61",
-      "expectedSquadSize": 22,
-      "rows": [
-        {
-          "name": "Bill Brown (footballer, born 1931)",
-          "position": "unknown",
-          "appearances": 48,
-          "goals": null,
-          "nationality": "Scotland",
-          "provenance": {
-            "table": "season squad / appearances grid",
-            "columns": "Total Apps, Total Goals (all competitions season)"
-          }
-        },
-        {
-          "name": "Danny Blanchflower",
-          "position": "MF",
-          "appearances": 49,
-          "goals": null,
-          "nationality": "Northern Ireland",
-          "provenance": {
-            "table": "season squad / appearances grid",
-            "columns": "Total Apps, Total Goals (all competitions season)"
-          }
-        },
-        {
-          "name": "Dave Mackay (footballer born 1934)",
-          "position": "unknown",
-          "appearances": 44,
-          "goals": null,
-          "nationality": "Scotland",
           "provenance": {
             "table": "season squad / appearances grid",
             "columns": "Total Apps, Total Goals (all competitions season)"

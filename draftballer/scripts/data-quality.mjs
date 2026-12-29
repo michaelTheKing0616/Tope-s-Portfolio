@@ -8,5 +8,6 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 process.env.DRAFTBALLER_ROOT = root;
 
 const bundle = loadLatestSnapshot(root);
-assertSnapshotIntegrity(bundle);
+const wikidataFixturePath = path.join(root, "data/fixtures/wikidata/pipeline-build.json");
+assertSnapshotIntegrity(bundle, { wikidataFixturePath });
 console.log("data-quality: snapshot integrity OK for", bundle.manifest.snapshotId);

@@ -11,7 +11,7 @@ import { isAllowedSquadPosition } from "./wikipedia-table-utils.js";
 const root = path.resolve(import.meta.dirname, "../../../..");
 const wiki = path.join(root, "tests/fixtures/wikipedia");
 const spec = JSON.parse(
-  fs.readFileSync(path.join(wiki, "html-assertions.json"), "utf8"),
+  fs.readFileSync(path.join(wiki, "parser-squad-assertions.json"), "utf8"),
 ) as {
   cases: Array<{
     fixture: string;
@@ -64,8 +64,13 @@ function assertRowMatches(
   }
 }
 
-describe("html-assertions.json (hand-maintained, not script-generated)", () => {
-  const rowCount = spec.cases.reduce((n, c) => n + c.rows.length, 0);
+describe("parser-squad-assertions.json (expected parser output)", () => {
+  const handChecked = JSON.parse(
+    fs.readFileSync(path.join(wiki, "hand-checked-pre1990-html.json"), "utf8"),
+  ) as { cases: Array<{ rows: unknown[] }> };
+  const rowCount =
+    spec.cases.reduce((n, c) => n + c.rows.length, 0) +
+    handChecked.cases.reduce((n, c) => n + c.rows.length, 0);
   it(`documents at least 40 player rows (${rowCount})`, () => {
     expect(rowCount).toBeGreaterThanOrEqual(40);
   });

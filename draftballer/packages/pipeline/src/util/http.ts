@@ -24,7 +24,13 @@ export async function fetchText(
         ...(init?.headers ?? {}),
       },
     });
-    if (res.status === 429 && attempt < maxAttempts) {
+    if (
+      (res.status === 429 ||
+        res.status === 500 ||
+        res.status === 502 ||
+        res.status === 503) &&
+      attempt < maxAttempts
+    ) {
       const backoff = Math.min(60_000, 2000 * 2 ** attempt);
       await new Promise((r) => setTimeout(r, backoff));
       continue;

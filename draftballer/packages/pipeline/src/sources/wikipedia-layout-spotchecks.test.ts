@@ -1,7 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { extractSquadRowsFromSeasonHtml, resolveWikipediaTitle } from "./wikipedia.js";
+import {
+  extractSquadRowsFromSeasonHtml,
+  isAcceptableClubSeasonTitle,
+  resolveWikipediaTitle,
+} from "./wikipedia.js";
 import { isAllowedSquadPosition } from "./wikipedia-table-utils.js";
 
 const wiki = path.resolve(import.meta.dirname, "../../../..", "tests/fixtures/wikipedia");
@@ -33,5 +37,26 @@ describe("layout spot-checks (Review 4)", () => {
     const title = await resolveWikipediaTitle("1998-99 Liverpool F.C. season");
     expect(title).toBe("1998–99 Liverpool F.C. season");
   }, 20_000);
+
+  it("isAcceptableClubSeasonTitle requires club token and season suffix", () => {
+    expect(
+      isAcceptableClubSeasonTitle(
+        "1977–78 Bundesliga",
+        "1977-78 Borussia Monchengladbach season",
+      ),
+    ).toBe(false);
+    expect(
+      isAcceptableClubSeasonTitle(
+        "1977–78 Borussia Mönchengladbach season",
+        "1977-78 Borussia Monchengladbach season",
+      ),
+    ).toBe(true);
+  });
+
+  it("rejects league-season search hits that omit the club name", async () => {
+    await expect(
+      resolveWikipediaTitle("1977-78 Borussia Monchengladbach season"),
+    ).rejects.toThrow(/not found/i);
+  }, 30_000);
 
 });
