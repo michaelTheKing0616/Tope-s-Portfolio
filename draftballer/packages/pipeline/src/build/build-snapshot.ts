@@ -25,6 +25,7 @@ import {
   fetchWikipediaHtml,
   resolveWikipediaTitle,
 } from "../sources/wikipedia.js";
+import { sanitizeNationalityLabel } from "../sources/wikipedia-table-utils.js";
 import {
   fetchIdentitiesForQids,
   fetchWikidataQidsForTitles,
@@ -149,7 +150,10 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
       licence: "CC-BY-SA-4.0",
       usedFor: `club-season squad ${cs.clubSeasonId}`,
     });
-    const squadRows = extractSquadRowsFromSeasonHtml(html);
+    const squadRows = extractSquadRowsFromSeasonHtml(html).map((r) => ({
+      ...r,
+      nationality: sanitizeNationalityLabel(r.nationality),
+    }));
     const wikiTitlesClub = squadRows
       .map((r) => r.wikipediaPlayerTitle)
       .filter((t): t is string => Boolean(t));
@@ -277,8 +281,13 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
       usedFor: `international squads ${page.tournamentId}`,
     });
     const tournamentMeta = getInternationalTournament(page.tournamentId);
+    if (!tournamentMeta?.teamCount) {
+      throw new Error(
+        `Missing expectedTeamCount in international-tournaments.json for ${page.tournamentId}`,
+      );
+    }
     const sections = extractInternationalSquadsFromHtml(html, {
-      expectedTeamCount: tournamentMeta?.teamCount,
+      expectedTeamCount: tournamentMeta.teamCount,
     });
     if (sections.reduce((n, s) => n + s.rows.length, 0) === 0) {
       throw new Error(
@@ -328,13 +337,20 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
   const qids = [...new Set([...titleToQid.values()])];
   const wikidataMap = await fetchIdentitiesForQids(qids);
 
+  const clubNatNullBeforeWd = clubMembers.filter((m) => !m.nationality).length;
   for (const m of clubMembers) {
     if (m.nationality) continue;
     const qid = m.wikipediaPlayerTitle ? titleToQid.get(m.wikipediaPlayerTitle) : undefined;
     const wd = qid ? wikidataMap.get(qid) : undefined;
-    const nat = wd?.nationalities?.find((n) => n && n !== "Unknown");
-    if (nat) m.nationality = nat;
+    const nat = wd?.nationalities?.find(
+      (n) => n && n !== "Unknown" && sanitizeNationalityLabel(n),
+    );
+    if (nat) m.nationality = sanitizeNationalityLabel(nat);
   }
+  const clubNatNullAfterWd = clubMembers.filter((m) => !m.nationality).length;
+  const clubMembersMissingWikidataQid = clubMembers.filter(
+    (m) => m.wikipediaPlayerTitle && !titleToQid.get(m.wikipediaPlayerTitle),
+  ).length;
 
   const playersCc0: PlayerIdentityCc0[] = [];
   const seenPlayers = new Set<string>();
@@ -461,6 +477,9 @@ export async function runPipeline(options?: { snapshotId?: string }): Promise<st
       internationalSquads: internationalSquads.length,
       martj42ResultsRows: martjRows,
       schochasticsMatchCsvFiles: schochMatchFiles,
+      clubNationalityNullBeforeWikidata: clubNatNullBeforeWd,
+      clubNationalityNullAfterWikidata: clubNatNullAfterWd,
+      clubMembersMissingWikidataQid,
     },
     gates: {
       maxBlankNameRate: GATE_MAX_BLANK_NAME_RATE,

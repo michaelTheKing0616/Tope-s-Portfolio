@@ -1,0 +1,351 @@
+{
+  "comment": "Hand-maintained against fixture page.html only — not generated from pipeline or build-independent-golden.mjs",
+  "cases": [
+    {
+      "fixture": "golden/club-seasons/liverpool-2004-05",
+      "expectedSquadSize": 32,
+      "rows": [
+        {
+          "name": "Steven Gerrard",
+          "position": "MF",
+          "appearances": 44,
+          "goals": 13,
+          "nationality": "England"
+        },
+        {
+          "name": "Jamie Carragher",
+          "position": "DF",
+          "appearances": 45,
+          "goals": 0,
+          "nationality": "England"
+        },
+        {
+          "name": "Xabi Alonso",
+          "position": "MF",
+          "appearances": 39,
+          "goals": 6,
+          "nationality": "Spain"
+        },
+        {
+          "name": "Luis García (footballer, born 1978)",
+          "position": "MF",
+          "appearances": 35,
+          "goals": 7,
+          "nationality": "Spain"
+        },
+        {
+          "name": "Djibril Cissé",
+          "position": "FW",
+          "appearances": 20,
+          "goals": 11,
+          "nationality": "France"
+        }
+      ]
+    },
+    {
+      "fixture": "golden/club-seasons/fc-barcelona-2008-09",
+      "expectedSquadSize": 32,
+      "rows": [
+        {
+          "name": "Samuel Eto'o",
+          "position": "FW",
+          "appearances": 52,
+          "goals": 36,
+          "nationality": "Cameroon"
+        },
+        {
+          "name": "Lionel Messi",
+          "position": "FW",
+          "appearances": 51,
+          "goals": 38,
+          "nationality": "Argentina"
+        },
+        {
+          "name": "Sergio Busquets",
+          "position": "MF",
+          "appearances": 41,
+          "goals": 3,
+          "nationality": "Spain"
+        },
+        {
+          "name": "Rafael Márquez",
+          "position": "DF",
+          "appearances": 45,
+          "goals": 0,
+          "nationality": "Mexico"
+        },
+        {
+          "name": "Victor Valdés",
+          "position": "GK",
+          "appearances": 49,
+          "goals": 0,
+          "nationality": "Spain"
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/club-seasons/bayern-munich-1999-00",
+      "expectedSquadSize": 26,
+      "rows": [
+        {
+          "name": "Michael Wiesinger",
+          "position": "DF",
+          "appearances": null,
+          "goals": null,
+          "nationality": "Germany"
+        },
+        {
+          "name": "Roque Santa Cruz",
+          "position": "FW",
+          "appearances": 48,
+          "goals": 9,
+          "nationality": "Paraguay"
+        },
+        {
+          "name": "Sławomir Wojciechowski",
+          "position": "MF",
+          "appearances": 5,
+          "goals": 1,
+          "nationality": "Poland"
+        },
+        {
+          "name": "Oliver Kahn",
+          "position": "GK",
+          "appearances": 34,
+          "goals": 0,
+          "nationality": "Germany"
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/club-seasons/hamburger-sv-1982-83",
+      "expectedSquadSize": 17,
+      "rows": [
+        {
+          "name": "Uli Stein",
+          "position": "GK",
+          "appearances": 34,
+          "goals": null,
+          "nationality": null
+        },
+        {
+          "name": "Felix Magath",
+          "position": "FW",
+          "appearances": 30,
+          "goals": 18,
+          "nationality": "Germany"
+        },
+        {
+          "name": "Horst Hrubesch",
+          "position": "FW",
+          "appearances": 30,
+          "goals": 18,
+          "nationality": "Germany"
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/club-seasons/tottenham-hotspur-1960-61",
+      "expectedSquadSize": 22,
+      "rows": [
+        {
+          "name": "Bill Brown (footballer, born 1931)",
+          "position": "GK",
+          "appearances": 48,
+          "goals": 0,
+          "nationality": "Scotland"
+        },
+        {
+          "name": "Danny Blanchflower",
+          "position": "MF",
+          "appearances": 46,
+          "goals": 10,
+          "nationality": "Northern Ireland"
+        },
+        {
+          "name": "Dave Mackay (footballer born 1934)",
+          "position": "MF",
+          "appearances": 46,
+          "goals": 6,
+          "nationality": "Scotland"
+        }
+      ]
+    },
+    {
+      "fixture": "golden/tournaments/euro-2004",
+      "expectedNationCount": 16,
+      "rows": [
+        {
+          "name": "Luís Figo",
+          "position": "MF",
+          "appearances": 5,
+          "goals": 0,
+          "nationality": "Portugal"
+        },
+        {
+          "name": "Zinedine Zidane",
+          "position": "MF",
+          "appearances": 4,
+          "goals": 1,
+          "nationality": "France"
+        },
+        {
+          "name": "Ricardo (footballer, born 1976)",
+          "position": "GK",
+          "appearances": null,
+          "goals": null,
+          "nationality": "Portugal"
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/tournaments/copa-america-2019",
+      "expectedNationCount": 12,
+      "rows": [
+        {
+          "name": "Lionel Messi",
+          "position": "FW",
+          "appearances": 6,
+          "goals": 1,
+          "nationality": "Argentina"
+        },
+        {
+          "name": "Alexis Sánchez",
+          "position": "FW",
+          "appearances": 6,
+          "goals": 2,
+          "nationality": "Chile"
+        },
+        {
+          "name": "Willian (footballer, born 1988)",
+          "position": "FW",
+          "appearances": null,
+          "goals": null,
+          "nationality": "Brazil"
+        }
+      ]
+    },
+    {
+      "fixture": "golden/tournaments/world-cup-2022",
+      "expectedNationCount": 32,
+      "rows": [
+        {
+          "name": "Lionel Messi",
+          "position": "FW",
+          "appearances": 7,
+          "goals": 7,
+          "nationality": "Argentina"
+        },
+        {
+          "name": "Kylian Mbappé",
+          "position": "FW",
+          "appearances": 7,
+          "goals": 8,
+          "nationality": "France"
+        },
+        {
+          "name": "Luka Modrić",
+          "position": "MF",
+          "appearances": 7,
+          "goals": 2,
+          "nationality": "Croatia"
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/club-seasons/leeds-united-1973-74",
+      "expectedSquadSize": 22,
+      "rows": [
+        {
+          "name": "Peter Lorimer",
+          "position": "MF",
+          "appearances": 41,
+          "goals": 8,
+          "nationality": "Scotland"
+        },
+        {
+          "name": "Billy Bremner",
+          "position": "MF",
+          "appearances": 42,
+          "goals": 7,
+          "nationality": "Scotland"
+        },
+        {
+          "name": "Norman Hunter (footballer)",
+          "position": "DF",
+          "appearances": 41,
+          "goals": 2,
+          "nationality": "England"
+        }
+      ]
+    },
+    {
+      "fixture": "golden/club-seasons/manchester-united-1998-99",
+      "expectedSquadSize": 32,
+      "rows": [
+        {
+          "name": "David Beckham",
+          "position": "MF",
+          "appearances": 34,
+          "goals": 6,
+          "nationality": "England"
+        },
+        {
+          "name": "Roy Keane",
+          "position": "MF",
+          "appearances": 33,
+          "goals": 6,
+          "nationality": "Ireland"
+        },
+        {
+          "name": "Andy Cole",
+          "position": "FW",
+          "appearances": 30,
+          "goals": 17,
+          "nationality": "England"
+        },
+        {
+          "name": "Peter Schmeichel",
+          "position": "GK",
+          "appearances": 32,
+          "goals": 0,
+          "nationality": "Denmark"
+        },
+        {
+          "name": "Ryan Giggs",
+          "position": "MF",
+          "appearances": 33,
+          "goals": 6,
+          "nationality": "Wales"
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/club-seasons/borussia-dortmund-1996-97",
+      "expectedSquadSize": 27,
+      "rows": [
+        {
+          "name": "Lars Ricken",
+          "position": "MF",
+          "appearances": 33,
+          "goals": 4,
+          "nationality": "Germany"
+        },
+        {
+          "name": "Andreas Möller",
+          "position": "MF",
+          "appearances": 30,
+          "goals": 13,
+          "nationality": "Germany"
+        },
+        {
+          "name": "Stéphane Chapuisat",
+          "position": "FW",
+          "appearances": 25,
+          "goals": 7,
+          "nationality": "Switzerland"
+        }
+      ]
+    }
+  ]
+}

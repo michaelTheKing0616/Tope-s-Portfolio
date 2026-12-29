@@ -14,7 +14,7 @@ const wikiRoot = path.join(root, "tests/fixtures/wikipedia");
 const SQUAD_SECTION_ANCHOR =
   /id="(First[-_]team_squad|Squad_statistics|Squad_stats|Squad_information|First_team_squad|Squad|Players)"/gi;
 const SQUAD_SECTION_HEADING =
-  /^(first[- ]team squad|squad statistics|squad stats|squad information|squad|players|senior squad|team squad)\s*$/i;
+  /^(first[- ]team squad|squad statistics|squad stats|squad information|squad|players( used)?|players? statistics|senior squad|team squad)\s*$/i;
 
 function squadSectionSlices(html) {
   if (/class="redirectMsg"/i.test(html)) return [];
@@ -86,6 +86,10 @@ function parseIntCell(raw) {
   return Number.isFinite(n) ? n : null;
 }
 
+function accentFold(value) {
+  return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+}
+
 function decodeHref(href) {
   const part = href?.split("/wiki/")[1]?.split("#")[0];
   if (!part) return undefined;
@@ -123,21 +127,74 @@ function isFixtureTable(headers) {
 }
 
 function isTransfer(headers) {
+  if (headers.length === 0) return false;
   const h = headers.join(" ");
+  if (headers.length === 1 && /\b(players sold|loaned out|departures)\b/i.test(h)) return true;
+  if (headers.length < 2 && !/\b(players sold|loaned out)\b/i.test(h)) return false;
   const hasName = headers.some((x) => x.includes("player") || x === "name" || x.includes("name"));
-  if (hasName && /\b(loan|loaned)\b/.test(h)) return true;
-  if (hasName && /\bfee\b/.test(h) && /\bfrom\b/.test(h)) return true;
-  if (hasName && headers.some((x) => x === "from")) return true;
+  if (
+    hasName &&
+    /\b(loan|loaned)\b/.test(h) &&
+    (/\bfee\b/.test(h) || /\bmoving\b/.test(h) || headers.some((x) => x === "from" || x === "to"))
+  ) {
+    return true;
+  }
+  if (hasName && /\bfee\b/.test(h) && /\b(signed from|transferred from|from club)\b/.test(h)) return true;
   if (/\b(transferred from|transferred to|from club|to club)\b/.test(h) && hasName) return true;
-  if (hasName && headers.some((x) => x === "date") && /\bfrom\b/.test(h)) return true;
-  if (/\b(staff|manager|coach|assistant)\b/.test(h) && hasName) return true;
+  if (
+    hasName &&
+    (headers.some((x) => x === "from" || x.includes("moving to") || x.includes("moving from")) ||
+      /\bmoving to\b/.test(h))
+  ) {
+    return true;
+  }
+  if (hasName && (/\btransfer fee\b/.test(h) || headers.some((x) => x.includes("transfer fee")))) {
+    return true;
+  }
+  if (hasName && (/\bloaned to\b/.test(h) || headers.some((x) => x.includes("loaned to")))) {
+    return true;
+  }
+  if (hasName && /\bfee\b/.test(h) && /\bfrom\b/.test(h)) return true;
+  if (
+    hasName &&
+    headers.some((x) => x === "date" || /^date$/.test(x)) &&
+    /\b(signed from|transferred from|from club)\b/.test(h)
+  ) {
+    return true;
+  }
+  if (/\b(staff|manager|coach|assistant)\b/.test(h) && headers.some((x) => x.includes("name"))) {
+    return true;
+  }
   return false;
 }
 
 function isSquadLike(headers) {
   if (isFixtureTable(headers) || isTransfer(headers)) return false;
   const j = headers.join(" ");
-  return (j.includes("player") || j.includes("name")) && (j.includes("pos") || headers.some((x) => x === "p"));
+  if (
+    /\b(moving to|transfer fee|transfer window)\b/.test(j) &&
+    headers.some((x) => x.includes("name") || x.includes("player"))
+  ) {
+    return false;
+  }
+  const hasName = headers.some((h) => h.includes("player") || h.includes("name"));
+  const hasPos = headers.some((h) => h.includes("pos") || h === "p");
+  const hasApps = headers.some(
+    (h) => h.includes("app") || h.includes("appear") || h.includes("goal") || h.includes("gls"),
+  );
+  return hasName && (hasPos || hasApps);
+}
+
+function isSubsectionEnd(headers) {
+  if (headers.length === 0) return false;
+  const h = headers.join(" ");
+  if (
+    headers.length === 1 &&
+    /\b(players sold|players loaned|loaned out|departures|left the club|transferred out)\b/i.test(h)
+  ) {
+    return true;
+  }
+  return isTransfer(headers) && headers.length >= 3;
 }
 
 function isSquadStatsCaption(caption) {
@@ -180,11 +237,13 @@ function shouldParseTable($, $table) {
   let isXfer = false;
   $table.find("tr").each((__, tr) => {
     const h = headerTexts($, $(tr));
+    if (isSquadLike(h) || tableIsMultiComp($, $table)) sawSquad = true;
     if (isTransfer(h)) {
-      isXfer = true;
-      return false;
+      if (!sawSquad) {
+        isXfer = true;
+        return false;
+      }
     }
-    if (isSquadLike(h)) sawSquad = true;
   });
   if (isXfer) return false;
   if (sawSquad) return true;
@@ -213,11 +272,28 @@ function playerFromCell($, cell) {
   return { displayName, wikipediaPlayerTitle: wikipediaPlayerTitle ?? null };
 }
 
+const FA_OR_CLUB_NAT_RE =
+  /\b(football association|federation|f\.?\s*a\.?|fútbol|calcio|fußball|voetbal)\b/i;
+
+function sanitizeNationality(raw) {
+  if (!raw?.trim()) return null;
+  const t = raw.replace(/\[[\d]+\]/g, "").trim();
+  if (!t || /^flag of /i.test(t)) return null;
+  if (FA_OR_CLUB_NAT_RE.test(t)) return null;
+  if (isClubOrgTitle(t)) return null;
+  return t;
+}
+
 function nationalityFromCell($, cell) {
   const flagTitle = cell.find(".flagicon a[title]").first().attr("title");
-  if (flagTitle && !/^flag of /i.test(flagTitle)) return flagTitle;
+  const flagAlt = cell.find(".flagicon img[alt]").first().attr("alt");
   const linkTitle = cell.find('a[href*="/wiki/"]').not(".flagicon a").first().attr("title");
-  return linkTitle?.trim() || cell.text().replace(/\[[\d]+\]/g, "").trim() || null;
+  const raw =
+    (flagTitle && !/^flag of /i.test(flagTitle) ? flagTitle : undefined) ||
+    flagAlt ||
+    linkTitle?.trim() ||
+    cell.text().replace(/\[[\d]+\]/g, "").trim();
+  return sanitizeNationality(raw);
 }
 
 function identityColumnCount($, table) {
@@ -332,7 +408,7 @@ function tableIsMultiComp($, $table) {
 function htmlHasMultiCompetitionStatsGrid(searchHtml) {
   const $ = cheerio.load(searchHtml);
   let found = false;
-  $("table.wikitable, table.sortable").each((_, table) => {
+  $("table.wikitable, table.sortable, table.fb-goal, table.flagicon, table.nowrap").each((_, table) => {
     if (found) return false;
     if (tableIsMultiComp($, $(table))) found = true;
   });
@@ -350,8 +426,14 @@ function parseTableRows($, $t, options) {
   let idx = isMulti
     ? { name: -1, pos: 0, nat: -1, apps: -1, goals: -1, starts: -1, no: -1 }
     : null;
+  let inSquad = true;
   $t.find("tr").each((__, tr) => {
     const h = headerTexts($, $(tr));
+    if (isSubsectionEnd(h)) {
+      inSquad = false;
+      return;
+    }
+    if (!inSquad) return;
     if (!isMulti && !idx && isSquadLike(h)) {
       idx = {
         name: headerIndex(h, "player", "name"),
@@ -399,12 +481,14 @@ function parseTableRows($, $t, options) {
         if (idx.goals >= 0) goals = parseGoals($(cells[idx.goals]).text());
       }
       const posIdx = idx.pos >= 0 ? idx.pos : 0;
+      const shirtFromNo =
+        idx.no >= 0 ? parseIntCell($(cells[idx.no]).text()) : parseIntCell($(cells[0]).text());
       out.push({
         displayName,
         wikipediaPlayerTitle,
         positions: [normalizePosition(positionTextFromCell($, $(cells[posIdx])))],
         nationality: idx.nat >= 0 ? nationalityFromCell($, $(cells[idx.nat])) : null,
-        shirtNumber: idx.no >= 0 ? parseIntCell($(cells[idx.no]).text()) : null,
+        shirtNumber: shirtFromNo,
         appearances,
         goals,
         starts: idx.starts >= 0 ? parseInt($(cells[idx.starts]).text(), 10) || null : null,
@@ -423,7 +507,7 @@ function extractClubRows(html) {
   const $ = cheerio.load(searchHtml);
   const multiRows = [];
   const rosterRows = [];
-  $("table.wikitable, table.sortable").each((_, table) => {
+  $("table.wikitable, table.sortable, table.fb-goal, table.flagicon, table.nowrap").each((_, table) => {
     const $t = $(table);
     if (!shouldParseTable($, $t)) return;
     const isMulti = tableIsMultiComp($, $t);
@@ -450,14 +534,30 @@ function extractClubRows(html) {
 
   const byKey = new Map();
   const put = (r, prefer) => {
-    const key = (r.wikipediaPlayerTitle ?? r.displayName).toLowerCase();
+    const key = accentFold(r.wikipediaPlayerTitle ?? r.displayName);
     const prev = byKey.get(key);
     if (!prev) {
       byKey.set(key, r);
       return;
     }
-    if (prefer && !prev.fromMulti) {
-      byKey.set(key, { ...prev, ...r, appearances: prev.appearances, goals: prev.goals, starts: prev.starts, fromMulti: true });
+    if (prefer && prev.fromMulti) {
+      const rosterPosUnknown = r.positions?.[0] === "unknown";
+      const prevPosKnown = prev.positions?.[0] && prev.positions[0] !== "unknown";
+      byKey.set(key, {
+        ...r,
+        displayName:
+          (prev.displayName?.length ?? 0) >= (r.displayName?.length ?? 0)
+            ? prev.displayName
+            : r.displayName,
+        wikipediaPlayerTitle: prev.wikipediaPlayerTitle ?? r.wikipediaPlayerTitle,
+        positions: rosterPosUnknown && prevPosKnown ? prev.positions : r.positions,
+        nationality: r.nationality ?? prev.nationality,
+        shirtNumber: r.shirtNumber ?? prev.shirtNumber ?? null,
+        appearances: prev.appearances,
+        goals: prev.goals,
+        starts: prev.starts,
+        fromMulti: true,
+      });
       return;
     }
     if (r.fromMulti && !prev.fromMulti) byKey.set(key, r);
@@ -476,7 +576,10 @@ function extractClubRows(html) {
   for (const r of rosterRows) put(r, true);
   const rows = [...byKey.values()];
   mergeStatsMap(rows, statsMap);
-  for (const r of rows) delete r.fromMulti;
+  for (const r of rows) {
+    delete r.fromMulti;
+    r.statsIncomplete = r.appearances === null && r.goals === null && r.starts === null;
+  }
   return rows.sort((a, b) => a.displayName.localeCompare(b.displayName));
 }
 

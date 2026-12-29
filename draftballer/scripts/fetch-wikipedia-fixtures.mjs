@@ -18,6 +18,19 @@ const CLUB_HELD_OUT = [
   ["juventus-2011-12", "2011–12 Juventus F.C. season"],
   ["borussia-dortmund-1996-97", "1996–97 Borussia Dortmund season"],
   ["leeds-united-1973-74", "1973–74 Leeds United F.C. season"],
+  ["bayern-munich-1999-00", "1999–2000 FC Bayern Munich season"],
+  ["hamburger-sv-1982-83", "1982–83 Hamburger SV season"],
+  ["tottenham-hotspur-1960-61", "1960–61 Tottenham Hotspur F.C. season"],
+  ["liverpool-1975-76", "1975–76 Liverpool F.C. season"],
+  ["real-madrid-1959-60", "1959–60 Real Madrid CF season"],
+  ["ac-milan-1988-89", "1988–89 AC Milan season"],
+  ["ajax-1971-72", "1971–72 AFC Ajax season"],
+  ["juventus-1984-85", "1984–85 Juventus FC season"],
+  ["nottingham-forest-1979-80", "1979–80 Nottingham Forest F.C. season"],
+  ["benfica-1960-61", "1960–61 S.L. Benfica season"],
+  ["celtic-1966-67", "1966–67 Celtic F.C. season"],
+  ["santos-1962", "1962 Santos FC season"],
+  ["aston-villa-1981-82", "1981–82 Aston Villa F.C. season"],
 ];
 const TOURNAMENT_GOLDEN = [
   ["euro-2004", "UEFA Euro 2004 squads"],
@@ -68,19 +81,29 @@ async function writeFixture(subdir, id, requestedTitle) {
 }
 
 const wikipediaPages = [];
+const onlyIds = process.env.FETCH_ONLY?.split(",").map((s) => s.trim()).filter(Boolean);
+
+function shouldFetch(id) {
+  return !onlyIds?.length || onlyIds.includes(id);
+}
+
 for (const [id, t] of CLUB_GOLDEN) {
+  if (!shouldFetch(id)) continue;
   wikipediaPages.push({ kind: "club-golden", ...(await writeFixture("golden/club-seasons", id, t)) });
   await new Promise((r) => setTimeout(r, 1500));
 }
 for (const [id, t] of TOURNAMENT_GOLDEN) {
+  if (!shouldFetch(id)) continue;
   wikipediaPages.push({ kind: "tournament-golden", ...(await writeFixture("golden/tournaments", id, t)) });
   await new Promise((r) => setTimeout(r, 1500));
 }
 for (const [id, t] of CLUB_HELD_OUT) {
+  if (!shouldFetch(id)) continue;
   wikipediaPages.push({ kind: "club-held-out", ...(await writeFixture("held-out/club-seasons", id, t)) });
   await new Promise((r) => setTimeout(r, 1500));
 }
 for (const [id, t] of TOURNAMENT_HELD_OUT) {
+  if (!shouldFetch(id)) continue;
   wikipediaPages.push({ kind: "tournament-held-out", ...(await writeFixture("held-out/tournaments", id, t)) });
   await new Promise((r) => setTimeout(r, 1500));
 }

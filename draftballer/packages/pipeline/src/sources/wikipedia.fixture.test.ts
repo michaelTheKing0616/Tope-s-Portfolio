@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { accentFold } from "@draftballer/data";
 import { describe, expect, it } from "vitest";
 import {
   extractInternationalSquadsFromHtml,
@@ -79,10 +80,16 @@ function assertFullClubSquad(fixtureRelPath: string): void {
   expect(parsed).toEqual(expected);
   const linked = listPlayerLinksInSquadSections(html);
   const parsedTitles = new Set(
-    parsed.map((r) => r.wikipediaPlayerTitle).filter((t): t is string => Boolean(t)),
+    parsed
+      .map((r) => r.wikipediaPlayerTitle ?? r.displayName)
+      .filter(Boolean)
+      .map((t) => accentFold(t)),
   );
   for (const title of linked) {
-    expect(parsedTitles.has(title), `missing squad output for ${title}`).toBe(true);
+    expect(
+      parsedTitles.has(accentFold(title)),
+      `missing squad output for ${title}`,
+    ).toBe(true);
   }
 }
 

@@ -131,17 +131,50 @@ export function isFixtureOrResultsTable(headers: string[]): boolean {
   return false;
 }
 
+/** Narrative subsection inside a combined squad/stats table (not a standalone transfer grid). */
+export function isInTableSquadSubsectionEnd(headers: string[]): boolean {
+  if (headers.length === 0) return false;
+  const h = headers.join(" ");
+  if (
+    headers.length <= 2 &&
+    /\b(players sold|players loaned|loaned out|departures|left the club|transferred out)\b/i.test(h)
+  ) {
+    return true;
+  }
+  return isTransferOrStaffTable(headers) && headers.length >= 3;
+}
+
 export function isTransferOrStaffTable(headers: string[]): boolean {
   const h = headers.join(" ");
+  if (headers.length < 2) {
+    if (headers.length === 1 && /\b(players sold|loaned out|departures)\b/i.test(h)) return true;
+    return false;
+  }
   const hasName = headers.some((x) => x.includes("player") || x === "name" || x.includes("name"));
-  if (hasName && /\b(loan|loaned)\b/.test(h)) return true;
+  if (
+    hasName &&
+    /\b(loan|loaned)\b/.test(h) &&
+    (/\bfee\b/.test(h) || /\bmoving\b/.test(h) || headers.some((x) => x === "from" || x === "to"))
+  ) {
+    return true;
+  }
   if (hasName && /\bfee\b/.test(h) && /\b(signed from|transferred from|from club)\b/.test(h)) {
     return true;
   }
   if (/\b(transferred from|transferred to|from club|to club)\b/.test(h) && hasName) {
     return true;
   }
-  if (hasName && headers.some((x) => x === "from" || x === "moving from")) {
+  if (
+    hasName &&
+    (headers.some((x) => x === "from" || x.includes("moving to") || x.includes("moving from")) ||
+      /\bmoving to\b/.test(h))
+  ) {
+    return true;
+  }
+  if (hasName && (/\btransfer fee\b/.test(h) || headers.some((x) => x.includes("transfer fee")))) {
+    return true;
+  }
+  if (hasName && (/\bloaned to\b/.test(h) || headers.some((x) => x.includes("loaned to")))) {
     return true;
   }
   if (hasName && /\bfee\b/.test(h) && /\bfrom\b/.test(h)) {
@@ -163,9 +196,28 @@ export function isTransferOrStaffTable(headers: string[]): boolean {
 export function isSquadLikeTable(headers: string[]): boolean {
   if (isFixtureOrResultsTable(headers)) return false;
   if (isTransferOrStaffTable(headers)) return false;
+  const h = headers.join(" ");
+  if (/\b(moving to|transfer fee|transfer window)\b/.test(h) && headers.some((x) => x.includes("name") || x.includes("player"))) {
+    return false;
+  }
   const hasName = headers.some((h) => h.includes("player") || h.includes("name"));
   const hasPos = headers.some((h) => h.includes("pos") || h === "p");
-  return hasName && hasPos;
+  const hasApps = headers.some(
+    (h) => h.includes("app") || h.includes("appear") || h.includes("goal") || h.includes("gls"),
+  );
+  return hasName && (hasPos || hasApps);
+}
+
+const FA_OR_CLUB_NAT_RE =
+  /\b(football association|federation|f\.?\s*a\.?|fútbol|calcio|fußball|voetbal)\b/i;
+
+export function sanitizeNationalityLabel(raw: string | undefined): string | undefined {
+  if (!raw?.trim()) return undefined;
+  const t = raw.replace(/\[[\d]+\]/g, "").trim();
+  if (!t || /^flag of /i.test(t)) return undefined;
+  if (FA_OR_CLUB_NAT_RE.test(t)) return undefined;
+  if (isLikelyClubArticleTitle(t)) return undefined;
+  return t;
 }
 
 export function isSquadStatisticsCaption(caption: string): boolean {

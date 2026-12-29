@@ -8,7 +8,6 @@
     "playerId": "p-albert-jorquera",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 1,
-    "goals": 0,
     "starts": 1
   },
   {
@@ -20,7 +19,6 @@
     "playerId": "p-alexander-hleb",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 36,
-    "goals": 0,
     "starts": 19
   },
   {
@@ -52,14 +50,6 @@
     "starts": 52
   },
   {
-    "playerId": "p-deco",
-    "clubSeasonId": "fc-barcelona-2008-09"
-  },
-  {
-    "playerId": "p-edmilson-footballer-born-1976",
-    "clubSeasonId": "fc-barcelona-2008-09"
-  },
-  {
     "playerId": "p-ei-ur-gu-johnsen",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 34,
@@ -70,14 +60,11 @@
     "playerId": "p-eric-abidal",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 32,
-    "goals": 0,
     "starts": 31
   },
   {
     "playerId": "p-gabriel-milito",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 27,
-    "goals": 1
+    "clubSeasonId": "fc-barcelona-2008-09"
   },
   {
     "playerId": "p-gerard-pique",
@@ -85,18 +72,6 @@
     "appearances": 45,
     "goals": 3,
     "starts": 44
-  },
-  {
-    "playerId": "p-gianluca-zambrotta",
-    "clubSeasonId": "fc-barcelona-2008-09"
-  },
-  {
-    "playerId": "p-giovani-dos-santos",
-    "clubSeasonId": "fc-barcelona-2008-09"
-  },
-  {
-    "playerId": "p-henrique-footballer-born-october-1986",
-    "clubSeasonId": "fc-barcelona-2008-09"
   },
   {
     "playerId": "p-jeffren-suarez",
@@ -107,12 +82,7 @@
     "playerId": "p-jose-manuel-pinto",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 11,
-    "goals": 0,
     "starts": 11
-  },
-  {
-    "playerId": "p-lilian-thuram",
-    "clubSeasonId": "fc-barcelona-2008-09"
   },
   {
     "playerId": "p-lionel-messi",
@@ -120,10 +90,6 @@
     "appearances": 51,
     "goals": 38,
     "starts": 41
-  },
-  {
-    "playerId": "p-marc-crosas",
-    "clubSeasonId": "fc-barcelona-2008-09"
   },
   {
     "playerId": "p-marc-muniesa",
@@ -134,7 +100,6 @@
     "playerId": "p-martin-caceres",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 23,
-    "goals": 0,
     "starts": 16
   },
   {
@@ -144,14 +109,9 @@
     "starts": 1
   },
   {
-    "playerId": "p-oleguer-presas",
-    "clubSeasonId": "fc-barcelona-2008-09"
-  },
-  {
     "playerId": "p-pedro-footballer-born-1987",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 14,
-    "goals": 0,
     "starts": 6
   },
   {
@@ -162,19 +122,11 @@
     "starts": 36
   },
   {
-    "playerId": "p-ronaldinho",
-    "clubSeasonId": "fc-barcelona-2008-09"
-  },
-  {
     "playerId": "p-samuel-eto-o",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 52,
     "goals": 36,
     "starts": 46
-  },
-  {
-    "playerId": "p-santiago-ezquerro",
-    "clubSeasonId": "fc-barcelona-2008-09"
   },
   {
     "playerId": "p-sergio-busquets",
@@ -213,14 +165,12 @@
     "playerId": "p-victor-sanchez-footballer-born-1987",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 12,
-    "goals": 0,
     "starts": 6
   },
   {
     "playerId": "p-victor-valdes",
     "clubSeasonId": "fc-barcelona-2008-09",
     "appearances": 49,
-    "goals": 0,
     "starts": 49
   },
   {
@@ -761,103 +711,163 @@
   },
   {
     "playerId": "p-alexander-zickler",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 27,
+    "goals": 12
   },
   {
-    "playerId": "p-ali-daei",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "playerId": "p-andrew-sinkala",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 2,
+    "goals": 0
   },
   {
-    "playerId": "p-berkant-goktan",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "playerId": "p-antonio-di-salvo",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-bernd-dreher",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 6,
+    "goals": 0
   },
   {
     "playerId": "p-bixente-lizarazu",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 33,
+    "goals": 1
   },
   {
     "playerId": "p-carsten-jancker",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 39,
+    "goals": 14
+  },
+  {
+    "playerId": "p-david-jarolim",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-giovane-elber",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 41,
+    "goals": 19
   },
   {
     "playerId": "p-hasan-salihamidzic",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 51,
+    "goals": 5
   },
   {
     "playerId": "p-jens-jeremies",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 44,
+    "goals": 4
   },
   {
     "playerId": "p-lothar-matthaus",
     "clubSeasonId": "bayern-munich-1999-00"
   },
   {
-    "playerId": "p-mario-basler",
-    "clubSeasonId": "bayern-munich-1999-00"
-  },
-  {
     "playerId": "p-markus-babbel",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 41,
+    "goals": 1
   },
   {
     "playerId": "p-mehmet-scholl",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 40,
+    "goals": 10
   },
   {
     "playerId": "p-michael-tarnat",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 39,
+    "goals": 2
   },
   {
     "playerId": "p-michael-wiesinger",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 19,
+    "goals": 1
+  },
+  {
+    "playerId": "p-nils-eric-johansson",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-oliver-kahn",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 45,
+    "goals": 0
   },
   {
     "playerId": "p-patrik-andersson",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 30,
+    "goals": 0
   },
   {
     "playerId": "p-paulo-sergio-silvestre-do-nascimento",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 46,
+    "goals": 21
   },
   {
     "playerId": "p-roque-santa-cruz",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 48,
+    "goals": 9
   },
   {
     "playerId": "p-samuel-kuffour",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 34,
+    "goals": 3
   },
   {
-    "playerId": "p-slawomir-wojciechowski",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "playerId": "p-s-awomir-wojciechowski",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 5,
+    "goals": 1
   },
   {
     "playerId": "p-stefan-effenberg",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 43,
+    "goals": 4
   },
   {
-    "playerId": "p-thomas-helmer",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "playerId": "p-stefan-wessels",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 5,
+    "goals": 0
   },
   {
     "playerId": "p-thomas-linke",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 39,
+    "goals": 2
   },
   {
     "playerId": "p-thomas-strunz",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 12,
+    "goals": 1
   },
   {
     "playerId": "p-thorsten-fink",
-    "clubSeasonId": "bayern-munich-1999-00"
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 40,
+    "goals": 1
   },
   {
     "playerId": "p-andre-vilas-boas-footballer",

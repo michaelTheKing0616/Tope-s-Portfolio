@@ -8,10 +8,10 @@
     "divisionTier": 1,
     "wikipediaSeasonTitle": "2008–09 FC Barcelona season",
     "inInitialCuratedPool": true,
-    "squadCount": 42,
+    "squadCount": 32,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "partial",
       "lineup": "missing"
     }
@@ -76,14 +76,13 @@
     "divisionTier": 1,
     "wikipediaSeasonTitle": "1999–2000 FC Bayern Munich season",
     "inInitialCuratedPool": true,
-    "squadCount": 25,
+    "squadCount": 27,
     "completeness": {
       "squad": "complete",
-      "playingTime": "missing",
+      "playingTime": "complete",
       "results": "partial",
       "lineup": "missing"
-    },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    }
   },
   {
     "clubSeasonId": "porto-2003-04",

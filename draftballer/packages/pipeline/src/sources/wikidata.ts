@@ -58,11 +58,12 @@ export async function fetchIdentitiesForQids(qids: string[]): Promise<Map<string
     const chunk = unique.slice(i, i + chunkSize);
     const values = chunk.map((q) => `wd:${q}`).join(" ");
     const query = `
-SELECT ?player ?playerLabel ?birth ?countryLabel ?positionLabel ?height WHERE {
+SELECT ?player ?playerLabel ?birth ?countrySport ?citizenship ?position ?height WHERE {
   VALUES ?player { ${values} }
   ?player wdt:P31 wd:Q5 .
   OPTIONAL { ?player wdt:P569 ?birth. }
-  OPTIONAL { ?player wdt:P1532 ?country. }
+  OPTIONAL { ?player wdt:P1532 ?countrySport. }
+  OPTIONAL { ?player wdt:P27 ?citizenship. }
   OPTIONAL { ?player wdt:P413 ?position. }
   OPTIONAL { ?player wdt:P2048 ?height. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
@@ -85,8 +86,12 @@ SELECT ?player ?playerLabel ?birth ?countryLabel ?positionLabel ?height WHERE {
         };
         byQ.set(qid, row);
       }
-      if (b.countryLabel?.value && !row.nationalities.includes(b.countryLabel.value)) {
-        row.nationalities.push(b.countryLabel.value);
+      const sportLabel = (b as Record<string, { value?: string }>).countrySportLabel?.value;
+      const citizenLabel = (b as Record<string, { value?: string }>).citizenshipLabel?.value;
+      for (const countryVal of [sportLabel, citizenLabel]) {
+        if (countryVal && !row.nationalities.includes(countryVal)) {
+          row.nationalities.push(countryVal);
+        }
       }
       if (b.positionLabel?.value && !row.positions.includes(b.positionLabel.value)) {
         row.positions.push(b.positionLabel.value);

@@ -20,13 +20,12 @@
     "playerId": "p-albert-jorquera",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Albert Jorquera",
+    "shirtNumber": 25,
     "positions": [
       "GK"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 30,
     "appearances": 1,
-    "goals": 0,
     "starts": 1,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
@@ -56,13 +55,12 @@
     "playerId": "p-alexander-hleb",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Alexander Hleb",
+    "shirtNumber": 21,
     "positions": [
       "MF"
     ],
     "nationality": "Belarus",
-    "ageAtSeasonStart": 28,
     "appearances": 36,
-    "goals": 0,
     "starts": 19,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
@@ -75,11 +73,11 @@
     "playerId": "p-andres-iniesta",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Andrés Iniesta",
+    "shirtNumber": 8,
     "positions": [
       "MF"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 25,
     "appearances": 43,
     "goals": 5,
     "starts": 38,
@@ -94,11 +92,11 @@
     "playerId": "p-bojan-krkic",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Bojan Krkić",
+    "shirtNumber": 11,
     "positions": [
       "FW"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 18,
     "appearances": 42,
     "goals": 10,
     "starts": 18,
@@ -113,11 +111,11 @@
     "playerId": "p-carles-puyol",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Carles Puyol",
+    "shirtNumber": 5,
     "positions": [
       "DF"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 31,
     "appearances": 45,
     "goals": 1,
     "starts": 41,
@@ -132,11 +130,11 @@
     "playerId": "p-dani-alves",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Dani Alves",
+    "shirtNumber": 20,
     "positions": [
       "DF"
     ],
     "nationality": "Brazil",
-    "ageAtSeasonStart": 26,
     "appearances": 54,
     "goals": 5,
     "starts": 52,
@@ -148,48 +146,14 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
   },
   {
-    "playerId": "p-deco",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Deco",
-    "shirtNumber": 20,
-    "positions": [
-      "MF"
-    ],
-    "nationality": "Portugal",
-    "ageAtSeasonStart": 30,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Deco",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
-    "playerId": "p-edmilson-footballer-born-1976",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Edmílson (footballer, born 1976)",
-    "shirtNumber": 15,
-    "positions": [
-      "DF"
-    ],
-    "nationality": "Brazil",
-    "ageAtSeasonStart": 31,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Edmílson (footballer, born 1976)",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
     "playerId": "p-ei-ur-gu-johnsen",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Eiður Guðjohnsen",
+    "shirtNumber": 7,
     "positions": [
       "FW"
     ],
     "nationality": "Iceland",
-    "ageAtSeasonStart": 30,
     "appearances": 34,
     "goals": 4,
     "starts": 17,
@@ -204,13 +168,12 @@
     "playerId": "p-eric-abidal",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Eric Abidal",
+    "shirtNumber": 22,
     "positions": [
       "DF"
     ],
     "nationality": "France",
-    "ageAtSeasonStart": 29,
     "appearances": 32,
-    "goals": 0,
     "starts": 31,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
@@ -223,14 +186,12 @@
     "playerId": "p-gabriel-milito",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Gabriel Milito",
+    "shirtNumber": 18,
     "positions": [
       "DF"
     ],
     "nationality": "Argentina",
-    "ageAtSeasonStart": 28,
-    "appearances": 27,
-    "goals": 1,
-    "statsIncomplete": false,
+    "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Gabriel Milito",
     "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
@@ -241,68 +202,17 @@
     "playerId": "p-gerard-pique",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Gerard Piqué",
+    "shirtNumber": 3,
     "positions": [
       "DF"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 22,
     "appearances": 45,
     "goals": 3,
     "starts": 44,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Gerard Piqué",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
-    "playerId": "p-gianluca-zambrotta",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Gianluca Zambrotta",
-    "shirtNumber": 11,
-    "positions": [
-      "DF"
-    ],
-    "nationality": "Italy",
-    "ageAtSeasonStart": 31,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Gianluca Zambrotta",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
-    "playerId": "p-giovani-dos-santos",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Giovani dos Santos",
-    "shirtNumber": 17,
-    "positions": [
-      "FW"
-    ],
-    "nationality": "Mexico",
-    "ageAtSeasonStart": 19,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Giovani dos Santos",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
-    "playerId": "p-henrique-footballer-born-october-1986",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Henrique (footballer, born October 1986)",
-    "shirtNumber": 12,
-    "positions": [
-      "DF"
-    ],
-    "nationality": "Brazil",
-    "ageAtSeasonStart": 21,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Henrique (footballer, born October 1986)",
     "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
     "wikipediaRevisionId": 1392811212,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
@@ -328,13 +238,12 @@
     "playerId": "p-jose-manuel-pinto",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "José Manuel Pinto",
+    "shirtNumber": 13,
     "positions": [
       "GK"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 33,
     "appearances": 11,
-    "goals": 0,
     "starts": 11,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
@@ -344,54 +253,20 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
   },
   {
-    "playerId": "p-lilian-thuram",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Lilian Thuram",
-    "shirtNumber": 21,
-    "positions": [
-      "DF"
-    ],
-    "nationality": "France",
-    "ageAtSeasonStart": 36,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Lilian Thuram",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
     "playerId": "p-lionel-messi",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Lionel Messi",
+    "shirtNumber": 10,
     "positions": [
       "FW"
     ],
     "nationality": "Argentina",
-    "ageAtSeasonStart": 21,
     "appearances": 51,
     "goals": 38,
     "starts": 41,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Lionel Messi",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
-    "playerId": "p-marc-crosas",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Marc Crosas",
-    "shirtNumber": 26,
-    "positions": [
-      "MF"
-    ],
-    "nationality": "Spain",
-    "ageAtSeasonStart": 20,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Marc Crosas",
     "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
     "wikipediaRevisionId": 1392811212,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
@@ -417,13 +292,12 @@
     "playerId": "p-martin-caceres",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Martín Cáceres",
+    "shirtNumber": 2,
     "positions": [
       "DF"
     ],
     "nationality": "Uruguay",
-    "ageAtSeasonStart": 22,
     "appearances": 23,
-    "goals": 0,
     "starts": 16,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
@@ -451,33 +325,15 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
   },
   {
-    "playerId": "p-oleguer-presas",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Oleguer Presas",
-    "shirtNumber": 23,
-    "positions": [
-      "DF"
-    ],
-    "nationality": "Spain",
-    "ageAtSeasonStart": 28,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Oleguer Presas",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
     "playerId": "p-pedro-footballer-born-1987",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Pedro (footballer, born 1987)",
+    "shirtNumber": 27,
     "positions": [
       "FW"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 21,
     "appearances": 14,
-    "goals": 0,
     "starts": 6,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
@@ -490,11 +346,11 @@
     "playerId": "p-rafael-marquez",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Rafael Márquez",
+    "shirtNumber": 4,
     "positions": [
       "DF"
     ],
     "nationality": "Mexico",
-    "ageAtSeasonStart": 30,
     "appearances": 37,
     "goals": 3,
     "starts": 36,
@@ -506,31 +362,14 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
   },
   {
-    "playerId": "p-ronaldinho",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Ronaldinho",
-    "shirtNumber": 10,
-    "positions": [
-      "FW"
-    ],
-    "nationality": "Brazil",
-    "ageAtSeasonStart": 28,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Ronaldinho",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
     "playerId": "p-samuel-eto-o",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Samuel Eto'o",
+    "shirtNumber": 9,
     "positions": [
       "FW"
     ],
     "nationality": "Cameroon",
-    "ageAtSeasonStart": 28,
     "appearances": 52,
     "goals": 36,
     "starts": 46,
@@ -542,31 +381,14 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
   },
   {
-    "playerId": "p-santiago-ezquerro",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "displayName": "Santiago Ezquerro",
-    "shirtNumber": 18,
-    "positions": [
-      "FW"
-    ],
-    "nationality": "Spain",
-    "ageAtSeasonStart": 31,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Santiago Ezquerro",
-    "wikipediaSeasonPageTitle": "2008–09 FC Barcelona season",
-    "wikipediaRevisionId": 1392811212,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season"
-  },
-  {
     "playerId": "p-sergio-busquets",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Sergio Busquets",
+    "shirtNumber": 28,
     "positions": [
       "MF"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 20,
     "appearances": 41,
     "goals": 3,
     "starts": 31,
@@ -581,11 +403,11 @@
     "playerId": "p-seydou-keita",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Seydou Keita",
+    "shirtNumber": 15,
     "positions": [
       "MF"
     ],
     "nationality": "Mali",
-    "ageAtSeasonStart": 29,
     "appearances": 46,
     "goals": 6,
     "starts": 29,
@@ -600,11 +422,11 @@
     "playerId": "p-sylvinho",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Sylvinho",
+    "shirtNumber": 16,
     "positions": [
       "DF"
     ],
     "nationality": "Brazil",
-    "ageAtSeasonStart": 35,
     "appearances": 30,
     "goals": 1,
     "starts": 22,
@@ -636,11 +458,11 @@
     "playerId": "p-thierry-henry",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Thierry Henry",
+    "shirtNumber": 14,
     "positions": [
       "FW"
     ],
     "nationality": "France",
-    "ageAtSeasonStart": 31,
     "appearances": 42,
     "goals": 26,
     "starts": 36,
@@ -655,13 +477,12 @@
     "playerId": "p-victor-sanchez-footballer-born-1987",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Víctor Sánchez (footballer, born 1987)",
+    "shirtNumber": 29,
     "positions": [
-      "DF"
+      "MF"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 21,
     "appearances": 12,
-    "goals": 0,
     "starts": 6,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
@@ -674,13 +495,12 @@
     "playerId": "p-victor-valdes",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Víctor Valdés",
+    "shirtNumber": 1,
     "positions": [
       "GK"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 27,
     "appearances": 49,
-    "goals": 0,
     "starts": 49,
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
@@ -711,11 +531,11 @@
     "playerId": "p-xavi-footballer-born-1980",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Xavi (footballer, born 1980)",
+    "shirtNumber": 6,
     "positions": [
       "MF"
     ],
     "nationality": "Spain",
-    "ageAtSeasonStart": 29,
     "appearances": 54,
     "goals": 10,
     "starts": 49,
@@ -748,11 +568,11 @@
     "playerId": "p-yaya-toure",
     "clubSeasonId": "fc-barcelona-2008-09",
     "displayName": "Yaya Touré",
+    "shirtNumber": 24,
     "positions": [
       "MF"
     ],
     "nationality": "Ivory Coast",
-    "ageAtSeasonStart": 26,
     "appearances": 43,
     "goals": 3,
     "starts": 39,
@@ -770,7 +590,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 11,
     "goals": 1,
     "statsIncomplete": false,
@@ -787,7 +607,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Scottish Football Association",
+    "nationality": "Scotland",
     "appearances": 25,
     "goals": 2,
     "statsIncomplete": false,
@@ -804,7 +624,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 2,
     "goals": 0,
     "statsIncomplete": false,
@@ -821,7 +641,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 1,
     "goals": 0,
     "statsIncomplete": false,
@@ -838,7 +658,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 19,
     "goals": 8,
     "statsIncomplete": false,
@@ -855,7 +675,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 57,
     "goals": 2,
     "statsIncomplete": false,
@@ -872,7 +692,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 57,
     "goals": 4,
     "statsIncomplete": false,
@@ -889,7 +709,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 39,
     "goals": 12,
     "statsIncomplete": false,
@@ -906,7 +726,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Football Association of Wales",
+    "nationality": "Wales",
     "appearances": 14,
     "goals": 0,
     "statsIncomplete": false,
@@ -923,7 +743,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Football Association of Wales",
+    "nationality": "Wales",
     "appearances": 51,
     "goals": 23,
     "statsIncomplete": false,
@@ -940,7 +760,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 57,
     "goals": 16,
     "statsIncomplete": false,
@@ -957,7 +777,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 1,
     "goals": 0,
     "statsIncomplete": false,
@@ -974,7 +794,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Scottish Football Association",
+    "nationality": "Scotland",
     "appearances": 24,
     "goals": 1,
     "statsIncomplete": false,
@@ -991,7 +811,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 5,
     "goals": 0,
     "statsIncomplete": false,
@@ -1008,7 +828,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 59,
     "goals": 7,
     "statsIncomplete": false,
@@ -1025,7 +845,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 57,
     "goals": 2,
     "statsIncomplete": false,
@@ -1042,7 +862,7 @@
     "positions": [
       "GK"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 59,
     "goals": 0,
     "statsIncomplete": false,
@@ -1059,7 +879,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 43,
     "goals": 10,
     "statsIncomplete": false,
@@ -1076,7 +896,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Football Association of Ireland",
+    "nationality": "Republic of Ireland",
     "appearances": 54,
     "goals": 6,
     "statsIncomplete": false,
@@ -1093,7 +913,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 10,
     "goals": 1,
     "statsIncomplete": false,
@@ -1110,7 +930,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "appearances": 35,
     "goals": 0,
     "statsIncomplete": false,
@@ -1704,6 +1524,7 @@
     "positions": [
       "FW"
     ],
+    "nationality": "Scotland",
     "appearances": 0,
     "substituteAppearances": 1,
     "goals": 0,
@@ -1722,6 +1543,7 @@
     "positions": [
       "FW"
     ],
+    "nationality": "England",
     "appearances": 43,
     "substituteAppearances": 7,
     "goals": 24,
@@ -1757,6 +1579,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "Gibraltar",
     "appearances": 0,
     "goals": 0,
     "statsIncomplete": false,
@@ -1774,6 +1597,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "England",
     "appearances": 53,
     "substituteAppearances": 2,
     "goals": 9,
@@ -1810,6 +1634,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "Republic of Ireland",
     "appearances": 45,
     "substituteAppearances": 3,
     "goals": 3,
@@ -1828,6 +1653,7 @@
     "positions": [
       "FW"
     ],
+    "nationality": "Trinidad and Tobago",
     "appearances": 48,
     "substituteAppearances": 3,
     "goals": 29,
@@ -1846,6 +1672,7 @@
     "positions": [
       "FW"
     ],
+    "nationality": "Norway",
     "appearances": 0,
     "substituteAppearances": 1,
     "goals": 1,
@@ -1864,6 +1691,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "England",
     "appearances": 54,
     "goals": 1,
     "statsIncomplete": false,
@@ -1881,6 +1709,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "Norway",
     "appearances": 21,
     "substituteAppearances": 8,
     "goals": 0,
@@ -1899,6 +1728,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "Netherlands",
     "appearances": 50,
     "substituteAppearances": 1,
     "goals": 1,
@@ -1917,6 +1747,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "Sweden",
     "appearances": 29,
     "substituteAppearances": 9,
     "goals": 1,
@@ -1953,6 +1784,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "England",
     "appearances": 3,
     "substituteAppearances": 4,
     "goals": 0,
@@ -1971,6 +1803,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "Netherlands",
     "appearances": 2,
     "substituteAppearances": 9,
     "goals": 2,
@@ -1989,6 +1822,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "England",
     "appearances": 2,
     "substituteAppearances": 1,
     "goals": 0,
@@ -2007,6 +1841,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "England",
     "appearances": 3,
     "goals": 0,
     "statsIncomplete": false,
@@ -2041,6 +1876,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "England",
     "appearances": 34,
     "substituteAppearances": 13,
     "goals": 2,
@@ -2059,6 +1895,7 @@
     "positions": [
       "FW"
     ],
+    "nationality": "Norway",
     "appearances": 17,
     "substituteAppearances": 20,
     "goals": 18,
@@ -2077,6 +1914,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "England",
     "appearances": 38,
     "substituteAppearances": 13,
     "goals": 11,
@@ -2095,6 +1933,7 @@
     "positions": [
       "GK"
     ],
+    "nationality": "Denmark",
     "appearances": 56,
     "goals": 0,
     "statsIncomplete": false,
@@ -2112,6 +1951,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "England",
     "appearances": 29,
     "substituteAppearances": 15,
     "goals": 1,
@@ -2130,6 +1970,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "Northern Ireland",
     "appearances": 2,
     "goals": 0,
     "statsIncomplete": false,
@@ -2165,6 +2006,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "England",
     "appearances": 0,
     "substituteAppearances": 1,
     "goals": 0,
@@ -2183,6 +2025,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "Norway",
     "appearances": 30,
     "substituteAppearances": 7,
     "goals": 3,
@@ -2201,6 +2044,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "Republic of Ireland",
     "appearances": 53,
     "substituteAppearances": 2,
     "goals": 5,
@@ -2219,6 +2063,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "Wales",
     "appearances": 36,
     "substituteAppearances": 5,
     "goals": 10,
@@ -2237,6 +2082,7 @@
     "positions": [
       "FW"
     ],
+    "nationality": "England",
     "appearances": 11,
     "substituteAppearances": 16,
     "goals": 5,
@@ -2255,6 +2101,7 @@
     "positions": [
       "DF"
     ],
+    "nationality": "England",
     "appearances": 16,
     "substituteAppearances": 5,
     "goals": 0,
@@ -2269,11 +2116,14 @@
     "playerId": "p-alexander-zickler",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Alexander Zickler",
+    "shirtNumber": 21,
     "positions": [
       "FW"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 27,
+    "goals": 12,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Alexander Zickler",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2281,35 +2131,55 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
   },
   {
-    "playerId": "p-ali-daei",
+    "playerId": "p-andrew-sinkala",
     "clubSeasonId": "bayern-munich-1999-00",
-    "displayName": "Ali Daei",
-    "shirtNumber": 24,
+    "displayName": "Andrew Sinkala",
+    "shirtNumber": 34,
     "positions": [
-      "FW"
+      "MF"
     ],
-    "nationality": "Iran",
-    "ageAtSeasonStart": 30,
-    "statsIncomplete": true,
+    "nationality": "Zambia",
+    "appearances": 2,
+    "goals": 0,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Ali Daei",
+    "wikipediaPlayerTitle": "Andrew Sinkala",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
     "wikipediaRevisionId": 1388286972,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
   },
   {
-    "playerId": "p-berkant-goktan",
+    "playerId": "p-antonio-di-salvo",
     "clubSeasonId": "bayern-munich-1999-00",
-    "displayName": "Berkant Göktan",
-    "shirtNumber": 28,
+    "displayName": "Antonio Di Salvo",
+    "shirtNumber": 26,
     "positions": [
       "FW"
     ],
-    "nationality": "Turkey",
-    "ageAtSeasonStart": 18,
-    "statsIncomplete": true,
+    "nationality": "Italy",
+    "appearances": 1,
+    "goals": 0,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Berkant Göktan",
+    "wikipediaPlayerTitle": "Antonio Di Salvo",
+    "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
+    "wikipediaRevisionId": 1388286972,
+    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
+  },
+  {
+    "playerId": "p-bernd-dreher",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "displayName": "Bernd Dreher",
+    "shirtNumber": 22,
+    "positions": [
+      "GK"
+    ],
+    "nationality": "Germany",
+    "appearances": 6,
+    "goals": 0,
+    "statsIncomplete": false,
+    "licence": "CC-BY-SA-4.0",
+    "wikipediaPlayerTitle": "Bernd Dreher",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
     "wikipediaRevisionId": 1388286972,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
@@ -2318,11 +2188,14 @@
     "playerId": "p-bixente-lizarazu",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Bixente Lizarazu",
+    "shirtNumber": 3,
     "positions": [
       "DF"
     ],
     "nationality": "France",
-    "statsIncomplete": true,
+    "appearances": 33,
+    "goals": 1,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Bixente Lizarazu",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2333,13 +2206,34 @@
     "playerId": "p-carsten-jancker",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Carsten Jancker",
+    "shirtNumber": 19,
     "positions": [
       "FW"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 39,
+    "goals": 14,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Carsten Jancker",
+    "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
+    "wikipediaRevisionId": 1388286972,
+    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
+  },
+  {
+    "playerId": "p-david-jarolim",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "displayName": "David Jarolím",
+    "shirtNumber": 31,
+    "positions": [
+      "MF"
+    ],
+    "nationality": "Czech Republic",
+    "appearances": 1,
+    "goals": 0,
+    "statsIncomplete": false,
+    "licence": "CC-BY-SA-4.0",
+    "wikipediaPlayerTitle": "David Jarolím",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
     "wikipediaRevisionId": 1388286972,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
@@ -2348,11 +2242,14 @@
     "playerId": "p-giovane-elber",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Giovane Élber",
+    "shirtNumber": 9,
     "positions": [
       "FW"
     ],
     "nationality": "Brazil",
-    "statsIncomplete": true,
+    "appearances": 41,
+    "goals": 19,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Giovane Élber",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2363,11 +2260,14 @@
     "playerId": "p-hasan-salihamidzic",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Hasan Salihamidžić",
+    "shirtNumber": 20,
     "positions": [
       "MF"
     ],
     "nationality": "Bosnia and Herzegovina",
-    "statsIncomplete": true,
+    "appearances": 51,
+    "goals": 5,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Hasan Salihamidžić",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2378,11 +2278,14 @@
     "playerId": "p-jens-jeremies",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Jens Jeremies",
+    "shirtNumber": 16,
     "positions": [
       "MF"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 44,
+    "goals": 4,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Jens Jeremies",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2393,6 +2296,7 @@
     "playerId": "p-lothar-matthaus",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Lothar Matthäus",
+    "shirtNumber": 10,
     "positions": [
       "DF"
     ],
@@ -2405,31 +2309,17 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
   },
   {
-    "playerId": "p-mario-basler",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "displayName": "Mario Basler",
-    "shirtNumber": 14,
-    "positions": [
-      "MF"
-    ],
-    "nationality": "Germany",
-    "ageAtSeasonStart": 31,
-    "statsIncomplete": true,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Mario Basler",
-    "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
-    "wikipediaRevisionId": 1388286972,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
-  },
-  {
     "playerId": "p-markus-babbel",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Markus Babbel",
+    "shirtNumber": 2,
     "positions": [
       "DF"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 41,
+    "goals": 1,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Markus Babbel",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2440,11 +2330,14 @@
     "playerId": "p-mehmet-scholl",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Mehmet Scholl",
+    "shirtNumber": 7,
     "positions": [
       "MF"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 40,
+    "goals": 10,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Mehmet Scholl",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2455,11 +2348,14 @@
     "playerId": "p-michael-tarnat",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Michael Tarnat",
+    "shirtNumber": 18,
     "positions": [
       "DF"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 39,
+    "goals": 2,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Michael Tarnat",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2475,10 +2371,29 @@
       "MF"
     ],
     "nationality": "Germany",
-    "ageAtSeasonStart": 26,
-    "statsIncomplete": true,
+    "appearances": 19,
+    "goals": 1,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Michael Wiesinger",
+    "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
+    "wikipediaRevisionId": 1388286972,
+    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
+  },
+  {
+    "playerId": "p-nils-eric-johansson",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "displayName": "Nils-Eric Johansson",
+    "shirtNumber": 30,
+    "positions": [
+      "DF"
+    ],
+    "nationality": "Sweden",
+    "appearances": 1,
+    "goals": 0,
+    "statsIncomplete": false,
+    "licence": "CC-BY-SA-4.0",
+    "wikipediaPlayerTitle": "Nils-Eric Johansson",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
     "wikipediaRevisionId": 1388286972,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
@@ -2487,11 +2402,14 @@
     "playerId": "p-oliver-kahn",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Oliver Kahn",
+    "shirtNumber": 1,
     "positions": [
       "GK"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 45,
+    "goals": 0,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Oliver Kahn",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2502,11 +2420,14 @@
     "playerId": "p-patrik-andersson",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Patrik Andersson",
+    "shirtNumber": 5,
     "positions": [
       "DF"
     ],
     "nationality": "Sweden",
-    "statsIncomplete": true,
+    "appearances": 30,
+    "goals": 0,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Patrik Andersson",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2517,11 +2438,14 @@
     "playerId": "p-paulo-sergio-silvestre-do-nascimento",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Paulo Sérgio Silvestre do Nascimento",
+    "shirtNumber": 13,
     "positions": [
       "FW"
     ],
     "nationality": "Brazil",
-    "statsIncomplete": true,
+    "appearances": 46,
+    "goals": 21,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Paulo Sérgio Silvestre do Nascimento",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2537,8 +2461,9 @@
       "FW"
     ],
     "nationality": "Paraguay",
-    "ageAtSeasonStart": 17,
-    "statsIncomplete": true,
+    "appearances": 48,
+    "goals": 9,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Roque Santa Cruz",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2549,11 +2474,14 @@
     "playerId": "p-samuel-kuffour",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Samuel Kuffour",
+    "shirtNumber": 4,
     "positions": [
       "DF"
     ],
     "nationality": "Ghana",
-    "statsIncomplete": true,
+    "appearances": 34,
+    "goals": 3,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Samuel Kuffour",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2561,18 +2489,19 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
   },
   {
-    "playerId": "p-slawomir-wojciechowski",
+    "playerId": "p-s-awomir-wojciechowski",
     "clubSeasonId": "bayern-munich-1999-00",
-    "displayName": "Slawomir Wojciechowski",
+    "displayName": "Sławomir Wojciechowski",
     "shirtNumber": 15,
     "positions": [
-      "FW"
+      "MF"
     ],
     "nationality": "Poland",
-    "ageAtSeasonStart": 26,
-    "statsIncomplete": true,
+    "appearances": 5,
+    "goals": 1,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Slawomir Wojciechowski",
+    "wikipediaPlayerTitle": "Sławomir Wojciechowski",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
     "wikipediaRevisionId": 1388286972,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
@@ -2581,11 +2510,14 @@
     "playerId": "p-stefan-effenberg",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Stefan Effenberg",
+    "shirtNumber": 11,
     "positions": [
       "MF"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 43,
+    "goals": 4,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Stefan Effenberg",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2593,18 +2525,19 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
   },
   {
-    "playerId": "p-thomas-helmer",
+    "playerId": "p-stefan-wessels",
     "clubSeasonId": "bayern-munich-1999-00",
-    "displayName": "Thomas Helmer",
-    "shirtNumber": 5,
+    "displayName": "Stefan Wessels",
+    "shirtNumber": 33,
     "positions": [
-      "DF"
+      "GK"
     ],
     "nationality": "Germany",
-    "ageAtSeasonStart": 34,
-    "statsIncomplete": true,
+    "appearances": 5,
+    "goals": 0,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Thomas Helmer",
+    "wikipediaPlayerTitle": "Stefan Wessels",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
     "wikipediaRevisionId": 1388286972,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season"
@@ -2613,11 +2546,14 @@
     "playerId": "p-thomas-linke",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Thomas Linke",
+    "shirtNumber": 25,
     "positions": [
       "DF"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 39,
+    "goals": 2,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Thomas Linke",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2628,11 +2564,14 @@
     "playerId": "p-thomas-strunz",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Thomas Strunz",
+    "shirtNumber": 8,
     "positions": [
       "MF"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 12,
+    "goals": 1,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Thomas Strunz",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2643,11 +2582,14 @@
     "playerId": "p-thorsten-fink",
     "clubSeasonId": "bayern-munich-1999-00",
     "displayName": "Thorsten Fink",
+    "shirtNumber": 17,
     "positions": [
       "MF"
     ],
     "nationality": "Germany",
-    "statsIncomplete": true,
+    "appearances": 40,
+    "goals": 1,
+    "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Thorsten Fink",
     "wikipediaSeasonPageTitle": "1999–2000 FC Bayern Munich season",
@@ -2662,7 +2604,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Portuguese Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "André Vilas Boas (footballer)",
@@ -2678,7 +2619,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "South African Football Association",
+    "nationality": "South Africa",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Benni McCarthy",
@@ -2710,7 +2651,6 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Portuguese Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Bruno Vale",
@@ -2742,7 +2682,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Carlos Secretário",
@@ -2758,7 +2698,6 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "César Peixoto",
@@ -2774,7 +2713,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Costinha",
@@ -2790,7 +2729,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Deco",
@@ -2838,7 +2777,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Lithuanian Football Federation",
+    "nationality": "Lithuania",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Edgaras Jankauskas",
@@ -2854,7 +2793,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Hugo Almeida",
@@ -2870,7 +2809,6 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Jorge Costa (footballer)",
@@ -2886,7 +2824,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "José Bosingwa",
@@ -2918,7 +2856,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Maniche",
@@ -2934,7 +2872,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Portuguese Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Marco Ferreira (footballer)",
@@ -2950,7 +2887,6 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Mário Silva (footballer)",
@@ -2966,7 +2902,7 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Nuno Espírito Santo",
@@ -2982,7 +2918,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Nuno Valente",
@@ -2998,7 +2934,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Paulo Ferreira",
@@ -3014,7 +2950,6 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Pedro Emanuel",
@@ -3030,7 +2965,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Pedro Mendes (footballer, born 1979)",
@@ -3046,7 +2981,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Ricardo Carvalho",
@@ -3062,7 +2997,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Ricardo Costa (footballer, born 1981)",
@@ -3078,7 +3013,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Portuguese Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Ricardo Fernandes (footballer, born April 1978)",
@@ -3110,7 +3044,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Sérgio Conceição",
@@ -3126,7 +3060,7 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Vítor Baía",
@@ -3142,7 +3076,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Clarence Seedorf",
@@ -3157,7 +3091,6 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Royal Dutch Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Clyde Wijnhard",
@@ -3187,7 +3120,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Danny Blind",
@@ -3203,7 +3136,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Edgar Davids",
@@ -3219,7 +3152,7 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Edwin van der Sar",
@@ -3235,7 +3168,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Nigeria Football Federation",
+    "nationality": "Nigeria",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Finidi George",
@@ -3251,7 +3184,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Frank de Boer",
@@ -3267,7 +3200,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Frank Rijkaard",
@@ -3283,7 +3216,6 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Royal Dutch Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Fred Grim",
@@ -3299,7 +3231,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Football Association of Finland",
+    "nationality": "Finland",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Jari Litmanen",
@@ -3315,7 +3247,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "John van den Brom",
@@ -3331,7 +3263,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Kiki Musampa",
@@ -3347,7 +3279,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Marc Overmars",
@@ -3363,7 +3295,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Martijn Reuser",
@@ -3379,7 +3310,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Michael Reiziger",
@@ -3409,7 +3340,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Nordin Wooter",
@@ -3425,7 +3355,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Nigeria Football Federation",
+    "nationality": "Nigeria",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Nwankwo Kanu",
@@ -3441,7 +3371,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Patrick Kluivert",
@@ -3457,7 +3387,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Peter van Vossen",
@@ -3473,7 +3403,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Ronald de Boer",
@@ -3489,7 +3419,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Sonny Silooy",
@@ -3504,6 +3434,7 @@
     "positions": [
       "GK"
     ],
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Stanley Menzo",
@@ -3518,6 +3449,7 @@
     "positions": [
       "MF"
     ],
+    "nationality": "Sweden",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Stefan Pettersson (footballer)",
@@ -3532,7 +3464,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Tarik Oulida",
@@ -3548,7 +3479,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Winston Bogarde",
@@ -3563,7 +3494,6 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Adrian Pettigrew",
@@ -3595,7 +3525,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Anthony Grant (English footballer)",
@@ -3611,7 +3540,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Arjen Robben",
@@ -3627,7 +3556,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Ashley Cole",
@@ -3643,7 +3572,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Israel Football Association",
+    "nationality": "Israel",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Ben Sahar",
@@ -3659,7 +3588,7 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Italian Football Federation",
+    "nationality": "Italy",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Carlo Cudicini",
@@ -3675,7 +3604,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "French Football Federation",
+    "nationality": "France",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Claude Makélélé",
@@ -3691,7 +3620,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Ivorian Football Federation",
+    "nationality": "Ivory Coast",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Didier Drogba",
@@ -3707,7 +3636,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Frank Lampard",
@@ -3723,7 +3652,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Cameroonian Football Federation",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Geremi Njitap",
@@ -3739,7 +3667,6 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Glen Johnson (English footballer)",
@@ -3754,7 +3681,6 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Harry Worley",
@@ -3770,7 +3696,7 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Henrique Hilário",
@@ -3785,7 +3711,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Jack Cork",
@@ -3801,7 +3727,6 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Jimmy Smith (footballer, born 1987)",
@@ -3817,7 +3742,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Joe Cole",
@@ -3833,7 +3758,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "John Terry",
@@ -3849,7 +3774,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Royal Dutch Football Association",
+    "nationality": "Netherlands",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Khalid Boulahrouz",
@@ -3865,7 +3790,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "French Football Federation",
+    "nationality": "France",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Lassana Diarra",
@@ -3881,7 +3806,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "German Football Association",
+    "nationality": "Germany",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Michael Ballack",
@@ -3897,7 +3822,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Ghana Football Association",
+    "nationality": "Ghana",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Michael Essien",
@@ -3913,7 +3838,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Michael Mancienne",
@@ -3929,7 +3854,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Michael Woods (footballer, born 1990)",
@@ -3945,7 +3870,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Nigeria Football Federation",
+    "nationality": "Nigeria",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Mikel John Obi",
@@ -3961,7 +3886,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Paulo Ferreira",
@@ -3977,7 +3902,7 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Football Association of the Czech Republic",
+    "nationality": "Czech Republic",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Petr Čech",
@@ -3993,7 +3918,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "Portuguese Football Federation",
+    "nationality": "Portugal",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Ricardo Carvalho",
@@ -4009,7 +3934,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "German Football Association",
+    "nationality": "Germany",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Robert Huth",
@@ -4025,7 +3950,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "Ivorian Football Federation",
+    "nationality": "Ivory Coast",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Salomon Kalou",
@@ -4041,7 +3966,6 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Sam Hutchinson",
@@ -4057,7 +3981,7 @@
     "positions": [
       "FW"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Scott Sinclair",
@@ -4073,7 +3997,7 @@
     "positions": [
       "MF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Shaun Wright-Phillips",
@@ -4089,7 +4013,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "The Football Association",
+    "nationality": "England",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Wayne Bridge",
@@ -4105,7 +4029,7 @@
     "positions": [
       "DF"
     ],
-    "nationality": "French Football Federation",
+    "nationality": "France",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "William Gallas",
@@ -4121,7 +4045,7 @@
     "positions": [
       "GK"
     ],
-    "nationality": "Royal Belgian Football Association",
+    "nationality": "Belgium",
     "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Yves Ma-Kalambay",

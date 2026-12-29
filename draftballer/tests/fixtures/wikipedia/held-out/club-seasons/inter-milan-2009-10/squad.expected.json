@@ -6,7 +6,7 @@
       "positions": [
         "MF"
       ],
-      "nationality": "Swiss Football Association",
+      "nationality": "Switzerland",
       "shirtNumber": 28,
       "appearances": 2,
       "goals": 0,
@@ -14,25 +14,12 @@
       "statsIncomplete": false
     },
     {
-      "displayName": "Alen Stevanović",
-      "wikipediaPlayerTitle": "Alen Stevanović",
-      "positions": [
-        "unknown"
-      ],
-      "nationality": null,
-      "shirtNumber": 28,
-      "appearances": null,
-      "goals": null,
-      "starts": null,
-      "statsIncomplete": true
-    },
-    {
       "displayName": "Amantino Mancini",
       "wikipediaPlayerTitle": "Amantino Mancini",
       "positions": [
         "MF"
       ],
-      "nationality": "Brazilian Football Confederation",
+      "nationality": "Brazil",
       "shirtNumber": 30,
       "appearances": 7,
       "goals": 0,
@@ -45,7 +32,7 @@
       "positions": [
         "DF"
       ],
-      "nationality": "Romanian Football Federation",
+      "nationality": "Romania",
       "shirtNumber": 26,
       "appearances": 31,
       "goals": 1,
@@ -69,9 +56,9 @@
       "displayName": "David Suazo",
       "wikipediaPlayerTitle": "David Suazo",
       "positions": [
-        "unknown"
+        "FW"
       ],
-      "nationality": null,
+      "nationality": "Honduras",
       "shirtNumber": 18,
       "appearances": 2,
       "goals": 0,
@@ -82,9 +69,9 @@
       "displayName": "Davide Santon",
       "wikipediaPlayerTitle": "Davide Santon",
       "positions": [
-        "unknown"
+        "RB"
       ],
-      "nationality": null,
+      "nationality": "Italy",
       "shirtNumber": 39,
       "appearances": 15,
       "goals": 0,
@@ -110,7 +97,7 @@
       "positions": [
         "FW"
       ],
-      "nationality": "Romanian Football Federation",
+      "nationality": "Romania",
       "shirtNumber": 31,
       "appearances": 0,
       "goals": 0,
@@ -160,9 +147,9 @@
       "displayName": "Giulio Donati",
       "wikipediaPlayerTitle": "Giulio Donati",
       "positions": [
-        "unknown"
+        "DF"
       ],
-      "nationality": null,
+      "nationality": "Italy",
       "shirtNumber": 29,
       "appearances": 1,
       "goals": 0,
@@ -186,27 +173,14 @@
       "displayName": "Ivan Cordoba",
       "wikipediaPlayerTitle": "Ivan Cordoba",
       "positions": [
-        "DF"
+        "CB"
       ],
-      "nationality": "Colombian Football Federation",
+      "nationality": "Colombia",
       "shirtNumber": 2,
       "appearances": 24,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
-    },
-    {
-      "displayName": "Iván Córdoba",
-      "wikipediaPlayerTitle": "Iván Córdoba",
-      "positions": [
-        "CB"
-      ],
-      "nationality": "Colombia",
-      "shirtNumber": 2,
-      "appearances": null,
-      "goals": null,
-      "starts": null,
-      "statsIncomplete": true
     },
     {
       "displayName": "Javier Zanetti",
@@ -240,7 +214,7 @@
       "positions": [
         "MF"
       ],
-      "nationality": "Italian Football Federation",
+      "nationality": "Italy",
       "shirtNumber": 48,
       "appearances": 0,
       "goals": 0,
@@ -266,7 +240,7 @@
       "positions": [
         "DF"
       ],
-      "nationality": "Brazilian Football Confederation",
+      "nationality": "Brazil",
       "shirtNumber": 13,
       "appearances": 50,
       "goals": 7,
@@ -329,27 +303,14 @@
       "displayName": "Marko Arnautovic",
       "wikipediaPlayerTitle": "Marko Arnautovic",
       "positions": [
-        "FW"
+        "CF"
       ],
-      "nationality": "Austrian Football Association",
+      "nationality": "Austria",
       "shirtNumber": 89,
       "appearances": 3,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
-    },
-    {
-      "displayName": "Marko Arnautović",
-      "wikipediaPlayerTitle": "Marko Arnautović",
-      "positions": [
-        "unknown"
-      ],
-      "nationality": null,
-      "shirtNumber": 89,
-      "appearances": null,
-      "goals": null,
-      "starts": null,
-      "statsIncomplete": true
     },
     {
       "displayName": "McDonald Mariga",
@@ -368,9 +329,9 @@
       "displayName": "Paolo Orlandoni",
       "wikipediaPlayerTitle": "Paolo Orlandoni",
       "positions": [
-        "unknown"
+        "GK"
       ],
-      "nationality": null,
+      "nationality": "Italy",
       "shirtNumber": 21,
       "appearances": 0,
       "goals": 0,
@@ -394,9 +355,9 @@
       "displayName": "Rene Krhin",
       "wikipediaPlayerTitle": "Rene Krhin",
       "positions": [
-        "unknown"
+        "CM"
       ],
-      "nationality": null,
+      "nationality": "Slovenia",
       "shirtNumber": 15,
       "appearances": 5,
       "goals": 0,
@@ -435,7 +396,7 @@
       "positions": [
         "MF"
       ],
-      "nationality": "Swedish Football Association",
+      "nationality": "Sweden",
       "shirtNumber": 44,
       "appearances": 0,
       "goals": 0,
@@ -448,7 +409,7 @@
       "positions": [
         "MF"
       ],
-      "nationality": "Ghana Football Association",
+      "nationality": "Ghana",
       "shirtNumber": 11,
       "appearances": 40,
       "goals": 2,
@@ -487,7 +448,7 @@
       "positions": [
         "GK"
       ],
-      "nationality": "Football Association of Slovenia",
+      "nationality": null,
       "shirtNumber": 51,
       "appearances": null,
       "goals": null,
