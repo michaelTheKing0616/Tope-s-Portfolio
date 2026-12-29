@@ -21,7 +21,6 @@ test("compareRebuiltToGit fails when rebuilt file is tampered", () => {
 
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "snapshot-drift-test-"));
   for (const rel of committed) {
-    const gitPath = `${draftballerRel}/data/snapshots/${snapshotId}/${rel}`;
     const text = fs.readFileSync(path.join(draftballerRoot, "data/snapshots", snapshotId, rel), "utf8");
     const dest = path.join(tmp, rel);
     fs.mkdirSync(path.dirname(dest), { recursive: true });
