@@ -36,7 +36,13 @@ describe("Milestone 1 acceptance — shipped snapshot", () => {
 
   it("draft pool loads from the snapshot", () => {
     assertDraftPoolLoadsFromSnapshot(bundle);
-    expect(bundle.draftPool.clubSeasonIds.length).toBe(bundle.clubSeasonCatalogue.length);
+    expect(bundle.draftPool.clubSeasonIds.length).toBeLessThanOrEqual(
+      bundle.clubSeasonCatalogue.length,
+    );
+    const initialPool = bundle.clubSeasonCatalogue.filter((c) => c.inInitialCuratedPool);
+    for (const c of initialPool) {
+      expect(bundle.draftPool.clubSeasonIds).toContain(c.clubSeasonId);
+    }
   });
 
   it("validation gate passes for every squad in the shipped snapshot", () => {

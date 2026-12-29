@@ -173,11 +173,71 @@ def export_league_matches(
     return out
 
 
+def load_seasons_from_curated() -> list[tuple]:
+    cfg_path = ROOT / "data/curated/m1-coverage-1.json"
+    if not cfg_path.exists():
+        return SEASONS
+    cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    rows = []
+    for ls in cfg.get("leagueSeasons", []):
+        rows.append(
+            (
+                ls["leagueSeasonId"],
+                ls["competitionCountry"],
+                date.fromisoformat(ls["seasonStart"]),
+                date.fromisoformat(ls["seasonEnd"]),
+                ls["wikipediaLeagueSeasonTitle"],
+                ls["leagueId"],
+                ls["leagueDisplayName"],
+            )
+        )
+    return rows
+
+
+def write_results_fixture(df: pd.DataFrame, season_rows: list[tuple]) -> None:
+    seasons_matches: dict[str, dict] = {}
+    for (
+        ls_id,
+        comp,
+        start,
+        end,
+        _wiki,
+        _league_id,
+        _league_name,
+    ) in season_rows:
+        matches = export_league_matches(df, comp, start, end, ls_id)
+        n_clubs = len({m["homeIdent"] for m in matches} | {m["awayIdent"] for m in matches})
+        expected = n_clubs * (n_clubs - 1) if n_clubs else 0
+        print(
+            f"  {ls_id}: {len(matches)} matches, {n_clubs} clubs, expected={expected}, ok={len(matches) == expected}"
+        )
+        seasons_matches[ls_id] = {
+            "leagueSeasonId": ls_id,
+            "competitionCountry": comp,
+            "seasonStart": start.isoformat(),
+            "seasonEnd": end.isoformat(),
+            "matches": matches,
+        }
+    res_dest = ROOT / "data/fixtures/league-results/m1-coverage-1.json"
+    res_dest.parent.mkdir(parents=True, exist_ok=True)
+    res_dest.write_text(
+        json.dumps({"schemaVersion": 1, "seasons": seasons_matches}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Wrote {res_dest}")
+
+
 def main() -> None:
     if not PARQUET.exists():
         print(f"Missing parquet at {PARQUET}; run pipeline once to clone schochastics.", file=sys.stderr)
         sys.exit(1)
     df = pd.read_parquet(PARQUET)
+    season_rows = load_seasons_from_curated()
+    if season_rows is not SEASONS:
+        print("Using league seasons from data/curated/m1-coverage-1.json (fixture only)")
+        print("Match counts:")
+        write_results_fixture(df, season_rows)
+        return
     out = {"schemaVersion": 1, "leagueSeasons": []}
     for (
         ls_id,
@@ -187,7 +247,7 @@ def main() -> None:
         wiki_league,
         league_id,
         league_name,
-    ) in SEASONS:
+    ) in season_rows:
         sub = df[(df.competition == comp) & (df.date >= start) & (df.date <= end)]
         hc = Counter(sub.home_ident)
         teams = sorted(t for t, c in hc.items() if c >= 10)
@@ -229,28 +289,21 @@ def main() -> None:
     dest.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {dest} with {sum(len(ls['clubs']) for ls in out['leagueSeasons'])} club-seasons")
 
-    seasons_matches: dict[str, dict] = {}
-    for ls in out["leagueSeasons"]:
-        seasons_matches[ls["leagueSeasonId"]] = {
-            "leagueSeasonId": ls["leagueSeasonId"],
-            "competitionCountry": ls["competitionCountry"],
-            "seasonStart": ls["seasonStart"],
-            "seasonEnd": ls["seasonEnd"],
-            "matches": export_league_matches(
-                df,
+    write_results_fixture(
+        df,
+        [
+            (
+                ls["leagueSeasonId"],
                 ls["competitionCountry"],
                 date.fromisoformat(ls["seasonStart"]),
                 date.fromisoformat(ls["seasonEnd"]),
-                ls["leagueSeasonId"],
-            ),
-        }
-    res_dest = ROOT / "data/fixtures/league-results/m1-coverage-1.json"
-    res_dest.parent.mkdir(parents=True, exist_ok=True)
-    res_dest.write_text(
-        json.dumps({"schemaVersion": 1, "seasons": seasons_matches}, indent=2) + "\n",
-        encoding="utf-8",
+                ls["wikipediaLeagueSeasonTitle"],
+                ls["leagueId"],
+                ls["leagueDisplayName"],
+            )
+            for ls in out["leagueSeasons"]
+        ],
     )
-    print(f"Wrote {res_dest}")
 
 
 if __name__ == "__main__":

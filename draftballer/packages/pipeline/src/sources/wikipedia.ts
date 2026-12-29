@@ -1,6 +1,8 @@
 import * as cheerio from "cheerio";
 import type { Element } from "domhandler";
 import { fetchJson } from "../util/http.js";
+import fs from "node:fs";
+import path from "node:path";
 import { cacheFile, readCache, writeCache } from "../util/cache.js";
 import { cacheDir, draftballerRoot } from "../config/paths.js";
 import {
@@ -55,10 +57,30 @@ type WikiSearchResponse = {
 
 const API = "https://en.wikipedia.org/w/api.php";
 
+export function readPinnedWikipediaParse(pinId: string): { meta: WikipediaPageMeta; html: string } | null {
+  const p = path.join(draftballerRoot(), "data/pins/wikipedia-parse", `${pinId}.json`);
+  if (!fs.existsSync(p)) return null;
+  return JSON.parse(fs.readFileSync(p, "utf8")) as { meta: WikipediaPageMeta; html: string };
+}
+
+export function writePinnedWikipediaParse(
+  pinId: string,
+  payload: { meta: WikipediaPageMeta; html: string },
+): void {
+  const dir = path.join(draftballerRoot(), "data/pins/wikipedia-parse");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, `${pinId}.json`), `${JSON.stringify(payload)}\n`, "utf8");
+}
+
 export async function fetchWikipediaHtml(
   title: string,
   revisionId?: number,
+  options?: { pinId?: string },
 ): Promise<{ meta: WikipediaPageMeta; html: string }> {
+  if (options?.pinId) {
+    const pinned = readPinnedWikipediaParse(options.pinId);
+    if (pinned) return pinned;
+  }
   const cacheKey = cacheFile(
     cacheDir(draftballerRoot()),
     "wikipedia-parse",
@@ -208,6 +230,8 @@ export type ParsedSquadRow = {
   statsIncomplete: boolean;
   /** True when the row came from a multi-competition squad statistics grid. */
   fromMultiCompGrid?: boolean;
+  /** Row has squad stats/position but no player article link (QID may be unknown). */
+  missingWikipediaPlayerTitle?: boolean;
 };
 
 const SQUAD_SECTION_ANCHOR =
@@ -554,7 +578,6 @@ function parseSquadTable(
       return;
     }
     if (isOrganizationSquadRow(displayName, wikipediaPlayerTitle)) return;
-    if (multiCompStats && !wikipediaPlayerTitle) return;
 
   let posRaw =
     headerIdxs.posIdx >= 0 ? positionTextFromCell($, $(cells[headerIdxs.posIdx])) : "";
@@ -618,9 +641,15 @@ function parseSquadTable(
     headerIdxs.noIdx >= 0 ? parseIntLoose($(cells[headerIdxs.noIdx]).text()) : undefined;
   const age = headerIdxs.ageIdx >= 0 ? parseIntLoose($(cells[headerIdxs.ageIdx]).text()) : undefined;
 
+  const hasPlayingTime =
+    appearances !== undefined || goals !== undefined || starts !== undefined;
+  const hasValidPosition = positions.some((p) => isAllowedSquadPosition(p));
+  if (multiCompStats && !wikipediaPlayerTitle && !(hasValidPosition && hasPlayingTime)) return;
+
   rows.push({
     displayName,
     wikipediaPlayerTitle,
+    missingWikipediaPlayerTitle: multiCompStats && !wikipediaPlayerTitle ? true : undefined,
     shirtNumber,
     positions,
     nationality: nationality?.replace(/\[[\d]+\]/g, "").trim() || undefined,

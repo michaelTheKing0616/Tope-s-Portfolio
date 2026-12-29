@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "byLeagueSeason": {
+    "esp-la-liga-2014-15": {
+      "Atlético Madrid (Spain)": {
+        "schochasticsIdent": "Atlético Madrid (Spain)",
+        "clubDisplayName": "Atlético Madrid",
+        "wikipediaSeasonTitle": "2014–15 Atlético Madrid season",
+        "wikipediaClubTitle": "Atlético Madrid",
+        "clubSeasonId": "atletico-madrid-2014-15"
+      },
+      "Celta de Vigo (Spain)": {
+        "schochasticsIdent": "Celta de Vigo (Spain)",
+        "clubDisplayName": "Celta de Vigo",
+        "wikipediaSeasonTitle": "2014–15 Celta de Vigo season",
+        "wikipediaClubTitle": "Celta Vigo",
+        "clubSeasonId": "celta-de-vigo-2014-15"
+      },
+      "Cordoba CF (Spain)": {
+        "schochasticsIdent": "Cordoba CF (Spain)",
+        "clubDisplayName": "Cordoba CF",
+        "wikipediaSeasonTitle": "2014–15 Córdoba CF season",
+        "wikipediaClubTitle": "Córdoba",
+        "clubSeasonId": "cordoba-cf-2014-15"
+      },
+      "Elche CF (Spain)": {
+        "schochasticsIdent": "Elche CF (Spain)",
+        "clubDisplayName": "Elche CF",
+        "wikipediaSeasonTitle": "2014–15 Elche CF season",
+        "wikipediaClubTitle": "Elche",
+        "clubSeasonId": "elche-cf-2014-15"
+      },
+      "FC Barcelona (Spain)": {
+        "schochasticsIdent": "FC Barcelona (Spain)",
+        "clubDisplayName": "FC Barcelona",
+        "wikipediaSeasonTitle": "2014–15 FC Barcelona season",
+        "wikipediaClubTitle": "Barcelona",
+        "clubSeasonId": "fc-barcelona-2014-15"
+      },
+      "Getafe (Spain)": {
+        "schochasticsIdent": "Getafe (Spain)",
+        "clubDisplayName": "Getafe",
+        "wikipediaSeasonTitle": "2014–15 Getafe CF season",
+        "wikipediaClubTitle": "Getafe",
+        "clubSeasonId": "getafe-2014-15"
+      },
+      "Granada CF (Spain)": {
+        "schochasticsIdent": "Granada CF (Spain)",
+        "clubDisplayName": "Granada CF",
+        "wikipediaSeasonTitle": "2014–15 Granada CF season",
+        "wikipediaClubTitle": "Granada",
+        "clubSeasonId": "granada-cf-2014-15"
+      },
+      "Levante Ud (Spain)": {
+        "schochasticsIdent": "Levante Ud (Spain)",
+        "clubDisplayName": "Levante Ud",
+        "wikipediaSeasonTitle": "2014–15 Levante UD season",
+        "wikipediaClubTitle": "Levante",
+        "clubSeasonId": "levante-ud-2014-15"
+      },
+      "Malaga CF (Spain)": {
+        "schochasticsIdent": "Malaga CF (Spain)",
+        "clubDisplayName": "Malaga CF",
+        "wikipediaSeasonTitle": "2014–15 Málaga CF season",
+        "wikipediaClubTitle": "Málaga",
+        "clubSeasonId": "malaga-cf-2014-15"
+      },
+      "Rayo Vallecano (Spain)": {
+        "schochasticsIdent": "Rayo Vallecano (Spain)",
+        "clubDisplayName": "Rayo Vallecano",
+        "wikipediaSeasonTitle": "2014–15 Rayo Vallecano season",
+        "wikipediaClubTitle": "Rayo Vallecano",
+        "clubSeasonId": "rayo-vallecano-2014-15"
+      },
+      "Real Madrid (Spain)": {
+        "schochasticsIdent": "Real Madrid (Spain)",
+        "clubDisplayName": "Real Madrid",
+        "wikipediaSeasonTitle": "2014–15 Real Madrid CF season",
+        "wikipediaClubTitle": "Real Madrid",
+        "clubSeasonId": "real-madrid-2014-15"
+      },
+      "Real Sociedad (Spain)": {
+        "schochasticsIdent": "Real Sociedad (Spain)",
+        "clubDisplayName": "Real Sociedad",
+        "wikipediaSeasonTitle": "2014–15 Real Sociedad season",
+        "wikipediaClubTitle": "Real Sociedad",
+        "clubSeasonId": "real-sociedad-2014-15"
+      },
+      "Sd Eibar (Spain)": {
+        "schochasticsIdent": "Sd Eibar (Spain)",
+        "clubDisplayName": "Sd Eibar",
+        "wikipediaSeasonTitle": "2014–15 SD Eibar season",
+        "wikipediaClubTitle": "Eibar",
+        "clubSeasonId": "sd-eibar-2014-15"
+      },
+      "Sevilla (Spain)": {
+        "schochasticsIdent": "Sevilla (Spain)",
+        "clubDisplayName": "Sevilla",
+        "wikipediaSeasonTitle": "2014–15 Sevilla FC season",
+        "wikipediaClubTitle": "Sevilla",
+        "clubSeasonId": "sevilla-2014-15"
+      },
+      "Ud Almeria (Spain)": {
+        "schochasticsIdent": "Ud Almeria (Spain)",
+        "clubDisplayName": "Ud Almeria",
+        "wikipediaSeasonTitle": "2014–15 UD Almería season",
+        "wikipediaClubTitle": "Almería",
+        "clubSeasonId": "ud-almeria-2014-15"
+      },
+      "Valencia (Spain)": {
+        "schochasticsIdent": "Valencia (Spain)",
+        "clubDisplayName": "Valencia",
+        "wikipediaSeasonTitle": "2014–15 Valencia CF season",
+        "wikipediaClubTitle": "Valencia",
+        "clubSeasonId": "valencia-2014-15"
+      },
+      "Villarreal (Spain)": {
+        "schochasticsIdent": "Villarreal (Spain)",
+        "clubDisplayName": "Villarreal",
+        "wikipediaSeasonTitle": "2014–15 Villarreal CF season",
+        "wikipediaClubTitle": "Villarreal",
+        "clubSeasonId": "villarreal-2014-15"
+      }
+    },
+    "eng-first-division-1987-88": {
+      "Chelsea (England)": {
+        "schochasticsIdent": "Chelsea (England)",
+        "clubDisplayName": "Chelsea",
+        "wikipediaSeasonTitle": "1987–88 Chelsea F.C. season",
+        "wikipediaClubTitle": "Chelsea",
+        "clubSeasonId": "chelsea-1987-88"
+      },
+      "Derby County (England)": {
+        "schochasticsIdent": "Derby County (England)",
+        "clubDisplayName": "Derby County",
+        "wikipediaSeasonTitle": "1987–88 Derby County F.C. season",
+        "wikipediaClubTitle": "Derby County",
+        "clubSeasonId": "derby-county-1987-88"
+      },
+      "Everton (England)": {
+        "schochasticsIdent": "Everton (England)",
+        "clubDisplayName": "Everton",
+        "wikipediaSeasonTitle": "1987–88 Everton F.C. season",
+        "wikipediaClubTitle": "Everton",
+        "clubSeasonId": "everton-1987-88"
+      },
+      "Liverpool (England)": {
+        "schochasticsIdent": "Liverpool (England)",
+        "clubDisplayName": "Liverpool",
+        "wikipediaSeasonTitle": "1987–88 Liverpool F.C. season",
+        "wikipediaClubTitle": "Liverpool",
+        "clubSeasonId": "liverpool-1987-88"
+      },
+      "Luton Town (England)": {
+        "schochasticsIdent": "Luton Town (England)",
+        "clubDisplayName": "Luton Town",
+        "wikipediaSeasonTitle": "1987–88 Luton Town F.C. season",
+        "wikipediaClubTitle": "Luton Town",
+        "clubSeasonId": "luton-town-1987-88"
+      },
+      "Manchester United (England)": {
+        "schochasticsIdent": "Manchester United (England)",
+        "clubDisplayName": "Manchester United",
+        "wikipediaSeasonTitle": "1987–88 Manchester United F.C. season",
+        "wikipediaClubTitle": "Manchester United",
+        "clubSeasonId": "manchester-united-1987-88"
+      },
+      "Newcastle United (England)": {
+        "schochasticsIdent": "Newcastle United (England)",
+        "clubDisplayName": "Newcastle United",
+        "wikipediaSeasonTitle": "1987–88 Newcastle United F.C. season",
+        "wikipediaClubTitle": "Newcastle United",
+        "clubSeasonId": "newcastle-united-1987-88"
+      },
+      "Norwich City (England)": {
+        "schochasticsIdent": "Norwich City (England)",
+        "clubDisplayName": "Norwich City",
+        "wikipediaSeasonTitle": "1987–88 Norwich City F.C. season",
+        "wikipediaClubTitle": "Norwich City",
+        "clubSeasonId": "norwich-city-1987-88"
+      },
+      "Nottingham Forest (England)": {
+        "schochasticsIdent": "Nottingham Forest (England)",
+        "clubDisplayName": "Nottingham Forest",
+        "wikipediaSeasonTitle": "1987–88 Nottingham Forest F.C. season",
+        "wikipediaClubTitle": "Nottingham Forest",
+        "clubSeasonId": "nottingham-forest-1987-88"
+      },
+      "Queens Park Rangers (England)": {
+        "schochasticsIdent": "Queens Park Rangers (England)",
+        "clubDisplayName": "Queens Park Rangers",
+        "wikipediaSeasonTitle": "1987–88 Queens Park Rangers F.C. season",
+        "wikipediaClubTitle": "Queens Park Rangers",
+        "clubSeasonId": "queens-park-rangers-1987-88"
+      },
+      "Southampton (England)": {
+        "schochasticsIdent": "Southampton (England)",
+        "clubDisplayName": "Southampton",
+        "wikipediaSeasonTitle": "1987–88 Southampton F.C. season",
+        "wikipediaClubTitle": "Southampton",
+        "clubSeasonId": "southampton-1987-88"
+      },
+      "West Ham United (England)": {
+        "schochasticsIdent": "West Ham United (England)",
+        "clubDisplayName": "West Ham United",
+        "wikipediaSeasonTitle": "1987–88 West Ham United F.C. season",
+        "wikipediaClubTitle": "West Ham United",
+        "clubSeasonId": "west-ham-united-1987-88"
+      },
+      "Wimbledon (England)": {
+        "schochasticsIdent": "Wimbledon (England)",
+        "clubDisplayName": "Wimbledon",
+        "wikipediaSeasonTitle": "1987–88 Wimbledon F.C. season",
+        "wikipediaClubTitle": "Wimbledon",
+        "clubSeasonId": "wimbledon-1987-88"
+      }
+    },
+    "esp-la-liga-2008-09": {
+      "Atlético Madrid (Spain)": {
+        "schochasticsIdent": "Atlético Madrid (Spain)",
+        "clubDisplayName": "Atlético Madrid",
+        "wikipediaSeasonTitle": "2008–09 Atlético Madrid season",
+        "wikipediaClubTitle": "Atlético Madrid",
+        "clubSeasonId": "atletico-madrid-2008-09"
+      },
+      "FC Barcelona (Spain)": {
+        "schochasticsIdent": "FC Barcelona (Spain)",
+        "clubDisplayName": "FC Barcelona",
+        "wikipediaSeasonTitle": "2008–09 FC Barcelona season",
+        "wikipediaClubTitle": "Barcelona",
+        "clubSeasonId": "fc-barcelona-2008-09"
+      },
+      "Real Betis (Spain)": {
+        "schochasticsIdent": "Real Betis (Spain)",
+        "clubDisplayName": "Real Betis",
+        "wikipediaSeasonTitle": "2008–09 Real Betis season",
+        "wikipediaClubTitle": "Betis",
+        "clubSeasonId": "real-betis-2008-09"
+      },
+      "Real Madrid (Spain)": {
+        "schochasticsIdent": "Real Madrid (Spain)",
+        "clubDisplayName": "Real Madrid",
+        "wikipediaSeasonTitle": "2008–09 Real Madrid CF season",
+        "wikipediaClubTitle": "Real Madrid",
+        "clubSeasonId": "real-madrid-2008-09"
+      },
+      "Ud Almeria (Spain)": {
+        "schochasticsIdent": "Ud Almeria (Spain)",
+        "clubDisplayName": "Ud Almeria",
+        "wikipediaSeasonTitle": "2008–09 UD Almería season",
+        "wikipediaClubTitle": "Almería",
+        "clubSeasonId": "ud-almeria-2008-09"
+      },
+      "Valencia (Spain)": {
+        "schochasticsIdent": "Valencia (Spain)",
+        "clubDisplayName": "Valencia",
+        "wikipediaSeasonTitle": "2008–09 Valencia CF season",
+        "wikipediaClubTitle": "Valencia",
+        "clubSeasonId": "valencia-2008-09"
+      },
+      "Villarreal (Spain)": {
+        "schochasticsIdent": "Villarreal (Spain)",
+        "clubDisplayName": "Villarreal",
+        "wikipediaSeasonTitle": "2008–09 Villarreal CF season",
+        "wikipediaClubTitle": "Villarreal",
+        "clubSeasonId": "villarreal-2008-09"
+      }
+    },
+    "eng-premier-league-1998-99": {
+      "Aston Villa (England)": {
+        "schochasticsIdent": "Aston Villa (England)",
+        "clubDisplayName": "Aston Villa",
+        "wikipediaSeasonTitle": "1998–99 Aston Villa F.C. season",
+        "wikipediaClubTitle": "Aston Villa",
+        "clubSeasonId": "aston-villa-1998-99"
+      },
+      "Blackburn Rovers (England)": {
+        "schochasticsIdent": "Blackburn Rovers (England)",
+        "clubDisplayName": "Blackburn Rovers",
+        "wikipediaSeasonTitle": "1998–99 Blackburn Rovers F.C. season",
+        "wikipediaClubTitle": "Blackburn Rovers",
+        "clubSeasonId": "blackburn-rovers-1998-99"
+      },
+      "Charlton Athletic (England)": {
+        "schochasticsIdent": "Charlton Athletic (England)",
+        "clubDisplayName": "Charlton Athletic",
+        "wikipediaSeasonTitle": "1998–99 Charlton Athletic F.C. season",
+        "wikipediaClubTitle": "Charlton Athletic",
+        "clubSeasonId": "charlton-athletic-1998-99"
+      },
+      "Chelsea (England)": {
+        "schochasticsIdent": "Chelsea (England)",
+        "clubDisplayName": "Chelsea",
+        "wikipediaSeasonTitle": "1998–99 Chelsea F.C. season",
+        "wikipediaClubTitle": "Chelsea",
+        "clubSeasonId": "chelsea-1998-99"
+      },
+      "Coventry City (England)": {
+        "schochasticsIdent": "Coventry City (England)",
+        "clubDisplayName": "Coventry City",
+        "wikipediaSeasonTitle": "1998–99 Coventry City F.C. season",
+        "wikipediaClubTitle": "Coventry City",
+        "clubSeasonId": "coventry-city-1998-99"
+      },
+      "Derby County (England)": {
+        "schochasticsIdent": "Derby County (England)",
+        "clubDisplayName": "Derby County",
+        "wikipediaSeasonTitle": "1998–99 Derby County F.C. season",
+        "wikipediaClubTitle": "Derby County",
+        "clubSeasonId": "derby-county-1998-99"
+      },
+      "Everton (England)": {
+        "schochasticsIdent": "Everton (England)",
+        "clubDisplayName": "Everton",
+        "wikipediaSeasonTitle": "1998–99 Everton F.C. season",
+        "wikipediaClubTitle": "Everton",
+        "clubSeasonId": "everton-1998-99"
+      },
+      "Leeds United (England)": {
+        "schochasticsIdent": "Leeds United (England)",
+        "clubDisplayName": "Leeds United",
+        "wikipediaSeasonTitle": "1998–99 Leeds United A.F.C. season",
+        "wikipediaClubTitle": "Leeds United",
+        "clubSeasonId": "leeds-united-1998-99"
+      },
+      "Leicester City (England)": {
+        "schochasticsIdent": "Leicester City (England)",
+        "clubDisplayName": "Leicester City",
+        "wikipediaSeasonTitle": "1998–99 Leicester City F.C. season",
+        "wikipediaClubTitle": "Leicester City",
+        "clubSeasonId": "leicester-city-1998-99"
+      },
+      "Liverpool (England)": {
+        "schochasticsIdent": "Liverpool (England)",
+        "clubDisplayName": "Liverpool",
+        "wikipediaSeasonTitle": "1998–99 Liverpool F.C. season",
+        "wikipediaClubTitle": "Liverpool",
+        "clubSeasonId": "liverpool-1998-99"
+      },
+      "Manchester United (England)": {
+        "schochasticsIdent": "Manchester United (England)",
+        "clubDisplayName": "Manchester United",
+        "wikipediaSeasonTitle": "1998–99 Manchester United F.C. season",
+        "wikipediaClubTitle": "Manchester United",
+        "clubSeasonId": "manchester-united-1998-99"
+      },
+      "Newcastle United (England)": {
+        "schochasticsIdent": "Newcastle United (England)",
+        "clubDisplayName": "Newcastle United",
+        "wikipediaSeasonTitle": "1998–99 Newcastle United F.C. season",
+        "wikipediaClubTitle": "Newcastle United",
+        "clubSeasonId": "newcastle-united-1998-99"
+      },
+      "Nottingham Forest (England)": {
+        "schochasticsIdent": "Nottingham Forest (England)",
+        "clubDisplayName": "Nottingham Forest",
+        "wikipediaSeasonTitle": "1998–99 Nottingham Forest F.C. season",
+        "wikipediaClubTitle": "Nottingham Forest",
+        "clubSeasonId": "nottingham-forest-1998-99"
+      },
+      "Sheffield Wednesday (England)": {
+        "schochasticsIdent": "Sheffield Wednesday (England)",
+        "clubDisplayName": "Sheffield Wednesday",
+        "wikipediaSeasonTitle": "1998–99 Sheffield Wednesday F.C. season",
+        "wikipediaClubTitle": "Sheffield Wednesday",
+        "clubSeasonId": "sheffield-wednesday-1998-99"
+      },
+      "Southampton (England)": {
+        "schochasticsIdent": "Southampton (England)",
+        "clubDisplayName": "Southampton",
+        "wikipediaSeasonTitle": "1998–99 Southampton F.C. season",
+        "wikipediaClubTitle": "Southampton",
+        "clubSeasonId": "southampton-1998-99"
+      },
+      "Tottenham Hotspur (England)": {
+        "schochasticsIdent": "Tottenham Hotspur (England)",
+        "clubDisplayName": "Tottenham Hotspur",
+        "wikipediaSeasonTitle": "1998–99 Tottenham Hotspur F.C. season",
+        "wikipediaClubTitle": "Tottenham Hotspur",
+        "clubSeasonId": "tottenham-hotspur-1998-99"
+      },
+      "West Ham United (England)": {
+        "schochasticsIdent": "West Ham United (England)",
+        "clubDisplayName": "West Ham United",
+        "wikipediaSeasonTitle": "1998–99 West Ham United F.C. season",
+        "wikipediaClubTitle": "West Ham United",
+        "clubSeasonId": "west-ham-united-1998-99"
+      }
+    },
+    "esp-la-liga-2015-16": {
+      "Atlético Madrid (Spain)": {
+        "schochasticsIdent": "Atlético Madrid (Spain)",
+        "clubDisplayName": "Atlético Madrid",
+        "wikipediaSeasonTitle": "2015–16 Atlético Madrid season",
+        "wikipediaClubTitle": "Atlético Madrid",
+        "clubSeasonId": "atletico-madrid-2015-16"
+      },
+      "Celta de Vigo (Spain)": {
+        "schochasticsIdent": "Celta de Vigo (Spain)",
+        "clubDisplayName": "Celta de Vigo",
+        "wikipediaSeasonTitle": "2015–16 Celta de Vigo season",
+        "wikipediaClubTitle": "Celta Vigo",
+        "clubSeasonId": "celta-de-vigo-2015-16"
+      },
+      "FC Barcelona (Spain)": {
+        "schochasticsIdent": "FC Barcelona (Spain)",
+        "clubDisplayName": "FC Barcelona",
+        "wikipediaSeasonTitle": "2015–16 FC Barcelona season",
+        "wikipediaClubTitle": "Barcelona",
+        "clubSeasonId": "fc-barcelona-2015-16"
+      },
+      "Getafe (Spain)": {
+        "schochasticsIdent": "Getafe (Spain)",
+        "clubDisplayName": "Getafe",
+        "wikipediaSeasonTitle": "2015–16 Getafe CF season",
+        "wikipediaClubTitle": "Getafe",
+        "clubSeasonId": "getafe-2015-16"
+      },
+      "Granada CF (Spain)": {
+        "schochasticsIdent": "Granada CF (Spain)",
+        "clubDisplayName": "Granada CF",
+        "wikipediaSeasonTitle": "2015–16 Granada CF season",
+        "wikipediaClubTitle": "Granada",
+        "clubSeasonId": "granada-cf-2015-16"
+      },
+      "Levante Ud (Spain)": {
+        "schochasticsIdent": "Levante Ud (Spain)",
+        "clubDisplayName": "Levante Ud",
+        "wikipediaSeasonTitle": "2015–16 Levante UD season",
+        "wikipediaClubTitle": "Levante",
+        "clubSeasonId": "levante-ud-2015-16"
+      },
+      "Malaga CF (Spain)": {
+        "schochasticsIdent": "Malaga CF (Spain)",
+        "clubDisplayName": "Malaga CF",
+        "wikipediaSeasonTitle": "2015–16 Málaga CF season",
+        "wikipediaClubTitle": "Málaga",
+        "clubSeasonId": "malaga-cf-2015-16"
+      },
+      "Rayo Vallecano (Spain)": {
+        "schochasticsIdent": "Rayo Vallecano (Spain)",
+        "clubDisplayName": "Rayo Vallecano",
+        "wikipediaSeasonTitle": "2015–16 Rayo Vallecano season",
+        "wikipediaClubTitle": "Rayo Vallecano",
+        "clubSeasonId": "rayo-vallecano-2015-16"
+      },
+      "Real Betis (Spain)": {
+        "schochasticsIdent": "Real Betis (Spain)",
+        "clubDisplayName": "Real Betis",
+        "wikipediaSeasonTitle": "2015–16 Real Betis season",
+        "wikipediaClubTitle": "Betis",
+        "clubSeasonId": "real-betis-2015-16"
+      },
+      "Real Madrid (Spain)": {
+        "schochasticsIdent": "Real Madrid (Spain)",
+        "clubDisplayName": "Real Madrid",
+        "wikipediaSeasonTitle": "2015–16 Real Madrid CF season",
+        "wikipediaClubTitle": "Real Madrid",
+        "clubSeasonId": "real-madrid-2015-16"
+      },
+      "Real Sociedad (Spain)": {
+        "schochasticsIdent": "Real Sociedad (Spain)",
+        "clubDisplayName": "Real Sociedad",
+        "wikipediaSeasonTitle": "2015–16 Real Sociedad season",
+        "wikipediaClubTitle": "Real Sociedad",
+        "clubSeasonId": "real-sociedad-2015-16"
+      },
+      "Sd Eibar (Spain)": {
+        "schochasticsIdent": "Sd Eibar (Spain)",
+        "clubDisplayName": "Sd Eibar",
+        "wikipediaSeasonTitle": "2015–16 SD Eibar season",
+        "wikipediaClubTitle": "Eibar",
+        "clubSeasonId": "sd-eibar-2015-16"
+      },
+      "Sevilla (Spain)": {
+        "schochasticsIdent": "Sevilla (Spain)",
+        "clubDisplayName": "Sevilla",
+        "wikipediaSeasonTitle": "2015–16 Sevilla FC season",
+        "wikipediaClubTitle": "Sevilla",
+        "clubSeasonId": "sevilla-2015-16"
+      },
+      "Valencia (Spain)": {
+        "schochasticsIdent": "Valencia (Spain)",
+        "clubDisplayName": "Valencia",
+        "wikipediaSeasonTitle": "2015–16 Valencia CF season",
+        "wikipediaClubTitle": "Valencia",
+        "clubSeasonId": "valencia-2015-16"
+      },
+      "Villarreal (Spain)": {
+        "schochasticsIdent": "Villarreal (Spain)",
+        "clubDisplayName": "Villarreal",
+        "wikipediaSeasonTitle": "2015–16 Villarreal CF season",
+        "wikipediaClubTitle": "Villarreal",
+        "clubSeasonId": "villarreal-2015-16"
+      }
+    },
+    "esp-la-liga-1998-99": {
+      "Atlético Madrid (Spain)": {
+        "schochasticsIdent": "Atlético Madrid (Spain)",
+        "clubDisplayName": "Atlético Madrid",
+        "wikipediaSeasonTitle": "1998–99 Atlético Madrid season",
+        "wikipediaClubTitle": "Atlético Madrid",
+        "clubSeasonId": "atletico-madrid-1998-99"
+      },
+      "CF Extremadura (Spain)": {
+        "schochasticsIdent": "CF Extremadura (Spain)",
+        "clubDisplayName": "CF Extremadura",
+        "wikipediaSeasonTitle": "1998–99 CF Extremadura season",
+        "wikipediaClubTitle": "Extremadura",
+        "clubSeasonId": "cf-extremadura-1998-99"
+      },
+      "Celta de Vigo (Spain)": {
+        "schochasticsIdent": "Celta de Vigo (Spain)",
+        "clubDisplayName": "Celta de Vigo",
+        "wikipediaSeasonTitle": "1998–99 Celta de Vigo season",
+        "wikipediaClubTitle": "Celta Vigo",
+        "clubSeasonId": "celta-de-vigo-1998-99"
+      },
+      "Deportivo Alavés (Spain)": {
+        "schochasticsIdent": "Deportivo Alavés (Spain)",
+        "clubDisplayName": "Deportivo Alavés",
+        "wikipediaSeasonTitle": "1998–99 Deportivo Alavés season",
+        "wikipediaClubTitle": "Alavés",
+        "clubSeasonId": "deportivo-alaves-1998-99"
+      },
+      "FC Barcelona (Spain)": {
+        "schochasticsIdent": "FC Barcelona (Spain)",
+        "clubDisplayName": "FC Barcelona",
+        "wikipediaSeasonTitle": "1998–99 FC Barcelona season",
+        "wikipediaClubTitle": "Barcelona",
+        "clubSeasonId": "fc-barcelona-1998-99"
+      },
+      "Real Madrid (Spain)": {
+        "schochasticsIdent": "Real Madrid (Spain)",
+        "clubDisplayName": "Real Madrid",
+        "wikipediaSeasonTitle": "1998–99 Real Madrid CF season",
+        "wikipediaClubTitle": "Real Madrid",
+        "clubSeasonId": "real-madrid-1998-99"
+      },
+      "Real Zaragoza (Spain)": {
+        "schochasticsIdent": "Real Zaragoza (Spain)",
+        "clubDisplayName": "Real Zaragoza",
+        "wikipediaSeasonTitle": "1998–99 Real Zaragoza season",
+        "wikipediaClubTitle": "Zaragoza",
+        "clubSeasonId": "real-zaragoza-1998-99"
+      },
+      "Valencia (Spain)": {
+        "schochasticsIdent": "Valencia (Spain)",
+        "clubDisplayName": "Valencia",
+        "wikipediaSeasonTitle": "1998–99 Valencia CF season",
+        "wikipediaClubTitle": "Valencia",
+        "clubSeasonId": "valencia-1998-99"
+      }
+    }
+  }
+}

@@ -64,6 +64,470 @@
     "fra-ligue-1-1999-2000": {
       "title": "1999–2000 Division 1",
       "revisionId": 375851014
+    },
+    "atletico-madrid-2014-15": {
+      "title": "2014–15 Atlético Madrid season",
+      "revisionId": 1388300586
+    },
+    "celta-de-vigo-2014-15": {
+      "title": "2014–15 Celta de Vigo season",
+      "revisionId": 1388302114
+    },
+    "cordoba-cf-2014-15": {
+      "title": "2014–15 Córdoba CF season",
+      "revisionId": 1388302178
+    },
+    "elche-cf-2014-15": {
+      "title": "2014–15 Elche CF season",
+      "revisionId": 1388302117
+    },
+    "espanyol-2014-15": {
+      "title": "2014–15 RCD Espanyol season",
+      "revisionId": 1388764834
+    },
+    "fc-barcelona-2014-15": {
+      "title": "2014–15 FC Barcelona B season",
+      "revisionId": 1393313553
+    },
+    "getafe-2014-15": {
+      "title": "2014–15 Getafe CF season",
+      "revisionId": 1388302221
+    },
+    "granada-cf-2014-15": {
+      "title": "2014–15 Granada CF season",
+      "revisionId": 1388302228
+    },
+    "levante-ud-2014-15": {
+      "title": "2014–15 Levante UD season",
+      "revisionId": 1388302349
+    },
+    "malaga-cf-2014-15": {
+      "title": "2014–15 Málaga CF season",
+      "revisionId": 1388302174
+    },
+    "rayo-vallecano-2014-15": {
+      "title": "2014–15 Rayo Vallecano season",
+      "revisionId": 1388302100
+    },
+    "real-madrid-2014-15": {
+      "title": "2014–15 Real Madrid CF season",
+      "revisionId": 1389065910
+    },
+    "real-sociedad-2014-15": {
+      "title": "2014–15 Real Sociedad season",
+      "revisionId": 1388301983
+    },
+    "sd-eibar-2014-15": {
+      "title": "2014–15 SD Eibar season",
+      "revisionId": 1388302108
+    },
+    "sevilla-2014-15": {
+      "title": "2014–15 Sevilla FC season",
+      "revisionId": 1388302279
+    },
+    "ud-almeria-2014-15": {
+      "title": "2014–15 UD Almería season",
+      "revisionId": 1388300272
+    },
+    "valencia-2014-15": {
+      "title": "2014–15 Valencia CF season",
+      "revisionId": 1388302233
+    },
+    "villarreal-2014-15": {
+      "title": "2014–15 Villarreal CF season",
+      "revisionId": 1388302267
+    },
+    "aston-villa-1998-99": {
+      "title": "1998–99 Aston Villa F.C. season",
+      "revisionId": 1390632081
+    },
+    "blackburn-rovers-1998-99": {
+      "title": "1998–99 Blackburn Rovers F.C. season",
+      "revisionId": 1393185756
+    },
+    "charlton-athletic-1998-99": {
+      "title": "1998–99 Charlton Athletic F.C. season",
+      "revisionId": 1388261569
+    },
+    "chelsea-1998-99": {
+      "title": "1998–99 Chelsea F.C. season",
+      "revisionId": 1388243333
+    },
+    "coventry-city-1998-99": {
+      "title": "1998–99 Coventry City F.C. season",
+      "revisionId": 1388260031
+    },
+    "derby-county-1998-99": {
+      "title": "1998–99 Derby County F.C. season",
+      "revisionId": 1388261516
+    },
+    "everton-1998-99": {
+      "title": "1998–99 Everton F.C. season",
+      "revisionId": 1388259920
+    },
+    "leeds-united-1998-99": {
+      "title": "1998–99 Leeds United A.F.C. season",
+      "revisionId": 1391330155
+    },
+    "leicester-city-1998-99": {
+      "title": "1998–99 Leicester City F.C. season",
+      "revisionId": 1388260430
+    },
+    "liverpool-1998-99": {
+      "title": "1998–99 Liverpool F.C. season",
+      "revisionId": 1390982573
+    },
+    "newcastle-united-1998-99": {
+      "title": "1998–99 Newcastle United F.C. season",
+      "revisionId": 1388258589
+    },
+    "nottingham-forest-1998-99": {
+      "title": "1998–99 Nottingham Forest F.C. season",
+      "revisionId": 1388260387
+    },
+    "sheffield-wednesday-1998-99": {
+      "title": "1998–99 Sheffield Wednesday F.C. season",
+      "revisionId": 1388245475
+    },
+    "southampton-1998-99": {
+      "title": "1998–99 Southampton F.C. season",
+      "revisionId": 1391930334
+    },
+    "tottenham-hotspur-1998-99": {
+      "title": "1998–99 Tottenham Hotspur F.C. season",
+      "revisionId": 1388259962
+    },
+    "west-ham-united-1998-99": {
+      "title": "1998–99 West Ham United F.C. season",
+      "revisionId": 1388239838
+    },
+    "eng-premier-league-2003-04": {
+      "title": "2003–04 FA Premier League",
+      "revisionId": 1391230995
+    },
+    "aston-villa-2003-04": {
+      "title": "2003–04 Aston Villa F.C. season",
+      "revisionId": 1388256625
+    },
+    "birmingham-city-2003-04": {
+      "title": "2003–04 Birmingham City F.C. season",
+      "revisionId": 1388244291
+    },
+    "blackburn-rovers-2003-04": {
+      "title": "2003–04 Blackburn Rovers F.C. season",
+      "revisionId": 1389980198
+    },
+    "bolton-wanderers-2003-04": {
+      "title": "2003–04 Bolton Wanderers F.C. season",
+      "revisionId": 1388251899
+    },
+    "charlton-athletic-2003-04": {
+      "title": "2003–04 Charlton Athletic F.C. season",
+      "revisionId": 1388259848
+    },
+    "chelsea-2003-04": {
+      "title": "2003–04 Chelsea F.C. season",
+      "revisionId": 1388240942
+    },
+    "everton-2003-04": {
+      "title": "2003–04 Everton F.C. season",
+      "revisionId": 1388261825
+    },
+    "fulham-2003-04": {
+      "title": "2003–04 Fulham F.C. season",
+      "revisionId": 1388243263
+    },
+    "leeds-united-2003-04": {
+      "title": "2003–04 Leeds United A.F.C. season",
+      "revisionId": 1391327330
+    },
+    "leicester-city-2003-04": {
+      "title": "2003–04 Leicester City F.C. season",
+      "revisionId": 1388258292
+    },
+    "liverpool-2003-04": {
+      "title": "2003–04 Liverpool F.C. season",
+      "revisionId": 1388254195
+    },
+    "manchester-city-2003-04": {
+      "title": "2003–04 Manchester City F.C. season",
+      "revisionId": 1388254961
+    },
+    "manchester-united-2003-04": {
+      "title": "2003–04 Manchester United F.C. season",
+      "revisionId": 1388241233
+    },
+    "newcastle-united-2003-04": {
+      "title": "2003–04 Newcastle United F.C. season",
+      "revisionId": 1388258439
+    },
+    "southampton-2003-04": {
+      "title": "2003–04 Southampton F.C. season",
+      "revisionId": 1388259556
+    },
+    "tottenham-hotspur-2003-04": {
+      "title": "2003–04 Tottenham Hotspur F.C. season",
+      "revisionId": 1388259737
+    },
+    "wolverhampton-wanderers-2003-04": {
+      "title": "2003–04 Wolverhampton Wanderers F.C. season",
+      "revisionId": 1388256486
+    },
+    "eng-first-division-1987-88": {
+      "title": "1987–88 Football League",
+      "revisionId": 1392071402
+    },
+    "chelsea-1987-88": {
+      "title": "1987–88 Chelsea F.C. season",
+      "revisionId": 1388489790
+    },
+    "derby-county-1987-88": {
+      "title": "List of Derby County F.C. seasons",
+      "revisionId": 1379052051
+    },
+    "everton-1987-88": {
+      "title": "1987–88 Everton F.C. season",
+      "revisionId": 1388305777
+    },
+    "liverpool-1987-88": {
+      "title": "1987–88 Liverpool F.C. season",
+      "revisionId": 1388258426
+    },
+    "luton-town-1987-88": {
+      "title": "1987–88 Luton Town F.C. season",
+      "revisionId": 1388249695
+    },
+    "manchester-united-1987-88": {
+      "title": "1987–88 Manchester United F.C. season",
+      "revisionId": 1389801776
+    },
+    "newcastle-united-1987-88": {
+      "title": "1987–88 Newcastle United F.C. season",
+      "revisionId": 1388259384
+    },
+    "norwich-city-1987-88": {
+      "title": "1987–88 Norwich City F.C. season",
+      "revisionId": 1388491524
+    },
+    "nottingham-forest-1987-88": {
+      "title": "1987–88 Nottingham Forest F.C. season",
+      "revisionId": 1388502876
+    },
+    "queens-park-rangers-1987-88": {
+      "title": "1987–88 Queens Park Rangers F.C. season",
+      "revisionId": 1388465013
+    },
+    "southampton-1987-88": {
+      "title": "1987–88 Southampton F.C. season",
+      "revisionId": 1388510556
+    },
+    "west-ham-united-1987-88": {
+      "title": "1987–88 West Ham United F.C. season",
+      "revisionId": 1388239869
+    },
+    "wimbledon-1987-88": {
+      "title": "1987–88 Wimbledon F.C. season",
+      "revisionId": 1388273832
+    },
+    "atletico-madrid-2015-16": {
+      "title": "2015–16 Atlético Madrid season",
+      "revisionId": 1390047957
+    },
+    "celta-de-vigo-2015-16": {
+      "title": "2015–16 Celta de Vigo season",
+      "revisionId": 1388308563
+    },
+    "espanyol-2015-16": {
+      "title": "2015–16 RCD Espanyol season",
+      "revisionId": 1388764911
+    },
+    "fc-barcelona-2015-16": {
+      "title": "2015–16 FC Barcelona season",
+      "revisionId": 1393341704
+    },
+    "getafe-2015-16": {
+      "title": "2015–16 Getafe CF season",
+      "revisionId": 1388309319
+    },
+    "granada-cf-2015-16": {
+      "title": "2015–16 Granada CF season",
+      "revisionId": 1388308571
+    },
+    "las-palmas-2015-16": {
+      "title": "2015–16 UD Las Palmas season",
+      "revisionId": 1388308549
+    },
+    "levante-ud-2015-16": {
+      "title": "2015–16 Levante UD season",
+      "revisionId": 1388741165
+    },
+    "malaga-cf-2015-16": {
+      "title": "2015–16 Málaga CF season",
+      "revisionId": 1388309302
+    },
+    "rayo-vallecano-2015-16": {
+      "title": "2015–16 Rayo Vallecano season",
+      "revisionId": 1388309742
+    },
+    "real-betis-2015-16": {
+      "title": "2015–16 Real Betis season",
+      "revisionId": 1388309310
+    },
+    "real-madrid-2015-16": {
+      "title": "2015–16 Real Madrid CF season",
+      "revisionId": 1388305916
+    },
+    "real-sociedad-2015-16": {
+      "title": "2015–16 Real Sociedad season",
+      "revisionId": 1388308240
+    },
+    "sd-eibar-2015-16": {
+      "title": "2015–16 SD Eibar season",
+      "revisionId": 1388308578
+    },
+    "sevilla-2015-16": {
+      "title": "2015–16 Sevilla FC season",
+      "revisionId": 1392932323
+    },
+    "valencia-2015-16": {
+      "title": "2015–16 Valencia CF season",
+      "revisionId": 1388741148
+    },
+    "villarreal-2015-16": {
+      "title": "2015–16 Villarreal CF season",
+      "revisionId": 1388309160
+    },
+    "it-serie-a-2003-04": {
+      "title": "2003–04 Serie A",
+      "revisionId": 1391231840
+    },
+    "ac-perugia-calcio-2003-04": {
+      "title": "2003–04 AC Perugia season",
+      "revisionId": 1388257835
+    },
+    "ancona-calcio-2003-04": {
+      "title": "2003–04 Ancona Calcio season",
+      "revisionId": 1388296367
+    },
+    "brescia-calcio-2003-04": {
+      "title": "2003–04 Brescia Calcio season",
+      "revisionId": 1388286756
+    },
+    "inter-2003-04": {
+      "title": "2003–04 Inter Milan season",
+      "revisionId": 1388257868
+    },
+    "juventus-fc-2003-04": {
+      "title": "2003–04 Juventus FC season",
+      "revisionId": 1388257793
+    },
+    "lazio-2003-04": {
+      "title": "2003–04 SS Lazio season",
+      "revisionId": 1388255731
+    },
+    "lecce-2003-04": {
+      "title": "2003–04 US Lecce season",
+      "revisionId": 1388296469
+    },
+    "milan-2003-04": {
+      "title": "2003–04 AC Milan season",
+      "revisionId": 1388257814
+    },
+    "parma-2003-04": {
+      "title": "2003–04 Parma AC season",
+      "revisionId": 1388257942
+    },
+    "reggina-calcio-2003-04": {
+      "title": "2003–04 Reggina Calcio season",
+      "revisionId": 1388259778
+    },
+    "roma-2003-04": {
+      "title": "2003–04 AS Roma season",
+      "revisionId": 1388257823
+    },
+    "sampdoria-2003-04": {
+      "title": "2003–04 UC Sampdoria season",
+      "revisionId": 1388259483
+    },
+    "udinese-2003-04": {
+      "title": "2003–04 Udinese Calcio season",
+      "revisionId": 1388286650
+    },
+    "esp-la-liga-2008-09": {
+      "title": "2008–09 La Liga",
+      "revisionId": 1391241270
+    },
+    "atletico-madrid-2008-09": {
+      "title": "2008–09 Atlético Madrid season",
+      "revisionId": 1388264926
+    },
+    "espanyol-2008-09": {
+      "title": "2008–09 RCD Espanyol season",
+      "revisionId": 1388761088
+    },
+    "real-betis-2008-09": {
+      "title": "2008–09 Real Betis season",
+      "revisionId": 1388491016
+    },
+    "real-madrid-2008-09": {
+      "title": "2008–09 Real Madrid CF season",
+      "revisionId": 1388244004
+    },
+    "ud-almeria-2008-09": {
+      "title": "2008–09 UD Almería season",
+      "revisionId": 1388482652
+    },
+    "valencia-2008-09": {
+      "title": "2008–09 Valencia CF season",
+      "revisionId": 1388247821
+    },
+    "villarreal-2008-09": {
+      "title": "2008–09 Villarreal CF season",
+      "revisionId": 1388482776
+    },
+    "esp-la-liga-1998-99": {
+      "title": "1998–99 La Liga",
+      "revisionId": 1391233766
+    },
+    "atletico-madrid-1998-99": {
+      "title": "1998–99 Atlético Madrid season",
+      "revisionId": 1388448123
+    },
+    "cf-extremadura-1998-99": {
+      "title": "1998–99 CF Extremadura season",
+      "revisionId": 1388291583
+    },
+    "celta-de-vigo-1998-99": {
+      "title": "1998–99 Celta de Vigo season",
+      "revisionId": 1388551562
+    },
+    "deportivo-alaves-1998-99": {
+      "title": "1998–99 Deportivo Alavés season",
+      "revisionId": 1388485623
+    },
+    "espanyol-1998-99": {
+      "title": "1998–99 RCD Espanyol season",
+      "revisionId": 1388504851
+    },
+    "fc-barcelona-1998-99": {
+      "title": "1998–99 FC Barcelona B season",
+      "revisionId": 1388494885
+    },
+    "mallorca-1998-99": {
+      "title": "1998–99 RCD Mallorca B season",
+      "revisionId": 1388494948
+    },
+    "real-madrid-1998-99": {
+      "title": "1998–99 Real Madrid CF season",
+      "revisionId": 1389370662
+    },
+    "real-zaragoza-1998-99": {
+      "title": "1998–99 Real Zaragoza season",
+      "revisionId": 1388494702
+    },
+    "valencia-1998-99": {
+      "title": "1998–99 Valencia CF season",
+      "revisionId": 1388264950
     }
   },
   "git": {

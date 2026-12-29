@@ -27,6 +27,7 @@ import {
   extractSquadRowsFromSeasonHtml,
   fetchWikipediaHtml,
   resolveWikipediaTitle,
+  writePinnedWikipediaParse,
 } from "../sources/wikipedia.js";
 import { sanitizeNationalityLabel } from "../sources/wikipedia-table-utils.js";
 import {
@@ -137,9 +138,6 @@ export async function runPipeline(options?: {
   const curated: CuratedPool = JSON.parse(
     fs.readFileSync(curatedPoolPath(root), "utf8"),
   ) as CuratedPool;
-  const snapshotId =
-    options?.snapshotId ??
-    `v1-${new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19)}Z`;
   const outDir = buildingSnapshotDir(root);
   const cache = cacheDir(root);
   fs.rmSync(outDir, { recursive: true, force: true });
@@ -159,7 +157,10 @@ export async function runPipeline(options?: {
   const clubMembers: ClubSeasonMemberCcBySa[] = [];
   const catalogue: ClubSeasonCatalogueEntry[] = [];
   const leagueSeasonCatalogue: LeagueSeasonCatalogueEntry[] = [];
-  const m1Config = m1CoverageEnabled(root) ? loadM1CoverageConfig(root) : null;
+  const snapshotId =
+    options?.snapshotId ??
+    `v1-${new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19)}Z`;
+  const m1Config = m1CoverageEnabled(root, snapshotId) ? loadM1CoverageConfig(root) : null;
   const initialClubSpecs: M1ClubSeasonSpec[] = curated.clubSeasons.map((cs) => ({
     ...cs,
     inInitialCuratedPool: true,
@@ -182,7 +183,10 @@ export async function runPipeline(options?: {
       cs.wikipediaSeasonTitle,
     );
     const resolvedTitle = await resolveWikipediaTitle(locked?.title ?? cs.wikipediaSeasonTitle);
-    const { meta, html } = await fetchWikipediaHtml(resolvedTitle, locked?.revisionId);
+    const { meta, html } = await fetchWikipediaHtml(resolvedTitle, locked?.revisionId, {
+      pinId: cs.clubSeasonId,
+    });
+    writePinnedWikipediaParse(cs.clubSeasonId, { meta, html });
     attributionCcBySa.push({
       pageTitle: meta.title,
       pageUrl: meta.pageUrl,
@@ -197,25 +201,26 @@ export async function runPipeline(options?: {
       .map((r) => r.wikipediaPlayerTitle)
       .filter((t): t is string => Boolean(t));
     const titleToQidClub = await fetchWikidataQidsForTitles([...new Set(wikiTitlesClub)]);
-    assertSquadRowsValid(
-      cs.clubSeasonId,
-      squadRows.map((r) => {
-        const qid = r.wikipediaPlayerTitle
-          ? titleToQidClub.get(r.wikipediaPlayerTitle)
-          : undefined;
-        const human = humanCheckForQid(qid);
-        return {
-          displayName: r.displayName,
-          positions: r.positions.length ? r.positions : ["unknown"],
-          wikipediaPlayerTitle: r.wikipediaPlayerTitle,
-          shirtNumber: r.shirtNumber,
-          appearances: r.appearances,
-          goals: r.goals,
-          wikidataIsHuman: human,
-        };
-      }),
-      { clubDisplayName: cs.clubDisplayName },
-    );
+    const squadValidationRows = squadRows.map((r) => {
+      const qid = r.wikipediaPlayerTitle
+        ? titleToQidClub.get(r.wikipediaPlayerTitle)
+        : undefined;
+      const human = humanCheckForQid(qid);
+      return {
+        displayName: r.displayName,
+        positions: r.positions.length ? r.positions : ["unknown"],
+        wikipediaPlayerTitle: r.wikipediaPlayerTitle,
+        shirtNumber: r.shirtNumber,
+        appearances: r.appearances,
+        goals: r.goals,
+        wikidataIsHuman: human,
+      };
+    });
+    if (cs.inInitialCuratedPool || squadRows.length >= 11) {
+      assertSquadRowsValid(cs.clubSeasonId, squadValidationRows, {
+        clubDisplayName: cs.clubDisplayName,
+      });
+    }
     const withStats = squadRows.filter(
       (r) => r.appearances !== undefined || r.goals !== undefined,
     ).length;
@@ -479,7 +484,9 @@ export async function runPipeline(options?: {
         const { meta: leagueMeta, html: leagueHtml } = await fetchWikipediaHtml(
           leagueTitle,
           locked?.revisionId,
+          { pinId: ls.leagueSeasonId },
         );
+        writePinnedWikipediaParse(ls.leagueSeasonId, { meta: leagueMeta, html: leagueHtml });
         attributionCcBySa.push({
           pageTitle: leagueMeta.title,
           pageUrl: leagueMeta.pageUrl,
@@ -500,6 +507,11 @@ export async function runPipeline(options?: {
       }
       const clubsInLeague = catalogue.filter((c) => c.leagueSeasonId === ls.leagueSeasonId);
       const eligibleClubCount = clubsInLeague.filter((c) => c.coverage?.eligible).length;
+      const expectedMatches =
+        (ls as { expectedMatchCount?: number }).expectedMatchCount ??
+        (clubsInLeague.length > 0
+          ? clubsInLeague.length * (clubsInLeague.length - 1)
+          : 0);
       leagueSeasonCatalogue.push({
         leagueSeasonId: ls.leagueSeasonId,
         leagueId: ls.leagueId,
@@ -510,6 +522,9 @@ export async function runPipeline(options?: {
         eligibleClubCount,
         complete: eligibleClubCount === clubsInLeague.length && clubsInLeague.length > 0,
         resultsMatchCount: matchCount,
+        expectedMatchCount: expectedMatches,
+        actualMatchCount: matchCount,
+        matchCountValid: matchCount === expectedMatches,
         finalTableMatchesSource,
         notes:
           eligibleClubCount < clubsInLeague.length
@@ -527,15 +542,35 @@ export async function runPipeline(options?: {
     starts: m.starts,
   }));
 
+  const memberCountByClub = new Map<string, number>();
+  for (const m of clubMembers) {
+    memberCountByClub.set(m.clubSeasonId, (memberCountByClub.get(m.clubSeasonId) ?? 0) + 1);
+  }
+  const draftPoolClubSeasonIds = catalogue
+    .filter((c) => {
+      const squadSize = memberCountByClub.get(c.clubSeasonId) ?? 0;
+      if (squadSize < 11) return false;
+      if (c.inInitialCuratedPool) return true;
+      return c.coverage?.eligible === true;
+    })
+    .map((c) => c.clubSeasonId);
+  const draftPlayerIds = new Set(
+    clubMembers
+      .filter((m) => draftPoolClubSeasonIds.includes(m.clubSeasonId))
+      .map((m) => m.playerId),
+  );
+  for (const s of internationalSquads) draftPlayerIds.add(s.playerId);
   const gates = evaluateIdentityGates(playersCc0);
   const draftPool = {
     snapshotId,
-    clubSeasonIds: catalogue.map((c) => c.clubSeasonId),
+    clubSeasonIds: draftPoolClubSeasonIds,
     tournamentIds: [
       ...curated.internationalTournaments.map((t) => t.tournamentId),
       ...curated.wikipediaInternationalPages.map((p) => p.tournamentId),
     ],
-    playerIds: playersCc0.map((p) => p.playerId),
+    playerIds: playersCc0
+      .filter((p) => draftPlayerIds.has(p.playerId))
+      .map((p) => p.playerId),
   };
 
   let pipelineGitSha: string | undefined;

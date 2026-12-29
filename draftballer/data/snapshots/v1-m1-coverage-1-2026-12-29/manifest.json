@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "v1-m1-coverage-1-2026-12-29",
+  "builtAt": "2026-12-29T23:24:21.307Z",
+  "pipelineGitSha": "9bb1c9733158a96216952e2f09391460b29ea123",
+  "curatedPoolId": "well-known-v1",
+  "sources": [
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "licence": "CC0",
+      "url": "https://www.wikidata.org/",
+      "retrievalMethod": "SPARQL over HTTPS"
+    },
+    {
+      "id": "wikipedia-en",
+      "name": "English Wikipedia",
+      "licence": "CC-BY-SA-4.0",
+      "url": "https://en.wikipedia.org/",
+      "retrievalMethod": "MediaWiki API action=parse"
+    },
+    {
+      "id": "openfootball-worldcup",
+      "name": "openfootball worldcup",
+      "licence": "CC0",
+      "url": "https://github.com/openfootball/worldcup",
+      "retrievalMethod": "shallow git clone"
+    },
+    {
+      "id": "martj42-international",
+      "name": "martj42 international_results",
+      "licence": "CC0",
+      "url": "https://github.com/martj42/international_results",
+      "retrievalMethod": "shallow git clone"
+    },
+    {
+      "id": "schochastics-football-data",
+      "name": "schochastics football-data",
+      "licence": "ODC-BY",
+      "url": "https://github.com/schochastics/football-data",
+      "retrievalMethod": "shallow git clone"
+    }
+  ],
+  "forbiddenSourcePatterns": [
+    "transfermarkt",
+    "sofifa",
+    "statsbomb",
+    "ea_fc",
+    "ea-fc",
+    "fbref",
+    "player-scores",
+    "eafc26"
+  ],
+  "rowCounts": {
+    "playersCc0": 3629,
+    "clubSeasonMembersCcBySa": 2726,
+    "clubSeasonCatalogue": 89,
+    "leagueSeasonCatalogue": 6,
+    "internationalSquads": 1515,
+    "martj42ResultsRows": 50093,
+    "schochasticsMatchCsvFiles": 1,
+    "clubNationalityNullBeforeWikidata": 1354,
+    "clubNationalityNullAfterWikidata": 1223,
+    "clubMembersMissingWikidataQid": 2239
+  },
+  "gates": {
+    "maxBlankNameRate": 0,
+    "maxMissingCountryRate": 0,
+    "blankNameRate": 0,
+    "missingCountryRate": 0,
+    "passed": true
+  }
+}

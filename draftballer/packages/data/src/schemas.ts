@@ -109,6 +109,9 @@ export const LeagueSeasonCatalogueEntrySchema = z.object({
   complete: z.boolean(),
   resultsMatchCount: z.number().int().nonnegative(),
   finalTableMatchesSource: z.boolean(),
+  expectedMatchCount: z.number().int().nonnegative().optional(),
+  actualMatchCount: z.number().int().nonnegative().optional(),
+  matchCountValid: z.boolean().optional(),
   notes: z.string().optional(),
 });
 

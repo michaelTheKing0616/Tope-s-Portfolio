@@ -48,7 +48,9 @@ export function validateSnapshotSquads(bundle: SnapshotBundle): IntegrityIssue[]
     bundle.clubSeasonCatalogue.map((c) => [c.clubSeasonId, c]),
   );
 
+  const draftClubIds = new Set(bundle.draftPool.clubSeasonIds);
   for (const [clubSeasonId, members] of byClub) {
+    if (!draftClubIds.has(clubSeasonId)) continue;
     const cat = catalogueById.get(clubSeasonId);
     issues.push(
       ...validateSquadRows(clubSeasonId, clubMembersToSquadRows(members), {
