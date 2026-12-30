@@ -1,0 +1,1852 @@
+{
+  "rows": [
+    {
+      "displayName": "Alexandre Pato",
+      "wikipediaPlayerTitle": "Alexandre Pato",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Brazil",
+      "age": 1989,
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "leagueAppearances": 2,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Asmir Begović",
+      "wikipediaPlayerTitle": "Asmir Begović",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Bosnia and Herzegovina",
+      "age": 1987,
+      "appearances": 25,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "leagueAppearances": 17,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 17,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Baba Rahman",
+      "wikipediaPlayerTitle": "Baba Rahman",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Ghana",
+      "age": 1994,
+      "appearances": 23,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "leagueAppearances": 15,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 15,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 23,
+          "substituteAppearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Bertrand Traoré",
+      "wikipediaPlayerTitle": "Bertrand Traoré",
+      "shirtNumber": 14,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Burkina Faso",
+      "age": 1995,
+      "appearances": 16,
+      "substituteAppearances": 12,
+      "goals": 4,
+      "leagueAppearances": 10,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 16,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 10,
+          "substituteAppearances": 6,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "substituteAppearances": 3,
+          "goals": 2
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 2,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 16,
+          "substituteAppearances": 12,
+          "goals": 4
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Bradley Collins",
+      "wikipediaPlayerTitle": "Bradley Collins",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Branislav Ivanović",
+      "wikipediaPlayerTitle": "Branislav Ivanović",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Serbia",
+      "age": 1984,
+      "appearances": 43,
+      "goals": 2,
+      "leagueAppearances": 33,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 33,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 43,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "César Azpilicueta",
+      "wikipediaPlayerTitle": "César Azpilicueta",
+      "shirtNumber": 28,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "age": 1989,
+      "appearances": 49,
+      "substituteAppearances": 1,
+      "goals": 2,
+      "leagueAppearances": 37,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 49,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 37,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 49,
+          "substituteAppearances": 1,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Cesc Fàbregas",
+      "wikipediaPlayerTitle": "Cesc Fàbregas",
+      "shirtNumber": 4,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "age": 1987,
+      "appearances": 48,
+      "substituteAppearances": 4,
+      "goals": 6,
+      "leagueAppearances": 37,
+      "leagueGoals": 5,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 37,
+          "substituteAppearances": 4,
+          "goals": 5
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 7,
+          "goals": 1
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "substituteAppearances": 4,
+          "goals": 6
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Charlie Colkett",
+      "wikipediaPlayerTitle": "Charlie Colkett",
+      "shirtNumber": 41,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1996,
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Diego Costa",
+      "wikipediaPlayerTitle": "Diego Costa",
+      "shirtNumber": 19,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "age": 1988,
+      "appearances": 40,
+      "substituteAppearances": 2,
+      "goals": 16,
+      "leagueAppearances": 28,
+      "leagueGoals": 12,
+      "allCompetitionAppearances": 40,
+      "allCompetitionGoals": 16,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 28,
+          "substituteAppearances": 1,
+          "goals": 12
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 2
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 8,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 40,
+          "substituteAppearances": 2,
+          "goals": 16
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Eden Hazard",
+      "wikipediaPlayerTitle": "Eden Hazard",
+      "shirtNumber": 10,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Belgium",
+      "age": 1991,
+      "appearances": 43,
+      "substituteAppearances": 8,
+      "goals": 6,
+      "leagueAppearances": 31,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 31,
+          "substituteAppearances": 6,
+          "goals": 4
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 8,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 43,
+          "substituteAppearances": 8,
+          "goals": 6
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Fankaty Dabo",
+      "wikipediaPlayerTitle": "Fankaty Dabo",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Fikayo Tomori",
+      "wikipediaPlayerTitle": "Fikayo Tomori",
+      "shirtNumber": 43,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueAppearances": 1,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gary Cahill",
+      "wikipediaPlayerTitle": "Gary Cahill",
+      "shirtNumber": 24,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1985,
+      "appearances": 36,
+      "substituteAppearances": 2,
+      "goals": 4,
+      "leagueAppearances": 23,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 36,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 23,
+          "substituteAppearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 36,
+          "substituteAppearances": 2,
+          "goals": 4
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jake Clarke-Salter",
+      "wikipediaPlayerTitle": "Jake Clarke-Salter",
+      "shirtNumber": 37,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueAppearances": 1,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jamal Blackman",
+      "wikipediaPlayerTitle": "Jamal Blackman",
+      "shirtNumber": 27,
+      "positions": [
+        "GK"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John Obi Mikel",
+      "wikipediaPlayerTitle": "John Obi Mikel",
+      "shirtNumber": 12,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Nigeria",
+      "age": 1987,
+      "appearances": 33,
+      "substituteAppearances": 7,
+      "goals": 1,
+      "leagueAppearances": 25,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 25,
+          "substituteAppearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "substituteAppearances": 7,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John Terry",
+      "wikipediaPlayerTitle": "John Terry",
+      "shirtNumber": 26,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1980,
+      "appearances": 33,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "leagueAppearances": 24,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 24,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Juan Cuadrado",
+      "wikipediaPlayerTitle": "Juan Cuadrado",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueAppearances": 1,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kasey Palmer",
+      "wikipediaPlayerTitle": "Kasey Palmer",
+      "shirtNumber": 38,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1996,
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kenedy (footballer)",
+      "wikipediaPlayerTitle": "Kenedy (footballer)",
+      "shirtNumber": 16,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Brazil",
+      "age": 1996,
+      "appearances": 20,
+      "substituteAppearances": 13,
+      "goals": 2,
+      "leagueAppearances": 14,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 20,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 14,
+          "substituteAppearances": 10,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "champions league",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 20,
+          "substituteAppearances": 13,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kurt Zouma",
+      "wikipediaPlayerTitle": "Kurt Zouma",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "France",
+      "age": 1994,
+      "appearances": 32,
+      "substituteAppearances": 4,
+      "goals": 2,
+      "leagueAppearances": 23,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 32,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 23,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 6,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 32,
+          "substituteAppearances": 4,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Loïc Rémy",
+      "wikipediaPlayerTitle": "Loïc Rémy",
+      "shirtNumber": 18,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "France",
+      "age": 1987,
+      "appearances": 20,
+      "substituteAppearances": 14,
+      "goals": 3,
+      "leagueAppearances": 13,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 20,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 13,
+          "substituteAppearances": 10,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "champions league",
+          "appearances": 3,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 20,
+          "substituteAppearances": 14,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marco Amelia",
+      "wikipediaPlayerTitle": "Marco Amelia",
+      "shirtNumber": 32,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Italy",
+      "age": 1982,
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Matt Miazga",
+      "wikipediaPlayerTitle": "Matt Miazga",
+      "shirtNumber": 20,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "United States",
+      "age": 1995,
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mitchell Beeney",
+      "wikipediaPlayerTitle": "Mitchell Beeney",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nemanja Matić",
+      "wikipediaPlayerTitle": "Nemanja Matić",
+      "shirtNumber": 21,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Serbia",
+      "age": 1988,
+      "appearances": 43,
+      "substituteAppearances": 8,
+      "goals": 2,
+      "leagueAppearances": 33,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 33,
+          "substituteAppearances": 5,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 43,
+          "substituteAppearances": 8,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ola Aina",
+      "wikipediaPlayerTitle": "Ola Aina",
+      "shirtNumber": 34,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1996,
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Oscar (footballer, born 1991)",
+      "wikipediaPlayerTitle": "Oscar (footballer, born 1991)",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Brazil",
+      "age": 1991,
+      "appearances": 40,
+      "substituteAppearances": 12,
+      "goals": 9,
+      "leagueAppearances": 27,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 40,
+      "allCompetitionGoals": 9,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 27,
+          "substituteAppearances": 7,
+          "goals": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 3
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 7,
+          "substituteAppearances": 3,
+          "goals": 2
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 40,
+          "substituteAppearances": 12,
+          "goals": 9
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Papy Djilobodji",
+      "wikipediaPlayerTitle": "Papy Djilobodji",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Pedro (footballer, born July 1987)",
+      "wikipediaPlayerTitle": "Pedro (footballer, born July 1987)",
+      "shirtNumber": 17,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "age": 1987,
+      "appearances": 40,
+      "substituteAppearances": 10,
+      "goals": 8,
+      "leagueAppearances": 29,
+      "leagueGoals": 7,
+      "allCompetitionAppearances": 40,
+      "allCompetitionGoals": 8,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 29,
+          "substituteAppearances": 5,
+          "goals": 7
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "champions league",
+          "appearances": 6,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 40,
+          "substituteAppearances": 10,
+          "goals": 8
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Radamel Falcao",
+      "wikipediaPlayerTitle": "Radamel Falcao",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Colombia",
+      "age": 1986,
+      "appearances": 12,
+      "substituteAppearances": 10,
+      "goals": 1,
+      "leagueAppearances": 10,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 10,
+          "substituteAppearances": 9,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 12,
+          "substituteAppearances": 10,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ramires",
+      "wikipediaPlayerTitle": "Ramires",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 21,
+      "substituteAppearances": 6,
+      "goals": 3,
+      "leagueAppearances": 12,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 12,
+          "substituteAppearances": 5,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "champions league",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 21,
+          "substituteAppearances": 6,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ruben Loftus-Cheek",
+      "wikipediaPlayerTitle": "Ruben Loftus-Cheek",
+      "shirtNumber": 36,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1996,
+      "appearances": 17,
+      "substituteAppearances": 10,
+      "goals": 2,
+      "leagueAppearances": 13,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 13,
+          "substituteAppearances": 9,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "substituteAppearances": 10,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tammy Abraham",
+      "wikipediaPlayerTitle": "Tammy Abraham",
+      "shirtNumber": 42,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "appearances": 2,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 2,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Thibaut Courtois",
+      "wikipediaPlayerTitle": "Thibaut Courtois",
+      "shirtNumber": 13,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Belgium",
+      "age": 1992,
+      "appearances": 30,
+      "goals": 0,
+      "leagueAppearances": 23,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 30,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 23,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 30,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Victor Moses",
+      "wikipediaPlayerTitle": "Victor Moses",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Willian (footballer, born 1988)",
+      "wikipediaPlayerTitle": "Willian (footballer, born 1988)",
+      "shirtNumber": 22,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Brazil",
+      "age": 1988,
+      "appearances": 49,
+      "substituteAppearances": 4,
+      "goals": 11,
+      "leagueAppearances": 35,
+      "leagueGoals": 5,
+      "allCompetitionAppearances": 49,
+      "allCompetitionGoals": 11,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 35,
+          "substituteAppearances": 3,
+          "goals": 5
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 8,
+          "goals": 5
+        },
+        {
+          "competition": "community shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 49,
+          "substituteAppearances": 4,
+          "goals": 11
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

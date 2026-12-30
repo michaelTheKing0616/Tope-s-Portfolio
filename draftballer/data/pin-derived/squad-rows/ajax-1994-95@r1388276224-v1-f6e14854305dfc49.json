@@ -1,0 +1,863 @@
+{
+  "rows": [
+    {
+      "displayName": "Clarence Seedorf",
+      "wikipediaPlayerTitle": "Clarence Seedorf",
+      "shirtNumber": 20,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 48,
+      "goals": 6,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "goals": 6
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 39,
+          "substituteAppearances": 5,
+          "goals": 6
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 12,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Clyde Wijnhard",
+      "wikipediaPlayerTitle": "Clyde Wijnhard",
+      "positions": [
+        "FW"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Danny Blind",
+      "wikipediaPlayerTitle": "Danny Blind",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 46,
+      "goals": 5,
+      "allCompetitionAppearances": 46,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 46,
+          "goals": 5
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 34,
+          "goals": 5
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 10,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Edgar Davids",
+      "wikipediaPlayerTitle": "Edgar Davids",
+      "shirtNumber": 22,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 30,
+      "goals": 6,
+      "allCompetitionAppearances": 30,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 30,
+          "goals": 6
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 25,
+          "substituteAppearances": 3,
+          "goals": 5
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "champions league",
+          "appearances": 8,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Edwin van der Sar",
+      "wikipediaPlayerTitle": "Edwin van der Sar",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 47,
+      "goals": 0,
+      "allCompetitionAppearances": 47,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 47,
+          "goals": 0
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 33,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 11,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Finidi George",
+      "wikipediaPlayerTitle": "Finidi George",
+      "shirtNumber": 7,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Nigeria",
+      "appearances": 43,
+      "goals": 9,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 9,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 43,
+          "goals": 9
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 30,
+          "goals": 8
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 10,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Frank de Boer",
+      "wikipediaPlayerTitle": "Frank de Boer",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 47,
+      "goals": 11,
+      "allCompetitionAppearances": 47,
+      "allCompetitionGoals": 11,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 47,
+          "goals": 11
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 34,
+          "goals": 9
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 10,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Frank Rijkaard",
+      "wikipediaPlayerTitle": "Frank Rijkaard",
+      "shirtNumber": 4,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 38,
+      "goals": 2,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 2
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 26,
+          "goals": 2
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 10,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Fred Grim",
+      "wikipediaPlayerTitle": "Fred Grim",
+      "shirtNumber": 12,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jari Litmanen",
+      "wikipediaPlayerTitle": "Jari Litmanen",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Finland",
+      "appearances": 41,
+      "goals": 24,
+      "allCompetitionAppearances": 41,
+      "allCompetitionGoals": 24,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 41,
+          "goals": 24
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 28,
+          "substituteAppearances": 1,
+          "goals": 17
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "champions league",
+          "appearances": 11,
+          "goals": 6
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John van den Brom",
+      "wikipediaPlayerTitle": "John van den Brom",
+      "shirtNumber": 21,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 17,
+      "goals": 5,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "goals": 5
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 26,
+          "substituteAppearances": 9,
+          "goals": 5
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kiki Musampa",
+      "wikipediaPlayerTitle": "Kiki Musampa",
+      "shirtNumber": 16,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marc Overmars",
+      "wikipediaPlayerTitle": "Marc Overmars",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 42,
+      "goals": 9,
+      "allCompetitionAppearances": 42,
+      "allCompetitionGoals": 9,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 42,
+          "goals": 9
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 33,
+          "substituteAppearances": 5,
+          "goals": 8
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 12,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Martijn Reuser",
+      "wikipediaPlayerTitle": "Martijn Reuser",
+      "shirtNumber": 23,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michael Reiziger",
+      "wikipediaPlayerTitle": "Michael Reiziger",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 48,
+      "goals": 0,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "goals": 0
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 34,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 11,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michel Kreek",
+      "wikipediaPlayerTitle": "Michel Kreek",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 3,
+      "goals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nordin Wooter",
+      "wikipediaPlayerTitle": "Nordin Wooter",
+      "shirtNumber": 19,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 5,
+      "goals": 1,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "goals": 1
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 9,
+          "substituteAppearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nwankwo Kanu",
+      "wikipediaPlayerTitle": "Nwankwo Kanu",
+      "shirtNumber": 4,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Nigeria",
+      "appearances": 26,
+      "goals": 12,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 12,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 26,
+          "goals": 12
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 25,
+          "substituteAppearances": 7,
+          "goals": 10
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "champions league",
+          "appearances": 11,
+          "substituteAppearances": 4,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Patrick Kluivert",
+      "wikipediaPlayerTitle": "Patrick Kluivert",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 35,
+      "goals": 20,
+      "allCompetitionAppearances": 35,
+      "allCompetitionGoals": 20,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 35,
+          "goals": 20
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 34,
+          "substituteAppearances": 9,
+          "goals": 18
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 15,
+          "substituteAppearances": 5,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Peter van Vossen",
+      "wikipediaPlayerTitle": "Peter van Vossen",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 34,
+      "goals": 5,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "goals": 5
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 37,
+          "substituteAppearances": 11,
+          "goals": 5
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 12,
+          "substituteAppearances": 5,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ronald de Boer",
+      "wikipediaPlayerTitle": "Ronald de Boer",
+      "shirtNumber": 6,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 38,
+      "goals": 11,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 11,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 11
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 26,
+          "substituteAppearances": 1,
+          "goals": 5
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 4
+        },
+        {
+          "competition": "champions league",
+          "appearances": 10,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sonny Silooy",
+      "wikipediaPlayerTitle": "Sonny Silooy",
+      "shirtNumber": 13,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tarik Oulida",
+      "wikipediaPlayerTitle": "Tarik Oulida",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 4,
+      "goals": 2,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 2
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 1,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Winston Bogarde",
+      "wikipediaPlayerTitle": "Winston Bogarde",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 19,
+      "goals": 0,
+      "allCompetitionAppearances": 19,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 19,
+          "goals": 0
+        },
+        {
+          "competition": "eredivisie",
+          "appearances": 21,
+          "substituteAppearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 7,
+          "substituteAppearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "rows": [
+    {
+      "displayName": "Andrés Iniesta",
+      "wikipediaPlayerTitle": "Andrés Iniesta",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "goals": 17,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Bojan Krkić",
+      "wikipediaPlayerTitle": "Bojan Krkić",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 54,
+      "goals": 12,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Carles Puyol",
+      "wikipediaPlayerTitle": "Carles Puyol",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "goals": 4,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Dani Alves",
+      "wikipediaPlayerTitle": "Dani Alves",
+      "shirtNumber": 20,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Brazil",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Eiður Guðjohnsen",
+      "wikipediaPlayerTitle": "Eiður Guðjohnsen",
+      "shirtNumber": 7,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Iceland",
+      "appearances": 72,
+      "goals": 13,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Eric Abidal",
+      "wikipediaPlayerTitle": "Eric Abidal",
+      "shirtNumber": 22,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "France",
+      "appearances": 40,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gerard Piqué",
+      "wikipediaPlayerTitle": "Gerard Piqué",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "José Manuel Pinto",
+      "wikipediaPlayerTitle": "José Manuel Pinto",
+      "shirtNumber": 13,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Spain",
+      "appearances": 3,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lionel Messi",
+      "wikipediaPlayerTitle": "Lionel Messi",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Argentina",
+      "statsIncomplete": true
+    },
+    {
+      "displayName": "Martín Cáceres",
+      "wikipediaPlayerTitle": "Martín Cáceres",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Uruguay",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rafael Márquez",
+      "wikipediaPlayerTitle": "Rafael Márquez",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Mexico",
+      "goals": 8,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Samuel Eto'o",
+      "wikipediaPlayerTitle": "Samuel Eto'o",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Cameroon",
+      "appearances": 30,
+      "goals": 30,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sergio Busquets",
+      "wikipediaPlayerTitle": "Sergio Busquets",
+      "shirtNumber": 28,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Seydou Keita",
+      "wikipediaPlayerTitle": "Seydou Keita",
+      "shirtNumber": 15,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Mali",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Thierry Henry",
+      "wikipediaPlayerTitle": "Thierry Henry",
+      "shirtNumber": 14,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "France",
+      "appearances": 59,
+      "goals": 31,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Víctor Sánchez (footballer, born 1987)",
+      "wikipediaPlayerTitle": "Víctor Sánchez (footballer, born 1987)",
+      "shirtNumber": 29,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Víctor Valdés",
+      "wikipediaPlayerTitle": "Víctor Valdés",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Spain",
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Xavi (footballer, born 1980)",
+      "wikipediaPlayerTitle": "Xavi (footballer, born 1980)",
+      "shirtNumber": 6,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "statsIncomplete": true
+    },
+    {
+      "displayName": "Yaya Touré",
+      "wikipediaPlayerTitle": "Yaya Touré",
+      "shirtNumber": 24,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Ivory Coast",
+      "appearances": 32,
+      "goals": 2,
+      "statsIncomplete": false
+    }
+  ]
+}

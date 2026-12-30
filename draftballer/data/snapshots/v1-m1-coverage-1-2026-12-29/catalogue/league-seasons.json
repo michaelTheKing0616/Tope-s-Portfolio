@@ -1,44 +1,5 @@
 [
   {
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "seasonLabel": "2014–15",
-    "wikipediaLeagueSeasonTitle": "2014–15 La Liga",
-    "clubCount": 20,
-    "eligibleClubCount": 20,
-    "complete": true,
-    "resultsMatchCount": 380,
-    "expectedMatchCount": 380,
-    "actualMatchCount": 380,
-    "matchCountValid": true,
-    "resultsClubCount": 20,
-    "clubsMappedCount": 20,
-    "clubsIngestedCount": 20,
-    "finalTableMatchesSource": true,
-    "finalTableNotes": "Ud Almeria (Spain): applied 3p deduction (computed 32p → 29p, wiki 29p)",
-    "notes": "Only 18/20 club-seasons met the 90% playing-time + results gate (18 ingested, 20 mapped / 20 in results)."
-  },
-  {
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "seasonLabel": "2015–16",
-    "wikipediaLeagueSeasonTitle": "2015–16 FA Premier League",
-    "clubCount": 20,
-    "eligibleClubCount": 20,
-    "complete": true,
-    "resultsMatchCount": 380,
-    "expectedMatchCount": 380,
-    "actualMatchCount": 380,
-    "matchCountValid": true,
-    "resultsClubCount": 20,
-    "clubsMappedCount": 20,
-    "clubsIngestedCount": 20,
-    "finalTableMatchesSource": true,
-    "notes": "Only 19/20 club-seasons met the 90% playing-time + results gate (19 ingested, 20 mapped / 20 in results)."
-  },
-  {
     "leagueSeasonId": "eng-premier-league-1998-99",
     "leagueId": "eng-premier-league",
     "leagueDisplayName": "Premier League",
@@ -54,8 +15,7 @@
     "resultsClubCount": 20,
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
-    "finalTableMatchesSource": true,
-    "notes": "Only 19/20 club-seasons met the 90% playing-time + results gate (19 ingested, 20 mapped / 20 in results)."
+    "finalTableMatchesSource": true
   },
   {
     "leagueSeasonId": "eng-premier-league-2008-09",
@@ -73,15 +33,14 @@
     "resultsClubCount": 20,
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
-    "finalTableMatchesSource": true,
-    "notes": "Only 18/20 club-seasons met the 90% playing-time + results gate (19 ingested, 20 mapped / 20 in results)."
+    "finalTableMatchesSource": true
   },
   {
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
-    "seasonLabel": "2018–19",
-    "wikipediaLeagueSeasonTitle": "2018–19 Serie A",
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "seasonLabel": "2015–16",
+    "wikipediaLeagueSeasonTitle": "2015–16 FA Premier League",
     "clubCount": 20,
     "eligibleClubCount": 20,
     "complete": true,
@@ -92,9 +51,7 @@
     "resultsClubCount": 20,
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
-    "finalTableMatchesSource": true,
-    "finalTableNotes": "Chievo Verona (Italy): applied 3p deduction (computed 20p → 17p, wiki 17p)",
-    "notes": "Only 19/20 club-seasons met the 90% playing-time + results gate (19 ingested, 20 mapped / 20 in results)."
+    "finalTableMatchesSource": true
   },
   {
     "leagueSeasonId": "eng-premier-league-2018-19",
@@ -113,5 +70,43 @@
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
     "finalTableMatchesSource": true
+  },
+  {
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "seasonLabel": "2014–15",
+    "wikipediaLeagueSeasonTitle": "2014–15 La Liga",
+    "clubCount": 20,
+    "eligibleClubCount": 20,
+    "complete": true,
+    "resultsMatchCount": 380,
+    "expectedMatchCount": 380,
+    "actualMatchCount": 380,
+    "matchCountValid": true,
+    "resultsClubCount": 20,
+    "clubsMappedCount": 20,
+    "clubsIngestedCount": 20,
+    "finalTableMatchesSource": true,
+    "finalTableNotes": "Ud Almeria (Spain): applied 3p deduction (computed 32p → 29p, wiki 29p)"
+  },
+  {
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "seasonLabel": "2018–19",
+    "wikipediaLeagueSeasonTitle": "2018–19 Serie A",
+    "clubCount": 20,
+    "eligibleClubCount": 20,
+    "complete": true,
+    "resultsMatchCount": 380,
+    "expectedMatchCount": 380,
+    "actualMatchCount": 380,
+    "matchCountValid": true,
+    "resultsClubCount": 20,
+    "clubsMappedCount": 20,
+    "clubsIngestedCount": 20,
+    "finalTableMatchesSource": true,
+    "finalTableNotes": "Chievo Verona (Italy): applied 3p deduction (computed 20p → 17p, wiki 17p)"
   }
 ]

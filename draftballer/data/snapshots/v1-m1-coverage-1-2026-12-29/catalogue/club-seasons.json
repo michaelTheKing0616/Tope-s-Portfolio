@@ -1,155 +1,15 @@
 [
   {
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "clubDisplayName": "Atlético Madrid",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
+    "clubSeasonId": "acf-fiorentina-2018-19",
+    "clubDisplayName": "Acf Fiorentina",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
     "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Atlético Madrid season",
+    "wikipediaSeasonTitle": "2018–19 ACF Fiorentina season",
     "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Atlético Madrid (Spain)",
-    "squadCount": 24,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 24,
-      "playersInDenominator": 24,
-      "playersInSquad": 24,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "celta-de-vigo-2014-15",
-    "clubDisplayName": "Celta de Vigo",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Celta de Vigo season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Celta de Vigo (Spain)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 24,
-      "playersInDenominator": 24,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "cordoba-cf-2014-15",
-    "clubDisplayName": "Cordoba CF",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Córdoba CF season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Cordoba CF (Spain)",
-    "squadCount": 50,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 35,
-      "playersInDenominator": 35,
-      "playersInSquad": 50,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "elche-cf-2014-15",
-    "clubDisplayName": "Elche CF",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Elche CF season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Elche CF (Spain)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 23,
-      "playersInDenominator": 23,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "espanyol-2014-15",
-    "clubDisplayName": "Espanyol",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 RCD Espanyol season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Espanyol (Spain)",
-    "squadCount": 36,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 29,
-      "playersInSquad": 36,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "fc-barcelona-2014-15",
-    "clubDisplayName": "FC Barcelona",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 FC Barcelona season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "FC Barcelona (Spain)",
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Acf Fiorentina (Italy)",
     "squadCount": 33,
     "completeness": {
       "squad": "complete",
@@ -165,343 +25,7 @@
       "playersInSquad": 33,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "getafe-2014-15",
-    "clubDisplayName": "Getafe",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Getafe CF season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Getafe (Spain)",
-    "squadCount": 29,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 29,
-      "playersInSquad": 29,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "granada-cf-2014-15",
-    "clubDisplayName": "Granada CF",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Granada CF season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Granada CF (Spain)",
-    "squadCount": 34,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 34,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "levante-ud-2014-15",
-    "clubDisplayName": "Levante Ud",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Levante UD season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Levante Ud (Spain)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "malaga-cf-2014-15",
-    "clubDisplayName": "Malaga CF",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Málaga CF season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Malaga CF (Spain)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→6 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "rayo-vallecano-2014-15",
-    "clubDisplayName": "Rayo Vallecano",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Rayo Vallecano season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Rayo Vallecano (Spain)",
-    "squadCount": 39,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 28,
-      "playersInDenominator": 28,
-      "playersInSquad": 39,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "real-madrid-2014-15",
-    "clubDisplayName": "Real Madrid",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Real Madrid CF season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Real Madrid (Spain)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "real-sociedad-2014-15",
-    "clubDisplayName": "Real Sociedad",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Real Sociedad season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Real Sociedad (Spain)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 28,
-      "playersInDenominator": 28,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "sd-eibar-2014-15",
-    "clubDisplayName": "Sd Eibar",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 SD Eibar season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Sd Eibar (Spain)",
-    "squadCount": 24,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 24,
-      "playersInDenominator": 24,
-      "playersInSquad": 24,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "sevilla-2014-15",
-    "clubDisplayName": "Sevilla",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Sevilla FC season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Sevilla (Spain)",
-    "squadCount": 31,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 31,
-      "leagueResultsJoined": true
-    },
     "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "ud-almeria-2014-15",
-    "clubDisplayName": "Ud Almeria",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 UD Almería season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Ud Almeria (Spain)",
-    "squadCount": 29,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 29,
-      "playersInSquad": 29,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "valencia-2014-15",
-    "clubDisplayName": "Valencia",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Valencia CF season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Valencia (Spain)",
-    "squadCount": 29,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 24,
-      "playersInDenominator": 24,
-      "playersInSquad": 29,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "villarreal-2014-15",
-    "clubDisplayName": "Villarreal",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Villarreal CF season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Villarreal (Spain)",
-    "squadCount": 26,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 21,
-      "playersInDenominator": 21,
-      "playersInSquad": 26,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "afc-bournemouth-2015-16",
@@ -527,6 +51,135 @@
       "playersWithPlayingTime": 25,
       "playersInDenominator": 25,
       "playersInSquad": 29,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "afc-bournemouth-2018-19",
+    "clubDisplayName": "AFC Bournemouth",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 AFC Bournemouth season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "AFC Bournemouth (England)",
+    "squadCount": 33,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 33,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "afc-wimbledon-1998-99",
+    "clubDisplayName": "Afc Wimbledon",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Wimbledon F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Afc Wimbledon (England)",
+    "squadCount": 33,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 33,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "ajax-1994-95",
+    "clubDisplayName": "Ajax",
+    "seasonLabel": "1994–95",
+    "leagueId": "nl-eredivisie",
+    "leagueDisplayName": "Eredivisie",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1994–95 AFC Ajax season",
+    "inInitialCuratedPool": true,
+    "squadCount": 24,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "clubDisplayName": "Arsenal FC",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Arsenal F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Arsenal FC (England)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "arsenal-fc-2008-09",
+    "clubDisplayName": "Arsenal FC",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Arsenal F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Arsenal FC (England)",
+    "squadCount": 35,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 35,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
@@ -560,101 +213,17 @@
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
-    "clubSeasonId": "aston-villa-2015-16",
-    "clubDisplayName": "Aston Villa",
-    "seasonLabel": "2015–16",
+    "clubSeasonId": "arsenal-fc-2018-19",
+    "clubDisplayName": "Arsenal FC",
+    "seasonLabel": "2018–19",
     "leagueId": "eng-premier-league",
     "leagueDisplayName": "Premier League",
     "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Aston Villa F.C. season",
+    "wikipediaSeasonTitle": "2018–19 Arsenal F.C. season",
     "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Aston Villa (England)",
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 37,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "chelsea-2015-16",
-    "clubDisplayName": "Chelsea",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Chelsea F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Chelsea (England)",
-    "squadCount": 38,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 38,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "crystal-palace-2015-16",
-    "clubDisplayName": "Crystal Palace",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Crystal Palace F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Crystal Palace (England)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "everton-2015-16",
-    "clubDisplayName": "Everton",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Everton F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Everton (England)",
-    "squadCount": 35,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Arsenal FC (England)",
+    "squadCount": 36,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -666,399 +235,7 @@
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 33,
       "playersInDenominator": 33,
-      "playersInSquad": 35,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "leicester-city-2015-16",
-    "clubDisplayName": "Leicester City",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Leicester City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Leicester City (England)",
-    "squadCount": 32,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
-      "playersInDenominator": 27,
-      "playersInSquad": 32,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "liverpool-2015-16",
-    "clubDisplayName": "Liverpool",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Liverpool F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Liverpool (England)",
-    "squadCount": 40,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 0.975,
-      "playersWithPlayingTime": 39,
-      "playersInDenominator": 40,
-      "playersInSquad": 40,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "manchester-city-2015-16",
-    "clubDisplayName": "Manchester City",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Manchester City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Manchester City (England)",
-    "squadCount": 33,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 33,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "manchester-united-2015-16",
-    "clubDisplayName": "Manchester United",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Manchester United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Manchester United (England)",
-    "squadCount": 45,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 35,
-      "playersInDenominator": 35,
-      "playersInSquad": 45,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "newcastle-united-2015-16",
-    "clubDisplayName": "Newcastle United",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Newcastle United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Newcastle United (England)",
-    "squadCount": 32,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 32,
-      "playersInDenominator": 32,
-      "playersInSquad": 32,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "norwich-city-2015-16",
-    "clubDisplayName": "Norwich City",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Norwich City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Norwich City (England)",
-    "squadCount": 33,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 0.9666666666666667,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 30,
-      "playersInSquad": 33,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "southampton-2015-16",
-    "clubDisplayName": "Southampton",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Southampton F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Southampton (England)",
-    "squadCount": 29,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
-      "playersInDenominator": 27,
-      "playersInSquad": 29,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "stoke-city-2015-16",
-    "clubDisplayName": "Stoke City",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Stoke City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Stoke City (England)",
-    "squadCount": 28,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
-      "playersInDenominator": 27,
-      "playersInSquad": 28,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "swansea-city-2015-16",
-    "clubDisplayName": "Swansea City",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Swansea City A.F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Swansea City (Wales)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 28,
-      "playersInDenominator": 28,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "tottenham-hotspur-2015-16",
-    "clubDisplayName": "Tottenham Hotspur",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Tottenham Hotspur F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Tottenham Hotspur (England)",
-    "squadCount": 27,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 27,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "watford-fc-2015-16",
-    "clubDisplayName": "Watford FC",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Watford F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Watford FC (England)",
-    "squadCount": 46,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 46,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "west-bromwich-albion-2015-16",
-    "clubDisplayName": "West Bromwich Albion",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 West Bromwich Albion F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "West Bromwich Albion (England)",
-    "squadCount": 36,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
       "playersInSquad": 36,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "west-ham-united-2015-16",
-    "clubDisplayName": "West Ham United",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 West Ham United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "West Ham United (England)",
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 0.9696969696969697,
-      "playersWithPlayingTime": 32,
-      "playersInDenominator": 33,
-      "playersInSquad": 37,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "arsenal-fc-1998-99",
-    "clubDisplayName": "Arsenal FC",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Arsenal F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Arsenal FC (England)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 30,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
@@ -1092,6 +269,163 @@
     "notes": "statsIncomplete 1→2 after caps (league Pld 38)"
   },
   {
+    "clubSeasonId": "aston-villa-2008-09",
+    "clubDisplayName": "Aston Villa",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Aston Villa F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Aston Villa (England)",
+    "squadCount": 26,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 0.9545454545454546,
+      "playersWithPlayingTime": 21,
+      "playersInDenominator": 22,
+      "playersInSquad": 26,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "aston-villa-2015-16",
+    "clubDisplayName": "Aston Villa",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Aston Villa F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Aston Villa (England)",
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 37,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "atalanta-2018-19",
+    "clubDisplayName": "Atalanta",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Atalanta BC season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Atalanta (Italy)",
+    "squadCount": 31,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 31,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "athletic-club-2014-15",
+    "clubDisplayName": "Athletic Club",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Athletic Bilbao season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Athletic Club (Spain)",
+    "squadCount": 26,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 26,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "atletico-madrid-2014-15",
+    "clubDisplayName": "Atlético Madrid",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Atlético Madrid season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Atlético Madrid (Spain)",
+    "squadCount": 24,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 24,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "bayern-munich-1999-00",
+    "clubDisplayName": "Bayern Munich",
+    "seasonLabel": "1999–2000",
+    "leagueId": "de-bundesliga",
+    "leagueDisplayName": "Bundesliga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1999–2000 FC Bayern Munich season",
+    "inInitialCuratedPool": true,
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
     "clubSeasonId": "blackburn-rovers-1998-99",
     "clubDisplayName": "Blackburn Rovers",
     "seasonLabel": "1998–99",
@@ -1118,6 +452,230 @@
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "blackburn-rovers-2008-09",
+    "clubDisplayName": "Blackburn Rovers",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Blackburn Rovers F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Blackburn Rovers (England)",
+    "squadCount": 39,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 39,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→14 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "bologna-2018-19",
+    "clubDisplayName": "Bologna",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Bologna FC 1909 season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Bologna (Italy)",
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "bolton-wanderers-2008-09",
+    "clubDisplayName": "Bolton Wanderers",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Bolton Wanderers F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Bolton Wanderers (England)",
+    "squadCount": 33,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 22,
+      "playersInDenominator": 22,
+      "playersInSquad": 33,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "brighton-hove-albion-2018-19",
+    "clubDisplayName": "Brighton & Hove Albion",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Brighton & Hove Albion F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Brighton & Hove Albion (England)",
+    "squadCount": 35,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 35,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "burnley-fc-2018-19",
+    "clubDisplayName": "Burnley FC",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Burnley F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Burnley FC (England)",
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "cagliari-2018-19",
+    "clubDisplayName": "Cagliari",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Cagliari Calcio season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Cagliari (Italy)",
+    "squadCount": 33,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 33,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "cardiff-city-2018-19",
+    "clubDisplayName": "Cardiff City",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Cardiff City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Cardiff City (Wales)",
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 28,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "celta-de-vigo-2014-15",
+    "clubDisplayName": "Celta de Vigo",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Celta de Vigo season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Celta de Vigo (Spain)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "charlton-athletic-1998-99",
@@ -1176,507 +734,21 @@
     "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
   },
   {
-    "clubSeasonId": "coventry-city-1998-99",
-    "clubDisplayName": "Coventry City",
-    "seasonLabel": "1998–99",
+    "clubSeasonId": "chelsea-2006-07",
+    "clubDisplayName": "Chelsea",
+    "seasonLabel": "2006–07",
     "leagueId": "eng-premier-league",
     "leagueDisplayName": "Premier League",
     "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Coventry City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Coventry City (England)",
-    "squadCount": 49,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 49,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "derby-county-1998-99",
-    "clubDisplayName": "Derby County",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Derby County F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Derby County (England)",
-    "squadCount": 32,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 32,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "everton-1998-99",
-    "clubDisplayName": "Everton",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Everton F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Everton (England)",
-    "squadCount": 53,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 35,
-      "playersInDenominator": 35,
-      "playersInSquad": 53,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "leeds-united-1998-99",
-    "clubDisplayName": "Leeds United",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Leeds United A.F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Leeds United (England)",
-    "squadCount": 24,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 24,
-      "playersInDenominator": 24,
-      "playersInSquad": 24,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "leicester-city-1998-99",
-    "clubDisplayName": "Leicester City",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Leicester City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Leicester City (England)",
-    "squadCount": 34,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 24,
-      "playersInDenominator": 24,
-      "playersInSquad": 34,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "liverpool-1998-99",
-    "clubDisplayName": "Liverpool",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Liverpool F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Liverpool (England)",
-    "squadCount": 31,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 25,
-      "playersInDenominator": 25,
-      "playersInSquad": 31,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "manchester-united-1998-99",
-    "clubDisplayName": "Manchester United",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Manchester United F.C. season",
+    "wikipediaSeasonTitle": "2006–07 Chelsea F.C. season",
     "inInitialCuratedPool": true,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Manchester United (England)",
-    "squadCount": 32,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
-      "results": "complete",
+      "results": "partial",
       "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 29,
-      "playersInSquad": 32,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "middlesbrough-fc-1998-99",
-    "clubDisplayName": "Middlesbrough FC",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Middlesbrough F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Middlesbrough FC (England)",
-    "squadCount": 39,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 39,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "newcastle-united-1998-99",
-    "clubDisplayName": "Newcastle United",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Newcastle United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Newcastle United (England)",
-    "squadCount": 35,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 35,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "nottingham-forest-1998-99",
-    "clubDisplayName": "Nottingham Forest",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Nottingham Forest F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Nottingham Forest (England)",
-    "squadCount": 55,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 55,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "sheffield-wednesday-1998-99",
-    "clubDisplayName": "Sheffield Wednesday",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Sheffield Wednesday F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Sheffield Wednesday (England)",
-    "squadCount": 35,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 35,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "southampton-1998-99",
-    "clubDisplayName": "Southampton",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Southampton F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Southampton (England)",
-    "squadCount": 33,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 33,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "tottenham-hotspur-1998-99",
-    "clubDisplayName": "Tottenham Hotspur",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Tottenham Hotspur F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Tottenham Hotspur (England)",
-    "squadCount": 44,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 44,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "west-ham-united-1998-99",
-    "clubDisplayName": "West Ham United",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 West Ham United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "West Ham United (England)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "arsenal-fc-2008-09",
-    "clubDisplayName": "Arsenal FC",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Arsenal F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Arsenal FC (England)",
-    "squadCount": 35,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 35,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "aston-villa-2008-09",
-    "clubDisplayName": "Aston Villa",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Aston Villa F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Aston Villa (England)",
-    "squadCount": 26,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 0.9545454545454546,
-      "playersWithPlayingTime": 21,
-      "playersInDenominator": 22,
-      "playersInSquad": 26,
-      "leagueResultsJoined": true
     }
-  },
-  {
-    "clubSeasonId": "blackburn-rovers-2008-09",
-    "clubDisplayName": "Blackburn Rovers",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Blackburn Rovers F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Blackburn Rovers (England)",
-    "squadCount": 39,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 39,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→14 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "bolton-wanderers-2008-09",
-    "clubDisplayName": "Bolton Wanderers",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Bolton Wanderers F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Bolton Wanderers (England)",
-    "squadCount": 33,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 22,
-      "playersInDenominator": 22,
-      "playersInSquad": 33,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "chelsea-2008-09",
@@ -1707,6 +779,370 @@
     "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
   },
   {
+    "clubSeasonId": "chelsea-2015-16",
+    "clubDisplayName": "Chelsea",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Chelsea F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Chelsea (England)",
+    "squadCount": 38,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 38,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "chelsea-2018-19",
+    "clubDisplayName": "Chelsea",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Chelsea F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Chelsea (England)",
+    "squadCount": 34,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
+      "playersInSquad": 34,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "chievo-verona-2018-19",
+    "clubDisplayName": "Chievo Verona",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "Associazione Calcio ChievoVerona 2018-2019",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Chievo Verona (Italy)",
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 33,
+      "playersInDenominator": 33,
+      "playersInSquad": 37,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38) Wikipedia squad source: it.wikipedia.org (https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2018-2019)"
+  },
+  {
+    "clubSeasonId": "cordoba-cf-2014-15",
+    "clubDisplayName": "Cordoba CF",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Córdoba CF season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Cordoba CF (Spain)",
+    "squadCount": 50,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 35,
+      "playersInDenominator": 35,
+      "playersInSquad": 50,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "coventry-city-1998-99",
+    "clubDisplayName": "Coventry City",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Coventry City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Coventry City (England)",
+    "squadCount": 49,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 49,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "crystal-palace-2015-16",
+    "clubDisplayName": "Crystal Palace",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Crystal Palace F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Crystal Palace (England)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "crystal-palace-2018-19",
+    "clubDisplayName": "Crystal Palace",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Crystal Palace F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Crystal Palace (England)",
+    "squadCount": 31,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 31,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "deportivo-la-coruna-2014-15",
+    "clubDisplayName": "Deportivo La Coruna",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Deportivo de La Coruña season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Deportivo La Coruna (Spain)",
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "derby-county-1998-99",
+    "clubDisplayName": "Derby County",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Derby County F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Derby County (England)",
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "elche-cf-2014-15",
+    "clubDisplayName": "Elche CF",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Elche CF season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Elche CF (Spain)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 23,
+      "playersInDenominator": 23,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "empoli-2018-19",
+    "clubDisplayName": "Empoli",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Empoli FC season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Empoli (Italy)",
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 37,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "espanyol-2014-15",
+    "clubDisplayName": "Espanyol",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 RCD Espanyol season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Espanyol (Spain)",
+    "squadCount": 36,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 36,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "everton-1998-99",
+    "clubDisplayName": "Everton",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Everton F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Everton (England)",
+    "squadCount": 53,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 35,
+      "playersInDenominator": 35,
+      "playersInSquad": 53,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
     "clubSeasonId": "everton-2008-09",
     "clubDisplayName": "Everton",
     "seasonLabel": "2008–09",
@@ -1730,6 +1166,135 @@
       "playersWithPlayingTime": 25,
       "playersInDenominator": 25,
       "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "everton-2015-16",
+    "clubDisplayName": "Everton",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Everton F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Everton (England)",
+    "squadCount": 35,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 33,
+      "playersInDenominator": 33,
+      "playersInSquad": 35,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "everton-2018-19",
+    "clubDisplayName": "Everton",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Everton F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Everton (England)",
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 28,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→6 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "fc-barcelona-2008-09",
+    "clubDisplayName": "FC Barcelona",
+    "seasonLabel": "2008–09",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 FC Barcelona season",
+    "inInitialCuratedPool": true,
+    "squadCount": 19,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "fc-barcelona-2014-15",
+    "clubDisplayName": "FC Barcelona",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 FC Barcelona season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "FC Barcelona (Spain)",
+    "squadCount": 33,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 33,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "frosinone-calcio-2018-19",
+    "clubDisplayName": "Frosinone Calcio",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Frosinone Calcio season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Frosinone Calcio (Italy)",
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 33,
+      "playersInDenominator": 33,
+      "playersInSquad": 37,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
@@ -1763,408 +1328,16 @@
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
-    "clubSeasonId": "hull-city-2008-09",
-    "clubDisplayName": "Hull City",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Hull City A.F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Hull City (England)",
-    "squadCount": 40,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 40,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "liverpool-2008-09",
-    "clubDisplayName": "Liverpool",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Liverpool F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Liverpool (England)",
-    "squadCount": 28,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 28,
-      "playersInDenominator": 28,
-      "playersInSquad": 28,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "manchester-city-2008-09",
-    "clubDisplayName": "Manchester City",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Manchester City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Manchester City (England)",
-    "squadCount": 34,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 34,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "manchester-united-2008-09",
-    "clubDisplayName": "Manchester United",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Manchester United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Manchester United (England)",
-    "squadCount": 48,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 36,
-      "playersInDenominator": 36,
-      "playersInSquad": 48,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "middlesbrough-fc-2008-09",
-    "clubDisplayName": "Middlesbrough FC",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Middlesbrough F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Middlesbrough FC (England)",
-    "squadCount": 36,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 36,
-      "playersInDenominator": 36,
-      "playersInSquad": 36,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "newcastle-united-2008-09",
-    "clubDisplayName": "Newcastle United",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Newcastle United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Newcastle United (England)",
-    "squadCount": 46,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 29,
-      "playersInSquad": 46,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "portsmouth-fc-2008-09",
-    "clubDisplayName": "Portsmouth FC",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Portsmouth F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Portsmouth FC (England)",
-    "squadCount": 38,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 38,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "stoke-city-2008-09",
-    "clubDisplayName": "Stoke City",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Stoke City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Stoke City (England)",
-    "squadCount": 36,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 36,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "tottenham-hotspur-2008-09",
-    "clubDisplayName": "Tottenham Hotspur",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Tottenham Hotspur F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Tottenham Hotspur (England)",
-    "squadCount": 36,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 36,
-      "playersInDenominator": 36,
-      "playersInSquad": 36,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "west-bromwich-albion-2008-09",
-    "clubDisplayName": "West Bromwich Albion",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 West Bromwich Albion F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "West Bromwich Albion (England)",
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 30,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "west-ham-united-2008-09",
-    "clubDisplayName": "West Ham United",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 West Ham United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "West Ham United (England)",
-    "squadCount": 46,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 46,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "wigan-athletic-2008-09",
-    "clubDisplayName": "Wigan Athletic",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Wigan Athletic F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Wigan Athletic (England)",
-    "squadCount": 34,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 34,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "acf-fiorentina-2018-19",
-    "clubDisplayName": "Acf Fiorentina",
+    "clubSeasonId": "fulham-2018-19",
+    "clubDisplayName": "Fulham",
     "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
     "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 ACF Fiorentina season",
+    "wikipediaSeasonTitle": "2018–19 Fulham F.C. season",
     "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Acf Fiorentina (Italy)",
-    "squadCount": 33,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 33,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "atalanta-2018-19",
-    "clubDisplayName": "Atalanta",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Atalanta BC season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Atalanta (Italy)",
-    "squadCount": 31,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 29,
-      "playersInSquad": 31,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "bologna-2018-19",
-    "clubDisplayName": "Bologna",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Bologna FC 1909 season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Bologna (Italy)",
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Fulham (England)",
     "squadCount": 32,
     "completeness": {
       "squad": "complete",
@@ -2175,96 +1348,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
+      "playersWithPlayingTime": 32,
+      "playersInDenominator": 32,
       "playersInSquad": 32,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "cagliari-2018-19",
-    "clubDisplayName": "Cagliari",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Cagliari Calcio season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Cagliari (Italy)",
-    "squadCount": 33,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 33,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "empoli-2018-19",
-    "clubDisplayName": "Empoli",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Empoli FC season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Empoli (Italy)",
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 37,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "frosinone-calcio-2018-19",
-    "clubDisplayName": "Frosinone Calcio",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Frosinone Calcio season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Frosinone Calcio (Italy)",
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 33,
-      "playersInDenominator": 33,
-      "playersInSquad": 37,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "genoa-2018-19",
@@ -2293,6 +1382,118 @@
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "getafe-2014-15",
+    "clubDisplayName": "Getafe",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Getafe CF season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Getafe (Spain)",
+    "squadCount": 29,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 29,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "granada-cf-2014-15",
+    "clubDisplayName": "Granada CF",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Granada CF season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Granada CF (Spain)",
+    "squadCount": 34,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 34,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "huddersfield-town-2018-19",
+    "clubDisplayName": "Huddersfield Town",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Huddersfield Town A.F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Huddersfield Town (England)",
+    "squadCount": 31,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 31,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "hull-city-2008-09",
+    "clubDisplayName": "Hull City",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Hull City A.F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Hull City (England)",
+    "squadCount": 40,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 40,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "inter-2018-19",
@@ -2379,6 +1580,572 @@
     "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
   },
   {
+    "clubSeasonId": "leeds-united-1998-99",
+    "clubDisplayName": "Leeds United",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Leeds United A.F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Leeds United (England)",
+    "squadCount": 24,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 24,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "leicester-city-1998-99",
+    "clubDisplayName": "Leicester City",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Leicester City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Leicester City (England)",
+    "squadCount": 34,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 34,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "leicester-city-2015-16",
+    "clubDisplayName": "Leicester City",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Leicester City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Leicester City (England)",
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
+      "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "leicester-city-2018-19",
+    "clubDisplayName": "Leicester City",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Leicester City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Leicester City (England)",
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 0.9666666666666667,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 30,
+      "playersInSquad": 37,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 1→6 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "levante-ud-2014-15",
+    "clubDisplayName": "Levante Ud",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Levante UD season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Levante Ud (Spain)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "liverpool-1975-76",
+    "clubDisplayName": "Liverpool",
+    "seasonLabel": "1975–76",
+    "leagueId": "eng-first-division",
+    "leagueDisplayName": "English First Division",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1975–76 Liverpool F.C. season",
+    "inInitialCuratedPool": true,
+    "squadCount": 21,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "liverpool-1998-99",
+    "clubDisplayName": "Liverpool",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Liverpool F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Liverpool (England)",
+    "squadCount": 31,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 25,
+      "playersInDenominator": 25,
+      "playersInSquad": 31,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "liverpool-2004-05",
+    "clubDisplayName": "Liverpool",
+    "seasonLabel": "2004–05",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2004–05 Liverpool F.C. season",
+    "inInitialCuratedPool": true,
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "liverpool-2008-09",
+    "clubDisplayName": "Liverpool",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Liverpool F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Liverpool (England)",
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 28,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "liverpool-2015-16",
+    "clubDisplayName": "Liverpool",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Liverpool F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Liverpool (England)",
+    "squadCount": 40,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 0.975,
+      "playersWithPlayingTime": 39,
+      "playersInDenominator": 40,
+      "playersInSquad": 40,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "liverpool-2018-19",
+    "clubDisplayName": "Liverpool",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Liverpool F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Liverpool (England)",
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1.0384615384615385,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 26,
+      "playersInSquad": 37,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "malaga-cf-2014-15",
+    "clubDisplayName": "Malaga CF",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Málaga CF season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Malaga CF (Spain)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→6 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "manchester-city-2008-09",
+    "clubDisplayName": "Manchester City",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Manchester City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Manchester City (England)",
+    "squadCount": 34,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 34,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "manchester-city-2015-16",
+    "clubDisplayName": "Manchester City",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Manchester City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Manchester City (England)",
+    "squadCount": 33,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 33,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "manchester-city-2018-19",
+    "clubDisplayName": "Manchester City",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Manchester City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Manchester City (England)",
+    "squadCount": 31,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 31,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "manchester-united-1998-99",
+    "clubDisplayName": "Manchester United",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Manchester United F.C. season",
+    "inInitialCuratedPool": true,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Manchester United (England)",
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "manchester-united-2008-09",
+    "clubDisplayName": "Manchester United",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Manchester United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Manchester United (England)",
+    "squadCount": 48,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 36,
+      "playersInDenominator": 36,
+      "playersInSquad": 48,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "manchester-united-2015-16",
+    "clubDisplayName": "Manchester United",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Manchester United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Manchester United (England)",
+    "squadCount": 45,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 35,
+      "playersInDenominator": 35,
+      "playersInSquad": 45,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "manchester-united-2018-19",
+    "clubDisplayName": "Manchester United",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Manchester United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Manchester United (England)",
+    "squadCount": 39,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 39,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "clubDisplayName": "Middlesbrough FC",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Middlesbrough F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Middlesbrough FC (England)",
+    "squadCount": 39,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 39,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "middlesbrough-fc-2008-09",
+    "clubDisplayName": "Middlesbrough FC",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Middlesbrough F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Middlesbrough FC (England)",
+    "squadCount": 36,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 36,
+      "playersInDenominator": 36,
+      "playersInSquad": 36,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
     "clubSeasonId": "milan-2018-19",
     "clubDisplayName": "Milan",
     "seasonLabel": "2018–19",
@@ -2435,6 +2202,174 @@
     "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
   },
   {
+    "clubSeasonId": "newcastle-united-1998-99",
+    "clubDisplayName": "Newcastle United",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Newcastle United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Newcastle United (England)",
+    "squadCount": 35,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 35,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "newcastle-united-2008-09",
+    "clubDisplayName": "Newcastle United",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Newcastle United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Newcastle United (England)",
+    "squadCount": 46,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 46,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "newcastle-united-2015-16",
+    "clubDisplayName": "Newcastle United",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Newcastle United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Newcastle United (England)",
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 32,
+      "playersInDenominator": 32,
+      "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "newcastle-united-2018-19",
+    "clubDisplayName": "Newcastle United",
+    "seasonLabel": "2018–19",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Newcastle United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2018-19",
+    "schochasticsIdent": "Newcastle United (England)",
+    "squadCount": 35,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 35,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "norwich-city-2015-16",
+    "clubDisplayName": "Norwich City",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Norwich City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Norwich City (England)",
+    "squadCount": 33,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 0.9666666666666667,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 30,
+      "playersInSquad": 33,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "clubDisplayName": "Nottingham Forest",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Nottingham Forest F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Nottingham Forest (England)",
+    "squadCount": 55,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 55,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
     "clubSeasonId": "parma-2018-19",
     "clubDisplayName": "Parma",
     "seasonLabel": "2018–19",
@@ -2463,6 +2398,136 @@
     "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
   },
   {
+    "clubSeasonId": "porto-2003-04",
+    "clubDisplayName": "Porto",
+    "seasonLabel": "2003–04",
+    "leagueId": "por-primeira-liga",
+    "leagueDisplayName": "Primeira Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2003–04 FC Porto season",
+    "inInitialCuratedPool": true,
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "missing",
+      "results": "partial",
+      "lineup": "missing"
+    },
+    "notes": "Squad listed on season page but playing-time stats did not reach 90% coverage."
+  },
+  {
+    "clubSeasonId": "portsmouth-fc-2008-09",
+    "clubDisplayName": "Portsmouth FC",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Portsmouth F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Portsmouth FC (England)",
+    "squadCount": 38,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 38,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "rayo-vallecano-2014-15",
+    "clubDisplayName": "Rayo Vallecano",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Rayo Vallecano season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Rayo Vallecano (Spain)",
+    "squadCount": 39,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 39,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "real-madrid-2014-15",
+    "clubDisplayName": "Real Madrid",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Real Madrid CF season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Real Madrid (Spain)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "real-sociedad-2014-15",
+    "clubDisplayName": "Real Sociedad",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Real Sociedad season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Real Sociedad (Spain)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
+  },
+  {
     "clubSeasonId": "roma-2018-19",
     "clubDisplayName": "Roma",
     "seasonLabel": "2018–19",
@@ -2489,34 +2554,6 @@
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "spal-ferrara-2018-19",
-    "clubDisplayName": "SPAL Ferrara",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 SPAL season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "SPAL Ferrara (Italy)",
-    "squadCount": 36,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 36,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "sampdoria-2018-19",
@@ -2575,17 +2612,17 @@
     "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
   },
   {
-    "clubSeasonId": "torino-2018-19",
-    "clubDisplayName": "Torino",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
+    "clubSeasonId": "sd-eibar-2014-15",
+    "clubDisplayName": "Sd Eibar",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
     "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Torino FC season",
+    "wikipediaSeasonTitle": "2014–15 SD Eibar season",
     "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Torino (Italy)",
-    "squadCount": 28,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Sd Eibar (Spain)",
+    "squadCount": 24,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -2595,417 +2632,25 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
-      "playersInDenominator": 27,
-      "playersInSquad": 28,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 24,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
   },
   {
-    "clubSeasonId": "udinese-2018-19",
-    "clubDisplayName": "Udinese",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
+    "clubSeasonId": "sevilla-2014-15",
+    "clubDisplayName": "Sevilla",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
     "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Udinese Calcio season",
+    "wikipediaSeasonTitle": "2014–15 Sevilla FC season",
     "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Udinese (Italy)",
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 37,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "afc-bournemouth-2018-19",
-    "clubDisplayName": "AFC Bournemouth",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 AFC Bournemouth season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "AFC Bournemouth (England)",
-    "squadCount": 33,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 29,
-      "playersInSquad": 33,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "arsenal-fc-2018-19",
-    "clubDisplayName": "Arsenal FC",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Arsenal F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Arsenal FC (England)",
-    "squadCount": 36,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 33,
-      "playersInDenominator": 33,
-      "playersInSquad": 36,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "brighton-hove-albion-2018-19",
-    "clubDisplayName": "Brighton & Hove Albion",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Brighton & Hove Albion F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Brighton & Hove Albion (England)",
-    "squadCount": 35,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 28,
-      "playersInDenominator": 28,
-      "playersInSquad": 35,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "burnley-fc-2018-19",
-    "clubDisplayName": "Burnley FC",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Burnley F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Burnley FC (England)",
-    "squadCount": 32,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 32,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "cardiff-city-2018-19",
-    "clubDisplayName": "Cardiff City",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Cardiff City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Cardiff City (Wales)",
-    "squadCount": 28,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 28,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "chelsea-2018-19",
-    "clubDisplayName": "Chelsea",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Chelsea F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Chelsea (England)",
-    "squadCount": 34,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
-      "playersInDenominator": 27,
-      "playersInSquad": 34,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "crystal-palace-2018-19",
-    "clubDisplayName": "Crystal Palace",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Crystal Palace F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Crystal Palace (England)",
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Sevilla (Spain)",
     "squadCount": 31,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 31,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "everton-2018-19",
-    "clubDisplayName": "Everton",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Everton F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Everton (England)",
-    "squadCount": 28,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 28,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→6 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "fulham-2018-19",
-    "clubDisplayName": "Fulham",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Fulham F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Fulham (England)",
-    "squadCount": 32,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 32,
-      "playersInDenominator": 32,
-      "playersInSquad": 32,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "huddersfield-town-2018-19",
-    "clubDisplayName": "Huddersfield Town",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Huddersfield Town A.F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Huddersfield Town (England)",
-    "squadCount": 31,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 31,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "leicester-city-2018-19",
-    "clubDisplayName": "Leicester City",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Leicester City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Leicester City (England)",
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 0.9666666666666667,
-      "playersWithPlayingTime": 29,
-      "playersInDenominator": 30,
-      "playersInSquad": 37,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 1→6 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "liverpool-2018-19",
-    "clubDisplayName": "Liverpool",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Liverpool F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Liverpool (England)",
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1.0384615384615385,
-      "playersWithPlayingTime": 27,
-      "playersInDenominator": 26,
-      "playersInSquad": 37,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "manchester-city-2018-19",
-    "clubDisplayName": "Manchester City",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Manchester City F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Manchester City (England)",
-    "squadCount": 31,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 31,
-      "leagueResultsJoined": true
-    },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "manchester-united-2018-19",
-    "clubDisplayName": "Manchester United",
-    "seasonLabel": "2018–19",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Manchester United F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Manchester United (England)",
-    "squadCount": 39,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -3017,22 +2662,22 @@
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 30,
       "playersInDenominator": 30,
-      "playersInSquad": 39,
+      "playersInSquad": 31,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
   },
   {
-    "clubSeasonId": "newcastle-united-2018-19",
-    "clubDisplayName": "Newcastle United",
-    "seasonLabel": "2018–19",
+    "clubSeasonId": "sheffield-wednesday-1998-99",
+    "clubDisplayName": "Sheffield Wednesday",
+    "seasonLabel": "1998–99",
     "leagueId": "eng-premier-league",
     "leagueDisplayName": "Premier League",
     "divisionTier": 1,
-    "wikipediaSeasonTitle": "2018–19 Newcastle United F.C. season",
+    "wikipediaSeasonTitle": "1998–99 Sheffield Wednesday F.C. season",
     "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2018-19",
-    "schochasticsIdent": "Newcastle United (England)",
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Sheffield Wednesday (England)",
     "squadCount": 35,
     "completeness": {
       "squad": "complete",
@@ -3043,12 +2688,68 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 28,
-      "playersInDenominator": 28,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
       "playersInSquad": 35,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "southampton-1998-99",
+    "clubDisplayName": "Southampton",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Southampton F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Southampton (England)",
+    "squadCount": 33,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 33,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "southampton-2015-16",
+    "clubDisplayName": "Southampton",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Southampton F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Southampton (England)",
+    "squadCount": 29,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
+      "playersInSquad": 29,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "southampton-2018-19",
@@ -3079,6 +2780,286 @@
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
+    "clubSeasonId": "spal-ferrara-2018-19",
+    "clubDisplayName": "SPAL Ferrara",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 SPAL season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "SPAL Ferrara (Italy)",
+    "squadCount": 36,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 36,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "stoke-city-2008-09",
+    "clubDisplayName": "Stoke City",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Stoke City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Stoke City (England)",
+    "squadCount": 36,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 36,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "stoke-city-2015-16",
+    "clubDisplayName": "Stoke City",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Stoke City F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Stoke City (England)",
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
+      "playersInSquad": 28,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "sunderland-afc-2008-09",
+    "clubDisplayName": "Sunderland Afc",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Sunderland A.F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Sunderland Afc (England)",
+    "squadCount": 45,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 32,
+      "playersInDenominator": 32,
+      "playersInSquad": 45,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "sunderland-afc-2015-16",
+    "clubDisplayName": "Sunderland Afc",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Sunderland A.F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Sunderland Afc (England)",
+    "squadCount": 39,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 33,
+      "playersInDenominator": 33,
+      "playersInSquad": 39,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "swansea-city-2015-16",
+    "clubDisplayName": "Swansea City",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Swansea City A.F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Swansea City (Wales)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "torino-2018-19",
+    "clubDisplayName": "Torino",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Torino FC season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Torino (Italy)",
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
+      "playersInSquad": 28,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→4 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "tottenham-hotspur-1998-99",
+    "clubDisplayName": "Tottenham Hotspur",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Tottenham Hotspur F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Tottenham Hotspur (England)",
+    "squadCount": 44,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 31,
+      "playersInSquad": 44,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "tottenham-hotspur-2008-09",
+    "clubDisplayName": "Tottenham Hotspur",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Tottenham Hotspur F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Tottenham Hotspur (England)",
+    "squadCount": 36,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 36,
+      "playersInDenominator": 36,
+      "playersInSquad": 36,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "tottenham-hotspur-2015-16",
+    "clubDisplayName": "Tottenham Hotspur",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Tottenham Hotspur F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Tottenham Hotspur (England)",
+    "squadCount": 27,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 27,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
     "clubSeasonId": "tottenham-hotspur-2018-19",
     "clubDisplayName": "Tottenham Hotspur",
     "seasonLabel": "2018–19",
@@ -3105,6 +3086,146 @@
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "ud-almeria-2014-15",
+    "clubDisplayName": "Ud Almeria",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 UD Almería season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Ud Almeria (Spain)",
+    "squadCount": 29,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 29,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "udinese-2018-19",
+    "clubDisplayName": "Udinese",
+    "seasonLabel": "2018–19",
+    "leagueId": "it-serie-a",
+    "leagueDisplayName": "Serie A",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2018–19 Udinese Calcio season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "it-serie-a-2018-19",
+    "schochasticsIdent": "Udinese (Italy)",
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 37,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "valencia-2014-15",
+    "clubDisplayName": "Valencia",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Valencia CF season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Valencia (Spain)",
+    "squadCount": 29,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 29,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "villarreal-2014-15",
+    "clubDisplayName": "Villarreal",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Villarreal CF season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Villarreal (Spain)",
+    "squadCount": 26,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 21,
+      "playersInDenominator": 21,
+      "playersInSquad": 26,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "watford-fc-2015-16",
+    "clubDisplayName": "Watford FC",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Watford F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "Watford FC (England)",
+    "squadCount": 46,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 46,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "watford-fc-2018-19",
@@ -3135,6 +3256,146 @@
     "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
   },
   {
+    "clubSeasonId": "west-bromwich-albion-2008-09",
+    "clubDisplayName": "West Bromwich Albion",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 West Bromwich Albion F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "West Bromwich Albion (England)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "west-bromwich-albion-2015-16",
+    "clubDisplayName": "West Bromwich Albion",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 West Bromwich Albion F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "West Bromwich Albion (England)",
+    "squadCount": 36,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 36,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "west-ham-united-1998-99",
+    "clubDisplayName": "West Ham United",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 West Ham United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "West Ham United (England)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "west-ham-united-2008-09",
+    "clubDisplayName": "West Ham United",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 West Ham United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "West Ham United (England)",
+    "squadCount": 46,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 46,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "west-ham-united-2015-16",
+    "clubDisplayName": "West Ham United",
+    "seasonLabel": "2015–16",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 West Ham United F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2015-16",
+    "schochasticsIdent": "West Ham United (England)",
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 0.9696969696969697,
+      "playersWithPlayingTime": 32,
+      "playersInDenominator": 33,
+      "playersInSquad": 37,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
     "clubSeasonId": "west-ham-united-2018-19",
     "clubDisplayName": "West Ham United",
     "seasonLabel": "2018–19",
@@ -3163,6 +3424,34 @@
     "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
   },
   {
+    "clubSeasonId": "wigan-athletic-2008-09",
+    "clubDisplayName": "Wigan Athletic",
+    "seasonLabel": "2008–09",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Wigan Athletic F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-2008-09",
+    "schochasticsIdent": "Wigan Athletic (England)",
+    "squadCount": 34,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
+      "playersInSquad": 34,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
     "clubSeasonId": "wolverhampton-wanderers-2018-19",
     "clubDisplayName": "Wolverhampton Wanderers",
     "seasonLabel": "2018–19",
@@ -3189,288 +3478,5 @@
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
-  },
-  {
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "clubDisplayName": "FC Barcelona",
-    "seasonLabel": "2008–09",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 FC Barcelona season",
-    "inInitialCuratedPool": true,
-    "squadCount": 19,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
-  },
-  {
-    "clubSeasonId": "liverpool-1975-76",
-    "clubDisplayName": "Liverpool",
-    "seasonLabel": "1975–76",
-    "leagueId": "eng-first-division",
-    "leagueDisplayName": "English First Division",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1975–76 Liverpool F.C. season",
-    "inInitialCuratedPool": true,
-    "squadCount": 21,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
-  },
-  {
-    "clubSeasonId": "liverpool-2004-05",
-    "clubDisplayName": "Liverpool",
-    "seasonLabel": "2004–05",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2004–05 Liverpool F.C. season",
-    "inInitialCuratedPool": true,
-    "squadCount": 32,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
-  },
-  {
-    "clubSeasonId": "bayern-munich-1999-00",
-    "clubDisplayName": "Bayern Munich",
-    "seasonLabel": "1999–2000",
-    "leagueId": "de-bundesliga",
-    "leagueDisplayName": "Bundesliga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1999–2000 FC Bayern Munich season",
-    "inInitialCuratedPool": true,
-    "squadCount": 28,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
-  },
-  {
-    "clubSeasonId": "porto-2003-04",
-    "clubDisplayName": "Porto",
-    "seasonLabel": "2003–04",
-    "leagueId": "por-primeira-liga",
-    "leagueDisplayName": "Primeira Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2003–04 FC Porto season",
-    "inInitialCuratedPool": true,
-    "squadCount": 30,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "missing",
-      "results": "partial",
-      "lineup": "missing"
-    },
-    "notes": "Squad listed on season page but playing-time stats did not reach 90% coverage."
-  },
-  {
-    "clubSeasonId": "ajax-1994-95",
-    "clubDisplayName": "Ajax",
-    "seasonLabel": "1994–95",
-    "leagueId": "nl-eredivisie",
-    "leagueDisplayName": "Eredivisie",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1994–95 AFC Ajax season",
-    "inInitialCuratedPool": true,
-    "squadCount": 24,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
-  },
-  {
-    "clubSeasonId": "chelsea-2006-07",
-    "clubDisplayName": "Chelsea",
-    "seasonLabel": "2006–07",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2006–07 Chelsea F.C. season",
-    "inInitialCuratedPool": true,
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
-  },
-  {
-    "clubSeasonId": "chievo-verona-2018-19",
-    "clubDisplayName": "Chievo Verona",
-    "seasonLabel": "2018–19",
-    "leagueId": "it-serie-a",
-    "leagueDisplayName": "Serie A",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "Associazione Calcio ChievoVerona 2018-2019",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "it-serie-a-2018-19",
-    "schochasticsIdent": "Chievo Verona (Italy)",
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 33,
-      "playersInDenominator": 33,
-      "playersInSquad": 37,
-      "leagueResultsJoined": true
-    },
-    "notes": "Wikipedia squad source: it.wikipedia.org (https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2018-2019)"
-  },
-  {
-    "clubSeasonId": "athletic-club-2014-15",
-    "clubDisplayName": "Athletic Club",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Athletic Bilbao season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Athletic Club (Spain)",
-    "squadCount": 26,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 26,
-      "leagueResultsJoined": true
-    }
-  },
-  {
-    "clubSeasonId": "deportivo-la-coruna-2014-15",
-    "clubDisplayName": "Deportivo La Coruna",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2014–15 Deportivo de La Coruña season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "schochasticsIdent": "Deportivo La Coruna (Spain)",
-    "squadCount": 32,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 28,
-      "playersInDenominator": 28,
-      "playersInSquad": 32,
-      "leagueResultsJoined": true
-    }
-  },
-  {
-    "clubSeasonId": "sunderland-afc-2015-16",
-    "clubDisplayName": "Sunderland Afc",
-    "seasonLabel": "2015–16",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2015–16 Sunderland A.F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2015-16",
-    "schochasticsIdent": "Sunderland Afc (England)",
-    "squadCount": 39,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 33,
-      "playersInDenominator": 33,
-      "playersInSquad": 39,
-      "leagueResultsJoined": true
-    }
-  },
-  {
-    "clubSeasonId": "afc-wimbledon-1998-99",
-    "clubDisplayName": "Afc Wimbledon",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1998–99 Wimbledon F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "schochasticsIdent": "Afc Wimbledon (England)",
-    "squadCount": 33,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
-      "playersInSquad": 33,
-      "leagueResultsJoined": true
-    }
-  },
-  {
-    "clubSeasonId": "sunderland-afc-2008-09",
-    "clubDisplayName": "Sunderland Afc",
-    "seasonLabel": "2008–09",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2008–09 Sunderland A.F.C. season",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-2008-09",
-    "schochasticsIdent": "Sunderland Afc (England)",
-    "squadCount": 45,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 32,
-      "playersInDenominator": 32,
-      "playersInSquad": 45,
-      "leagueResultsJoined": true
-    }
   }
 ]

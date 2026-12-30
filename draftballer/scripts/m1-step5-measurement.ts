@@ -4,25 +4,25 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import {
-  CLUB_APPEARANCE_COVERAGE_THRESHOLD,
-  evaluateClubPlayingTimeCoverage,
-  isClubSeasonCoverageEligible,
-} from "@draftballer/data";
+import { execFileSync } from "node:child_process";
+import { evaluateClubPlayingTimeCoverage, isClubSeasonCoverageEligible } from "@draftballer/data";
 import { draftballerRoot } from "../packages/pipeline/src/config/paths.js";
 import {
   computeStandings,
-  loadLeagueResultsFixture,
   pointsRuleForLeague,
 } from "../packages/pipeline/src/sources/league-results.js";
 import { applySeasonStatCaps } from "../packages/pipeline/src/sources/season-stat-limits.js";
+import {
+  leagueTablesMatchWithClubMap,
+  parseLeagueFinalTable,
+  parseLeagueTablePointDeductions,
+} from "../packages/pipeline/src/sources/wikipedia-league-table.js";
 import {
   extractSquadRowsFromSeasonHtml,
   readPinnedWikipediaParse,
 } from "../packages/pipeline/src/sources/wikipedia.js";
 import type { WikiFallbackLang } from "../packages/pipeline/src/sources/wikipedia-locale.js";
 
-const SNAP_ID = "v1-m1-coverage-1-2026-12-29";
 const STEP5_LEAGUES = [
   "esp-la-liga-2008-09",
   "esp-la-liga-2010-11",
@@ -36,6 +36,24 @@ const STEP5_LEAGUES = [
   "eng-first-division-1987-88",
 ] as const;
 
+type Step5SurveySeason = {
+  leagueSeasonId: string;
+  leagueId: string;
+  seasonLabel: string;
+  seasonStart: string;
+  seasonEnd: string;
+  competitionCountry: string;
+  clubCount: number;
+  matchCountOk?: boolean;
+  clubs: Array<{
+    clubSeasonId: string;
+    schochasticsIdent?: string;
+    clubDisplayName?: string;
+    wikiLanguage?: string;
+    error?: string;
+  }>;
+};
+
 function seasonEndYear(seasonLabel: string): number {
   const m = seasonLabel.match(/(\d{4})[–-](\d{2}|\d{4})/);
   if (!m) return new Date().getFullYear();
@@ -43,135 +61,90 @@ function seasonEndYear(seasonLabel: string): number {
   return m[2]!.length === 2 ? start + 1 : parseInt(m[2]!, 10);
 }
 
-type SurveyClub = {
-  clubSeasonId: string;
-  leagueSeasonId: string;
-  leagueId?: string;
-  seasonLabel?: string;
-  clubCount?: number;
-};
-
-function surveyClubsForLeague(root: string, leagueSeasonId: string): SurveyClub[] {
-  const surveyPath = path.join(root, "data/curated/m1-survey-results.json");
-  const survey = JSON.parse(fs.readFileSync(surveyPath, "utf8")) as Array<{
-    leagueSeasonId: string;
-    leagueId?: string;
-    seasonLabel?: string;
-    clubMap?: Record<string, { clubSeasonId: string }>;
-    clubs?: Array<{ clubSeasonId: string }>;
+function loadParquetStandings(
+  competition: string,
+  start: string,
+  end: string,
+  leagueId: string,
+  seasonLabel: string,
+): Array<{ teamIdent: string; points: number; goalsFor: number; goalsAgainst: number }> {
+  const py = `
+import json, pandas as pd
+from datetime import date
+p="${path.join(draftballerRoot(), "data/cache/raw/schochastics-football-data/data/results/games.parquet")}"
+df=pd.read_parquet(p)
+sub=df[(df.competition=="${competition}")&(df.date>=date.fromisoformat("${start}"))&(df.date<=date.fromisoformat("${end}"))&(df.full_time=="F")]
+# minimal standings: points from results (3/1/0) aggregated per team ident
+pts={}
+gf={}
+ga={}
+for _,r in sub.iterrows():
+  for side,ident,gf_,ga_,res in [("h",r.home_ident,r.home_score,r.away_score,r.result),("a",r.away_ident,r.away_score,r.home_score,r.result)]:
+    if side=="h":
+      win=(res=="H"); dr=(res=="D")
+    else:
+      win=(res=="A"); dr=(res=="D")
+    pts[ident]=pts.get(ident,0)+(3 if win else 1 if dr else 0)
+    gf[ident]=gf.get(ident,0)+int(gf_)
+    ga[ident]=ga.get(ident,0)+int(ga_)
+print(json.dumps([{"teamIdent":k,"points":pts[k],"goalsFor":gf[k],"goalsAgainst":ga[k]} for k in sorted(pts)]))
+`;
+  const raw = JSON.parse(execFileSync("python3", ["-c", py], { encoding: "utf8" })) as Array<{
+    teamIdent: string;
+    points: number;
+    goalsFor: number;
+    goalsAgainst: number;
   }>;
-  const cand = survey.find((c) => c.leagueSeasonId === leagueSeasonId);
-  if (!cand) return [];
-  const clubCount = (cand as { clubCount?: number }).clubCount;
-  const ids =
-    cand.clubs?.map((c) => c.clubSeasonId).filter(Boolean) ??
-    Object.values(cand.clubMap ?? {})
-      .map((c) => c.clubSeasonId)
-      .filter(Boolean);
-  return ids.map((clubSeasonId) => ({
-    clubSeasonId,
-    leagueSeasonId,
-    leagueId: cand.leagueId,
-    seasonLabel: cand.seasonLabel,
-    clubCount,
-  }));
+  void leagueId;
+  void seasonLabel;
+  return raw;
 }
 
-function surveyClubCount(root: string, leagueSeasonId: string): number | undefined {
-  const surveyPath = path.join(root, "data/curated/m1-survey-results.json");
-  const survey = JSON.parse(fs.readFileSync(surveyPath, "utf8")) as Array<{
-    leagueSeasonId: string;
-    clubCount?: number;
-  }>;
-  return survey.find((c) => c.leagueSeasonId === leagueSeasonId)?.clubCount;
+function loadStep5Survey(root: string): Step5SurveySeason[] {
+  const p = path.join(root, "data/curated/m1-step5-survey.json");
+  if (!fs.existsSync(p)) return [];
+  return JSON.parse(fs.readFileSync(p, "utf8")) as Step5SurveySeason[];
 }
 
 function main(): void {
   const root = draftballerRoot();
-  const snap = path.join(root, "data/snapshots", SNAP_ID);
-  const clubSeasons = JSON.parse(
-    fs.readFileSync(path.join(snap, "catalogue/club-seasons.json"), "utf8"),
-  ) as Array<{
-    clubSeasonId: string;
-    leagueSeasonId: string;
-    leagueId: string;
-    seasonLabel: string;
-    schochasticsIdent?: string;
-    coverage?: { eligible?: boolean; appearanceCoverageRate?: number };
-  }>;
-  const leagueSeasons = JSON.parse(
-    fs.readFileSync(path.join(snap, "catalogue/league-seasons.json"), "utf8"),
-  ) as Array<{
-    leagueSeasonId: string;
-    clubCount: number;
-    eligibleClubCount: number;
-    finalTableMatchesSource: boolean;
-  }>;
-  const members = JSON.parse(
-    fs.readFileSync(path.join(snap, "cc-by-sa/club-season-members.json"), "utf8"),
-  ) as Array<{ clubSeasonId: string }>;
-  const memberCount = new Map<string, number>();
-  for (const m of members) {
-    memberCount.set(m.clubSeasonId, (memberCount.get(m.clubSeasonId) ?? 0) + 1);
-  }
-  const lock = JSON.parse(fs.readFileSync(path.join(root, "data/sources.lock.json"), "utf8")) as {
-    wikipedia: Record<string, { wikiLanguage?: string }>;
-    wikipediaDropped?: Record<string, { wikiLanguage?: string }>;
-  };
-
-  const lsById = new Map(leagueSeasons.map((r) => [r.leagueSeasonId, r]));
-  const catById = new Map(clubSeasons.map((c) => [c.clubSeasonId, c]));
+  const survey = loadStep5Survey(root);
+  const surveyById = new Map(survey.map((s) => [s.leagueSeasonId, s]));
 
   console.log("## Step 5 measurement (post-parser + language fallback)\n");
   console.log(
-    "Eligible = post-cap 90% gate on pinned Wikipedia HTML (snapshot members when ingested, else live parse).\n",
+    "Eligible = post-cap 90% gate on pinned Wikipedia HTML (`m1-step5-fetch-and-pin.ts` pins).\n",
   );
   console.log("| League season | Eligible | Table match | Languages used |");
   console.log("| --- | ---: | :---: | --- |");
 
   for (const lid of STEP5_LEAGUES) {
-    const snapRow = lsById.get(lid);
-    const surveyClubs = surveyClubsForLeague(root, lid);
-    const clubIds =
-      snapRow || surveyClubs.length === 0
-        ? clubSeasons.filter((c) => c.leagueSeasonId === lid).map((c) => c.clubSeasonId)
-        : surveyClubs.map((c) => c.clubSeasonId);
+    const season = surveyById.get(lid);
+    if (!season) {
+      console.log(`| \`${lid}\` | — | — | (run m1-step5-fetch-and-pin.ts) |`);
+      continue;
+    }
 
-    let eligible = 0;
     const langs = new Set<string>();
-    for (const clubSeasonId of clubIds) {
-      const cat = catById.get(clubSeasonId);
-      const lockEntry =
-        lock.wikipedia[clubSeasonId] ?? lock.wikipediaDropped?.[clubSeasonId];
-      langs.add(lockEntry?.wikiLanguage ?? "en");
+    let eligible = 0;
+    const matchOk = season.matchCountOk === true;
+    const clubMap: Record<string, { wikipediaClubTitle?: string; clubDisplayName?: string }> =
+      {};
 
-      if (cat?.coverage?.eligible) {
-        eligible += 1;
-        continue;
+    for (const club of season.clubs) {
+      if (club.error) continue;
+      const pin = readPinnedWikipediaParse(club.clubSeasonId);
+      const lang = (club.wikiLanguage ?? pin?.meta.wikiLanguage ?? "en") as WikiFallbackLang;
+      langs.add(lang);
+      if (club.schochasticsIdent && club.clubDisplayName) {
+        clubMap[club.schochasticsIdent] = {
+          wikipediaClubTitle: club.clubDisplayName,
+          clubDisplayName: club.clubDisplayName,
+        };
       }
-      const stored = memberCount.get(clubSeasonId) ?? 0;
-      if (stored >= 11 && (cat?.coverage?.appearanceCoverageRate ?? 0) >= CLUB_APPEARANCE_COVERAGE_THRESHOLD) {
-        eligible += 1;
-        continue;
-      }
-
-      const pin = readPinnedWikipediaParse(clubSeasonId);
       if (!pin?.html) continue;
-      const metaClub = cat ?? surveyClubs.find((c) => c.clubSeasonId === clubSeasonId);
-      const leagueId = metaClub?.leagueId ?? lid.replace(/-\d{4}.*/, "");
-      const seasonLabel = metaClub?.seasonLabel ?? lid.replace(/^[^-]+-/, "").replace("-", "–");
-      const lang = (pin.meta.wikiLanguage ?? lockEntry?.wikiLanguage ?? "en") as WikiFallbackLang;
-      const fixture = loadLeagueResultsFixture(lid);
-      const leagueResultsJoined = Boolean(fixture && fixture.matches.length > 0);
-      const played =
-        fixture && fixture.matches.length > 0 && cat?.schochasticsIdent
-          ? computeStandings(
-              fixture.matches,
-              pointsRuleForLeague(leagueId, seasonEndYear(seasonLabel)),
-            ).find((s) => s.teamIdent === cat.schochasticsIdent)?.played
-          : undefined;
       const rows = extractSquadRowsFromSeasonHtml(pin.html, { wikiLanguage: lang }).map((row) => {
-        const capped = applySeasonStatCaps(row, played);
+        const capped = applySeasonStatCaps(row, undefined);
         return {
           appearances: capped.allCompetitionAppearances ?? capped.appearances,
           leagueAppearances: capped.leagueAppearances,
@@ -184,22 +157,39 @@ function main(): void {
         isClubSeasonCoverageEligible({
           ...cov,
           hasSquad: rows.length >= 11,
-          leagueResultsJoined,
+          leagueResultsJoined: matchOk,
         })
       ) {
         eligible += 1;
       }
     }
 
-    const cap =
-      snapRow?.clubCount ??
-      surveyClubCount(root, lid) ??
-      (lid.includes("bundesliga") ? 18 : lid.includes("first-division") ? 22 : 20);
-    const eligibleStr = snapRow
-      ? `${snapRow.eligibleClubCount}/${snapRow.clubCount}`
-      : `${eligible}/${cap}`;
-    const tableOk = snapRow?.finalTableMatchesSource ? "yes" : "no";
-    console.log(`| \`${lid}\` | ${eligibleStr} | ${tableOk} | ${[...langs].sort().join(", ") || "en"} |`);
+    let tableOk = false;
+    const leaguePin = readPinnedWikipediaParse(lid);
+    if (matchOk && leaguePin?.html) {
+      try {
+        const standings = loadParquetStandings(
+          season.competitionCountry,
+          season.seasonStart,
+          season.seasonEnd,
+          season.leagueId,
+          season.seasonLabel,
+        );
+        const wikiTable = parseLeagueFinalTable(leaguePin.html);
+        const deductions = parseLeagueTablePointDeductions(leaguePin.html);
+        const cmp = leagueTablesMatchWithClubMap(standings, wikiTable, clubMap, deductions);
+        tableOk = cmp.match;
+      } catch {
+        tableOk = false;
+      }
+    }
+
+    const cap = season.clubCount;
+    const eligibleStr = `${eligible}/${cap}`;
+  const tableStr = tableOk ? "yes" : matchOk ? "no" : "n/a";
+    console.log(
+      `| \`${lid}\` | ${eligibleStr} | ${tableStr} | ${[...langs].sort().join(", ") || "en"} |`,
+    );
   }
 }
 

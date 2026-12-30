@@ -1,3 +1,5 @@
+import { draftballerOffline, DraftballerOfflineNetworkError } from "./offline.js";
+
 const DEFAULT_DELAY_MS = 1200;
 
 let lastFetchAt = 0;
@@ -13,6 +15,9 @@ export async function fetchText(
   url: string,
   init?: RequestInit & { label?: string },
 ): Promise<string> {
+  if (draftballerOffline()) {
+    throw new DraftballerOfflineNetworkError(init?.label ?? url);
+  }
   const maxAttempts = 6;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     await throttle();

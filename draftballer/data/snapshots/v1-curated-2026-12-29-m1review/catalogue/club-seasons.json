@@ -1,5 +1,56 @@
 [
   {
+    "clubSeasonId": "ajax-1994-95",
+    "clubDisplayName": "Ajax",
+    "seasonLabel": "1994–95",
+    "leagueId": "nl-eredivisie",
+    "leagueDisplayName": "Eredivisie",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1994–95 AFC Ajax season",
+    "inInitialCuratedPool": true,
+    "squadCount": 24,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "bayern-munich-1999-00",
+    "clubDisplayName": "Bayern Munich",
+    "seasonLabel": "1999–2000",
+    "leagueId": "de-bundesliga",
+    "leagueDisplayName": "Bundesliga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1999–2000 FC Bayern Munich season",
+    "inInitialCuratedPool": true,
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "chelsea-2006-07",
+    "clubDisplayName": "Chelsea",
+    "seasonLabel": "2006–07",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2006–07 Chelsea F.C. season",
+    "inInitialCuratedPool": true,
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
     "clubSeasonId": "fc-barcelona-2008-09",
     "clubDisplayName": "FC Barcelona",
     "seasonLabel": "2008–09",
@@ -8,7 +59,7 @@
     "divisionTier": 1,
     "wikipediaSeasonTitle": "2008–09 FC Barcelona season",
     "inInitialCuratedPool": true,
-    "squadCount": 32,
+    "squadCount": 19,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -68,23 +119,6 @@
     }
   },
   {
-    "clubSeasonId": "bayern-munich-1999-00",
-    "clubDisplayName": "Bayern Munich",
-    "seasonLabel": "1999–2000",
-    "leagueId": "de-bundesliga",
-    "leagueDisplayName": "Bundesliga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1999–2000 FC Bayern Munich season",
-    "inInitialCuratedPool": true,
-    "squadCount": 28,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
-  },
-  {
     "clubSeasonId": "porto-2003-04",
     "clubDisplayName": "Porto",
     "seasonLabel": "2003–04",
@@ -101,39 +135,5 @@
       "lineup": "missing"
     },
     "notes": "Squad listed on season page but playing-time stats did not reach 90% coverage."
-  },
-  {
-    "clubSeasonId": "ajax-1994-95",
-    "clubDisplayName": "Ajax",
-    "seasonLabel": "1994–95",
-    "leagueId": "nl-eredivisie",
-    "leagueDisplayName": "Eredivisie",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "1994–95 AFC Ajax season",
-    "inInitialCuratedPool": true,
-    "squadCount": 24,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
-  },
-  {
-    "clubSeasonId": "chelsea-2006-07",
-    "clubDisplayName": "Chelsea",
-    "seasonLabel": "2006–07",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "2006–07 Chelsea F.C. season",
-    "inInitialCuratedPool": true,
-    "squadCount": 37,
-    "completeness": {
-      "squad": "complete",
-      "playingTime": "complete",
-      "results": "partial",
-      "lineup": "missing"
-    }
   }
 ]

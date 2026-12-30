@@ -1,4 +1,5 @@
 import { fetchJson } from "../util/http.js";
+import { draftballerOffline } from "../util/offline.js";
 import { cacheDir, draftballerRoot } from "../config/paths.js";
 import { cacheFile, readCache, writeCache } from "../util/cache.js";
 import type { WikipediaPageMeta } from "./wikipedia.js";
@@ -46,9 +47,22 @@ export async function fetchWikipediaHtmlForLang(
   revisionId?: number,
   options?: { pinId?: string },
 ): Promise<{ meta: WikipediaPageMeta; html: string }> {
-  if (lang === "en" && options?.pinId) {
+  if (options?.pinId) {
     const pinned = readPinnedWikipediaParse(options.pinId);
-    if (pinned?.meta.pageUrl.includes("en.wikipedia.org")) return pinned;
+    if (pinned?.html) {
+      const pinLang = (pinned.meta.wikiLanguage ?? "en") as WikiFallbackLang;
+      if (pinLang === lang) return pinned;
+      if (draftballerOffline()) {
+        throw new Error(
+          `DRAFTBALLER_OFFLINE: pin ${options.pinId} language ${pinLang} does not match requested ${lang}`,
+        );
+      }
+    }
+  }
+  if (draftballerOffline()) {
+    throw new Error(
+      `DRAFTBALLER_OFFLINE: missing Wikipedia pin for ${options?.pinId ?? `${lang}:${title}`}`,
+    );
   }
   const cacheKey = cacheFile(
     cacheDir(draftballerRoot()),

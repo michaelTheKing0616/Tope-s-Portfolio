@@ -17,7 +17,7 @@ const SNAPSHOT_ID = process.env.DRAFTBALLER_SNAPSHOT_ID?.trim() || DEFAULT_SNAPS
 const tmpParent = fs.mkdtempSync(path.join(os.tmpdir(), "draftballer-snapshot-drift-"));
 const rebuiltParent = path.join(tmpParent, "out");
 
-const build = spawnSync("npm", ["run", "pipeline", "--", SNAPSHOT_ID], {
+const build = spawnSync("npm", ["run", "pipeline:run", "--", SNAPSHOT_ID], {
   cwd: draftballerRoot,
   stdio: "inherit",
   env: {
@@ -25,6 +25,7 @@ const build = spawnSync("npm", ["run", "pipeline", "--", SNAPSHOT_ID], {
     DRAFTBALLER_ROOT: draftballerRoot,
     DRAFTBALLER_SNAPSHOT_OUTPUT_PARENT: rebuiltParent,
     DRAFTBALLER_M1_COVERAGE: process.env.DRAFTBALLER_M1_COVERAGE ?? "0",
+    DRAFTBALLER_OFFLINE: "1",
   },
 });
 if (build.status !== 0) {

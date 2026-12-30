@@ -1,0 +1,1547 @@
+{
+  "rows": [
+    {
+      "displayName": "Alex Notman",
+      "wikipediaPlayerTitle": "Alex Notman",
+      "shirtNumber": 29,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andy Cole",
+      "wikipediaPlayerTitle": "Andy Cole",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 50,
+      "substituteAppearances": 7,
+      "goals": 24,
+      "allCompetitionAppearances": 50,
+      "allCompetitionGoals": 24,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 32,
+          "substituteAppearances": 6,
+          "goals": 17
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 10,
+          "goals": 5
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 50,
+          "substituteAppearances": 7,
+          "goals": 24
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Chris Casper",
+      "wikipediaPlayerTitle": "Chris Casper",
+      "shirtNumber": 26,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Danny Higginbotham",
+      "wikipediaPlayerTitle": "Danny Higginbotham",
+      "shirtNumber": 38,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "David Beckham",
+      "wikipediaPlayerTitle": "David Beckham",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 55,
+      "substituteAppearances": 2,
+      "goals": 9,
+      "allCompetitionAppearances": 55,
+      "allCompetitionGoals": 9,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 34,
+          "substituteAppearances": 1,
+          "goals": 6
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 7,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 12,
+          "goals": 2
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 55,
+          "substituteAppearances": 2,
+          "goals": 9
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "David May (footballer)",
+      "wikipediaPlayerTitle": "David May (footballer)",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 9,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 9,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 6,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 9,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Denis Irwin",
+      "wikipediaPlayerTitle": "Denis Irwin",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 48,
+      "substituteAppearances": 3,
+      "goals": 3,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 29,
+          "substituteAppearances": 3,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 6,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "substituteAppearances": 3,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Dwight Yorke",
+      "wikipediaPlayerTitle": "Dwight Yorke",
+      "shirtNumber": 19,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 51,
+      "substituteAppearances": 3,
+      "goals": 29,
+      "allCompetitionAppearances": 51,
+      "allCompetitionGoals": 29,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 32,
+          "goals": 18
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 8,
+          "substituteAppearances": 3,
+          "goals": 3
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 11,
+          "goals": 8
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 51,
+          "substituteAppearances": 3,
+          "goals": 29
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Erik Nevland",
+      "wikipediaPlayerTitle": "Erik Nevland",
+      "shirtNumber": 22,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gary Neville",
+      "wikipediaPlayerTitle": "Gary Neville",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 54,
+      "goals": 1,
+      "allCompetitionAppearances": 54,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 34,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 54,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Henning Berg",
+      "wikipediaPlayerTitle": "Henning Berg",
+      "shirtNumber": 21,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 29,
+      "substituteAppearances": 8,
+      "goals": 0,
+      "allCompetitionAppearances": 29,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 16,
+          "substituteAppearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 29,
+          "substituteAppearances": 8,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jaap Stam",
+      "wikipediaPlayerTitle": "Jaap Stam",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 51,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "allCompetitionAppearances": 51,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 30,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 13,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 51,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jesper Blomqvist",
+      "wikipediaPlayerTitle": "Jesper Blomqvist",
+      "shirtNumber": 15,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 38,
+      "substituteAppearances": 9,
+      "goals": 1,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 25,
+          "substituteAppearances": 5,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "substituteAppearances": 9,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John Curtis (footballer born 1978)",
+      "wikipediaPlayerTitle": "John Curtis (footballer born 1978)",
+      "shirtNumber": 13,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 7,
+      "substituteAppearances": 3,
+      "goals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 4,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "substituteAppearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jonathan Greening",
+      "wikipediaPlayerTitle": "Jonathan Greening",
+      "shirtNumber": 34,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 7,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 3,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "substituteAppearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jordi Cruyff",
+      "wikipediaPlayerTitle": "Jordi Cruyff",
+      "shirtNumber": 14,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 11,
+      "substituteAppearances": 9,
+      "goals": 2,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 5,
+          "substituteAppearances": 5,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 3,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 11,
+          "substituteAppearances": 9,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mark Wilson (English footballer)",
+      "wikipediaPlayerTitle": "Mark Wilson (English footballer)",
+      "shirtNumber": 33,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 3,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michael Clegg (footballer)",
+      "wikipediaPlayerTitle": "Michael Clegg (footballer)",
+      "shirtNumber": 23,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 3,
+      "goals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nick Culkin",
+      "wikipediaPlayerTitle": "Nick Culkin",
+      "shirtNumber": 31,
+      "positions": [
+        "GK"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nicky Butt",
+      "wikipediaPlayerTitle": "Nicky Butt",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 47,
+      "substituteAppearances": 13,
+      "goals": 2,
+      "allCompetitionAppearances": 47,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 31,
+          "substituteAppearances": 9,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 8,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 47,
+          "substituteAppearances": 13,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ole Gunnar Solskjær",
+      "wikipediaPlayerTitle": "Ole Gunnar Solskjær",
+      "shirtNumber": 20,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 37,
+      "substituteAppearances": 20,
+      "goals": 18,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 18,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 19,
+          "substituteAppearances": 10,
+          "goals": 12
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 8,
+          "substituteAppearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "goals": 3
+        },
+        {
+          "competition": "champions league",
+          "appearances": 6,
+          "substituteAppearances": 5,
+          "goals": 2
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "substituteAppearances": 20,
+          "goals": 18
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Paul Scholes",
+      "wikipediaPlayerTitle": "Paul Scholes",
+      "shirtNumber": 18,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 51,
+      "substituteAppearances": 13,
+      "goals": 11,
+      "allCompetitionAppearances": 51,
+      "allCompetitionGoals": 11,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 31,
+          "substituteAppearances": 7,
+          "goals": 6
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 6,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 12,
+          "substituteAppearances": 2,
+          "goals": 4
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 51,
+          "substituteAppearances": 13,
+          "goals": 11
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Peter Schmeichel",
+      "wikipediaPlayerTitle": "Peter Schmeichel",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "appearances": 56,
+      "goals": 0,
+      "allCompetitionAppearances": 56,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 34,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 13,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 56,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Phil Neville",
+      "wikipediaPlayerTitle": "Phil Neville",
+      "shirtNumber": 12,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 44,
+      "substituteAppearances": 15,
+      "goals": 1,
+      "allCompetitionAppearances": 44,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 28,
+          "substituteAppearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 7,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 6,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 44,
+          "substituteAppearances": 15,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Philip Mulryne",
+      "wikipediaPlayerTitle": "Philip Mulryne",
+      "shirtNumber": 28,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Raimond van der Gouw",
+      "wikipediaPlayerTitle": "Raimond van der Gouw",
+      "shirtNumber": 17,
+      "positions": [
+        "GK"
+      ],
+      "appearances": 8,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 8,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 8,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ronnie Wallwork",
+      "wikipediaPlayerTitle": "Ronnie Wallwork",
+      "shirtNumber": 30,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ronny Johnsen",
+      "wikipediaPlayerTitle": "Ronny Johnsen",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 37,
+      "substituteAppearances": 7,
+      "goals": 3,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 22,
+          "substituteAppearances": 3,
+          "goals": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 8,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "substituteAppearances": 7,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Roy Keane",
+      "wikipediaPlayerTitle": "Roy Keane",
+      "shirtNumber": 16,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 55,
+      "substituteAppearances": 2,
+      "goals": 5,
+      "allCompetitionAppearances": 55,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 35,
+          "substituteAppearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 12,
+          "goals": 3
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 55,
+          "substituteAppearances": 2,
+          "goals": 5
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ryan Giggs",
+      "wikipediaPlayerTitle": "Ryan Giggs",
+      "shirtNumber": 11,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 41,
+      "substituteAppearances": 5,
+      "goals": 10,
+      "allCompetitionAppearances": 41,
+      "allCompetitionGoals": 10,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 24,
+          "substituteAppearances": 4,
+          "goals": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 6,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 9,
+          "goals": 5
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 41,
+          "substituteAppearances": 5,
+          "goals": 10
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Teddy Sheringham",
+      "wikipediaPlayerTitle": "Teddy Sheringham",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 27,
+      "substituteAppearances": 16,
+      "goals": 5,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 17,
+          "substituteAppearances": 10,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "champions league",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 27,
+          "substituteAppearances": 16,
+          "goals": 5
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Wes Brown",
+      "wikipediaPlayerTitle": "Wes Brown",
+      "shirtNumber": 24,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 21,
+      "substituteAppearances": 5,
+      "goals": 0,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 14,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "champions league",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "charity shield",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 21,
+          "substituteAppearances": 5,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

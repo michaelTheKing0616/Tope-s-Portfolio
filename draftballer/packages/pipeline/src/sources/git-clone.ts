@@ -20,6 +20,15 @@ export function ensureGitClone(
     execFileSync("git", cloneArgs, { stdio: "pipe" });
   }
   if (commitSha) {
+    try {
+      const current = execFileSync("git", ["rev-parse", "HEAD"], {
+        cwd: dest,
+        encoding: "utf8",
+      }).trim();
+      if (current === commitSha) return;
+    } catch {
+      /* first checkout */
+    }
     execFileSync("git", ["fetch", "origin", commitSha, "--depth", "1"], {
       cwd: dest,
       stdio: "pipe",

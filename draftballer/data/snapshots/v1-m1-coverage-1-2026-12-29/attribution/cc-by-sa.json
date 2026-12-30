@@ -1,15 +1,309 @@
 [
   {
+    "pageTitle": "1975–76 Liverpool F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1975%E2%80%9376_Liverpool_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad liverpool-1975-76"
+  },
+  {
+    "pageTitle": "1994–95 AFC Ajax season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1994%E2%80%9395_AFC_Ajax_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad ajax-1994-95"
+  },
+  {
+    "pageTitle": "1998–99 Arsenal F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Arsenal_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad arsenal-fc-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Aston Villa F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Aston_Villa_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad aston-villa-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Blackburn Rovers F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Blackburn_Rovers_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad blackburn-rovers-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Charlton Athletic F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Charlton_Athletic_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad charlton-athletic-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Chelsea F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Chelsea_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad chelsea-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Coventry City F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Coventry_City_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad coventry-city-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Derby County F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Derby_County_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad derby-county-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Everton F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Everton_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad everton-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 FA Premier League",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "league-season results validation eng-premier-league-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Leeds United A.F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Leeds_United_A.F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad leeds-united-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Leicester City F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Leicester_City_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad leicester-city-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Liverpool F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Liverpool_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad liverpool-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Manchester United F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad manchester-united-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Middlesbrough F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Middlesbrough_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad middlesbrough-fc-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Newcastle United F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Newcastle_United_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad newcastle-united-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Nottingham Forest F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Nottingham_Forest_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad nottingham-forest-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Sheffield Wednesday F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Sheffield_Wednesday_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad sheffield-wednesday-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Southampton F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Southampton_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad southampton-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Tottenham Hotspur F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Tottenham_Hotspur_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad tottenham-hotspur-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 West Ham United F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_West_Ham_United_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad west-ham-united-1998-99"
+  },
+  {
+    "pageTitle": "1998–99 Wimbledon F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Wimbledon_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad afc-wimbledon-1998-99"
+  },
+  {
+    "pageTitle": "1999–2000 FC Bayern Munich season",
+    "pageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad bayern-munich-1999-00"
+  },
+  {
+    "pageTitle": "2003–04 FC Porto season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_FC_Porto_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad porto-2003-04"
+  },
+  {
+    "pageTitle": "2004–05 Liverpool F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Liverpool_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad liverpool-2004-05"
+  },
+  {
+    "pageTitle": "2006–07 Chelsea F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Chelsea_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad chelsea-2006-07"
+  },
+  {
+    "pageTitle": "2008–09 Arsenal F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Arsenal_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad arsenal-fc-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Aston Villa F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Aston_Villa_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad aston-villa-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Blackburn Rovers F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Blackburn_Rovers_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad blackburn-rovers-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Bolton Wanderers F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Bolton_Wanderers_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad bolton-wanderers-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Chelsea F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Chelsea_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad chelsea-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Everton F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Everton_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad everton-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 FC Barcelona season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad fc-barcelona-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Fulham F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Fulham_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad fulham-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Hull City A.F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Hull_City_A.F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad hull-city-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Liverpool F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Liverpool_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad liverpool-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Manchester City F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_City_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad manchester-city-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Manchester United F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad manchester-united-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Middlesbrough F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Middlesbrough_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad middlesbrough-fc-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Newcastle United F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Newcastle_United_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad newcastle-united-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Portsmouth F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Portsmouth_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad portsmouth-fc-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Premier League",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Premier_League",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "league-season results validation eng-premier-league-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Stoke City F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Stoke_City_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad stoke-city-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Sunderland A.F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Sunderland_A.F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad sunderland-afc-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Tottenham Hotspur F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Tottenham_Hotspur_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad tottenham-hotspur-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 West Bromwich Albion F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_West_Bromwich_Albion_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad west-bromwich-albion-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 West Ham United F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_West_Ham_United_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad west-ham-united-2008-09"
+  },
+  {
+    "pageTitle": "2008–09 Wigan Athletic F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Wigan_Athletic_F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad wigan-athletic-2008-09"
+  },
+  {
+    "pageTitle": "2014–15 Athletic Bilbao season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Athletic_Bilbao_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad athletic-club-2014-15"
+  },
+  {
     "pageTitle": "2014–15 Atlético Madrid season",
     "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Atl%C3%A9tico_Madrid_season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad atletico-madrid-2014-15"
-  },
-  {
-    "pageTitle": "2014–15 Celta de Vigo season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Celta_de_Vigo_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad celta-de-vigo-2014-15"
   },
   {
     "pageTitle": "2014–15 Córdoba CF season",
@@ -18,16 +312,22 @@
     "usedFor": "club-season squad cordoba-cf-2014-15"
   },
   {
+    "pageTitle": "2014–15 Celta de Vigo season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Celta_de_Vigo_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad celta-de-vigo-2014-15"
+  },
+  {
+    "pageTitle": "2014–15 Deportivo de La Coruña season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Deportivo_de_La_Coru%C3%B1a_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad deportivo-la-coruna-2014-15"
+  },
+  {
     "pageTitle": "2014–15 Elche CF season",
     "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Elche_CF_season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad elche-cf-2014-15"
-  },
-  {
-    "pageTitle": "2014–15 RCD Espanyol season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_RCD_Espanyol_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad espanyol-2014-15"
   },
   {
     "pageTitle": "2014–15 FC Barcelona season",
@@ -48,6 +348,12 @@
     "usedFor": "club-season squad granada-cf-2014-15"
   },
   {
+    "pageTitle": "2014–15 La Liga",
+    "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "league-season results validation esp-la-liga-2014-15"
+  },
+  {
     "pageTitle": "2014–15 Levante UD season",
     "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Levante_UD_season",
     "licence": "CC-BY-SA-4.0",
@@ -64,6 +370,12 @@
     "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Rayo_Vallecano_season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad rayo-vallecano-2014-15"
+  },
+  {
+    "pageTitle": "2014–15 RCD Espanyol season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_RCD_Espanyol_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad espanyol-2014-15"
   },
   {
     "pageTitle": "2014–15 Real Madrid CF season",
@@ -180,6 +492,12 @@
     "usedFor": "club-season squad norwich-city-2015-16"
   },
   {
+    "pageTitle": "2015–16 Premier League",
+    "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "league-season results validation eng-premier-league-2015-16"
+  },
+  {
     "pageTitle": "2015–16 Southampton F.C. season",
     "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Southampton_F.C._season",
     "licence": "CC-BY-SA-4.0",
@@ -190,6 +508,12 @@
     "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Stoke_City_F.C._season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad stoke-city-2015-16"
+  },
+  {
+    "pageTitle": "2015–16 Sunderland A.F.C. season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Sunderland_A.F.C._season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad sunderland-afc-2015-16"
   },
   {
     "pageTitle": "2015–16 Swansea City A.F.C. season",
@@ -222,346 +546,16 @@
     "usedFor": "club-season squad west-ham-united-2015-16"
   },
   {
-    "pageTitle": "1998–99 Arsenal F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Arsenal_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad arsenal-fc-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Aston Villa F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Aston_Villa_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad aston-villa-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Blackburn Rovers F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Blackburn_Rovers_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad blackburn-rovers-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Charlton Athletic F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Charlton_Athletic_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad charlton-athletic-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Chelsea F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Chelsea_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad chelsea-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Coventry City F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Coventry_City_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad coventry-city-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Derby County F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Derby_County_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad derby-county-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Everton F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Everton_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad everton-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Leeds United A.F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Leeds_United_A.F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad leeds-united-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Leicester City F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Leicester_City_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad leicester-city-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Liverpool F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Liverpool_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad liverpool-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Manchester United F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad manchester-united-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Middlesbrough F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Middlesbrough_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad middlesbrough-fc-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Newcastle United F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Newcastle_United_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad newcastle-united-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Nottingham Forest F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Nottingham_Forest_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad nottingham-forest-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Sheffield Wednesday F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Sheffield_Wednesday_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad sheffield-wednesday-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Southampton F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Southampton_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad southampton-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 Tottenham Hotspur F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Tottenham_Hotspur_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad tottenham-hotspur-1998-99"
-  },
-  {
-    "pageTitle": "1998–99 West Ham United F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_West_Ham_United_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad west-ham-united-1998-99"
-  },
-  {
-    "pageTitle": "2008–09 Arsenal F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Arsenal_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad arsenal-fc-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Aston Villa F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Aston_Villa_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad aston-villa-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Blackburn Rovers F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Blackburn_Rovers_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad blackburn-rovers-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Bolton Wanderers F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Bolton_Wanderers_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad bolton-wanderers-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Chelsea F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Chelsea_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad chelsea-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Everton F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Everton_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad everton-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Fulham F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Fulham_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad fulham-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Hull City A.F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Hull_City_A.F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad hull-city-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Liverpool F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Liverpool_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad liverpool-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Manchester City F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_City_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad manchester-city-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Manchester United F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad manchester-united-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Middlesbrough F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Middlesbrough_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad middlesbrough-fc-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Newcastle United F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Newcastle_United_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad newcastle-united-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Portsmouth F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Portsmouth_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad portsmouth-fc-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Stoke City F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Stoke_City_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad stoke-city-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Tottenham Hotspur F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Tottenham_Hotspur_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad tottenham-hotspur-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 West Bromwich Albion F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_West_Bromwich_Albion_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad west-bromwich-albion-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 West Ham United F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_West_Ham_United_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad west-ham-united-2008-09"
-  },
-  {
-    "pageTitle": "2008–09 Wigan Athletic F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Wigan_Athletic_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad wigan-athletic-2008-09"
-  },
-  {
-    "pageTitle": "2018–19 ACF Fiorentina season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_ACF_Fiorentina_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad acf-fiorentina-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Atalanta BC season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Atalanta_BC_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad atalanta-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Bologna FC 1909 season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Bologna_FC_1909_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad bologna-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Cagliari Calcio season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Cagliari_Calcio_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad cagliari-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Empoli FC season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Empoli_FC_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad empoli-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Frosinone Calcio season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Frosinone_Calcio_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad frosinone-calcio-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Genoa CFC season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Genoa_CFC_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad genoa-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Inter Milan season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Inter_Milan_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad inter-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Juventus FC season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Juventus_FC_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad juventus-fc-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 SS Lazio season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SS_Lazio_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad lazio-2018-19"
-  },
-  {
     "pageTitle": "2018–19 AC Milan season",
     "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AC_Milan_season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad milan-2018-19"
   },
   {
-    "pageTitle": "2018–19 SSC Napoli season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SSC_Napoli_season",
+    "pageTitle": "2018–19 ACF Fiorentina season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_ACF_Fiorentina_season",
     "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad napoli-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Parma Calcio 1913 season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Parma_Calcio_1913_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad parma-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 AS Roma season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AS_Roma_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad roma-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 SPAL season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SPAL_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad spal-ferrara-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 UC Sampdoria season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UC_Sampdoria_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad sampdoria-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 US Sassuolo Calcio season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_US_Sassuolo_Calcio_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad sassuolo-calcio-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Torino FC season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Torino_FC_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad torino-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Udinese Calcio season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Udinese_Calcio_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad udinese-2018-19"
+    "usedFor": "club-season squad acf-fiorentina-2018-19"
   },
   {
     "pageTitle": "2018–19 AFC Bournemouth season",
@@ -576,6 +570,24 @@
     "usedFor": "club-season squad arsenal-fc-2018-19"
   },
   {
+    "pageTitle": "2018–19 AS Roma season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AS_Roma_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad roma-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Atalanta BC season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Atalanta_BC_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad atalanta-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Bologna FC 1909 season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Bologna_FC_1909_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad bologna-2018-19"
+  },
+  {
     "pageTitle": "2018–19 Brighton & Hove Albion F.C. season",
     "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Brighton_%26_Hove_Albion_F.C._season",
     "licence": "CC-BY-SA-4.0",
@@ -586,6 +598,12 @@
     "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Burnley_F.C._season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad burnley-fc-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Cagliari Calcio season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Cagliari_Calcio_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad cagliari-2018-19"
   },
   {
     "pageTitle": "2018–19 Cardiff City F.C. season",
@@ -606,10 +624,22 @@
     "usedFor": "club-season squad crystal-palace-2018-19"
   },
   {
+    "pageTitle": "2018–19 Empoli FC season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Empoli_FC_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad empoli-2018-19"
+  },
+  {
     "pageTitle": "2018–19 Everton F.C. season",
     "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Everton_F.C._season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad everton-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Frosinone Calcio season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Frosinone_Calcio_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad frosinone-calcio-2018-19"
   },
   {
     "pageTitle": "2018–19 Fulham F.C. season",
@@ -618,10 +648,28 @@
     "usedFor": "club-season squad fulham-2018-19"
   },
   {
+    "pageTitle": "2018–19 Genoa CFC season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Genoa_CFC_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad genoa-2018-19"
+  },
+  {
     "pageTitle": "2018–19 Huddersfield Town A.F.C. season",
     "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Huddersfield_Town_A.F.C._season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad huddersfield-town-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Inter Milan season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Inter_Milan_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad inter-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Juventus FC season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Juventus_FC_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad juventus-fc-2018-19"
   },
   {
     "pageTitle": "2018–19 Leicester City F.C. season",
@@ -654,16 +702,76 @@
     "usedFor": "club-season squad newcastle-united-2018-19"
   },
   {
+    "pageTitle": "2018–19 Parma Calcio 1913 season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Parma_Calcio_1913_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad parma-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Premier League",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Premier_League",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "league-season results validation eng-premier-league-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Serie A",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "league-season results validation it-serie-a-2018-19"
+  },
+  {
     "pageTitle": "2018–19 Southampton F.C. season",
     "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Southampton_F.C._season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad southampton-2018-19"
   },
   {
+    "pageTitle": "2018–19 SPAL season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SPAL_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad spal-ferrara-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 SS Lazio season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SS_Lazio_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad lazio-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 SSC Napoli season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SSC_Napoli_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad napoli-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Torino FC season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Torino_FC_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad torino-2018-19"
+  },
+  {
     "pageTitle": "2018–19 Tottenham Hotspur F.C. season",
     "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Tottenham_Hotspur_F.C._season",
     "licence": "CC-BY-SA-4.0",
     "usedFor": "club-season squad tottenham-hotspur-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 UC Sampdoria season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UC_Sampdoria_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad sampdoria-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 Udinese Calcio season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Udinese_Calcio_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad udinese-2018-19"
+  },
+  {
+    "pageTitle": "2018–19 US Sassuolo Calcio season",
+    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_US_Sassuolo_Calcio_season",
+    "licence": "CC-BY-SA-4.0",
+    "usedFor": "club-season squad sassuolo-calcio-2018-19"
   },
   {
     "pageTitle": "2018–19 Watford F.C. season",
@@ -684,46 +792,10 @@
     "usedFor": "club-season squad wolverhampton-wanderers-2018-19"
   },
   {
-    "pageTitle": "2008–09 FC Barcelona season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season",
+    "pageTitle": "2022 FIFA World Cup squads",
+    "pageUrl": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads",
     "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad fc-barcelona-2008-09"
-  },
-  {
-    "pageTitle": "1975–76 Liverpool F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1975%E2%80%9376_Liverpool_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad liverpool-1975-76"
-  },
-  {
-    "pageTitle": "2004–05 Liverpool F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Liverpool_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad liverpool-2004-05"
-  },
-  {
-    "pageTitle": "1999–2000 FC Bayern Munich season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad bayern-munich-1999-00"
-  },
-  {
-    "pageTitle": "2003–04 FC Porto season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_FC_Porto_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad porto-2003-04"
-  },
-  {
-    "pageTitle": "1994–95 AFC Ajax season",
-    "pageUrl": "https://en.wikipedia.org/wiki/1994%E2%80%9395_AFC_Ajax_season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad ajax-1994-95"
-  },
-  {
-    "pageTitle": "2006–07 Chelsea F.C. season",
-    "pageUrl": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Chelsea_F.C._season",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "club-season squad chelsea-2006-07"
+    "usedFor": "international squads world-cup-2022"
   },
   {
     "pageTitle": "UEFA Euro 2004 squads",
@@ -732,45 +804,9 @@
     "usedFor": "international squads euro-2004"
   },
   {
-    "pageTitle": "2022 FIFA World Cup squads",
-    "pageUrl": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads",
+    "pageTitle": "Associazione Calcio ChievoVerona 2018-2019",
+    "pageUrl": "https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2018-2019",
     "licence": "CC-BY-SA-4.0",
-    "usedFor": "international squads world-cup-2022"
-  },
-  {
-    "pageTitle": "2014–15 La Liga",
-    "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "league-season results validation esp-la-liga-2014-15"
-  },
-  {
-    "pageTitle": "2015–16 Premier League",
-    "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "league-season results validation eng-premier-league-2015-16"
-  },
-  {
-    "pageTitle": "1998–99 FA Premier League",
-    "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "league-season results validation eng-premier-league-1998-99"
-  },
-  {
-    "pageTitle": "2008–09 Premier League",
-    "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Premier_League",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "league-season results validation eng-premier-league-2008-09"
-  },
-  {
-    "pageTitle": "2018–19 Serie A",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "league-season results validation it-serie-a-2018-19"
-  },
-  {
-    "pageTitle": "2018–19 Premier League",
-    "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Premier_League",
-    "licence": "CC-BY-SA-4.0",
-    "usedFor": "league-season results validation eng-premier-league-2018-19"
+    "usedFor": "club-season squad chievo-verona-2018-19 (it.wikipedia.org)"
   }
 ]

@@ -32,4 +32,17 @@ describe("fetchText retry/backoff", () => {
     await expect(promise).resolves.toBe("ok-body");
     expect(fetchMock).toHaveBeenCalledTimes(3);
   });
+
+  it("throws without calling fetch when DRAFTBALLER_OFFLINE=1", async () => {
+    vi.stubEnv("DRAFTBALLER_OFFLINE", "1");
+    const fetchMock = vi.fn();
+    vi.stubGlobal("fetch", fetchMock);
+    vi.resetModules();
+    const { fetchText } = await import("./http.js");
+    await expect(fetchText("https://example.test/blocked", { label: "drift" })).rejects.toThrow(
+      /DRAFTBALLER_OFFLINE/,
+    );
+    expect(fetchMock).not.toHaveBeenCalled();
+    vi.unstubAllEnvs();
+  });
 });

@@ -8,6 +8,7 @@ import {
 } from "./uk-football-nationality.js";
 import { draftballerRoot } from "../config/paths.js";
 import { fetchJson, fetchText } from "../util/http.js";
+import { draftballerOffline } from "../util/offline.js";
 import {
   isHumanQid,
   loadWikidataFixture,
@@ -230,6 +231,9 @@ export async function fetchIdentitiesForQids(qids: string[]): Promise<Map<string
   const map = fixture ? identitiesFromFixture(unique, fixture) : new Map<string, WikidataIdentity>();
   const needLive = unique.filter((q) => !map.has(q) || isStubWikidataIdentity(map.get(q)));
   if (needLive.length) {
+    if (draftballerOffline()) {
+      return map;
+    }
     const live = await fetchIdentitiesForQidsFromLive(needLive);
     for (const [qid, row] of live) {
       if (!isStubWikidataIdentity(row)) map.set(qid, row);
@@ -258,6 +262,9 @@ export async function fetchWikidataQidsForTitles(
       if (qid) map.set(t, qid);
     }
     return map;
+  }
+  if (draftballerOffline()) {
+    throw new Error("DRAFTBALLER_OFFLINE: Wikidata fixture bundle not loaded");
   }
   const chunkSize = 40;
   for (let i = 0; i < titles.length; i += chunkSize) {

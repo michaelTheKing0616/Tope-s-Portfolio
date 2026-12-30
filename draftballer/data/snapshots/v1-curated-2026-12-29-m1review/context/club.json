@@ -1,203 +1,641 @@
 [
   {
-    "playerId": "p-abraham-gonzalez-footballer",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 2
+    "playerId": "p-clarence-seedorf",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 48,
+    "goals": 6
   },
   {
-    "playerId": "p-albert-jorquera",
-    "clubSeasonId": "fc-barcelona-2008-09",
+    "playerId": "p-clyde-wijnhard",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-danny-blind",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 46,
+    "goals": 5
+  },
+  {
+    "playerId": "p-edgar-davids",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 30,
+    "goals": 6
+  },
+  {
+    "playerId": "p-edwin-van-der-sar",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 47,
+    "goals": 0
+  },
+  {
+    "playerId": "p-finidi-george",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 43,
+    "goals": 9
+  },
+  {
+    "playerId": "p-frank-de-boer",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 47,
+    "goals": 11
+  },
+  {
+    "playerId": "p-frank-rijkaard",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 38,
+    "goals": 2
+  },
+  {
+    "playerId": "p-fred-grim",
+    "clubSeasonId": "ajax-1994-95",
     "appearances": 1,
-    "starts": 1
+    "goals": 0
   },
   {
-    "playerId": "p-alberto-botia",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 1
+    "playerId": "p-jari-litmanen",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 41,
+    "goals": 24
   },
   {
-    "playerId": "p-alexander-hleb",
-    "clubSeasonId": "fc-barcelona-2008-09",
+    "playerId": "p-john-van-den-brom",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 17,
+    "goals": 5
+  },
+  {
+    "playerId": "p-kiki-musampa",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-marc-overmars",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 42,
+    "goals": 9
+  },
+  {
+    "playerId": "p-martijn-reuser",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 2,
+    "goals": 0
+  },
+  {
+    "playerId": "p-michael-reiziger",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 48,
+    "goals": 0
+  },
+  {
+    "playerId": "p-michel-kreek",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 3,
+    "goals": 0
+  },
+  {
+    "playerId": "p-nordin-wooter",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 5,
+    "goals": 1
+  },
+  {
+    "playerId": "p-nwankwo-kanu",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 26,
+    "goals": 12
+  },
+  {
+    "playerId": "p-patrick-kluivert",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 35,
+    "goals": 20
+  },
+  {
+    "playerId": "p-peter-van-vossen",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 34,
+    "goals": 5
+  },
+  {
+    "playerId": "p-ronald-de-boer",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 38,
+    "goals": 11
+  },
+  {
+    "playerId": "p-sonny-silooy",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-tarik-oulida",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 4,
+    "goals": 2
+  },
+  {
+    "playerId": "p-winston-bogarde",
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 19,
+    "goals": 0
+  },
+  {
+    "playerId": "p-alexander-zickler",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 27,
+    "goals": 12
+  },
+  {
+    "playerId": "p-andrew-sinkala",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 2,
+    "goals": 0
+  },
+  {
+    "playerId": "p-antonio-di-salvo",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-bernd-dreher",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 6,
+    "goals": 0
+  },
+  {
+    "playerId": "p-bixente-lizarazu",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 33,
+    "goals": 1
+  },
+  {
+    "playerId": "p-carsten-jancker",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 39,
+    "goals": 14
+  },
+  {
+    "playerId": "p-david-jarolim",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-giovane-elber",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 41,
+    "goals": 19
+  },
+  {
+    "playerId": "p-hasan-salihamidzic",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 51,
+    "goals": 5
+  },
+  {
+    "playerId": "p-jens-jeremies",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 44,
+    "goals": 4
+  },
+  {
+    "playerId": "p-lothar-matthaus",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 26,
+    "goals": 1
+  },
+  {
+    "playerId": "p-mario-basler",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 2,
+    "goals": 0
+  },
+  {
+    "playerId": "p-markus-babbel",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 41,
+    "goals": 1
+  },
+  {
+    "playerId": "p-mehmet-scholl",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 40,
+    "goals": 10
+  },
+  {
+    "playerId": "p-michael-tarnat",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 39,
+    "goals": 2
+  },
+  {
+    "playerId": "p-michael-wiesinger",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 19,
+    "goals": 1
+  },
+  {
+    "playerId": "p-nils-eric-johansson",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-oliver-kahn",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 45,
+    "goals": 0
+  },
+  {
+    "playerId": "p-patrik-andersson",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 30,
+    "goals": 0
+  },
+  {
+    "playerId": "p-paulo-sergio-silvestre-do-nascimento",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 46,
+    "goals": 21
+  },
+  {
+    "playerId": "p-roque-santa-cruz",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 48,
+    "goals": 9
+  },
+  {
+    "playerId": "p-s-awomir-wojciechowski",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 5,
+    "goals": 1
+  },
+  {
+    "playerId": "p-samuel-kuffour",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 34,
+    "goals": 3
+  },
+  {
+    "playerId": "p-stefan-effenberg",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 43,
+    "goals": 4
+  },
+  {
+    "playerId": "p-stefan-wessels",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 5,
+    "goals": 0
+  },
+  {
+    "playerId": "p-thomas-linke",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 39,
+    "goals": 2
+  },
+  {
+    "playerId": "p-thomas-strunz",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 12,
+    "goals": 1
+  },
+  {
+    "playerId": "p-thorsten-fink",
+    "clubSeasonId": "bayern-munich-1999-00",
+    "appearances": 40,
+    "goals": 1
+  },
+  {
+    "playerId": "p-adrian-pettigrew",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-andriy-shevchenko",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 50,
+    "goals": 13
+  },
+  {
+    "playerId": "p-anthony-grant-english-footballer",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-arjen-robben",
+    "clubSeasonId": "chelsea-2006-07",
     "appearances": 36,
-    "starts": 19
+    "goals": 3
+  },
+  {
+    "playerId": "p-ashley-cole",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 40,
+    "goals": 0
+  },
+  {
+    "playerId": "p-ben-sahar",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 5,
+    "goals": 0
+  },
+  {
+    "playerId": "p-carlo-cudicini",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 10
+  },
+  {
+    "playerId": "p-claude-makelele",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 46,
+    "goals": 1
+  },
+  {
+    "playerId": "p-didier-drogba",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 59,
+    "goals": 33
+  },
+  {
+    "playerId": "p-frank-lampard",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 61,
+    "goals": 21
+  },
+  {
+    "playerId": "p-geremi-njitap",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 27,
+    "goals": 1
+  },
+  {
+    "playerId": "p-glen-johnson-english-footballer",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-harry-worley",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-henrique-hilario",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 18
+  },
+  {
+    "playerId": "p-jack-cork",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-jimmy-smith-footballer-born-1987",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-joe-cole",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 24,
+    "goals": 2
+  },
+  {
+    "playerId": "p-john-terry",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 44,
+    "goals": 1
+  },
+  {
+    "playerId": "p-khalid-boulahrouz",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 23,
+    "goals": 0
+  },
+  {
+    "playerId": "p-lassana-diarra",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 22,
+    "goals": 0
+  },
+  {
+    "playerId": "p-michael-ballack",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 45,
+    "goals": 8
+  },
+  {
+    "playerId": "p-michael-essien",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 54,
+    "goals": 6
+  },
+  {
+    "playerId": "p-michael-mancienne",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-michael-woods-footballer-born-1990",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 2,
+    "goals": 0
+  },
+  {
+    "playerId": "p-mikel-john-obi",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 41,
+    "goals": 2
+  },
+  {
+    "playerId": "p-nuno-morais",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 5,
+    "goals": 0
+  },
+  {
+    "playerId": "p-paulo-ferreira",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 37,
+    "goals": 0
+  },
+  {
+    "playerId": "p-petr-cech",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 36,
+    "goals": 0
+  },
+  {
+    "playerId": "p-ricardo-carvalho",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 50,
+    "goals": 4
+  },
+  {
+    "playerId": "p-robert-huth",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-salomon-kalou",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 57,
+    "goals": 9
+  },
+  {
+    "playerId": "p-sam-hutchinson",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-scott-sinclair",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 3,
+    "goals": 0
+  },
+  {
+    "playerId": "p-shaun-wright-phillips",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 43,
+    "goals": 6
+  },
+  {
+    "playerId": "p-wayne-bridge",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 32,
+    "goals": 1
+  },
+  {
+    "playerId": "p-william-gallas",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-yves-ma-kalambay",
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-andres-iniesta",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 43,
-    "goals": 5,
-    "starts": 38
+    "goals": 17
   },
   {
     "playerId": "p-bojan-krkic",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 42,
-    "goals": 10,
-    "starts": 18
+    "appearances": 54,
+    "goals": 12
   },
   {
     "playerId": "p-carles-puyol",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 45,
-    "goals": 1,
-    "starts": 41
+    "goals": 4
   },
   {
     "playerId": "p-dani-alves",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 54,
-    "goals": 5,
-    "starts": 52
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-ei-ur-gu-johnsen",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 34,
-    "goals": 4,
-    "starts": 17
+    "appearances": 72,
+    "goals": 13
   },
   {
     "playerId": "p-eric-abidal",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 32,
-    "starts": 31
-  },
-  {
-    "playerId": "p-gabriel-milito",
-    "clubSeasonId": "fc-barcelona-2008-09"
+    "appearances": 40,
+    "goals": 0
   },
   {
     "playerId": "p-gerard-pique",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 45,
-    "goals": 3,
-    "starts": 44
-  },
-  {
-    "playerId": "p-jeffren-suarez",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 2
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-jose-manuel-pinto",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 11,
-    "starts": 11
+    "appearances": 3,
+    "goals": 0
   },
   {
     "playerId": "p-lionel-messi",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 51,
-    "goals": 38,
-    "starts": 41
-  },
-  {
-    "playerId": "p-marc-muniesa",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 1
+    "clubSeasonId": "fc-barcelona-2008-09"
   },
   {
     "playerId": "p-martin-caceres",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 23,
-    "starts": 16
-  },
-  {
-    "playerId": "p-oier-olazabal",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 1,
-    "starts": 1
-  },
-  {
-    "playerId": "p-pedro-footballer-born-1987",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 14,
-    "starts": 6
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-rafael-marquez",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 37,
-    "goals": 3,
-    "starts": 36
+    "goals": 8
   },
   {
     "playerId": "p-samuel-eto-o",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 52,
-    "goals": 36,
-    "starts": 46
+    "appearances": 30,
+    "goals": 30
   },
   {
     "playerId": "p-sergio-busquets",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 41,
-    "goals": 3,
-    "starts": 31
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-seydou-keita",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 46,
-    "goals": 6,
-    "starts": 29
-  },
-  {
-    "playerId": "p-sylvinho",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 30,
-    "goals": 1,
-    "starts": 22
-  },
-  {
-    "playerId": "p-thiago-alcantara",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 1
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-thierry-henry",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 42,
-    "goals": 26,
-    "starts": 36
+    "appearances": 59,
+    "goals": 31
   },
   {
     "playerId": "p-victor-sanchez-footballer-born-1987",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 12,
-    "starts": 6
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-victor-valdes",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 49,
-    "starts": 49
-  },
-  {
-    "playerId": "p-victor-vazquez-solsona",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 1,
-    "starts": 1
+    "goals": 0
   },
   {
     "playerId": "p-xavi-footballer-born-1980",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 54,
-    "goals": 10,
-    "starts": 49
-  },
-  {
-    "playerId": "p-xavi-torres",
-    "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 2,
-    "starts": 2
+    "clubSeasonId": "fc-barcelona-2008-09"
   },
   {
     "playerId": "p-yaya-toure",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 43,
-    "goals": 3,
-    "starts": 39
+    "appearances": 32,
+    "goals": 2
   },
   {
     "playerId": "p-alec-lindsay",
@@ -520,13 +958,13 @@
   {
     "playerId": "p-alex-notman",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-andy-cole",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 43,
+    "appearances": 50,
     "goals": 24
   },
   {
@@ -544,31 +982,31 @@
   {
     "playerId": "p-david-beckham",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 53,
+    "appearances": 55,
     "goals": 9
   },
   {
     "playerId": "p-david-may-footballer",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 7,
+    "appearances": 9,
     "goals": 0
   },
   {
     "playerId": "p-denis-irwin",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 45,
+    "appearances": 48,
     "goals": 3
   },
   {
     "playerId": "p-dwight-yorke",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 48,
+    "appearances": 51,
     "goals": 29
   },
   {
     "playerId": "p-erik-nevland",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 1
   },
   {
@@ -580,43 +1018,43 @@
   {
     "playerId": "p-henning-berg",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 21,
+    "appearances": 29,
     "goals": 0
   },
   {
     "playerId": "p-jaap-stam",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 50,
+    "appearances": 51,
     "goals": 1
   },
   {
     "playerId": "p-jesper-blomqvist",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 29,
+    "appearances": 38,
     "goals": 1
   },
   {
     "playerId": "p-john-curtis-footballer-born-1978",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 4,
+    "appearances": 7,
     "goals": 0
   },
   {
     "playerId": "p-jonathan-greening",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 3,
+    "appearances": 7,
     "goals": 0
   },
   {
     "playerId": "p-jordi-cruyff",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 2,
+    "appearances": 11,
     "goals": 2
   },
   {
     "playerId": "p-mark-wilson-english-footballer",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 2,
+    "appearances": 3,
     "goals": 0
   },
   {
@@ -634,19 +1072,19 @@
   {
     "playerId": "p-nicky-butt",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 34,
+    "appearances": 47,
     "goals": 2
   },
   {
     "playerId": "p-ole-gunnar-solskj-r",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 17,
+    "appearances": 37,
     "goals": 18
   },
   {
     "playerId": "p-paul-scholes",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 38,
+    "appearances": 51,
     "goals": 11
   },
   {
@@ -658,7 +1096,7 @@
   {
     "playerId": "p-phil-neville",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 29,
+    "appearances": 44,
     "goals": 1
   },
   {
@@ -670,212 +1108,44 @@
   {
     "playerId": "p-raimond-van-der-gouw",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 7,
+    "appearances": 8,
     "goals": 0
   },
   {
     "playerId": "p-ronnie-wallwork",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-ronny-johnsen",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 30,
+    "appearances": 37,
     "goals": 3
   },
   {
     "playerId": "p-roy-keane",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 53,
+    "appearances": 55,
     "goals": 5
   },
   {
     "playerId": "p-ryan-giggs",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 36,
+    "appearances": 41,
     "goals": 10
   },
   {
     "playerId": "p-teddy-sheringham",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 11,
+    "appearances": 27,
     "goals": 5
   },
   {
     "playerId": "p-wes-brown",
     "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 16,
+    "appearances": 21,
     "goals": 0
-  },
-  {
-    "playerId": "p-alexander-zickler",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 27,
-    "goals": 12
-  },
-  {
-    "playerId": "p-andrew-sinkala",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 2,
-    "goals": 0
-  },
-  {
-    "playerId": "p-antonio-di-salvo",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 1,
-    "goals": 0
-  },
-  {
-    "playerId": "p-bernd-dreher",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 6,
-    "goals": 0
-  },
-  {
-    "playerId": "p-bixente-lizarazu",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 33,
-    "goals": 1
-  },
-  {
-    "playerId": "p-carsten-jancker",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 39,
-    "goals": 14
-  },
-  {
-    "playerId": "p-david-jarolim",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 1,
-    "goals": 0
-  },
-  {
-    "playerId": "p-giovane-elber",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 41,
-    "goals": 19
-  },
-  {
-    "playerId": "p-hasan-salihamidzic",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 51,
-    "goals": 5
-  },
-  {
-    "playerId": "p-jens-jeremies",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 44,
-    "goals": 4
-  },
-  {
-    "playerId": "p-lothar-matthaus",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 26,
-    "goals": 1
-  },
-  {
-    "playerId": "p-mario-basler",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 2,
-    "goals": 0
-  },
-  {
-    "playerId": "p-markus-babbel",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 41,
-    "goals": 1
-  },
-  {
-    "playerId": "p-mehmet-scholl",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 40,
-    "goals": 10
-  },
-  {
-    "playerId": "p-michael-tarnat",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 39,
-    "goals": 2
-  },
-  {
-    "playerId": "p-michael-wiesinger",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 19,
-    "goals": 1
-  },
-  {
-    "playerId": "p-nils-eric-johansson",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 1,
-    "goals": 0
-  },
-  {
-    "playerId": "p-oliver-kahn",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 45,
-    "goals": 0
-  },
-  {
-    "playerId": "p-patrik-andersson",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 30,
-    "goals": 0
-  },
-  {
-    "playerId": "p-paulo-sergio-silvestre-do-nascimento",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 46,
-    "goals": 21
-  },
-  {
-    "playerId": "p-roque-santa-cruz",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 48,
-    "goals": 9
-  },
-  {
-    "playerId": "p-samuel-kuffour",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 34,
-    "goals": 3
-  },
-  {
-    "playerId": "p-s-awomir-wojciechowski",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 5,
-    "goals": 1
-  },
-  {
-    "playerId": "p-stefan-effenberg",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 43,
-    "goals": 4
-  },
-  {
-    "playerId": "p-stefan-wessels",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 5,
-    "goals": 0
-  },
-  {
-    "playerId": "p-thomas-linke",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 39,
-    "goals": 2
-  },
-  {
-    "playerId": "p-thomas-strunz",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 12,
-    "goals": 1
-  },
-  {
-    "playerId": "p-thorsten-fink",
-    "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 40,
-    "goals": 1
   },
   {
     "playerId": "p-andre-vilas-boas-footballer",
@@ -883,7 +1153,9 @@
   },
   {
     "playerId": "p-benni-mccarthy",
-    "clubSeasonId": "porto-2003-04"
+    "clubSeasonId": "porto-2003-04",
+    "appearances": 20,
+    "goals": 20
   },
   {
     "playerId": "p-bruno-moraes-footballer-born-1984",
@@ -996,369 +1268,5 @@
   {
     "playerId": "p-vitor-baia",
     "clubSeasonId": "porto-2003-04"
-  },
-  {
-    "playerId": "p-clarence-seedorf",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 48,
-    "goals": 6
-  },
-  {
-    "playerId": "p-clyde-wijnhard",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-danny-blind",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 46,
-    "goals": 5
-  },
-  {
-    "playerId": "p-edgar-davids",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 30,
-    "goals": 6
-  },
-  {
-    "playerId": "p-edwin-van-der-sar",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 47,
-    "goals": 0
-  },
-  {
-    "playerId": "p-finidi-george",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 43,
-    "goals": 9
-  },
-  {
-    "playerId": "p-frank-de-boer",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 47,
-    "goals": 11
-  },
-  {
-    "playerId": "p-frank-rijkaard",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 38,
-    "goals": 2
-  },
-  {
-    "playerId": "p-fred-grim",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 1,
-    "goals": 0
-  },
-  {
-    "playerId": "p-jari-litmanen",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 41,
-    "goals": 24
-  },
-  {
-    "playerId": "p-john-van-den-brom",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 17,
-    "goals": 5
-  },
-  {
-    "playerId": "p-kiki-musampa",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 1,
-    "goals": 0
-  },
-  {
-    "playerId": "p-marc-overmars",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 42,
-    "goals": 9
-  },
-  {
-    "playerId": "p-martijn-reuser",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 2,
-    "goals": 0
-  },
-  {
-    "playerId": "p-michael-reiziger",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 48,
-    "goals": 0
-  },
-  {
-    "playerId": "p-michel-kreek",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 3,
-    "goals": 0
-  },
-  {
-    "playerId": "p-nordin-wooter",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 5,
-    "goals": 1
-  },
-  {
-    "playerId": "p-nwankwo-kanu",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 26,
-    "goals": 12
-  },
-  {
-    "playerId": "p-patrick-kluivert",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 35,
-    "goals": 20
-  },
-  {
-    "playerId": "p-peter-van-vossen",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 34,
-    "goals": 5
-  },
-  {
-    "playerId": "p-ronald-de-boer",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 38,
-    "goals": 11
-  },
-  {
-    "playerId": "p-sonny-silooy",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 1,
-    "goals": 0
-  },
-  {
-    "playerId": "p-tarik-oulida",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 4,
-    "goals": 2
-  },
-  {
-    "playerId": "p-winston-bogarde",
-    "clubSeasonId": "ajax-1994-95",
-    "appearances": 19,
-    "goals": 0
-  },
-  {
-    "playerId": "p-adrian-pettigrew",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-andriy-shevchenko",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 50,
-    "goals": 13
-  },
-  {
-    "playerId": "p-anthony-grant-english-footballer",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-arjen-robben",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 36,
-    "goals": 3
-  },
-  {
-    "playerId": "p-ashley-cole",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 40,
-    "goals": 0
-  },
-  {
-    "playerId": "p-ben-sahar",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 5,
-    "goals": 0
-  },
-  {
-    "playerId": "p-carlo-cudicini",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 10
-  },
-  {
-    "playerId": "p-claude-makelele",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 46,
-    "goals": 1
-  },
-  {
-    "playerId": "p-didier-drogba",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 59,
-    "goals": 33
-  },
-  {
-    "playerId": "p-frank-lampard",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 61,
-    "goals": 21
-  },
-  {
-    "playerId": "p-geremi-njitap",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 27,
-    "goals": 1
-  },
-  {
-    "playerId": "p-glen-johnson-english-footballer",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-harry-worley",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-henrique-hilario",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 18
-  },
-  {
-    "playerId": "p-jack-cork",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-jimmy-smith-footballer-born-1987",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-joe-cole",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 24,
-    "goals": 2
-  },
-  {
-    "playerId": "p-john-terry",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 44,
-    "goals": 1
-  },
-  {
-    "playerId": "p-khalid-boulahrouz",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 23,
-    "goals": 0
-  },
-  {
-    "playerId": "p-lassana-diarra",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 22,
-    "goals": 0
-  },
-  {
-    "playerId": "p-michael-ballack",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 45,
-    "goals": 8
-  },
-  {
-    "playerId": "p-michael-essien",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 54,
-    "goals": 6
-  },
-  {
-    "playerId": "p-michael-mancienne",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-michael-woods-footballer-born-1990",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 2,
-    "goals": 0
-  },
-  {
-    "playerId": "p-mikel-john-obi",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 41,
-    "goals": 2
-  },
-  {
-    "playerId": "p-nuno-morais",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 5,
-    "goals": 0
-  },
-  {
-    "playerId": "p-paulo-ferreira",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 37,
-    "goals": 0
-  },
-  {
-    "playerId": "p-petr-cech",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 36,
-    "goals": 0
-  },
-  {
-    "playerId": "p-ricardo-carvalho",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 50,
-    "goals": 4
-  },
-  {
-    "playerId": "p-robert-huth",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-salomon-kalou",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 57,
-    "goals": 9
-  },
-  {
-    "playerId": "p-sam-hutchinson",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 1,
-    "goals": 0
-  },
-  {
-    "playerId": "p-scott-sinclair",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 3,
-    "goals": 0
-  },
-  {
-    "playerId": "p-shaun-wright-phillips",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 43,
-    "goals": 6
-  },
-  {
-    "playerId": "p-wayne-bridge",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 32,
-    "goals": 1
-  },
-  {
-    "playerId": "p-william-gallas",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
-  },
-  {
-    "playerId": "p-yves-ma-kalambay",
-    "clubSeasonId": "chelsea-2006-07",
-    "appearances": 0,
-    "goals": 0
   }
 ]

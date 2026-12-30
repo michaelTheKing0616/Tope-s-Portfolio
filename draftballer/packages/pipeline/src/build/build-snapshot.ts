@@ -21,6 +21,7 @@ import {
   isClubSeasonCoverageEligible,
 } from "@draftballer/data";
 import { playerIdFromWikiTitle } from "../util/player-id.js";
+import { draftballerOffline } from "../util/offline.js";
 import { getInternationalTournament } from "@draftballer/domain";
 import {
   extractInternationalSquadsFromHtml,
@@ -84,6 +85,37 @@ import {
   fetchWikipediaHtmlForLang,
   type WikiFallbackLang,
 } from "../sources/wikipedia-locale.js";
+import { loadWikidataFixture, titleToQidFromFixture } from "../sources/wikidata-fixture.js";
+import { readPinSquadCache, writePinSquadCache } from "../sources/pin-squad-cache.js";
+
+function fixtureTitleToQidMap(titles: string[]): Map<string, string> {
+  const fixture = loadWikidataFixture();
+  const map = new Map<string, string>();
+  if (!fixture) return map;
+  for (const t of titles) {
+    const qid = titleToQidFromFixture(t, fixture);
+    if (qid) map.set(t, qid);
+  }
+  return map;
+}
+
+function extractClubSquadRows(
+  clubSeasonId: string,
+  html: string,
+  revisionId: number | undefined,
+  wikiLanguage: WikiFallbackLang,
+) {
+  const cached = readPinSquadCache(clubSeasonId, revisionId, html);
+  if (cached) return cached;
+  const rows = extractSquadRowsFromSeasonHtml(html, { wikiLanguage }).map((r) => ({
+    ...r,
+    nationality: sanitizeNationalityLabel(r.nationality),
+  }));
+  if (revisionId) {
+    writePinSquadCache(clubSeasonId, revisionId, html, rows);
+  }
+  return rows;
+}
 
 type CuratedPool = {
   id: string;
@@ -217,11 +249,14 @@ export async function runPipeline(options?: {
     const pinPath = path.join(root, "data/pins/wikipedia-parse", `${cs.clubSeasonId}.json`);
     const existingPin = readPinnedWikipediaParse(cs.clubSeasonId);
     const pinLang = existingPin?.meta.wikiLanguage ?? "en";
+    const pinClubName =
+      mapRow?.wikipediaClubTitle ?? aliasRow?.wikipediaClubTitle ?? cs.clubDisplayName;
     if (
+      !draftballerOffline() &&
       existingPin &&
       pinLang === "en" &&
-      !validateClubSeasonPinTitle(existingPin.meta.title, cs.seasonLabel, cs.clubDisplayName)
-        .valid
+      !validateClubSeasonPinTitle(existingPin.meta.title, cs.seasonLabel, pinClubName).valid &&
+      !validateClubSeasonPinTitle(existingPin.meta.title, cs.seasonLabel, cs.clubDisplayName).valid
     ) {
       fs.unlinkSync(pinPath);
     }
@@ -244,6 +279,8 @@ export async function runPipeline(options?: {
         meta = onDiskPin.meta;
         html = onDiskPin.html;
         sourceLanguage = (onDiskPin.meta.wikiLanguage ?? "en") as WikiFallbackLang;
+      } else if (draftballerOffline()) {
+        throw new Error(`DRAFTBALLER_OFFLINE: no pin or lock entry for club-season ${cs.clubSeasonId}`);
       } else {
         const resolved = await resolveClubSeasonPageWithFallback({
           clubSeasonId: cs.clubSeasonId,
@@ -260,7 +297,11 @@ export async function runPipeline(options?: {
       }
     }
 
-  if (sourceLanguage === "en" && cs.wikipediaSeasonTitle?.trim()) {
+    if (
+      !draftballerOffline() &&
+      sourceLanguage === "en" &&
+      cs.wikipediaSeasonTitle?.trim()
+    ) {
       const resolvedTitle = await resolveWikipediaTitle(meta.title);
       if (resolvedTitle !== meta.title) {
         const enRefetch = await fetchWikipediaHtml(resolvedTitle, meta.revisionId, {
@@ -277,58 +318,61 @@ export async function runPipeline(options?: {
     const leagueResultsJoinedEarly = Boolean(
       fixtureBundleEarly && fixtureBundleEarly.matches.length > 0,
     );
-    const previewExtracted = extractSquadRowsFromSeasonHtml(html, {
-      wikiLanguage: sourceLanguage,
-    }).map((r) => ({
-      ...r,
-      nationality: sanitizeNationalityLabel(r.nationality),
-    }));
-    const previewRows = previewExtracted.map((row) => {
-      const capped = applySeasonStatCaps(
-        row,
-        fixtureBundleEarly && fixtureBundleEarly.matches.length > 0
-          ? computeStandings(
-              fixtureBundleEarly.matches,
-              pointsRuleForLeague(cs.leagueId, seasonEndYear(cs.seasonLabel)),
-            ).find((s) => s.teamIdent === cs.schochasticsIdent)?.played
-          : undefined,
+    const leagueMatchesPlayedEarly =
+      fixtureBundleEarly && fixtureBundleEarly.matches.length > 0
+        ? computeStandings(
+            fixtureBundleEarly.matches,
+            pointsRuleForLeague(cs.leagueId, seasonEndYear(cs.seasonLabel)),
+          ).find((s) => s.teamIdent === cs.schochasticsIdent)?.played
+        : undefined;
+
+    if (!draftballerOffline() && sourceLanguage === "en") {
+      let previewExtracted = extractClubSquadRows(
+        cs.clubSeasonId,
+        html,
+        meta.revisionId,
+        sourceLanguage,
       );
-      return {
-        appearances: capped.allCompetitionAppearances ?? capped.appearances ?? undefined,
-        leagueAppearances: capped.leagueAppearances ?? undefined,
-        allCompetitionAppearances: capped.allCompetitionAppearances ?? undefined,
-        starts: capped.starts,
-      };
-    });
-    const previewCov = evaluateClubPlayingTimeCoverage(previewRows);
-    if (
-      sourceLanguage === "en" &&
-      previewRows.length >= 11 &&
-      !isClubSeasonCoverageEligible({
-        ...previewCov,
-        hasSquad: true,
-        leagueResultsJoined: leagueResultsJoinedEarly,
-      })
-    ) {
-      const alt = await resolveClubSeasonPageWithFallback(
-        {
-          clubSeasonId: cs.clubSeasonId,
-          clubDisplayName: cs.clubDisplayName,
-          seasonLabel: cs.seasonLabel,
-          leagueId: cs.leagueId,
-          wikipediaSeasonTitle: cs.wikipediaSeasonTitle,
-          wikipediaClubTitle: mapRow?.wikipediaClubTitle ?? aliasRow?.wikipediaClubTitle,
-        },
-        { skipLanguages: ["en"] },
-      );
-      if (alt) {
-        meta = alt.meta;
-        html = alt.html;
-        sourceLanguage = alt.sourceLanguage;
+      const previewRows = previewExtracted.map((row) => {
+        const capped = applySeasonStatCaps(row, leagueMatchesPlayedEarly);
+        return {
+          appearances: capped.allCompetitionAppearances ?? capped.appearances ?? undefined,
+          leagueAppearances: capped.leagueAppearances ?? undefined,
+          allCompetitionAppearances: capped.allCompetitionAppearances ?? undefined,
+          starts: capped.starts,
+        };
+      });
+      const previewCov = evaluateClubPlayingTimeCoverage(previewRows);
+      if (
+        previewRows.length >= 11 &&
+        !isClubSeasonCoverageEligible({
+          ...previewCov,
+          hasSquad: true,
+          leagueResultsJoined: leagueResultsJoinedEarly,
+        })
+      ) {
+        const alt = await resolveClubSeasonPageWithFallback(
+          {
+            clubSeasonId: cs.clubSeasonId,
+            clubDisplayName: cs.clubDisplayName,
+            seasonLabel: cs.seasonLabel,
+            leagueId: cs.leagueId,
+            wikipediaSeasonTitle: cs.wikipediaSeasonTitle,
+            wikipediaClubTitle: mapRow?.wikipediaClubTitle ?? aliasRow?.wikipediaClubTitle,
+          },
+          { skipLanguages: ["en"] },
+        );
+        if (alt) {
+          meta = alt.meta;
+          html = alt.html;
+          sourceLanguage = alt.sourceLanguage;
+        }
       }
     }
 
-    writePinnedWikipediaParse(cs.clubSeasonId, { meta, html });
+    if (!draftballerOffline()) {
+      writePinnedWikipediaParse(cs.clubSeasonId, { meta, html });
+    }
     if (sourceLanguage !== "en") {
       nonEnglishClubSeasonSources.push({
         clubSeasonId: cs.clubSeasonId,
@@ -353,12 +397,12 @@ export async function runPipeline(options?: {
             pointsRuleForLeague(cs.leagueId, seasonEndYear(cs.seasonLabel)),
           ).find((s) => s.teamIdent === cs.schochasticsIdent)?.played
         : undefined;
-    const extracted = extractSquadRowsFromSeasonHtml(html, {
-      wikiLanguage: sourceLanguage,
-    }).map((r) => ({
-      ...r,
-      nationality: sanitizeNationalityLabel(r.nationality),
-    }));
+    const extracted = extractClubSquadRows(
+      cs.clubSeasonId,
+      html,
+      meta.revisionId,
+      sourceLanguage,
+    );
     let statsIncompleteBeforeCaps = 0;
     const squadRows = extracted.map((row) => {
       if (row.statsIncomplete) statsIncompleteBeforeCaps += 1;
@@ -380,10 +424,9 @@ export async function runPipeline(options?: {
     const wikiTitlesClub = squadRows
       .map((r) => r.wikipediaPlayerTitle)
       .filter((t): t is string => Boolean(t));
-    const titleToQidClub = await fetchWikidataQidsForTitles(
-      [...new Set(wikiTitlesClub)],
-      sourceLanguage,
-    );
+    const titleToQidClub = draftballerOffline()
+      ? fixtureTitleToQidMap([...new Set(wikiTitlesClub)])
+      : await fetchWikidataQidsForTitles([...new Set(wikiTitlesClub)], sourceLanguage);
     const squadValidationRows = squadRows.map((r) => {
       const qid = r.wikipediaPlayerTitle
         ? titleToQidClub.get(r.wikipediaPlayerTitle)
@@ -589,8 +632,10 @@ export async function runPipeline(options?: {
 
   for (const page of curated.wikipediaInternationalPages) {
     const locked = wikipediaLockForTournament(sourcesLock, page.tournamentId, page.wikipediaTitle);
-    const title = await resolveWikipediaTitle(locked?.title ?? page.wikipediaTitle);
-    const { meta, html } = await fetchWikipediaHtml(title, locked?.revisionId);
+    const title = locked?.title ?? page.wikipediaTitle;
+    const { meta, html } = await fetchWikipediaHtml(title, locked?.revisionId, {
+      pinId: page.tournamentId,
+    });
     attributionCcBySa.push({
       pageTitle: meta.title,
       pageUrl: meta.pageUrl,
@@ -650,7 +695,9 @@ export async function runPipeline(options?: {
     }
   }
 
-  const titleToQid = await fetchWikidataQidsForTitles([...new Set(wikiTitlesForQid)]);
+  const titleToQid = draftballerOffline()
+    ? fixtureTitleToQidMap([...new Set(wikiTitlesForQid)])
+    : await fetchWikidataQidsForTitles([...new Set(wikiTitlesForQid)]);
   const qids = [...new Set([...titleToQid.values()])];
   const wikidataMap = await fetchIdentitiesForQids(qids);
 
@@ -735,7 +782,9 @@ export async function runPipeline(options?: {
           locked?.revisionId,
           { pinId: ls.leagueSeasonId },
         );
-        writePinnedWikipediaParse(ls.leagueSeasonId, { meta: leagueMeta, html: leagueHtml });
+        if (!draftballerOffline()) {
+          writePinnedWikipediaParse(ls.leagueSeasonId, { meta: leagueMeta, html: leagueHtml });
+        }
         attributionCcBySa.push({
           pageTitle: leagueMeta.title,
           pageUrl: leagueMeta.pageUrl,
@@ -1007,6 +1056,34 @@ export async function runPipeline(options?: {
   if (!gates.passed) {
     throw new Error(`Identity gates failed: ${gates.errors.join("; ")}`);
   }
+
+  clubMembers.sort(
+    (a, b) => a.clubSeasonId.localeCompare(b.clubSeasonId) || a.playerId.localeCompare(b.playerId),
+  );
+  catalogue.sort((a, b) => a.clubSeasonId.localeCompare(b.clubSeasonId));
+  leagueSeasonCatalogue.sort((a, b) => a.leagueSeasonId.localeCompare(b.leagueSeasonId));
+  playersCc0.sort((a, b) => a.playerId.localeCompare(b.playerId));
+  playerClubContext.sort(
+    (a, b) => a.clubSeasonId.localeCompare(b.clubSeasonId) || a.playerId.localeCompare(b.playerId),
+  );
+  playerIntlContext.sort(
+    (a, b) =>
+      a.tournamentId.localeCompare(b.tournamentId) ||
+      a.playerId.localeCompare(b.playerId) ||
+      a.nationCode.localeCompare(b.nationCode),
+  );
+  internationalSquads.sort(
+    (a, b) =>
+      a.tournamentId.localeCompare(b.tournamentId) ||
+      a.nationCode.localeCompare(b.nationCode) ||
+      a.playerId.localeCompare(b.playerId),
+  );
+  attributionCcBySa.sort(
+    (a, b) => a.pageUrl.localeCompare(b.pageUrl) || a.usedFor.localeCompare(b.usedFor),
+  );
+  draftPool.clubSeasonIds.sort();
+  draftPool.playerIds.sort();
+  draftPool.tournamentIds.sort();
 
   writeJson(path.join(outDir, "manifest.json"), manifest);
   writeJson(path.join(outDir, "cc0/players.json"), playersCc0);

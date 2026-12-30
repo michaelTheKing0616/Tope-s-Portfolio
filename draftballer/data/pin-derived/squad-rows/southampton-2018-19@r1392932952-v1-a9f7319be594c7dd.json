@@ -1,0 +1,1196 @@
+{
+  "rows": [
+    {
+      "displayName": "Alex McCarthy",
+      "wikipediaPlayerTitle": "Alex McCarthy",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 25,
+      "goals": 0,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 25,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Alfie Jones",
+      "wikipediaPlayerTitle": "Alfie Jones",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Angus Gunn",
+      "wikipediaPlayerTitle": "Angus Gunn",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 17,
+      "goals": 0,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Callum Slattery",
+      "wikipediaPlayerTitle": "Callum Slattery",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 5,
+      "substituteAppearances": 3,
+      "goals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 3,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "substituteAppearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Cédric Soares",
+      "wikipediaPlayerTitle": "Cédric Soares",
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 22,
+      "substituteAppearances": 3,
+      "goals": 1,
+      "allCompetitionAppearances": 22,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 1,
+          "appearances": 18
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "Total",
+          "goals": 1,
+          "appearances": 22
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Charlie Austin",
+      "wikipediaPlayerTitle": "Charlie Austin",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 27,
+      "substituteAppearances": 15,
+      "goals": 3,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 2,
+          "appearances": 25
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "efl cup",
+          "goals": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "goals": 3,
+          "appearances": 27
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Danny Ings",
+      "wikipediaPlayerTitle": "Danny Ings",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 25,
+      "substituteAppearances": 1,
+      "goals": 8,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 8,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 7,
+          "appearances": 24
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "efl cup",
+          "goals": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "goals": 8,
+          "appearances": 25
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Fraser Forster",
+      "wikipediaPlayerTitle": "Fraser Forster",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Harry Lewis (footballer, born 1997)",
+      "wikipediaPlayerTitle": "Harry Lewis (footballer, born 1997)",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jack Stephens (footballer)",
+      "wikipediaPlayerTitle": "Jack Stephens (footballer)",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 29,
+      "substituteAppearances": 5,
+      "goals": 1,
+      "allCompetitionAppearances": 29,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 1,
+          "appearances": 24
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 3
+        },
+        {
+          "competition": "Total",
+          "goals": 1,
+          "appearances": 29
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "James Ward-Prowse",
+      "wikipediaPlayerTitle": "James Ward-Prowse",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 29,
+      "substituteAppearances": 5,
+      "goals": 7,
+      "allCompetitionAppearances": 29,
+      "allCompetitionGoals": 7,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 7,
+          "appearances": 26
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "goals": 7,
+          "appearances": 29
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jan Bednarek (footballer)",
+      "wikipediaPlayerTitle": "Jan Bednarek (footballer)",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Poland",
+      "appearances": 26,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "starts": 24,
+          "appearances": 24
+        },
+        {
+          "competition": "fa cup",
+          "starts": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "efl cup",
+          "starts": 2,
+          "appearances": 2
+        },
+        {
+          "competition": "Total",
+          "starts": 26,
+          "appearances": 26
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jannik Vestergaard",
+      "wikipediaPlayerTitle": "Jannik Vestergaard",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Denmark",
+      "appearances": 26,
+      "goals": 0,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "starts": 23,
+          "appearances": 23
+        },
+        {
+          "competition": "fa cup",
+          "starts": 2,
+          "appearances": 2
+        },
+        {
+          "competition": "efl cup",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 26,
+          "appearances": 26
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Josh Sims (footballer)",
+      "wikipediaPlayerTitle": "Josh Sims (footballer)",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 7,
+      "substituteAppearances": 5,
+      "goals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 7,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "substituteAppearances": 5,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kayne Ramsay",
+      "wikipediaPlayerTitle": "Kayne Ramsay",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Manolo Gabbiadini",
+      "wikipediaPlayerTitle": "Manolo Gabbiadini",
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 15,
+      "substituteAppearances": 9,
+      "goals": 1,
+      "allCompetitionAppearances": 15,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 1,
+          "appearances": 12
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 3
+        },
+        {
+          "competition": "Total",
+          "goals": 1,
+          "appearances": 15
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marcus Barnes",
+      "wikipediaPlayerTitle": "Marcus Barnes",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 1,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mario Lemina",
+      "wikipediaPlayerTitle": "Mario Lemina",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Gabon",
+      "appearances": 23,
+      "substituteAppearances": 3,
+      "goals": 1,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 1,
+          "appearances": 21
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "Total",
+          "goals": 1,
+          "appearances": 23
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Matt Targett (footballer)",
+      "wikipediaPlayerTitle": "Matt Targett (footballer)",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 21,
+      "substituteAppearances": 4,
+      "goals": 1,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 1,
+          "appearances": 16
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 3
+        },
+        {
+          "competition": "Total",
+          "goals": 1,
+          "appearances": 21
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Maya Yoshida",
+      "wikipediaPlayerTitle": "Maya Yoshida",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Japan",
+      "appearances": 20,
+      "goals": 0,
+      "allCompetitionAppearances": 20,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 17,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 20,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michael Obafemi",
+      "wikipediaPlayerTitle": "Michael Obafemi",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Republic of Ireland",
+      "appearances": 7,
+      "substituteAppearances": 5,
+      "goals": 1,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 1,
+          "appearances": 6
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "goals": 1,
+          "appearances": 7
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mohamed Elyounoussi",
+      "wikipediaPlayerTitle": "Mohamed Elyounoussi",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Norway",
+      "appearances": 19,
+      "substituteAppearances": 8,
+      "goals": 0,
+      "allCompetitionAppearances": 19,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 16,
+          "substituteAppearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 19,
+          "substituteAppearances": 8,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nathan Redmond",
+      "wikipediaPlayerTitle": "Nathan Redmond",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 43,
+      "substituteAppearances": 4,
+      "goals": 9,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 9,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 6,
+          "appearances": 38
+        },
+        {
+          "competition": "fa cup",
+          "goals": 3,
+          "appearances": 2
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 3
+        },
+        {
+          "competition": "Total",
+          "goals": 9,
+          "appearances": 43
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Oriol Romeu",
+      "wikipediaPlayerTitle": "Oriol Romeu",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 33,
+      "substituteAppearances": 6,
+      "goals": 1,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 1,
+          "appearances": 31
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "goals": 1,
+          "appearances": 33
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Pierre-Emile Højbjerg",
+      "wikipediaPlayerTitle": "Pierre-Emile Højbjerg",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Denmark",
+      "appearances": 33,
+      "goals": 4,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 4,
+          "appearances": 31
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "Total",
+          "goals": 4,
+          "appearances": 33
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ryan Bertrand",
+      "wikipediaPlayerTitle": "Ryan Bertrand",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 24,
+      "goals": 1,
+      "allCompetitionAppearances": 24,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 1,
+          "appearances": 24
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "Total",
+          "goals": 1,
+          "appearances": 24
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sam Gallagher (footballer, born 1995)",
+      "wikipediaPlayerTitle": "Sam Gallagher (footballer, born 1995)",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 6,
+      "substituteAppearances": 6,
+      "goals": 0,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 4,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "substituteAppearances": 6,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Shane Long",
+      "wikipediaPlayerTitle": "Shane Long",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Republic of Ireland",
+      "appearances": 28,
+      "substituteAppearances": 14,
+      "goals": 5,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 5,
+          "appearances": 26
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "Total",
+          "goals": 5,
+          "appearances": 28
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Steven Davis",
+      "wikipediaPlayerTitle": "Steven Davis",
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 6,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 3,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 3,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "substituteAppearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Stuart Armstrong",
+      "wikipediaPlayerTitle": "Stuart Armstrong",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Scotland",
+      "appearances": 32,
+      "substituteAppearances": 13,
+      "goals": 4,
+      "allCompetitionAppearances": 32,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 3,
+          "appearances": 29
+        },
+        {
+          "competition": "fa cup",
+          "goals": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "Total",
+          "goals": 4,
+          "appearances": 32
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tyreke Johnson",
+      "wikipediaPlayerTitle": "Tyreke Johnson",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 3,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Wesley Hoedt",
+      "wikipediaPlayerTitle": "Wesley Hoedt",
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 13,
+      "goals": 0,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 13,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 13,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Yan Valery",
+      "wikipediaPlayerTitle": "Yan Valery",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "France",
+      "appearances": 24,
+      "substituteAppearances": 3,
+      "goals": 2,
+      "allCompetitionAppearances": 24,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "goals": 2,
+          "appearances": 23
+        },
+        {
+          "competition": "fa cup",
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "efl cup",
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "goals": 2,
+          "appearances": 24
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

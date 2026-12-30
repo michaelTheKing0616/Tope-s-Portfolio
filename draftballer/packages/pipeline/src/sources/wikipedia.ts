@@ -1,6 +1,7 @@
 import * as cheerio from "cheerio";
 import type { Element } from "domhandler";
 import { fetchJson } from "../util/http.js";
+import { draftballerOffline } from "../util/offline.js";
 import fs from "node:fs";
 import path from "node:path";
 import { cacheFile, readCache, writeCache } from "../util/cache.js";
@@ -94,6 +95,12 @@ export async function fetchWikipediaHtml(
   if (options?.pinId) {
     const pinned = readPinnedWikipediaParse(options.pinId);
     if (pinned) return pinned;
+    if (draftballerOffline()) {
+      throw new Error(`DRAFTBALLER_OFFLINE: missing Wikipedia pin ${options.pinId}`);
+    }
+  }
+  if (draftballerOffline()) {
+    throw new Error(`DRAFTBALLER_OFFLINE: missing Wikipedia pin for ${title}`);
   }
   const cacheKey = cacheFile(
     cacheDir(draftballerRoot()),
@@ -168,6 +175,7 @@ async function queryWikipediaTitleExists(
 }
 
 export async function resolveWikipediaTitle(title: string): Promise<string> {
+  if (draftballerOffline()) return title;
   const clubSeasonPage = /\s+season$/i.test(title.trim());
   const acceptableResolved = (resolved: string) =>
     !clubSeasonPage || isAcceptableClubSeasonTitle(resolved, title);

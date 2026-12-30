@@ -44,6 +44,7 @@ jobs:
         env:
           DRAFTBALLER_ROOT: ${{ github.workspace }}/draftballer
           DRAFTBALLER_M1_COVERAGE: "0"
+          DRAFTBALLER_OFFLINE: "1"
 
   draftballer-m1-snapshot-drift:
     runs-on: ubuntu-latest
@@ -65,6 +66,7 @@ jobs:
           DRAFTBALLER_ROOT: ${{ github.workspace }}/draftballer
           DRAFTBALLER_SNAPSHOT_ID: v1-m1-coverage-1-2026-12-29
           DRAFTBALLER_M1_COVERAGE: "1"
+          DRAFTBALLER_OFFLINE: "1"
 
   sportverse-known-failures:
     runs-on: ubuntu-latest

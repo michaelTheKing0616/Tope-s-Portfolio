@@ -1,0 +1,846 @@
+{
+  "rows": [
+    {
+      "displayName": "Andy Impey",
+      "wikipediaPlayerTitle": "Andy Impey",
+      "shirtNumber": 20,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 11,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 10,
+          "substituteAppearances": 2
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Chris Coyne",
+      "wikipediaPlayerTitle": "Chris Coyne",
+      "shirtNumber": 28,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Craig Forrest",
+      "wikipediaPlayerTitle": "Craig Forrest",
+      "shirtNumber": 22,
+      "positions": [
+        "GK"
+      ],
+      "appearances": 3,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 3,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Emmanuel Omoyinmi",
+      "wikipediaPlayerTitle": "Emmanuel Omoyinmi",
+      "shirtNumber": 27,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 11,
+      "substituteAppearances": 5,
+      "goals": 0,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 6,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 3,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 2,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Eyal Berkovic",
+      "wikipediaPlayerTitle": "Eyal Berkovic",
+      "shirtNumber": 29,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 36,
+      "substituteAppearances": 3,
+      "goals": 0,
+      "allCompetitionAppearances": 36,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 32,
+          "substituteAppearances": 2
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 3,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Frank Lampard",
+      "wikipediaPlayerTitle": "Frank Lampard",
+      "shirtNumber": 18,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 41,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 41,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 38
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gavin Holligan",
+      "wikipediaPlayerTitle": "Gavin Holligan",
+      "shirtNumber": 40,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ian Pearce (footballer)",
+      "wikipediaPlayerTitle": "Ian Pearce (footballer)",
+      "shirtNumber": 19,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 36,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 36,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 33
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ian Wright",
+      "wikipediaPlayerTitle": "Ian Wright",
+      "shirtNumber": 14,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 27,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 24,
+          "substituteAppearances": 2
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Javier Margas",
+      "wikipediaPlayerTitle": "Javier Margas",
+      "shirtNumber": 30,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 3,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 3
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joe Cole",
+      "wikipediaPlayerTitle": "Joe Cole",
+      "shirtNumber": 26,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 16,
+      "substituteAppearances": 7,
+      "goals": 0,
+      "allCompetitionAppearances": 16,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 14,
+          "substituteAppearances": 6
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John Hartson",
+      "wikipediaPlayerTitle": "John Hartson",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 21,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 18,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John Moncur",
+      "wikipediaPlayerTitle": "John Moncur",
+      "shirtNumber": 16,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 23,
+      "substituteAppearances": 8,
+      "goals": 0,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 22,
+          "substituteAppearances": 8
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Julian Dicks",
+      "wikipediaPlayerTitle": "Julian Dicks",
+      "shirtNumber": 3,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 12,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 9
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lee Hodges (footballer born 1978)",
+      "wikipediaPlayerTitle": "Lee Hodges (footballer born 1978)",
+      "shirtNumber": 25,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marc Keller",
+      "wikipediaPlayerTitle": "Marc Keller",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 26,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 25,
+          "substituteAppearances": 4
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 0
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marc-Vivien Foé",
+      "wikipediaPlayerTitle": "Marc-Vivien Foé",
+      "shirtNumber": 13,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 13,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 13
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Neil Ruddock",
+      "wikipediaPlayerTitle": "Neil Ruddock",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 30,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 30,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 27
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Paolo Di Canio",
+      "wikipediaPlayerTitle": "Paolo Di Canio",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 14,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 14,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 14,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Paul Kitson",
+      "wikipediaPlayerTitle": "Paul Kitson",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 21,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 21,
+          "substituteAppearances": 4
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Richard Hall (footballer)",
+      "wikipediaPlayerTitle": "Richard Hall (footballer)",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps"
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rio Ferdinand",
+      "wikipediaPlayerTitle": "Rio Ferdinand",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 33,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 31
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Samassi Abou",
+      "wikipediaPlayerTitle": "Samassi Abou",
+      "shirtNumber": 24,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 7,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 4,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Scott Minto",
+      "wikipediaPlayerTitle": "Scott Minto",
+      "shirtNumber": 20,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 16,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 16,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 16,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps"
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Shaka Hislop",
+      "wikipediaPlayerTitle": "Shaka Hislop",
+      "shirtNumber": 12,
+      "positions": [
+        "GK"
+      ],
+      "appearances": 41,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 41,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 37
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Stan Lazaridis",
+      "wikipediaPlayerTitle": "Stan Lazaridis",
+      "shirtNumber": 17,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 22,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "allCompetitionAppearances": 22,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 19,
+          "substituteAppearances": 4
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Steve Lomas",
+      "wikipediaPlayerTitle": "Steve Lomas",
+      "shirtNumber": 11,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 32,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 32,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 30
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2
+        },
+        {
+          "competition": "lc apps"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Steve Potts (footballer)",
+      "wikipediaPlayerTitle": "Steve Potts (footballer)",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 30,
+      "substituteAppearances": 8,
+      "goals": 0,
+      "allCompetitionAppearances": 30,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 27,
+          "substituteAppearances": 8
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tim Breacker",
+      "wikipediaPlayerTitle": "Tim Breacker",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 7,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 4,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 1
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 2,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Trevor Sinclair",
+      "wikipediaPlayerTitle": "Trevor Sinclair",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 40,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 40,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "lge apps",
+          "appearances": 36
+        },
+        {
+          "competition": "fac apps",
+          "appearances": 2
+        },
+        {
+          "competition": "lc apps",
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

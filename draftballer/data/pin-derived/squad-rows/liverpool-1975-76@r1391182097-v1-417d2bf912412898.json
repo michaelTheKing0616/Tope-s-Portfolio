@@ -1,0 +1,970 @@
+{
+  "rows": [
+    {
+      "displayName": "Alec Lindsay",
+      "wikipediaPlayerTitle": "Alec Lindsay",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 11,
+      "goals": 1,
+      "leagueAppearances": 6,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 11,
+          "goals": 1
+        },
+        {
+          "competition": "division 1",
+          "appearances": 6,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 0,
+          "goals": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Brian Hall (footballer, born 1946)",
+      "wikipediaPlayerTitle": "Brian Hall (footballer, born 1946)",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Scotland",
+      "appearances": 25,
+      "goals": 2,
+      "leagueAppearances": 14,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "goals": 2
+        },
+        {
+          "competition": "division 1",
+          "appearances": 14,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 12,
+          "substituteAppearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Brian Kettle",
+      "wikipediaPlayerTitle": "Brian Kettle",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 1,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "division 1",
+          "appearances": 1,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 1,
+          "substituteAppearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Chris Lawler",
+      "wikipediaPlayerTitle": "Chris Lawler",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "division 1",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 1,
+          "substituteAppearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "David Fairclough",
+      "wikipediaPlayerTitle": "David Fairclough",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 19,
+      "goals": 8,
+      "leagueAppearances": 23,
+      "leagueGoals": 7,
+      "allCompetitionAppearances": 19,
+      "allCompetitionGoals": 8,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 19,
+          "goals": 8
+        },
+        {
+          "competition": "division 1",
+          "appearances": 23,
+          "substituteAppearances": 9,
+          "goals": 7
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 8,
+          "substituteAppearances": 3,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Emlyn Hughes",
+      "wikipediaPlayerTitle": "Emlyn Hughes",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 57,
+      "goals": 2,
+      "leagueAppearances": 41,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 57,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 57,
+          "goals": 2
+        },
+        {
+          "competition": "division 1",
+          "appearances": 41,
+          "substituteAppearances": 0,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 11,
+          "substituteAppearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ian Callaghan",
+      "wikipediaPlayerTitle": "Ian Callaghan",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 57,
+      "goals": 4,
+      "leagueAppearances": 40,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 57,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 57,
+          "goals": 4
+        },
+        {
+          "competition": "division 1",
+          "appearances": 40,
+          "substituteAppearances": 0,
+          "goals": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 12,
+          "substituteAppearances": 0,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jimmy Case",
+      "wikipediaPlayerTitle": "Jimmy Case",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 39,
+      "goals": 12,
+      "leagueAppearances": 27,
+      "leagueGoals": 6,
+      "allCompetitionAppearances": 39,
+      "allCompetitionGoals": 12,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 39,
+          "goals": 12
+        },
+        {
+          "competition": "division 1",
+          "appearances": 27,
+          "substituteAppearances": 0,
+          "goals": 6
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0,
+          "goals": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 11,
+          "substituteAppearances": 2,
+          "goals": 5
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joey Jones",
+      "wikipediaPlayerTitle": "Joey Jones",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Wales",
+      "appearances": 14,
+      "goals": 0,
+      "leagueAppearances": 13,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 14,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 14,
+          "goals": 0
+        },
+        {
+          "competition": "division 1",
+          "appearances": 13,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 1,
+          "substituteAppearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John Toshack",
+      "wikipediaPlayerTitle": "John Toshack",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Wales",
+      "appearances": 51,
+      "goals": 23,
+      "leagueAppearances": 35,
+      "leagueGoals": 16,
+      "allCompetitionAppearances": 51,
+      "allCompetitionGoals": 23,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 51,
+          "goals": 23
+        },
+        {
+          "competition": "division 1",
+          "appearances": 35,
+          "substituteAppearances": 0,
+          "goals": 16
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 12,
+          "substituteAppearances": 0,
+          "goals": 6
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kevin Keegan",
+      "wikipediaPlayerTitle": "Kevin Keegan",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 57,
+      "goals": 16,
+      "leagueAppearances": 41,
+      "leagueGoals": 12,
+      "allCompetitionAppearances": 57,
+      "allCompetitionGoals": 16,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 57,
+          "goals": 16
+        },
+        {
+          "competition": "division 1",
+          "appearances": 41,
+          "substituteAppearances": 0,
+          "goals": 12
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 11,
+          "substituteAppearances": 0,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Max Thompson (footballer, born 1956)",
+      "wikipediaPlayerTitle": "Max Thompson (footballer, born 1956)",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "division 1",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Peter Cormack",
+      "wikipediaPlayerTitle": "Peter Cormack",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Scotland",
+      "appearances": 24,
+      "goals": 1,
+      "leagueAppearances": 18,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 24,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 24,
+          "goals": 1
+        },
+        {
+          "competition": "division 1",
+          "appearances": 18,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Phil Boersma",
+      "wikipediaPlayerTitle": "Phil Boersma",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 5,
+      "goals": 0,
+      "leagueAppearances": 5,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "division 1",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Phil Neal",
+      "wikipediaPlayerTitle": "Phil Neal",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 59,
+      "goals": 7,
+      "leagueAppearances": 42,
+      "leagueGoals": 6,
+      "allCompetitionAppearances": 59,
+      "allCompetitionGoals": 7,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 59,
+          "goals": 7
+        },
+        {
+          "competition": "division 1",
+          "appearances": 42,
+          "substituteAppearances": 0,
+          "goals": 6
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 12,
+          "substituteAppearances": 0,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Phil Thompson",
+      "wikipediaPlayerTitle": "Phil Thompson",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 57,
+      "goals": 2,
+      "leagueAppearances": 41,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 57,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 57,
+          "goals": 2
+        },
+        {
+          "competition": "division 1",
+          "appearances": 41,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 11,
+          "substituteAppearances": 0,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ray Clemence",
+      "wikipediaPlayerTitle": "Ray Clemence",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 59,
+      "goals": 0,
+      "leagueAppearances": 42,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 59,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 59,
+          "goals": 0
+        },
+        {
+          "competition": "division 1",
+          "appearances": 42,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 12,
+          "substituteAppearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ray Kennedy",
+      "wikipediaPlayerTitle": "Ray Kennedy",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 43,
+      "goals": 10,
+      "leagueAppearances": 31,
+      "leagueGoals": 6,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 10,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 43,
+          "goals": 10
+        },
+        {
+          "competition": "division 1",
+          "appearances": 31,
+          "substituteAppearances": 1,
+          "goals": 6
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 10,
+          "substituteAppearances": 0,
+          "goals": 4
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Steve Heighway",
+      "wikipediaPlayerTitle": "Steve Heighway",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Republic of Ireland",
+      "appearances": 54,
+      "goals": 6,
+      "leagueAppearances": 39,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 54,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 54,
+          "goals": 6
+        },
+        {
+          "competition": "division 1",
+          "appearances": 39,
+          "substituteAppearances": 0,
+          "goals": 4
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 11,
+          "substituteAppearances": 0,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Terry McDermott",
+      "wikipediaPlayerTitle": "Terry McDermott",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 10,
+      "goals": 1,
+      "leagueAppearances": 11,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 10,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 10,
+          "goals": 1
+        },
+        {
+          "competition": "division 1",
+          "appearances": 11,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tommy Smith (footballer, born 1945)",
+      "wikipediaPlayerTitle": "Tommy Smith (footballer, born 1945)",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 35,
+      "goals": 0,
+      "leagueAppearances": 24,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 35,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 35,
+          "goals": 0
+        },
+        {
+          "competition": "division 1",
+          "appearances": 24,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "substituteAppearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 9,
+          "substituteAppearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

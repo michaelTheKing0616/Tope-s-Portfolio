@@ -1,0 +1,1308 @@
+{
+  "rows": [
+    {
+      "displayName": "Álvaro Arbeloa",
+      "wikipediaPlayerTitle": "Álvaro Arbeloa",
+      "shirtNumber": 17,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 35,
+      "goals": 2,
+      "leagueAppearances": 32,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 35,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 35,
+          "goals": 2
+        },
+        {
+          "competition": "la liga",
+          "appearances": 32,
+          "substituteAppearances": 10,
+          "goals": 1
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 9,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Álvaro Medrán",
+      "wikipediaPlayerTitle": "Álvaro Medrán",
+      "shirtNumber": 26,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 4,
+      "goals": 1,
+      "leagueAppearances": 4,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "la liga",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ángel Di María",
+      "wikipediaPlayerTitle": "Ángel Di María",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Asier Illarramendi",
+      "wikipediaPlayerTitle": "Asier Illarramendi",
+      "shirtNumber": 24,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 41,
+      "goals": 0,
+      "leagueAppearances": 50,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 41,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 41,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 50,
+          "substituteAppearances": 20,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Cristiano Ronaldo",
+      "wikipediaPlayerTitle": "Cristiano Ronaldo",
+      "shirtNumber": 7,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Portugal",
+      "appearances": 54,
+      "goals": 61,
+      "leagueAppearances": 35,
+      "leagueGoals": 48,
+      "allCompetitionAppearances": 54,
+      "allCompetitionGoals": 61,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 54,
+          "goals": 61
+        },
+        {
+          "competition": "la liga",
+          "appearances": 35,
+          "goals": 48
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 12,
+          "goals": 10
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "other1",
+          "appearances": 5,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Dani Carvajal",
+      "wikipediaPlayerTitle": "Dani Carvajal",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 42,
+      "goals": 0,
+      "leagueAppearances": 35,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 42,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 42,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 35,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Diego Llorente",
+      "wikipediaPlayerTitle": "Diego Llorente",
+      "shirtNumber": 34,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Fábio Coentrão",
+      "wikipediaPlayerTitle": "Fábio Coentrão",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Portugal",
+      "appearances": 17,
+      "goals": 0,
+      "leagueAppearances": 13,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 13,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Fernando Pacheco Flores",
+      "wikipediaPlayerTitle": "Fernando Pacheco Flores",
+      "shirtNumber": 25,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Spain",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gareth Bale",
+      "wikipediaPlayerTitle": "Gareth Bale",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Wales",
+      "appearances": 48,
+      "goals": 17,
+      "leagueAppearances": 32,
+      "leagueGoals": 13,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 17,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "goals": 17
+        },
+        {
+          "competition": "la liga",
+          "appearances": 32,
+          "substituteAppearances": 1,
+          "goals": 13
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 10,
+          "goals": 2
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 5,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Iker Casillas",
+      "wikipediaPlayerTitle": "Iker Casillas",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Spain",
+      "appearances": 47,
+      "goals": 0,
+      "leagueAppearances": 32,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 47,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 47,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 32,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 10,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 5,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Isco",
+      "wikipediaPlayerTitle": "Isco",
+      "shirtNumber": 23,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 53,
+      "goals": 6,
+      "leagueAppearances": 42,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 53,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 53,
+          "goals": 6
+        },
+        {
+          "competition": "la liga",
+          "appearances": 42,
+          "substituteAppearances": 8,
+          "goals": 4
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 11,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "other1",
+          "appearances": 4,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "James Rodríguez",
+      "wikipediaPlayerTitle": "James Rodríguez",
+      "shirtNumber": 10,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Colombia",
+      "appearances": 46,
+      "goals": 17,
+      "leagueAppearances": 29,
+      "leagueGoals": 13,
+      "allCompetitionAppearances": 46,
+      "allCompetitionGoals": 17,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 46,
+          "goals": 17
+        },
+        {
+          "competition": "la liga",
+          "appearances": 29,
+          "goals": 13
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 9,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 4,
+          "goals": 2
+        },
+        {
+          "competition": "other1",
+          "appearances": 4,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Javier Hernández",
+      "wikipediaPlayerTitle": "Javier Hernández",
+      "shirtNumber": 14,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Mexico",
+      "appearances": 33,
+      "goals": 9,
+      "leagueAppearances": 39,
+      "leagueGoals": 7,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 9,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "goals": 9
+        },
+        {
+          "competition": "la liga",
+          "appearances": 39,
+          "substituteAppearances": 16,
+          "goals": 7
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 8,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Javier Muñoz (Spanish footballer)",
+      "wikipediaPlayerTitle": "Javier Muñoz (Spanish footballer)",
+      "shirtNumber": 37,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jesé",
+      "wikipediaPlayerTitle": "Jesé",
+      "shirtNumber": 20,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 23,
+      "goals": 4,
+      "leagueAppearances": 29,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 23,
+          "goals": 4
+        },
+        {
+          "competition": "la liga",
+          "appearances": 29,
+          "substituteAppearances": 13,
+          "goals": 3
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "other1",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Karim Benzema",
+      "wikipediaPlayerTitle": "Karim Benzema",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "France",
+      "appearances": 46,
+      "goals": 22,
+      "leagueAppearances": 29,
+      "leagueGoals": 15,
+      "allCompetitionAppearances": 46,
+      "allCompetitionGoals": 22,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 46,
+          "goals": 22
+        },
+        {
+          "competition": "la liga",
+          "appearances": 29,
+          "goals": 15
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 9,
+          "goals": 6
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 5,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Keylor Navas",
+      "wikipediaPlayerTitle": "Keylor Navas",
+      "shirtNumber": 13,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Costa Rica",
+      "appearances": 11,
+      "goals": 0,
+      "leagueAppearances": 6,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 11,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lucas Silva (footballer, born 1993)",
+      "wikipediaPlayerTitle": "Lucas Silva (footballer, born 1993)",
+      "shirtNumber": 16,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Brazil",
+      "appearances": 9,
+      "goals": 0,
+      "leagueAppearances": 13,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 9,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 13,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Luka Modrić",
+      "wikipediaPlayerTitle": "Luka Modrić",
+      "shirtNumber": 19,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Croatia",
+      "appearances": 25,
+      "goals": 1,
+      "leagueAppearances": 16,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "goals": 1
+        },
+        {
+          "competition": "la liga",
+          "appearances": 16,
+          "goals": 1
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marcelo (footballer, born 1988)",
+      "wikipediaPlayerTitle": "Marcelo (footballer, born 1988)",
+      "shirtNumber": 12,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Brazil",
+      "appearances": 53,
+      "goals": 4,
+      "leagueAppearances": 35,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 53,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 53,
+          "goals": 4
+        },
+        {
+          "competition": "la liga",
+          "appearances": 35,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 11,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "other1",
+          "appearances": 5,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Martin Ødegaard",
+      "wikipediaPlayerTitle": "Martin Ødegaard",
+      "shirtNumber": 41,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Norway",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nacho (footballer, born 1990)",
+      "wikipediaPlayerTitle": "Nacho (footballer, born 1990)",
+      "shirtNumber": 18,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 22,
+      "goals": 1,
+      "leagueAppearances": 23,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 22,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 22,
+          "goals": 1
+        },
+        {
+          "competition": "la liga",
+          "appearances": 23,
+          "substituteAppearances": 9,
+          "goals": 1
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Pepe (footballer, born 1983)",
+      "wikipediaPlayerTitle": "Pepe (footballer, born 1983)",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Portugal",
+      "appearances": 38,
+      "goals": 2,
+      "leagueAppearances": 29,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 2
+        },
+        {
+          "competition": "la liga",
+          "appearances": 29,
+          "substituteAppearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Raphaël Varane",
+      "wikipediaPlayerTitle": "Raphaël Varane",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "France",
+      "appearances": 45,
+      "goals": 2,
+      "leagueAppearances": 33,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 45,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 45,
+          "goals": 2
+        },
+        {
+          "competition": "la liga",
+          "appearances": 33,
+          "substituteAppearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 4,
+          "goals": 2
+        },
+        {
+          "competition": "other1",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Raúl de Tomás",
+      "wikipediaPlayerTitle": "Raúl de Tomás",
+      "shirtNumber": 27,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sami Khedira",
+      "wikipediaPlayerTitle": "Sami Khedira",
+      "shirtNumber": 6,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Germany",
+      "appearances": 17,
+      "goals": 0,
+      "leagueAppearances": 19,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 19,
+          "substituteAppearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sergio Ramos",
+      "wikipediaPlayerTitle": "Sergio Ramos",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 42,
+      "goals": 7,
+      "leagueAppearances": 27,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 42,
+      "allCompetitionGoals": 7,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 42,
+          "goals": 7
+        },
+        {
+          "competition": "la liga",
+          "appearances": 27,
+          "goals": 4
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "other1",
+          "appearances": 5,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Toni Kroos",
+      "wikipediaPlayerTitle": "Toni Kroos",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Germany",
+      "appearances": 55,
+      "goals": 2,
+      "leagueAppearances": 36,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 55,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 55,
+          "goals": 2
+        },
+        {
+          "competition": "la liga",
+          "appearances": 36,
+          "goals": 2
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 5,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Xabi Alonso",
+      "wikipediaPlayerTitle": "Xabi Alonso",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "uefa cl",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "other1",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}
