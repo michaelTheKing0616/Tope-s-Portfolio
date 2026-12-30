@@ -13,6 +13,7 @@ export type M1ClubSeasonSpec = {
   leagueSeasonId?: string;
   schochasticsIdent?: string;
   inInitialCuratedPool: boolean;
+  mappingNotes?: string;
 };
 
 export type M1LeagueSeasonSpec = {

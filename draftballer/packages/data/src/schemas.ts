@@ -87,6 +87,7 @@ export const ClubSeasonCatalogueEntrySchema = z.object({
   }),
   notes: z.string().optional(),
   leagueSeasonId: z.string().optional(),
+  schochasticsIdent: z.string().optional(),
   coverage: z
     .object({
       eligible: z.boolean(),
@@ -112,6 +113,10 @@ export const LeagueSeasonCatalogueEntrySchema = z.object({
   expectedMatchCount: z.number().int().nonnegative().optional(),
   actualMatchCount: z.number().int().nonnegative().optional(),
   matchCountValid: z.boolean().optional(),
+  resultsClubCount: z.number().int().nonnegative().optional(),
+  clubsMappedCount: z.number().int().nonnegative().optional(),
+  clubsIngestedCount: z.number().int().nonnegative().optional(),
+  finalTableNotes: z.string().optional(),
   notes: z.string().optional(),
 });
 

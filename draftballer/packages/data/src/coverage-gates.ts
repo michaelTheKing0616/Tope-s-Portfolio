@@ -7,15 +7,27 @@ export type ClubPlayingTimeCoverage = {
 };
 
 export function evaluateClubPlayingTimeCoverage(members: Array<{
-  appearances?: number;
+  appearances?: number | null;
   starts?: number;
-}>): ClubPlayingTimeCoverage {
+}>): ClubPlayingTimeCoverage & { playersWhoPlayed: number } {
   const playersInSquad = members.length;
-  const playersWithAppearancesOrStarts = members.filter(
-    (m) => m.appearances !== undefined || m.starts !== undefined,
+  const whoPlayed = members.filter(
+    (m) =>
+      (typeof m.appearances === "number" && m.appearances > 0) ||
+      (m.starts ?? 0) > 0,
+  );
+  const playersWhoPlayed = whoPlayed.length;
+  const playersWithAppearancesOrStarts = whoPlayed.filter(
+    (m) => typeof m.appearances === "number",
   ).length;
-  const rate = playersInSquad === 0 ? 0 : playersWithAppearancesOrStarts / playersInSquad;
-  return { playersInSquad, playersWithAppearancesOrStarts, rate };
+  const rate =
+    playersWhoPlayed === 0 ? 0 : playersWithAppearancesOrStarts / playersWhoPlayed;
+  return {
+    playersInSquad,
+    playersWithAppearancesOrStarts,
+    rate,
+    playersWhoPlayed,
+  };
 }
 
 export function isClubSeasonCoverageEligible(

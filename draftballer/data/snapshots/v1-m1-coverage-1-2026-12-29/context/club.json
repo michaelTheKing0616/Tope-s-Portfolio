@@ -1,15 +1,11 @@
 [
   {
     "playerId": "p-antoine-griezmann",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 53,
-    "goals": 25
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-arda-turan",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 46,
-    "goals": 3
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-cani-spanish-footballer",
@@ -25,21 +21,15 @@
   },
   {
     "playerId": "p-diego-godin",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 48,
-    "goals": 4
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-fernando-torres",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 26,
-    "goals": 6
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-gabi-footballer-born-1983",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 48,
-    "goals": 1
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-guilherme-siqueira",
@@ -67,15 +57,11 @@
   },
   {
     "playerId": "p-juanfran-footballer-born-1985",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 50,
-    "goals": 0
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-koke-footballer-born-1992",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 49,
-    "goals": 4
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-lucas-hernandez",
@@ -91,9 +77,7 @@
   },
   {
     "playerId": "p-mario-suarez-footballer",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 35,
-    "goals": 2
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-miguel-angel-moya",
@@ -103,15 +87,11 @@
   },
   {
     "playerId": "p-miranda-footballer-born-1984",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 36,
-    "goals": 3
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-raul-garcia-footballer-born-1986",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 47,
-    "goals": 10
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-raul-jimenez",
@@ -122,14 +102,12 @@
   {
     "playerId": "p-saul-niguez",
     "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 35,
+    "appearances": 47,
     "goals": 4
   },
   {
     "playerId": "p-tiago-mendes",
-    "clubSeasonId": "atletico-madrid-2014-15",
-    "appearances": 37,
-    "goals": 5
+    "clubSeasonId": "atletico-madrid-2014-15"
   },
   {
     "playerId": "p-alex-lopez-footballer-born-1988",
@@ -329,7 +307,9 @@
   },
   {
     "playerId": "p-aritz-lopez-garai",
-    "clubSeasonId": "cordoba-cf-2014-15"
+    "clubSeasonId": "cordoba-cf-2014-15",
+    "appearances": 6,
+    "goals": 0
   },
   {
     "playerId": "p-arturo-juan-perez-reverte",
@@ -507,7 +487,9 @@
   },
   {
     "playerId": "p-mike-havenaar",
-    "clubSeasonId": "cordoba-cf-2014-15"
+    "clubSeasonId": "cordoba-cf-2014-15",
+    "appearances": 5,
+    "goals": 0
   },
   {
     "playerId": "p-mikel-saizar",
@@ -535,7 +517,9 @@
   },
   {
     "playerId": "p-ryder-matos",
-    "clubSeasonId": "cordoba-cf-2014-15"
+    "clubSeasonId": "cordoba-cf-2014-15",
+    "appearances": 3,
+    "goals": 0
   },
   {
     "playerId": "p-samuel-de-los-reyes",
@@ -549,7 +533,9 @@
   },
   {
     "playerId": "p-xisco-footballer-born-1986",
-    "clubSeasonId": "cordoba-cf-2014-15"
+    "clubSeasonId": "cordoba-cf-2014-15",
+    "appearances": 9,
+    "goals": 1
   },
   {
     "playerId": "p-aaron-niguez",
@@ -725,7 +711,9 @@
   },
   {
     "playerId": "p-alex-fernandez-footballer-born-1992",
-    "clubSeasonId": "espanyol-2014-15"
+    "clubSeasonId": "espanyol-2014-15",
+    "appearances": 7,
+    "goals": 0
   },
   {
     "playerId": "p-alvaro-gonzalez-footballer-born-1990",
@@ -745,7 +733,9 @@
   },
   {
     "playerId": "p-carlos-clerc",
-    "clubSeasonId": "espanyol-2014-15"
+    "clubSeasonId": "espanyol-2014-15",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-christian-alfonso-lopez",
@@ -793,7 +783,9 @@
   },
   {
     "playerId": "p-german-parreno",
-    "clubSeasonId": "espanyol-2014-15"
+    "clubSeasonId": "espanyol-2014-15",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-hector-moreno",
@@ -861,7 +853,9 @@
   },
   {
     "playerId": "p-raul-rodriguez-footballer",
-    "clubSeasonId": "espanyol-2014-15"
+    "clubSeasonId": "espanyol-2014-15",
+    "appearances": 3,
+    "goals": 0
   },
   {
     "playerId": "p-ruben-duarte",
@@ -900,6 +894,60 @@
     "clubSeasonId": "espanyol-2014-15",
     "appearances": 39,
     "goals": 4
+  },
+  {
+    "playerId": "p-adama-traore-footballer-born-1996",
+    "clubSeasonId": "fc-barcelona-2014-15",
+    "appearances": 2,
+    "goals": 1
+  },
+  {
+    "playerId": "p-alen-halilovic",
+    "clubSeasonId": "fc-barcelona-2014-15",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-alex-grimaldo",
+    "clubSeasonId": "fc-barcelona-2014-15"
+  },
+  {
+    "playerId": "p-diawandou-diagne",
+    "clubSeasonId": "fc-barcelona-2014-15"
+  },
+  {
+    "playerId": "p-edgar-ie",
+    "clubSeasonId": "fc-barcelona-2014-15",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-fabrice-ondoa",
+    "clubSeasonId": "fc-barcelona-2014-15"
+  },
+  {
+    "playerId": "p-gerard-gumbau",
+    "clubSeasonId": "fc-barcelona-2014-15",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-munir-el-haddadi",
+    "clubSeasonId": "fc-barcelona-2014-15",
+    "appearances": 16,
+    "goals": 1
+  },
+  {
+    "playerId": "p-sandro-ramirez",
+    "clubSeasonId": "fc-barcelona-2014-15",
+    "appearances": 12,
+    "goals": 4
+  },
+  {
+    "playerId": "p-sergi-samper",
+    "clubSeasonId": "fc-barcelona-2014-15",
+    "appearances": 4,
+    "goals": 0
   },
   {
     "playerId": "p-alex-felip",
@@ -1077,7 +1125,9 @@
   },
   {
     "playerId": "p-alfredo-ortuno",
-    "clubSeasonId": "granada-cf-2014-15"
+    "clubSeasonId": "granada-cf-2014-15",
+    "appearances": 7,
+    "goals": 0
   },
   {
     "playerId": "p-allan-nyom",
@@ -1103,11 +1153,15 @@
   },
   {
     "playerId": "p-daniel-larsson-footballer",
-    "clubSeasonId": "granada-cf-2014-15"
+    "clubSeasonId": "granada-cf-2014-15",
+    "appearances": 4,
+    "goals": 0
   },
   {
     "playerId": "p-dany-nounkeu",
-    "clubSeasonId": "granada-cf-2014-15"
+    "clubSeasonId": "granada-cf-2014-15",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-darwin-machis",
@@ -1147,7 +1201,9 @@
   },
   {
     "playerId": "p-hector-yuste",
-    "clubSeasonId": "granada-cf-2014-15"
+    "clubSeasonId": "granada-cf-2014-15",
+    "appearances": 10,
+    "goals": 0
   },
   {
     "playerId": "p-isaac-success",
@@ -1826,8 +1882,8 @@
   {
     "playerId": "p-cristiano-ronaldo",
     "clubSeasonId": "real-madrid-2014-15",
-    "appearances": 54,
-    "goals": 61
+    "appearances": 35,
+    "goals": 48
   },
   {
     "playerId": "p-dani-carvajal",
@@ -1868,8 +1924,8 @@
   {
     "playerId": "p-isco",
     "clubSeasonId": "real-madrid-2014-15",
-    "appearances": 53,
-    "goals": 6
+    "appearances": 34,
+    "goals": 4
   },
   {
     "playerId": "p-james-rodriguez",
@@ -1926,8 +1982,8 @@
   {
     "playerId": "p-marcelo-footballer-born-1988",
     "clubSeasonId": "real-madrid-2014-15",
-    "appearances": 53,
-    "goals": 4
+    "appearances": 34,
+    "goals": 2
   },
   {
     "playerId": "p-martin-degaard",
@@ -1974,7 +2030,7 @@
   {
     "playerId": "p-toni-kroos",
     "clubSeasonId": "real-madrid-2014-15",
-    "appearances": 55,
+    "appearances": 36,
     "goals": 2
   },
   {
@@ -2093,7 +2149,9 @@
   },
   {
     "playerId": "p-jon-gaztanaga",
-    "clubSeasonId": "real-sociedad-2014-15"
+    "clubSeasonId": "real-sociedad-2014-15",
+    "appearances": 5,
+    "goals": 0
   },
   {
     "playerId": "p-joseba-zaldua",
@@ -2103,7 +2161,9 @@
   },
   {
     "playerId": "p-liassine-cadamuro-bentaiba",
-    "clubSeasonId": "real-sociedad-2014-15"
+    "clubSeasonId": "real-sociedad-2014-15",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-markel-bergara",
@@ -2311,9 +2371,7 @@
   },
   {
     "playerId": "p-carlos-bacca",
-    "clubSeasonId": "sevilla-2014-15",
-    "appearances": 56,
-    "goals": 28
+    "clubSeasonId": "sevilla-2014-15"
   },
   {
     "playerId": "p-carlos-fernandez-luna",
@@ -2323,7 +2381,9 @@
   },
   {
     "playerId": "p-cicinho-footballer-born-1986",
-    "clubSeasonId": "sevilla-2014-15"
+    "clubSeasonId": "sevilla-2014-15",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-coke-footballer",
@@ -2598,7 +2658,8 @@
   {
     "playerId": "p-teerasil-dangda",
     "clubSeasonId": "ud-almeria-2014-15",
-    "appearances": 1
+    "appearances": 10,
+    "goals": 1
   },
   {
     "playerId": "p-thievy-bifouma",
@@ -2730,7 +2791,9 @@
   },
   {
     "playerId": "p-robert-ibanez",
-    "clubSeasonId": "valencia-2014-15"
+    "clubSeasonId": "valencia-2014-15",
+    "appearances": 5,
+    "goals": 0
   },
   {
     "playerId": "p-rodrigo-footballer-born-1991",
@@ -2939,32 +3002,92 @@
     "goals": 0
   },
   {
-    "playerId": "p-qf",
-    "clubSeasonId": "derby-county-1987-88"
+    "playerId": "p-alan-smith-footballer-born-1962",
+    "clubSeasonId": "arsenal-fc-1987-88"
   },
   {
-    "playerId": "p-r1",
-    "clubSeasonId": "derby-county-1987-88"
+    "playerId": "p-brian-marwood",
+    "clubSeasonId": "arsenal-fc-1987-88"
   },
   {
-    "playerId": "p-r2",
-    "clubSeasonId": "derby-county-1987-88"
+    "playerId": "p-charlie-nicholas",
+    "clubSeasonId": "arsenal-fc-1987-88"
   },
   {
-    "playerId": "p-r3",
-    "clubSeasonId": "derby-county-1987-88"
+    "playerId": "p-david-o-leary",
+    "clubSeasonId": "arsenal-fc-1987-88"
   },
   {
-    "playerId": "p-r4",
-    "clubSeasonId": "derby-county-1987-88"
+    "playerId": "p-david-rocastle",
+    "clubSeasonId": "arsenal-fc-1987-88"
   },
   {
-    "playerId": "p-r5",
-    "clubSeasonId": "derby-county-1987-88"
+    "playerId": "p-graham-rix",
+    "clubSeasonId": "arsenal-fc-1987-88"
   },
   {
-    "playerId": "p-sf",
-    "clubSeasonId": "derby-county-1987-88"
+    "playerId": "p-gus-caesar",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-john-lukic",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-kenny-sansom",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-kevin-campbell-footballer",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-kevin-richardson-footballer",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-lee-dixon",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-martin-hayes-footballer",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-michael-thomas-footballer-born-1967",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-niall-quinn",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-nigel-winterburn",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-paul-davis-footballer-born-1961",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-paul-merson",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-perry-groves",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-rhys-wilmot",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-steve-williams-footballer-born-1958",
+    "clubSeasonId": "arsenal-fc-1987-88"
+  },
+  {
+    "playerId": "p-tony-adams-footballer",
+    "clubSeasonId": "arsenal-fc-1987-88"
   },
   {
     "playerId": "p-adrian-heath",
@@ -3210,9 +3333,7 @@
   },
   {
     "playerId": "p-danny-wilson-footballer-born-1960",
-    "clubSeasonId": "luton-town-1987-88",
-    "appearances": 54,
-    "goals": 10
+    "clubSeasonId": "luton-town-1987-88"
   },
   {
     "playerId": "p-darron-mcdonough",
@@ -3348,15 +3469,11 @@
   },
   {
     "playerId": "p-steve-foster",
-    "clubSeasonId": "luton-town-1987-88",
-    "appearances": 55,
-    "goals": 3
+    "clubSeasonId": "luton-town-1987-88"
   },
   {
     "playerId": "p-tim-breacker",
-    "clubSeasonId": "luton-town-1987-88",
-    "appearances": 56,
-    "goals": 1
+    "clubSeasonId": "luton-town-1987-88"
   },
   {
     "playerId": "p-arthur-albiston",
@@ -3636,7 +3753,9 @@
   },
   {
     "playerId": "p-andy-fensome",
-    "clubSeasonId": "norwich-city-1987-88"
+    "clubSeasonId": "norwich-city-1987-88",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-andy-linighan",
@@ -3650,7 +3769,7 @@
   {
     "playerId": "p-dale-gordon",
     "clubSeasonId": "norwich-city-1987-88",
-    "appearances": 0
+    "appearances": 3
   },
   {
     "playerId": "p-david-williams-footballer-born-1955",
@@ -3685,7 +3804,9 @@
   },
   {
     "playerId": "p-jon-sheffield",
-    "clubSeasonId": "norwich-city-1987-88"
+    "clubSeasonId": "norwich-city-1987-88",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-kenny-brown-footballer",
@@ -3694,7 +3815,7 @@
   {
     "playerId": "p-kevin-drinkell",
     "clubSeasonId": "norwich-city-1987-88",
-    "appearances": 0
+    "appearances": 12
   },
   {
     "playerId": "p-mark-bowen-footballer",
@@ -3709,12 +3830,12 @@
   {
     "playerId": "p-robert-fleck",
     "clubSeasonId": "norwich-city-1987-88",
-    "appearances": 1
+    "appearances": 9
   },
   {
     "playerId": "p-robert-rosario",
     "clubSeasonId": "norwich-city-1987-88",
-    "appearances": 0
+    "appearances": 2
   },
   {
     "playerId": "p-ruel-fox",
@@ -3740,11 +3861,12 @@
   {
     "playerId": "p-trevor-putney",
     "clubSeasonId": "norwich-city-1987-88",
-    "appearances": 0
+    "appearances": 1
   },
   {
     "playerId": "p-wayne-biggins",
-    "clubSeasonId": "norwich-city-1987-88"
+    "clubSeasonId": "norwich-city-1987-88",
+    "appearances": 6
   },
   {
     "playerId": "p-billy-stubbs",
@@ -3965,152 +4087,255 @@
     "goals": 3
   },
   {
+    "playerId": "p-alan-knight-footballer-born-1961",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-andy-gosney",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-andy-perry",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-barry-horne-footballer",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-billy-gilbert-footballer",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-clive-whitehead",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-ian-baird",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-ian-stewart-northern-ireland-footballer",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-john-kerr-jr-soccer",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-kenny-swain",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-kevin-ball",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-kevin-dillon-english-footballer",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-kit-symons",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-lee-darby",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-lee-sandford",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-liam-daish",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-malcolm-shotton",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-mark-kelly-irish-footballer",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-mick-kennedy",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-micky-quinn",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-mike-fillery",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-noel-blake",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-paul-hardyman",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-paul-mariner",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-paul-musselwhite",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-terry-connor",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
+    "playerId": "p-vince-hilaire",
+    "clubSeasonId": "portsmouth-fc-1987-88"
+  },
+  {
     "playerId": "p-alan-mcdonald-northern-ireland-footballer",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 36,
-    "goals": 3
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-brian-law",
-    "clubSeasonId": "queens-park-rangers-1987-88"
+    "clubSeasonId": "queens-park-rangers-1987-88",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-danny-maddix",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 6
+    "appearances": 18,
+    "goals": 0
   },
   {
     "playerId": "p-david-kerslake",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 16,
-    "goals": 5
+    "appearances": 42,
+    "goals": 10
   },
   {
     "playerId": "p-david-pizanti",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 3
+    "appearances": 14,
+    "goals": 2
   },
   {
     "playerId": "p-david-seaman",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 32
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-dean-coney",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 25,
-    "goals": 7
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-gary-bannister",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 24,
-    "goals": 8
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-gavin-maguire",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 13
+    "appearances": 39,
+    "goals": 0
   },
   {
     "playerId": "p-gavin-peacock",
-    "clubSeasonId": "queens-park-rangers-1987-88"
+    "clubSeasonId": "queens-park-rangers-1987-88",
+    "appearances": 5,
+    "goals": 0
   },
   {
     "playerId": "p-ian-dawes-footballer-born-1963",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 28
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-john-byrne-footballer-born-1961",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 22,
-    "goals": 4
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-john-o-neill-footballer-born-1958",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 2
+    "appearances": 4,
+    "goals": 0
   },
   {
     "playerId": "p-justin-channing",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 7,
+    "appearances": 23,
     "goals": 1
   },
   {
     "playerId": "p-kevin-brock-footballer",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 26,
-    "goals": 2
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-les-ferdinand",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 1
+    "appearances": 4,
+    "goals": 0
   },
   {
     "playerId": "p-mark-dennis-footballer",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 10
+    "appearances": 25,
+    "goals": 0
   },
   {
     "playerId": "p-mark-falco",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 15,
-    "goals": 5
+    "appearances": 44,
+    "goals": 14
   },
   {
     "playerId": "p-mark-fleming",
-    "clubSeasonId": "queens-park-rangers-1987-88"
+    "clubSeasonId": "queens-park-rangers-1987-88",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-martin-allen",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 38,
-    "goals": 4
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-nicky-johns",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 7
+    "appearances": 22,
+    "goals": 0
   },
   {
     "playerId": "p-paul-parker-footballer",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 40
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-terry-fenwick",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 22,
-    "goals": 3
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-tony-roberts-footballer",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 1
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-trevor-francis",
     "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 8
+    "appearances": 18,
+    "goals": 0
   },
   {
     "playerId": "p-warren-neill",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 25
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-wayne-fereday",
-    "clubSeasonId": "queens-park-rangers-1987-88",
-    "appearances": 33,
-    "goals": 4
+    "clubSeasonId": "queens-park-rangers-1987-88"
   },
   {
     "playerId": "p-alan-shearer",
     "clubSeasonId": "southampton-1987-88",
-    "appearances": 3,
+    "appearances": 5,
     "goals": 3
   },
   {
@@ -4158,7 +4383,7 @@
   {
     "playerId": "p-df",
     "clubSeasonId": "southampton-1987-88",
-    "appearances": 0
+    "appearances": 2
   },
   {
     "playerId": "p-gary-bull",
@@ -4229,13 +4454,13 @@
   {
     "playerId": "p-matt-le-tissier",
     "clubSeasonId": "southampton-1987-88",
-    "appearances": 13,
+    "appearances": 22,
     "goals": 2
   },
   {
     "playerId": "p-mf",
     "clubSeasonId": "southampton-1987-88",
-    "appearances": 1
+    "appearances": 2
   },
   {
     "playerId": "p-phil-parkinson",
@@ -4246,7 +4471,7 @@
   {
     "playerId": "p-rod-wallace",
     "clubSeasonId": "southampton-1987-88",
-    "appearances": 3,
+    "appearances": 18,
     "goals": 5
   },
   {
@@ -4270,151 +4495,150 @@
   {
     "playerId": "p-alan-devonshire",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-alan-dickens-footballer",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 26,
     "goals": 0
   },
   {
     "playerId": "p-alvin-martin",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 17,
     "goals": 0
   },
   {
     "playerId": "p-billy-bonds",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 24,
     "goals": 0
   },
   {
     "playerId": "p-eamonn-dolan",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-frank-mcavennie",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 9,
     "goals": 0
   },
   {
     "playerId": "p-gary-strodder",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 31,
     "goals": 0
   },
   {
     "playerId": "p-george-parris",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 29,
     "goals": 0
   },
   {
     "playerId": "p-julian-dicks",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 8,
     "goals": 0
   },
   {
     "playerId": "p-kevin-keen",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 20,
     "goals": 0
   },
   {
     "playerId": "p-leroy-rosenior",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 9,
     "goals": 0
   },
   {
     "playerId": "p-liam-brady",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 25,
     "goals": 0
   },
   {
     "playerId": "p-mark-ward-footballer-born-1962",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 41,
     "goals": 0
   },
   {
     "playerId": "p-neil-orr",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-paul-hilton-footballer",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 10,
     "goals": 0
   },
   {
     "playerId": "p-paul-ince",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 28,
     "goals": 0
   },
   {
     "playerId": "p-phil-parkes-footballer-born-1950",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-ray-stewart-scottish-footballer",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 35,
     "goals": 0
   },
   {
     "playerId": "p-steve-potts-footballer",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 9,
     "goals": 0
   },
   {
     "playerId": "p-stewart-robson",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 41,
     "goals": 0
   },
   {
     "playerId": "p-stuart-slater",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
-    "goals": 0
+    "appearances": 0
   },
   {
     "playerId": "p-tom-mcalister",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 43,
     "goals": 0
   },
   {
     "playerId": "p-tommy-mcqueen",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 12,
     "goals": 0
   },
   {
     "playerId": "p-tony-cottee",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 44,
     "goals": 0
   },
   {
     "playerId": "p-tony-gale",
     "clubSeasonId": "west-ham-united-1987-88",
-    "appearances": 0,
+    "appearances": 19,
     "goals": 0
   },
   {
@@ -4528,6 +4752,102 @@
   {
     "playerId": "p-wally-downes",
     "clubSeasonId": "wimbledon-1987-88"
+  },
+  {
+    "playerId": "p-alvaro-dominguez",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-angel-bernabe",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-antonio-lopez",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-cleber",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-ever-banega",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-giourkas-seitaridis",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-gregory-coupet",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-ignacio-camacho",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-john-heitinga",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-jose-manuel-jurado",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-juan-valera",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-keko",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-leo-franco",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-luis-perea",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-maniche",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-mariano-pernia",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-maxi-rodriguez",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-miguel-de-las-cuevas",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-pablo-ibanez",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-paulo-assuncao",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-raul-garcia",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-simao",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-tomas-ujfalusi",
+    "clubSeasonId": "atletico-madrid-2008-09"
+  },
+  {
+    "playerId": "p-ze-castro",
+    "clubSeasonId": "atletico-madrid-2008-09"
   },
   {
     "playerId": "p-angel-martinez-footballer-born-1986",
@@ -4737,7 +5057,7 @@
   {
     "playerId": "p-dani-alves",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 54,
+    "appearances": 34,
     "goals": 5,
     "starts": 52
   },
@@ -4779,7 +5099,7 @@
   {
     "playerId": "p-lionel-messi",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 51,
+    "appearances": 31,
     "goals": 38,
     "starts": 41
   },
@@ -4816,7 +5136,7 @@
   {
     "playerId": "p-samuel-eto-o",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 52,
+    "appearances": 36,
     "goals": 36,
     "starts": 46
   },
@@ -4874,7 +5194,7 @@
   {
     "playerId": "p-xavi-footballer-born-1980",
     "clubSeasonId": "fc-barcelona-2008-09",
-    "appearances": 54,
+    "appearances": 35,
     "goals": 10,
     "starts": 49
   },
@@ -5386,7 +5706,8 @@
   {
     "playerId": "p-natalio-lorenzo",
     "clubSeasonId": "ud-almeria-2008-09",
-    "appearances": 1
+    "appearances": 12,
+    "goals": 0
   },
   {
     "playerId": "p-pablo-piatti",
@@ -5548,7 +5869,9 @@
   },
   {
     "playerId": "p-miguel-angel-herrero",
-    "clubSeasonId": "valencia-2008-09"
+    "clubSeasonId": "valencia-2008-09",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-miguel-monteiro",
@@ -5600,8 +5923,7 @@
   },
   {
     "playerId": "p-totals",
-    "clubSeasonId": "valencia-2008-09",
-    "appearances": 63
+    "clubSeasonId": "valencia-2008-09"
   },
   {
     "playerId": "p-vicente-guaita",
@@ -5764,6 +6086,186 @@
     "clubSeasonId": "villarreal-2008-09"
   },
   {
+    "playerId": "p-alberto-mendez-footballer",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 3,
+    "goals": 1
+  },
+  {
+    "playerId": "p-alex-manninger",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 10,
+    "goals": 0
+  },
+  {
+    "playerId": "p-christopher-wreh",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 8,
+    "goals": 1
+  },
+  {
+    "playerId": "p-david-grondin",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 4,
+    "goals": 0
+  },
+  {
+    "playerId": "p-david-seaman",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 44,
+    "goals": 0
+  },
+  {
+    "playerId": "p-dennis-bergkamp",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 40,
+    "goals": 16
+  },
+  {
+    "playerId": "p-emmanuel-petit",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 33,
+    "goals": 6
+  },
+  {
+    "playerId": "p-fabian-caballero",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-freddie-ljungberg",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 14,
+    "goals": 1
+  },
+  {
+    "playerId": "p-gilles-grimandi",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 7,
+    "goals": 0
+  },
+  {
+    "playerId": "p-jason-crowe",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-kaba-diawara",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 3,
+    "goals": 0
+  },
+  {
+    "playerId": "p-lee-dixon",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 48,
+    "goals": 0
+  },
+  {
+    "playerId": "p-luis-boa-morte",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 5,
+    "goals": 2
+  },
+  {
+    "playerId": "p-marc-overmars",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 48,
+    "goals": 12
+  },
+  {
+    "playerId": "p-martin-keown",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 44,
+    "goals": 2
+  },
+  {
+    "playerId": "p-matthew-upson",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 4,
+    "goals": 0
+  },
+  {
+    "playerId": "p-michael-black-footballer",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-nelson-vivas",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 18,
+    "goals": 1
+  },
+  {
+    "playerId": "p-nicolas-anelka",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 44,
+    "goals": 19
+  },
+  {
+    "playerId": "p-nigel-winterburn",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 42,
+    "goals": 0
+  },
+  {
+    "playerId": "p-nwankwo-kanu",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 5,
+    "goals": 8
+  },
+  {
+    "playerId": "p-omer-riza",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-paolo-vernazza",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-patrick-vieira",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 43,
+    "goals": 4
+  },
+  {
+    "playerId": "p-ray-parlour",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 47,
+    "goals": 6
+  },
+  {
+    "playerId": "p-remi-garde",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 13,
+    "goals": 0
+  },
+  {
+    "playerId": "p-stephen-hughes-footballer-born-1976",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 10,
+    "goals": 2
+  },
+  {
+    "playerId": "p-steve-bould",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 19,
+    "goals": 0
+  },
+  {
+    "playerId": "p-tony-adams",
+    "clubSeasonId": "arsenal-fc-1998-99",
+    "appearances": 36,
+    "goals": 2
+  },
+  {
     "playerId": "p-aaron-lescott",
     "clubSeasonId": "aston-villa-1998-99",
     "appearances": 1,
@@ -5825,7 +6327,9 @@
   },
   {
     "playerId": "p-dwight-yorke",
-    "clubSeasonId": "aston-villa-1998-99"
+    "clubSeasonId": "aston-villa-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-fabio-ferraresi",
@@ -5851,7 +6355,9 @@
   },
   {
     "playerId": "p-gary-charles",
-    "clubSeasonId": "aston-villa-1998-99"
+    "clubSeasonId": "aston-villa-1998-99",
+    "appearances": 17,
+    "goals": 2
   },
   {
     "playerId": "p-ian-taylor-footballer-born-1968",
@@ -5867,7 +6373,9 @@
   },
   {
     "playerId": "p-lee-collins-footballer-born-1977",
-    "clubSeasonId": "aston-villa-1998-99"
+    "clubSeasonId": "aston-villa-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-lee-hendrie",
@@ -6129,7 +6637,9 @@
   },
   {
     "playerId": "p-martin-dahlin",
-    "clubSeasonId": "blackburn-rovers-1998-99"
+    "clubSeasonId": "blackburn-rovers-1998-99",
+    "appearances": 6,
+    "goals": 0
   },
   {
     "playerId": "p-martin-taylor-footballer-born-1979",
@@ -6169,7 +6679,9 @@
   },
   {
     "playerId": "p-sebastien-perez",
-    "clubSeasonId": "blackburn-rovers-1998-99"
+    "clubSeasonId": "blackburn-rovers-1998-99",
+    "appearances": 8,
+    "goals": 2
   },
   {
     "playerId": "p-stephane-henchoz",
@@ -6189,7 +6701,9 @@
   },
   {
     "playerId": "p-tim-sherwood",
-    "clubSeasonId": "blackburn-rovers-1998-99"
+    "clubSeasonId": "blackburn-rovers-1998-99",
+    "appearances": 23,
+    "goals": 4
   },
   {
     "playerId": "p-tore-pedersen",
@@ -6205,11 +6719,15 @@
   },
   {
     "playerId": "p-andy-hunt-footballer",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-andy-petterson",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-anthony-allman",
@@ -6217,15 +6735,21 @@
   },
   {
     "playerId": "p-anthony-barness",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-bradley-allen",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-carl-tiler",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-charlie-macdonald",
@@ -6233,15 +6757,21 @@
   },
   {
     "playerId": "p-chris-powell",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-clive-mendonca",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-danny-mills",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-dave-tuttle",
@@ -6249,7 +6779,9 @@
   },
   {
     "playerId": "p-eddie-youds",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-emeka-ifejiagwa",
@@ -6265,15 +6797,21 @@
   },
   {
     "playerId": "p-graham-stuart-footballer",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-john-barnes-footballer",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-john-robinson-footballer-born-1971",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-jonathan-fortune",
@@ -6281,7 +6819,9 @@
   },
   {
     "playerId": "p-keith-jones-english-footballer",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-kemal-izzet",
@@ -6293,7 +6833,9 @@
   },
   {
     "playerId": "p-kevin-lisbie",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-kevin-nicholls",
@@ -6305,15 +6847,21 @@
   },
   {
     "playerId": "p-mark-bowen-footballer",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-mark-bright",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-mark-kinsella",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-mark-mccammon",
@@ -6321,7 +6869,9 @@
   },
   {
     "playerId": "p-martin-pringle",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-matthew-lee",
@@ -6329,7 +6879,9 @@
   },
   {
     "playerId": "p-matty-holmes",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-michael-beale-football-coach",
@@ -6341,7 +6893,9 @@
   },
   {
     "playerId": "p-neil-redfearn",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-paul-emblen",
@@ -6349,11 +6903,15 @@
   },
   {
     "playerId": "p-paul-konchesky",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-paul-mortimer",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-paul-smith-footballer-born-1979",
@@ -6361,7 +6919,9 @@
   },
   {
     "playerId": "p-richard-rufus",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-sam-turner-footballer-born-1980",
@@ -6369,27 +6929,39 @@
   },
   {
     "playerId": "p-sasa-ilic-footballer-born-1972",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-scott-parker",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-shaun-newton",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-simon-royce",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steve-brown-footballer-born-1972",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steve-jones-footballer-born-march-1970",
-    "clubSeasonId": "charlton-athletic-1998-99"
+    "clubSeasonId": "charlton-athletic-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-stuart-balmer",
@@ -6397,27 +6969,39 @@
   },
   {
     "playerId": "p-albert-ferrer",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 40,
+    "goals": 0
   },
   {
     "playerId": "p-andy-myers",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 4,
+    "goals": 0
   },
   {
     "playerId": "p-bernard-lambourde",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 25,
+    "goals": 1
   },
   {
     "playerId": "p-bjarne-goldb-k",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 31,
+    "goals": 5
   },
   {
     "playerId": "p-brian-laudrup",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 10,
+    "goals": 1
   },
   {
     "playerId": "p-celestine-babayaro",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 43,
+    "goals": 4
   },
   {
     "playerId": "p-courtney-pitt",
@@ -6425,7 +7009,9 @@
   },
   {
     "playerId": "p-dan-petrescu",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 45,
+    "goals": 3
   },
   {
     "playerId": "p-danny-slatter",
@@ -6441,23 +7027,33 @@
   },
   {
     "playerId": "p-dennis-wise",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 36,
+    "goals": 2
   },
   {
     "playerId": "p-dmitri-kharine",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 5,
+    "goals": 0
   },
   {
     "playerId": "p-ed-de-goey",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 48,
+    "goals": 0
   },
   {
     "playerId": "p-eddie-newton",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 9,
+    "goals": 0
   },
   {
     "playerId": "p-frank-leboeuf",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 45,
+    "goals": 7
   },
   {
     "playerId": "p-frank-sinclair",
@@ -6465,19 +7061,27 @@
   },
   {
     "playerId": "p-gianfranco-zola",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 48,
+    "goals": 15
   },
   {
     "playerId": "p-gianluca-vialli",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 20,
+    "goals": 10
   },
   {
     "playerId": "p-graeme-le-saux",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 45,
+    "goals": 0
   },
   {
     "playerId": "p-gustavo-poyet",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 37,
+    "goals": 13
   },
   {
     "playerId": "p-jay-richardson-footballer",
@@ -6485,7 +7089,9 @@
   },
   {
     "playerId": "p-jody-morris",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 27,
+    "goals": 1
   },
   {
     "playerId": "p-joe-sheerin",
@@ -6493,39 +7099,57 @@
   },
   {
     "playerId": "p-john-terry",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 7,
+    "goals": 0
   },
   {
     "playerId": "p-jon-harley",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-kevin-hitchcock",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 3,
+    "goals": 0
   },
   {
     "playerId": "p-luca-percassi",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-marcel-desailly",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 44,
+    "goals": 1
   },
   {
     "playerId": "p-mark-nicholls-footballer",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 16,
+    "goals": 0
   },
   {
     "playerId": "p-michael-duberry",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 32,
+    "goals": 0
   },
   {
     "playerId": "p-mikael-forssell",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 13,
+    "goals": 3
   },
   {
     "playerId": "p-neil-clement",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-nick-crittenden",
@@ -6537,7 +7161,9 @@
   },
   {
     "playerId": "p-pierluigi-casiraghi",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 14,
+    "goals": 1
   },
   {
     "playerId": "p-rhys-evans",
@@ -6549,7 +7175,9 @@
   },
   {
     "playerId": "p-roberto-di-matteo",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 45,
+    "goals": 3
   },
   {
     "playerId": "p-sam-parkin",
@@ -6573,7 +7201,9 @@
   },
   {
     "playerId": "p-tore-andre-flo",
-    "clubSeasonId": "chelsea-1998-99"
+    "clubSeasonId": "chelsea-1998-99",
+    "appearances": 44,
+    "goals": 13
   },
   {
     "playerId": "p-andy-ducros",
@@ -6629,7 +7259,9 @@
   },
   {
     "playerId": "p-darren-jackson-scottish-footballer",
-    "clubSeasonId": "coventry-city-1998-99"
+    "clubSeasonId": "coventry-city-1998-99",
+    "appearances": 3,
+    "goals": 0
   },
   {
     "playerId": "p-david-burrows-footballer",
@@ -6639,7 +7271,9 @@
   },
   {
     "playerId": "p-dion-dublin",
-    "clubSeasonId": "coventry-city-1998-99"
+    "clubSeasonId": "coventry-city-1998-99",
+    "appearances": 12,
+    "goals": 4
   },
   {
     "playerId": "p-gary-breen",
@@ -6687,7 +7321,9 @@
   },
   {
     "playerId": "p-jean-guy-wallemme",
-    "clubSeasonId": "coventry-city-1998-99"
+    "clubSeasonId": "coventry-city-1998-99",
+    "appearances": 8,
+    "goals": 0
   },
   {
     "playerId": "p-john-aloisi",
@@ -6809,7 +7445,9 @@
   },
   {
     "playerId": "p-simon-haworth",
-    "clubSeasonId": "coventry-city-1998-99"
+    "clubSeasonId": "coventry-city-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-stefano-gioacchini",
@@ -6851,143 +7489,213 @@
   },
   {
     "playerId": "p-adam-murray",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-brian-launders",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-chris-riggott",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-christian-dailly",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-darryl-powell",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-dean-sturridge",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-deon-burton",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 3,
+    "goals": 1
   },
   {
     "playerId": "p-francesco-baiano",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 2,
+    "goals": 3
   },
   {
     "playerId": "p-gerard-doherty",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-horacio-carbonari",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-ian-evatt",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-igor-stimac",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-jacob-laursen",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-jonathan-hunt-footballer",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-kevin-harper",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-lars-bohinen",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-lee-carsley",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-malcolm-christie",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-marc-bridge-wilkinson",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-mart-poom",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-marvin-robinson-footballer",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-mikkel-beck",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-paul-boertien",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-paulo-wanchope",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-richard-jackson-footballer-born-1980",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-richard-knight-footballer",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-rob-kozluk",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-rory-delap",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-russell-hoult",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-spencer-prior",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-stefan-schnoor",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-stefano-eranio",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 1,
+    "goals": 2
   },
   {
     "playerId": "p-steve-elliott-footballer-born-1978",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-tony-dorigo",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 2,
+    "goals": 1
   },
   {
     "playerId": "p-vassilios-borbokis",
-    "clubSeasonId": "derby-county-1998-99"
+    "clubSeasonId": "derby-county-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-adam-eaton-footballer",
@@ -6995,11 +7703,15 @@
   },
   {
     "playerId": "p-adam-farley",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-alec-cleland",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-carl-regan",
@@ -7007,15 +7719,21 @@
   },
   {
     "playerId": "p-carl-tiler",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-craig-short",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-danny-cadamarteri",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-danny-williamson-footballer",
@@ -7023,15 +7741,21 @@
   },
   {
     "playerId": "p-dave-watson",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-david-unsworth",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 1,
+    "goals": 3
   },
   {
     "playerId": "p-david-weir-scottish-footballer",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-dean-delany",
@@ -7039,19 +7763,27 @@
   },
   {
     "playerId": "p-don-hutchison",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-duncan-ferguson",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 4
   },
   {
     "playerId": "p-francis-jeffers",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-gareth-farrelly",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-gary-dempsey-irish-footballer",
@@ -7071,11 +7803,15 @@
   },
   {
     "playerId": "p-ibrahima-bakayoko",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 2,
+    "goals": 2
   },
   {
     "playerId": "p-jamie-milligan",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-joe-parkinson",
@@ -7083,19 +7819,27 @@
   },
   {
     "playerId": "p-john-collins-footballer-born-1968",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-john-o-kane",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-john-oster",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 1,
+    "goals": 1
   },
   {
     "playerId": "p-john-spencer-scottish-footballer",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-keith-southern",
@@ -7103,7 +7847,9 @@
   },
   {
     "playerId": "p-kevin-campbell-footballer",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-kevin-mcleod-footballer-born-1980",
@@ -7115,7 +7861,9 @@
   },
   {
     "playerId": "p-marco-materazzi",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 4
   },
   {
     "playerId": "p-matt-mckay-english-footballer",
@@ -7123,11 +7871,15 @@
   },
   {
     "playerId": "p-michael-ball-footballer",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-michael-branch-footballer",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-mick-o-brien-footballer-born-1979",
@@ -7135,19 +7887,27 @@
   },
   {
     "playerId": "p-mickael-madar",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-mitch-ward",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-olivier-dacourt",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 4
   },
   {
     "playerId": "p-paul-gerrard",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-peter-clarke-footballer",
@@ -7155,27 +7915,39 @@
   },
   {
     "playerId": "p-peter-degn",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-phil-jevons",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-richard-dunne",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-scot-gemmill",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-slaven-bilic",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steve-simonsen",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-terry-phelan",
@@ -7183,11 +7955,15 @@
   },
   {
     "playerId": "p-thomas-myhre",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-tony-grant-english-footballer",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-tony-hibbert",
@@ -7195,7 +7971,9 @@
   },
   {
     "playerId": "p-tony-thomas-footballer",
-    "clubSeasonId": "everton-1998-99"
+    "clubSeasonId": "everton-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-wayne-mcdermott",
@@ -7371,27 +8149,38 @@
   },
   {
     "playerId": "p-andrew-impey",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-arnar-gunnlaugsson",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-charlie-miller",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-emile-heskey",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 8
   },
   {
     "playerId": "p-frank-sinclair",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 1
   },
   {
     "playerId": "p-garry-parker",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-gary-neil",
@@ -7399,11 +8188,15 @@
   },
   {
     "playerId": "p-gerry-taggart",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 5
   },
   {
     "playerId": "p-graham-fenton",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-guy-branston",
@@ -7415,7 +8208,9 @@
   },
   {
     "playerId": "p-ian-marshall-english-footballer",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-john-hodges-footballer",
@@ -7427,7 +8222,9 @@
   },
   {
     "playerId": "p-kasey-keller",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 7
   },
   {
     "playerId": "p-lawrie-dudfield",
@@ -7443,15 +8240,21 @@
   },
   {
     "playerId": "p-matt-elliott-footballer",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 8
   },
   {
     "playerId": "p-muzzy-izzet",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 5
   },
   {
     "playerId": "p-neil-lennon",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 8
   },
   {
     "playerId": "p-paul-emerson",
@@ -7459,19 +8262,26 @@
   },
   {
     "playerId": "p-pegguy-arphexad",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-pontus-kamark",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-robbie-savage",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 5
   },
   {
     "playerId": "p-robert-ullathorne",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 1
   },
   {
     "playerId": "p-sam-mcmahon-footballer",
@@ -7487,15 +8297,20 @@
   },
   {
     "playerId": "p-stefan-oakes",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steve-guppy",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 1
   },
   {
     "playerId": "p-steve-walsh-footballer",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 5
   },
   {
     "playerId": "p-steve-wenlock",
@@ -7503,15 +8318,21 @@
   },
   {
     "playerId": "p-stuart-campbell-footballer",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-stuart-wilson-footballer",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-theodoros-zagorakis",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-tim-mccann",
@@ -7523,7 +8344,8 @@
   },
   {
     "playerId": "p-tony-cottee",
-    "clubSeasonId": "leicester-city-1998-99"
+    "clubSeasonId": "leicester-city-1998-99",
+    "appearances": 1
   },
   {
     "playerId": "p-bj-rn-tore-kvarme",
@@ -7595,7 +8417,9 @@
   },
   {
     "playerId": "p-jason-mcateer",
-    "clubSeasonId": "liverpool-1998-99"
+    "clubSeasonId": "liverpool-1998-99",
+    "appearances": 22,
+    "goals": 0
   },
   {
     "playerId": "p-jean-michel-ferri",
@@ -7671,7 +8495,9 @@
   },
   {
     "playerId": "p-steve-harkness",
-    "clubSeasonId": "liverpool-1998-99"
+    "clubSeasonId": "liverpool-1998-99",
+    "appearances": 11,
+    "goals": 0
   },
   {
     "playerId": "p-steve-mcmanaman",
@@ -7733,9 +8559,7 @@
   },
   {
     "playerId": "p-david-beckham",
-    "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 53,
-    "goals": 9
+    "clubSeasonId": "manchester-united-1998-99"
   },
   {
     "playerId": "p-david-may-footballer",
@@ -7763,9 +8587,7 @@
   },
   {
     "playerId": "p-gary-neville",
-    "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 54,
-    "goals": 1
+    "clubSeasonId": "manchester-united-1998-99"
   },
   {
     "playerId": "p-henning-berg",
@@ -7841,9 +8663,7 @@
   },
   {
     "playerId": "p-peter-schmeichel",
-    "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 56,
-    "goals": 0
+    "clubSeasonId": "manchester-united-1998-99"
   },
   {
     "playerId": "p-phil-neville",
@@ -7877,9 +8697,7 @@
   },
   {
     "playerId": "p-roy-keane",
-    "clubSeasonId": "manchester-united-1998-99",
-    "appearances": 53,
-    "goals": 5
+    "clubSeasonId": "manchester-united-1998-99"
   },
   {
     "playerId": "p-ryan-giggs",
@@ -7900,24 +8718,260 @@
     "goals": 0
   },
   {
+    "playerId": "p-alan-moore-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
+    "playerId": "p-alun-armstrong-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-andrew-swalwell",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-andy-campbell",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
+    "playerId": "p-andy-townsend",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 1,
+    "goals": 1
+  },
+  {
+    "playerId": "p-anthony-ormerod",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-ben-roberts-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-brad-jones-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-brian-deane",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-christian-hanson-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-clayton-blackmore",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
+    "playerId": "p-colin-cooper",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
+    "playerId": "p-craig-harrison-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
+    "playerId": "p-curtis-fleming",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
+    "playerId": "p-dean-gordon",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 2
+  },
+  {
+    "playerId": "p-gary-pallister",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-gianluca-festa",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 2
+  },
+  {
+    "playerId": "p-gustavo-lombardi",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-hamilton-ricard",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 3
+  },
+  {
+    "playerId": "p-jason-gavin-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-john-o-loughlin",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-keith-o-neill-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-marco-branca",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-mark-schwarzer",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-mark-summerbell",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-marlon-beresford",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 3
+  },
+  {
+    "playerId": "p-micky-cummins",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-mikkel-beck",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 2
+  },
+  {
+    "playerId": "p-neil-maddison",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
+    "playerId": "p-paul-connor-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-paul-gascoigne",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 2
+  },
+  {
+    "playerId": "p-paul-merson",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-phil-stamp",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 3
+  },
+  {
+    "playerId": "p-richard-kell-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-robbie-mustoe",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
+    "playerId": "p-robbie-stockdale",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 3
+  },
+  {
+    "playerId": "p-ronnie-o-brien",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-steve-baker-footballer-born-1978",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-steve-vickers-footballer",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 3
+  },
+  {
+    "playerId": "p-steve-walklate",
+    "clubSeasonId": "middlesbrough-fc-1998-99"
+  },
+  {
+    "playerId": "p-vladimir-kinder",
+    "clubSeasonId": "middlesbrough-fc-1998-99",
+    "appearances": 0,
+    "goals": 1
+  },
+  {
     "playerId": "p-aaron-hughes",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-alan-shearer",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 2,
+    "goals": 1
   },
   {
     "playerId": "p-alessandro-pistone",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-andreas-andersson-footballer-born-1974",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-andy-griffin",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-bjarni-gu-jonsson",
@@ -7925,15 +8979,21 @@
   },
   {
     "playerId": "p-carl-serrant",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-david-batty",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-david-beharall",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-david-burt",
@@ -7949,35 +9009,51 @@
   },
   {
     "playerId": "p-didier-domi",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-dietmar-hamann",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-duncan-ferguson",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-garry-brady",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-gary-speed",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-georgios-georgiadis-footballer-born-1972",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-jamie-mcclen",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-john-barnes-footballer",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-juan-carlos-martin-on-trial-from-san-pedro",
@@ -7985,11 +9061,15 @@
   },
   {
     "playerId": "p-keith-gillespie",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-laurent-charvet",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-lionel-perez-footballer",
@@ -7997,7 +9077,9 @@
   },
   {
     "playerId": "p-louis-saha",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-marc-ziegler",
@@ -8009,11 +9091,15 @@
   },
   {
     "playerId": "p-nikos-dabizas",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-nolberto-solano",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-paddy-kelly-footballer-born-1978",
@@ -8021,7 +9107,9 @@
   },
   {
     "playerId": "p-paul-dalglish",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 2,
+    "goals": 1
   },
   {
     "playerId": "p-paul-robinson-footballer-born-november-1978",
@@ -8033,7 +9121,9 @@
   },
   {
     "playerId": "p-philippe-albert",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-ralf-keidel",
@@ -8041,35 +9131,51 @@
   },
   {
     "playerId": "p-rob-lee",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-shay-given",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-silvio-maric",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-stephane-guivarc-h",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-stephen-glass-footballer",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-steve-harper",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steve-howey-footballer",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steve-watson",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steven-caldwell",
@@ -8081,7 +9187,9 @@
   },
   {
     "playerId": "p-stuart-pearce",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-temur-ketsbaia",
@@ -8089,23 +9197,33 @@
   },
   {
     "playerId": "p-warren-barton",
-    "clubSeasonId": "newcastle-united-1998-99"
+    "clubSeasonId": "newcastle-united-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-alan-rogers-footballer-born-1977",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 4
   },
   {
     "playerId": "p-andy-dawson-footballer-born-1978",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-andy-gray-footballer-born-1977",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-andy-johnson-footballer-born-1974",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-andy-todd-footballer-born-1979",
@@ -8113,7 +9231,9 @@
   },
   {
     "playerId": "p-bernard-allou",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-carlos-merino",
@@ -8121,7 +9241,9 @@
   },
   {
     "playerId": "p-carlton-palmer",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-chris-allen-footballer-born-1972",
@@ -8129,23 +9251,33 @@
   },
   {
     "playerId": "p-chris-bart-williams",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-chris-doig",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-christian-edwards",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-craig-armstrong-footballer",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 4
   },
   {
     "playerId": "p-dave-beasant",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-david-freeman-footballer",
@@ -8157,11 +9289,15 @@
   },
   {
     "playerId": "p-des-lyttle",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-dougie-freedman",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 4
   },
   {
     "playerId": "p-gareth-edds",
@@ -8173,27 +9309,39 @@
   },
   {
     "playerId": "p-geoff-thomas-footballer-born-1964",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-glyn-hodges",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-hugo-porfirio",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-ian-woan",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-jean-claude-darcheville",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-jesper-mattsson-footballer",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-john-burns-irish-footballer",
@@ -8201,7 +9349,9 @@
   },
   {
     "playerId": "p-john-harkes",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-jon-olav-hjelde",
@@ -8225,7 +9375,9 @@
   },
   {
     "playerId": "p-mark-crossley",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 1
   },
   {
     "playerId": "p-mark-goodlad",
@@ -8233,19 +9385,27 @@
   },
   {
     "playerId": "p-marlon-harewood",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-matthieu-louis-jean",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-neil-shipperley",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-nigel-quashie",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-nikola-jerkan",
@@ -8257,7 +9417,9 @@
   },
   {
     "playerId": "p-pierre-van-hooijdonk",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-richard-cooper-footballer-born-1979",
@@ -8265,7 +9427,9 @@
   },
   {
     "playerId": "p-richard-gough",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-richard-hodgson",
@@ -8277,15 +9441,21 @@
   },
   {
     "playerId": "p-scot-gemmill",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 2
   },
   {
     "playerId": "p-stale-stensaas",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steve-chettle",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-steve-guinan",
@@ -8293,11 +9463,15 @@
   },
   {
     "playerId": "p-steve-melton",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-steve-stone-footballer",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 3
   },
   {
     "playerId": "p-stuart-thom",
@@ -8305,7 +9479,9 @@
   },
   {
     "playerId": "p-thierry-bonalair",
-    "clubSeasonId": "nottingham-forest-1998-99"
+    "clubSeasonId": "nottingham-forest-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-alan-quinn",
@@ -8385,7 +9561,9 @@
   },
   {
     "playerId": "p-graham-hyde",
-    "clubSeasonId": "sheffield-wednesday-1998-99"
+    "clubSeasonId": "sheffield-wednesday-1998-99",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-guy-whittingham",
@@ -8399,7 +9577,9 @@
   },
   {
     "playerId": "p-jim-magilton",
-    "clubSeasonId": "sheffield-wednesday-1998-99"
+    "clubSeasonId": "sheffield-wednesday-1998-99",
+    "appearances": 6,
+    "goals": 0
   },
   {
     "playerId": "p-jon-newsome",
@@ -8471,7 +9651,9 @@
   },
   {
     "playerId": "p-paolo-di-canio",
-    "clubSeasonId": "sheffield-wednesday-1998-99"
+    "clubSeasonId": "sheffield-wednesday-1998-99",
+    "appearances": 8,
+    "goals": 3
   },
   {
     "playerId": "p-pavel-srnicek",
@@ -8595,7 +9777,7 @@
   {
     "playerId": "p-egil-stenstad",
     "clubSeasonId": "southampton-1998-99",
-    "appearances": 31,
+    "appearances": 38,
     "goals": 8
   },
   {
@@ -8613,13 +9795,13 @@
   {
     "playerId": "p-hassan-kachloul",
     "clubSeasonId": "southampton-1998-99",
-    "appearances": 20,
+    "appearances": 24,
     "goals": 5
   },
   {
     "playerId": "p-james-beattie-footballer",
     "clubSeasonId": "southampton-1998-99",
-    "appearances": 25,
+    "appearances": 39,
     "goals": 6
   },
   {
@@ -8649,7 +9831,7 @@
   {
     "playerId": "p-marians-pahars",
     "clubSeasonId": "southampton-1998-99",
-    "appearances": 4,
+    "appearances": 6,
     "goals": 3
   },
   {
@@ -8667,13 +9849,13 @@
   {
     "playerId": "p-matt-le-tissier",
     "clubSeasonId": "southampton-1998-99",
-    "appearances": 22,
+    "appearances": 33,
     "goals": 6
   },
   {
     "playerId": "p-matt-oakley",
     "clubSeasonId": "southampton-1998-99",
-    "appearances": 23,
+    "appearances": 24,
     "goals": 2
   },
   {
@@ -8738,7 +9920,7 @@
   {
     "playerId": "p-steve-basham",
     "clubSeasonId": "southampton-1998-99",
-    "appearances": 1,
+    "appearances": 5,
     "goals": 1
   },
   {
@@ -8787,7 +9969,9 @@
   },
   {
     "playerId": "p-colin-calderwood",
-    "clubSeasonId": "tottenham-hotspur-1998-99"
+    "clubSeasonId": "tottenham-hotspur-1998-99",
+    "appearances": 17,
+    "goals": 0
   },
   {
     "playerId": "p-darren-anderton",
@@ -8895,7 +10079,9 @@
   },
   {
     "playerId": "p-nicola-berti",
-    "clubSeasonId": "tottenham-hotspur-1998-99"
+    "clubSeasonId": "tottenham-hotspur-1998-99",
+    "appearances": 4,
+    "goals": 0
   },
   {
     "playerId": "p-paolo-tramezzani",
@@ -8949,9 +10135,7 @@
   },
   {
     "playerId": "p-sol-campbell",
-    "clubSeasonId": "tottenham-hotspur-1998-99",
-    "appearances": 52,
-    "goals": 8
+    "clubSeasonId": "tottenham-hotspur-1998-99"
   },
   {
     "playerId": "p-steffen-freund",
@@ -8967,9 +10151,7 @@
   },
   {
     "playerId": "p-stephen-carr",
-    "clubSeasonId": "tottenham-hotspur-1998-99",
-    "appearances": 52,
-    "goals": 1
+    "clubSeasonId": "tottenham-hotspur-1998-99"
   },
   {
     "playerId": "p-stephen-clemence",
@@ -8990,181 +10172,181 @@
   {
     "playerId": "p-andy-impey",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 9,
     "goals": 0
   },
   {
     "playerId": "p-chris-coyne",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-craig-forrest",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 2,
     "goals": 0
   },
   {
     "playerId": "p-emmanuel-omoyinmi",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 6,
     "goals": 0
   },
   {
     "playerId": "p-eyal-berkovic",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 33,
     "goals": 0
   },
   {
     "playerId": "p-frank-lampard",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 41,
     "goals": 0
   },
   {
     "playerId": "p-gavin-holligan",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-ian-pearce-footballer",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 36,
     "goals": 0
   },
   {
     "playerId": "p-ian-wright",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 25,
     "goals": 0
   },
   {
     "playerId": "p-javier-margas",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 3,
     "goals": 0
   },
   {
     "playerId": "p-joe-cole",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 9,
     "goals": 0
   },
   {
     "playerId": "p-john-hartson",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 20,
     "goals": 0
   },
   {
     "playerId": "p-john-moncur",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 15,
     "goals": 0
   },
   {
     "playerId": "p-julian-dicks",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 12,
     "goals": 0
   },
   {
     "playerId": "p-lee-hodges-footballer-born-1978",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-marc-keller",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 22,
     "goals": 0
   },
   {
     "playerId": "p-marc-vivien-foe",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 13,
     "goals": 0
   },
   {
     "playerId": "p-neil-ruddock",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 30,
     "goals": 0
   },
   {
     "playerId": "p-paolo-di-canio",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 13,
     "goals": 0
   },
   {
     "playerId": "p-paul-kitson",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 17,
     "goals": 0
   },
   {
     "playerId": "p-richard-hall-footballer",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 1,
     "goals": 0
   },
   {
     "playerId": "p-rio-ferdinand",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 33,
     "goals": 0
   },
   {
     "playerId": "p-samassi-abou",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 5,
     "goals": 0
   },
   {
     "playerId": "p-scott-minto",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 15,
     "goals": 0
   },
   {
     "playerId": "p-shaka-hislop",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 41,
     "goals": 0
   },
   {
     "playerId": "p-stan-lazaridis",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 18,
     "goals": 0
   },
   {
     "playerId": "p-steve-lomas",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 32,
     "goals": 0
   },
   {
     "playerId": "p-steve-potts-footballer",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 22,
     "goals": 0
   },
   {
     "playerId": "p-tim-breacker",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 5,
     "goals": 0
   },
   {
     "playerId": "p-trevor-sinclair",
     "clubSeasonId": "west-ham-united-1998-99",
-    "appearances": 0,
+    "appearances": 40,
     "goals": 0
   },
   {
@@ -9175,9 +10357,7 @@
   },
   {
     "playerId": "p-antoine-griezmann",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 54,
-    "goals": 32
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-augusto-fernandez",
@@ -9187,62 +10367,46 @@
   },
   {
     "playerId": "p-diego-godin",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 46,
-    "goals": 1
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-fernando-torres",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 44,
-    "goals": 12
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-filipe-luis",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 45,
-    "goals": 1
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-gabi-footballer-born-1983",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 52,
-    "goals": 1
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-jan-oblak",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 51,
-    "goals": 0
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-jesus-gamez",
     "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 16,
+    "appearances": 37,
     "goals": 0
   },
   {
     "playerId": "p-jose-maria-gimenez",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 37,
-    "goals": 1
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-juanfran-footballer-born-1985",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 48,
-    "goals": 1
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-koke-footballer-born-1992",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 51,
-    "goals": 5
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-lucas-hernandez",
     "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 16,
+    "appearances": 20,
     "goals": 0
   },
   {
@@ -9260,7 +10424,7 @@
   {
     "playerId": "p-miguel-angel-moya",
     "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 6,
+    "appearances": 42,
     "goals": 0
   },
   {
@@ -9271,15 +10435,11 @@
   },
   {
     "playerId": "p-oliver-torres",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 33,
-    "goals": 1
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-saul-niguez",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 48,
-    "goals": 9
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-stefan-savic",
@@ -9295,9 +10455,7 @@
   },
   {
     "playerId": "p-tiago-mendes",
-    "clubSeasonId": "atletico-madrid-2015-16",
-    "appearances": 19,
-    "goals": 1
+    "clubSeasonId": "atletico-madrid-2015-16"
   },
   {
     "playerId": "p-yannick-carrasco",
@@ -9523,7 +10681,9 @@
   },
   {
     "playerId": "p-aitor-cantalapiedra",
-    "clubSeasonId": "fc-barcelona-2015-16"
+    "clubSeasonId": "fc-barcelona-2015-16",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-carles-alena",
@@ -9535,19 +10695,27 @@
   },
   {
     "playerId": "p-gerard-gumbau",
-    "clubSeasonId": "fc-barcelona-2015-16"
+    "clubSeasonId": "fc-barcelona-2015-16",
+    "appearances": 8,
+    "goals": 0
   },
   {
     "playerId": "p-juan-camara",
-    "clubSeasonId": "fc-barcelona-2015-16"
+    "clubSeasonId": "fc-barcelona-2015-16",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-sergi-samper",
-    "clubSeasonId": "fc-barcelona-2015-16"
+    "clubSeasonId": "fc-barcelona-2015-16",
+    "appearances": 7,
+    "goals": 0
   },
   {
     "playerId": "p-wilfrid-kaptoum",
-    "clubSeasonId": "fc-barcelona-2015-16"
+    "clubSeasonId": "fc-barcelona-2015-16",
+    "appearances": 3,
+    "goals": 1
   },
   {
     "playerId": "p-alexis-footballer-born-1985",
@@ -10581,7 +11749,9 @@
   },
   {
     "playerId": "p-alain-oyarzun",
-    "clubSeasonId": "real-sociedad-2015-16"
+    "clubSeasonId": "real-sociedad-2015-16",
+    "appearances": 1,
+    "goals": 0
   },
   {
     "playerId": "p-alberto-de-la-bella",
@@ -10639,7 +11809,9 @@
   },
   {
     "playerId": "p-diego-antonio-reyes",
-    "clubSeasonId": "real-sociedad-2015-16"
+    "clubSeasonId": "real-sociedad-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-diego-reyes",
@@ -10673,7 +11845,9 @@
   },
   {
     "playerId": "p-hector-hernandez-ortega",
-    "clubSeasonId": "real-sociedad-2015-16"
+    "clubSeasonId": "real-sociedad-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-igor-zubeldia",
@@ -10695,7 +11869,9 @@
   },
   {
     "playerId": "p-ion-ansotegi",
-    "clubSeasonId": "real-sociedad-2015-16"
+    "clubSeasonId": "real-sociedad-2015-16",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-jon-bautista",
@@ -10747,7 +11923,9 @@
   },
   {
     "playerId": "p-raul-rodriguez-navas",
-    "clubSeasonId": "real-sociedad-2015-16"
+    "clubSeasonId": "real-sociedad-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-ruben-pardo-footballer",
@@ -10959,7 +12137,9 @@
   },
   {
     "playerId": "p-beto-portuguese-footballer-born-1982",
-    "clubSeasonId": "sevilla-2015-16"
+    "clubSeasonId": "sevilla-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-carlos-fernandez-luna",
@@ -11041,9 +12221,7 @@
   },
   {
     "playerId": "p-kevin-gameiro",
-    "clubSeasonId": "sevilla-2015-16",
-    "appearances": 52,
-    "goals": 29
+    "clubSeasonId": "sevilla-2015-16"
   },
   {
     "playerId": "p-luismi-footballer-born-1992",
@@ -11065,7 +12243,9 @@
   },
   {
     "playerId": "p-mariano-ferreira-filho",
-    "clubSeasonId": "sevilla-2015-16"
+    "clubSeasonId": "sevilla-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-michael-krohn-dehli",
@@ -11123,9 +12303,7 @@
   },
   {
     "playerId": "p-yevhen-konoplyanka",
-    "clubSeasonId": "sevilla-2015-16",
-    "appearances": 52,
-    "goals": 7
+    "clubSeasonId": "sevilla-2015-16"
   },
   {
     "playerId": "p-aderlan-santos",
@@ -11189,11 +12367,15 @@
   },
   {
     "playerId": "p-federico-cartabia",
-    "clubSeasonId": "valencia-2015-16"
+    "clubSeasonId": "valencia-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-fernando-garcia-puchades",
-    "clubSeasonId": "valencia-2015-16"
+    "clubSeasonId": "valencia-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-fran-villalba",
@@ -11245,7 +12427,9 @@
   },
   {
     "playerId": "p-lucas-orban",
-    "clubSeasonId": "valencia-2015-16"
+    "clubSeasonId": "valencia-2015-16",
+    "appearances": 12,
+    "goals": 0
   },
   {
     "playerId": "p-mathew-ryan",
@@ -11273,7 +12457,9 @@
   },
   {
     "playerId": "p-robert-ibanez",
-    "clubSeasonId": "valencia-2015-16"
+    "clubSeasonId": "valencia-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-rodrigo-footballer-born-1991",
@@ -11283,7 +12469,9 @@
   },
   {
     "playerId": "p-rodrigo-de-paul",
-    "clubSeasonId": "valencia-2015-16"
+    "clubSeasonId": "valencia-2015-16",
+    "appearances": 6,
+    "goals": 0
   },
   {
     "playerId": "p-ruben-vezo",
@@ -11293,7 +12481,9 @@
   },
   {
     "playerId": "p-salvador-ruiz-footballer",
-    "clubSeasonId": "valencia-2015-16"
+    "clubSeasonId": "valencia-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-santi-mina",
@@ -11333,7 +12523,9 @@
   },
   {
     "playerId": "p-vinicius-araujo",
-    "clubSeasonId": "valencia-2015-16"
+    "clubSeasonId": "valencia-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-wilfried-zahibo",
@@ -11343,7 +12535,9 @@
   },
   {
     "playerId": "p-yoel-rodriguez-oterino",
-    "clubSeasonId": "valencia-2015-16"
+    "clubSeasonId": "valencia-2015-16",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-zakaria-bakkali",
@@ -11387,7 +12581,9 @@
   },
   {
     "playerId": "p-bojan-jokic",
-    "clubSeasonId": "villarreal-2015-16"
+    "clubSeasonId": "villarreal-2015-16",
+    "appearances": 7,
+    "goals": 0
   },
   {
     "playerId": "p-bruno-soriano",
@@ -11533,9 +12729,7 @@
   },
   {
     "playerId": "p-victor-ruiz-footballer-born-1989",
-    "clubSeasonId": "villarreal-2015-16",
-    "appearances": 51,
-    "goals": 0
+    "clubSeasonId": "villarreal-2015-16"
   },
   {
     "playerId": "p-andrei-frascarelli",
@@ -11600,7 +12794,7 @@
   {
     "playerId": "p-jose-francisco-molina",
     "clubSeasonId": "atletico-madrid-1998-99",
-    "appearances": 53
+    "appearances": 38
   },
   {
     "playerId": "p-jose-luis-caminero",
@@ -11609,8 +12803,8 @@
   {
     "playerId": "p-jose-mari-footballer-born-1978",
     "clubSeasonId": "atletico-madrid-1998-99",
-    "appearances": 51,
-    "goals": 16
+    "appearances": 37,
+    "goals": 9
   },
   {
     "playerId": "p-juan-carlos-aguilera",
@@ -11667,8 +12861,8 @@
   {
     "playerId": "p-michele-serena",
     "clubSeasonId": "atletico-madrid-1998-99",
-    "appearances": 51,
-    "goals": 4
+    "appearances": 35,
+    "goals": 3
   },
   {
     "playerId": "p-milinko-pantic",
@@ -12099,7 +13293,9 @@
   },
   {
     "playerId": "p-cd-badajoz",
-    "clubSeasonId": "deportivo-alaves-1998-99"
+    "clubSeasonId": "deportivo-alaves-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-gerard-lopez",
@@ -12127,7 +13323,9 @@
   },
   {
     "playerId": "p-ismael-santiago",
-    "clubSeasonId": "deportivo-alaves-1998-99"
+    "clubSeasonId": "deportivo-alaves-1998-99",
+    "appearances": 2,
+    "goals": 0
   },
   {
     "playerId": "p-ivan-rocha",
@@ -12454,6 +13652,409 @@
     "goals": 0
   },
   {
+    "playerId": "p-abelardo-fernandez",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 37,
+    "goals": 1
+  },
+  {
+    "playerId": "p-albert-celades",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 19,
+    "goals": 2
+  },
+  {
+    "playerId": "p-albert-ferrer",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-boudewijn-zenden",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 30,
+    "goals": 0
+  },
+  {
+    "playerId": "p-carles-busquets",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-christophe-dugarry",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-dragan-ciric",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 5,
+    "goals": 0
+  },
+  {
+    "playerId": "p-emmanuel-amunike",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-fernando-couto",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-francesc-arnau",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-frank-de-boer",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 23,
+    "goals": 4
+  },
+  {
+    "playerId": "p-giovanni-silva-de-oliveira",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 21,
+    "goals": 5
+  },
+  {
+    "playerId": "p-guillermo-amor",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-hristo-stoichkov",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-iban-cuadrado",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 1,
+    "goals": 0
+  },
+  {
+    "playerId": "p-ivan-de-la-pena",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-juan-antonio-pizzi",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-luis-enrique-footballer",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 32,
+    "goals": 12
+  },
+  {
+    "playerId": "p-luis-figo",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 44,
+    "goals": 8
+  },
+  {
+    "playerId": "p-luis-garcia-footballer-born-1978",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-mauricio-pellegrino",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 25,
+    "goals": 0
+  },
+  {
+    "playerId": "p-michael-reiziger",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 31,
+    "goals": 0
+  },
+  {
+    "playerId": "p-miguel-angel-nadal",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 3,
+    "goals": 0
+  },
+  {
+    "playerId": "p-oscar-garcia-footballer-born-1973",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 10,
+    "goals": 3
+  },
+  {
+    "playerId": "p-patrick-kluivert",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 38,
+    "goals": 15
+  },
+  {
+    "playerId": "p-pep-guardiola",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 26,
+    "goals": 1
+  },
+  {
+    "playerId": "p-phillip-cocu",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 45,
+    "goals": 12
+  },
+  {
+    "playerId": "p-rivaldo",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 46,
+    "goals": 29
+  },
+  {
+    "playerId": "p-roger-garcia",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 9,
+    "goals": 0
+  },
+  {
+    "playerId": "p-ronald-de-boer",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 17,
+    "goals": 1
+  },
+  {
+    "playerId": "p-ruud-hesp",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 46
+  },
+  {
+    "playerId": "p-samuel-okunowo",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 19,
+    "goals": 0
+  },
+  {
+    "playerId": "p-sergi-barjuan",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 43,
+    "goals": 1
+  },
+  {
+    "playerId": "p-sonny-anderson",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 31,
+    "goals": 10
+  },
+  {
+    "playerId": "p-toni-velamazan",
+    "clubSeasonId": "fc-barcelona-1998-99"
+  },
+  {
+    "playerId": "p-vitor-baia",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-winston-bogarde",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 2,
+    "goals": 0
+  },
+  {
+    "playerId": "p-xavi-footballer-born-1980",
+    "clubSeasonId": "fc-barcelona-1998-99",
+    "appearances": 25,
+    "goals": 1
+  },
+  {
+    "playerId": "p-albert-luque",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 6,
+    "goals": 0
+  },
+  {
+    "playerId": "p-ariel-ibagaza",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 32,
+    "goals": 6
+  },
+  {
+    "playerId": "p-ariel-lopez-footballer-born-1974",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 29,
+    "goals": 4
+  },
+  {
+    "playerId": "p-carlitos-footballer-born-1976",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 19,
+    "goals": 1
+  },
+  {
+    "playerId": "p-carlos-roa",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 47
+  },
+  {
+    "playerId": "p-cesar-galvez",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-daniel-garcia-lara",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 49,
+    "goals": 18
+  },
+  {
+    "playerId": "p-diego-tristan",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-enrique-romero",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-fernando-nino-bejarano",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 21,
+    "goals": 0
+  },
+  {
+    "playerId": "p-francisco-rufete",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-francisco-soler-atencia",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 38,
+    "goals": 1
+  },
+  {
+    "playerId": "p-gabriel-amato",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-gabriel-moya-footballer",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-galvez",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 4
+  },
+  {
+    "playerId": "p-gustavo-siviero",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 46,
+    "goals": 0
+  },
+  {
+    "playerId": "p-ivan-campo",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-ivan-rocha",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-javier-olaizola",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 48,
+    "goals": 0
+  },
+  {
+    "playerId": "p-jose-galvez-estevez",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-jovan-stankovic",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 44,
+    "goals": 4
+  },
+  {
+    "playerId": "p-juan-carlos-valeron",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-lauren-cameroonian-footballer",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 45,
+    "goals": 1
+  },
+  {
+    "playerId": "p-leo-franco",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-leonardo-biagini",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 41,
+    "goals": 12
+  },
+  {
+    "playerId": "p-lluis-carreras",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 27,
+    "goals": 0
+  },
+  {
+    "playerId": "p-marcelino-elena",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 47,
+    "goals": 4
+  },
+  {
+    "playerId": "p-mauricio-pineda-footballer-born-1975",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 5,
+    "goals": 0
+  },
+  {
+    "playerId": "p-miquel-soler",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 46,
+    "goals": 0
+  },
+  {
+    "playerId": "p-oscar-alcides-mena",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-oscar-arpon",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 18,
+    "goals": 0
+  },
+  {
+    "playerId": "p-paco",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 0,
+    "goals": 0
+  },
+  {
+    "playerId": "p-palhinha-footballer-born-1967",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-santiago-ezquerro",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
+    "playerId": "p-veljko-paunovic",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 33,
+    "goals": 6
+  },
+  {
+    "playerId": "p-vicente-engonga",
+    "clubSeasonId": "mallorca-1998-99",
+    "appearances": 44,
+    "goals": 0
+  },
+  {
+    "playerId": "p-xabier-eskurza",
+    "clubSeasonId": "mallorca-1998-99"
+  },
+  {
     "playerId": "p-aitor-karanka",
     "clubSeasonId": "real-madrid-1998-99",
     "appearances": 7,
@@ -12748,7 +14349,9 @@
   },
   {
     "playerId": "p-jesus-garcia-sanjuan",
-    "clubSeasonId": "real-zaragoza-1998-99"
+    "clubSeasonId": "real-zaragoza-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-jesus-seba",
@@ -12768,7 +14371,9 @@
   },
   {
     "playerId": "p-jose-belman",
-    "clubSeasonId": "real-zaragoza-1998-99"
+    "clubSeasonId": "real-zaragoza-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-jose-ignacio-footballer-born-1973",
@@ -12807,7 +14412,9 @@
   },
   {
     "playerId": "p-miquel-soler",
-    "clubSeasonId": "real-zaragoza-1998-99"
+    "clubSeasonId": "real-zaragoza-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-moso",
@@ -12846,7 +14453,9 @@
   },
   {
     "playerId": "p-pier-luigi-cherubino",
-    "clubSeasonId": "real-zaragoza-1998-99"
+    "clubSeasonId": "real-zaragoza-1998-99",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-roberto-acuna",
@@ -13146,14 +14755,14 @@
   {
     "playerId": "p-emlyn-hughes",
     "clubSeasonId": "liverpool-1975-76",
-    "appearances": 57,
+    "appearances": 41,
     "goals": 2
   },
   {
     "playerId": "p-ian-callaghan",
     "clubSeasonId": "liverpool-1975-76",
-    "appearances": 57,
-    "goals": 4
+    "appearances": 40,
+    "goals": 3
   },
   {
     "playerId": "p-jimmy-case",
@@ -13170,14 +14779,14 @@
   {
     "playerId": "p-john-toshack",
     "clubSeasonId": "liverpool-1975-76",
-    "appearances": 51,
-    "goals": 23
+    "appearances": 35,
+    "goals": 16
   },
   {
     "playerId": "p-kevin-keegan",
     "clubSeasonId": "liverpool-1975-76",
-    "appearances": 57,
-    "goals": 16
+    "appearances": 41,
+    "goals": 12
   },
   {
     "playerId": "p-max-thompson-footballer-born-1956",
@@ -13200,19 +14809,19 @@
   {
     "playerId": "p-phil-neal",
     "clubSeasonId": "liverpool-1975-76",
-    "appearances": 59,
-    "goals": 7
+    "appearances": 42,
+    "goals": 6
   },
   {
     "playerId": "p-phil-thompson",
     "clubSeasonId": "liverpool-1975-76",
-    "appearances": 57,
-    "goals": 2
+    "appearances": 41,
+    "goals": 0
   },
   {
     "playerId": "p-ray-clemence",
     "clubSeasonId": "liverpool-1975-76",
-    "appearances": 59,
+    "appearances": 42,
     "goals": 0
   },
   {
@@ -13224,8 +14833,8 @@
   {
     "playerId": "p-steve-heighway",
     "clubSeasonId": "liverpool-1975-76",
-    "appearances": 54,
-    "goals": 6
+    "appearances": 39,
+    "goals": 4
   },
   {
     "playerId": "p-terry-mcdermott",
@@ -13314,7 +14923,7 @@
   {
     "playerId": "p-jamie-carragher",
     "clubSeasonId": "liverpool-2004-05",
-    "appearances": 56,
+    "appearances": 38,
     "goals": 0
   },
   {
@@ -13326,8 +14935,8 @@
   {
     "playerId": "p-john-arne-riise",
     "clubSeasonId": "liverpool-2004-05",
-    "appearances": 57,
-    "goals": 8
+    "appearances": 34,
+    "goals": 6
   },
   {
     "playerId": "p-john-welsh-english-footballer",
@@ -13404,7 +15013,7 @@
   {
     "playerId": "p-steve-finnan",
     "clubSeasonId": "liverpool-2004-05",
-    "appearances": 52,
+    "appearances": 29,
     "goals": 1
   },
   {
@@ -13482,8 +15091,8 @@
   {
     "playerId": "p-hasan-salihamidzic",
     "clubSeasonId": "bayern-munich-1999-00",
-    "appearances": 51,
-    "goals": 5
+    "appearances": 30,
+    "goals": 4
   },
   {
     "playerId": "p-jens-jeremies",
@@ -13727,11 +15336,15 @@
   },
   {
     "playerId": "p-clyde-wijnhard",
-    "clubSeasonId": "ajax-1994-95"
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-dan-petersen",
-    "clubSeasonId": "ajax-1994-95"
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-danny-blind",
@@ -13855,11 +15468,15 @@
   },
   {
     "playerId": "p-stanley-menzo",
-    "clubSeasonId": "ajax-1994-95"
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-stefan-pettersson-footballer",
-    "clubSeasonId": "ajax-1994-95"
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-tarik-oulida",
@@ -13919,14 +15536,14 @@
   {
     "playerId": "p-didier-drogba",
     "clubSeasonId": "chelsea-2006-07",
-    "appearances": 59,
-    "goals": 33
+    "appearances": 36,
+    "goals": 20
   },
   {
     "playerId": "p-frank-lampard",
     "clubSeasonId": "chelsea-2006-07",
-    "appearances": 61,
-    "goals": 21
+    "appearances": 37,
+    "goals": 11
   },
   {
     "playerId": "p-geremi-njitap",
@@ -13988,8 +15605,8 @@
   {
     "playerId": "p-michael-essien",
     "clubSeasonId": "chelsea-2006-07",
-    "appearances": 54,
-    "goals": 6
+    "appearances": 33,
+    "goals": 2
   },
   {
     "playerId": "p-michael-mancienne",
@@ -14038,8 +15655,8 @@
   {
     "playerId": "p-salomon-kalou",
     "clubSeasonId": "chelsea-2006-07",
-    "appearances": 57,
-    "goals": 9
+    "appearances": 33,
+    "goals": 7
   },
   {
     "playerId": "p-sam-hutchinson",

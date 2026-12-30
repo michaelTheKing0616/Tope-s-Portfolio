@@ -73,7 +73,7 @@
       ],
       "nationality": "England",
       "shirtNumber": 9,
-      "appearances": null,
+      "appearances": 0,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -138,7 +138,7 @@
       ],
       "nationality": "Netherlands",
       "shirtNumber": 16,
-      "appearances": null,
+      "appearances": 0,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -164,7 +164,7 @@
       ],
       "nationality": "Germany",
       "shirtNumber": 1,
-      "appearances": 54,
+      "appearances": 38,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -203,7 +203,7 @@
       ],
       "nationality": "England",
       "shirtNumber": 52,
-      "appearances": null,
+      "appearances": 0,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -242,8 +242,8 @@
       ],
       "nationality": "Ivory Coast",
       "shirtNumber": 28,
-      "appearances": 53,
-      "goals": 3,
+      "appearances": 36,
+      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -281,7 +281,7 @@
       ],
       "nationality": "Czech Republic",
       "shirtNumber": 32,
-      "appearances": null,
+      "appearances": 0,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -307,7 +307,7 @@
       ],
       "nationality": "Iceland",
       "shirtNumber": 55,
-      "appearances": null,
+      "appearances": 0,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -385,7 +385,7 @@
       ],
       "nationality": "England",
       "shirtNumber": 56,
-      "appearances": null,
+      "appearances": 0,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false

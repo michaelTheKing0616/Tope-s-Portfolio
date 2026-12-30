@@ -1,0 +1,1564 @@
+{
+  "schemaVersion": 1,
+  "clubs": [
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Athletic Club (Spain)",
+      "clubDisplayName": "Athletic Club",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Athletic Club season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Athletic Club (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Oldham Athletic A.F.C.\", expected \"Athletic Club\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Atlético Madrid (Spain)",
+      "clubDisplayName": "Atlético Madrid",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Atlético Madrid season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Celta de Vigo (Spain)",
+      "clubDisplayName": "Celta de Vigo",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Celta de Vigo season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Cordoba CF (Spain)",
+      "clubDisplayName": "Cordoba CF",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Córdoba CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Deportivo La Coruna (Spain)",
+      "clubDisplayName": "Deportivo La Coruna",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Deportivo La Coruna season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Deportivo La Coruna (Spain)",
+      "fetchFailed": "Error: Wikipedia parse failed for 2014–15 Deportivo La Coruna season",
+      "resolvedTitle": "2014–15 Deportivo La Coruna season"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Elche CF (Spain)",
+      "clubDisplayName": "Elche CF",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Elche CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Espanyol (Spain)",
+      "clubDisplayName": "Espanyol",
+      "seasonLabel": "2014–15",
+      "searchHits": [
+        "2014–15 RCD Espanyol season",
+        "2014–15 Real Madrid CF season",
+        "2014–15 FC Barcelona season",
+        "RCD Espanyol",
+        "2014–15 Atlético Madrid season",
+        "2014–15 La Liga",
+        "2014–15 SSC Napoli season",
+        "2014–15 Sevilla FC season"
+      ],
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 RCD Espanyol season",
+        "source": "search",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "FC Barcelona (Spain)",
+      "clubDisplayName": "FC Barcelona",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 FC Barcelona season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Getafe (Spain)",
+      "clubDisplayName": "Getafe",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Getafe CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Granada CF (Spain)",
+      "clubDisplayName": "Granada CF",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Granada CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Levante Ud (Spain)",
+      "clubDisplayName": "Levante Ud",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Levante UD season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Malaga CF (Spain)",
+      "clubDisplayName": "Malaga CF",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Málaga CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Rayo Vallecano (Spain)",
+      "clubDisplayName": "Rayo Vallecano",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Rayo Vallecano season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Real Madrid (Spain)",
+      "clubDisplayName": "Real Madrid",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Real Madrid CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Real Sociedad (Spain)",
+      "clubDisplayName": "Real Sociedad",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Real Sociedad season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Sd Eibar (Spain)",
+      "clubDisplayName": "Sd Eibar",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 SD Eibar season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Sevilla (Spain)",
+      "clubDisplayName": "Sevilla",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Sevilla FC season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Ud Almeria (Spain)",
+      "clubDisplayName": "Ud Almeria",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 UD Almería season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Valencia (Spain)",
+      "clubDisplayName": "Valencia",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Valencia CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "schochasticsIdent": "Villarreal (Spain)",
+      "clubDisplayName": "Villarreal",
+      "seasonLabel": "2014–15",
+      "resolved": {
+        "wikipediaSeasonTitle": "2014–15 Villarreal CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Arsenal FC (England)",
+      "clubDisplayName": "Arsenal FC",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Arsenal F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Charlton Athletic (England)",
+      "clubDisplayName": "Charlton Athletic",
+      "seasonLabel": "1987–88",
+      "searchHits": [
+        "Charlton Athletic F.C.",
+        "List of Charlton Athletic F.C. seasons",
+        "1987–88 Football League",
+        "1987–88 Manchester United F.C. season",
+        "1987–88 Arsenal F.C. season",
+        "1987–88 Liverpool F.C. season",
+        "1987–88 Wimbledon F.C. season",
+        "1987–88 FA Cup"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Chelsea (England)",
+      "clubDisplayName": "Chelsea",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Chelsea F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Coventry City (England)",
+      "clubDisplayName": "Coventry City",
+      "seasonLabel": "1987–88",
+      "searchHits": [
+        "1987–88 Norwich City F.C. season",
+        "Coventry",
+        "1987–88 Liverpool F.C. season",
+        "1987–88 Football League",
+        "1987–88 Arsenal F.C. season",
+        "1987–88 Wimbledon F.C. season",
+        "List of Coventry City F.C. seasons",
+        "1987–88 FA Cup"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Derby County (England)",
+      "clubDisplayName": "Derby County",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Derby County F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Derby County (England)",
+      "pinRejected": [
+        "title does not start with season 1987–88",
+        "title does not end with 'season'",
+        "title is a list-of-seasons page"
+      ]
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Everton (England)",
+      "clubDisplayName": "Everton",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Everton F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Liverpool (England)",
+      "clubDisplayName": "Liverpool",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Liverpool F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Luton Town (England)",
+      "clubDisplayName": "Luton Town",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Luton Town F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Manchester United (England)",
+      "clubDisplayName": "Manchester United",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Manchester United F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Newcastle United (England)",
+      "clubDisplayName": "Newcastle United",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Newcastle United F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Norwich City (England)",
+      "clubDisplayName": "Norwich City",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Norwich City F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Nottingham Forest (England)",
+      "clubDisplayName": "Nottingham Forest",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Nottingham Forest F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Oxford United (England)",
+      "clubDisplayName": "Oxford United",
+      "seasonLabel": "1987–88",
+      "searchHits": [
+        "1987–88 Manchester United F.C. season",
+        "1987–88 Football League",
+        "1987–88 Liverpool F.C. season",
+        "1987–88 Southampton F.C. season",
+        "1987–88 Luton Town F.C. season",
+        "1987–88 Arsenal F.C. season",
+        "1987–88 Wimbledon F.C. season",
+        "1987–88 Gillingham F.C. season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Portsmouth FC (England)",
+      "clubDisplayName": "Portsmouth FC",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Portsmouth F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Queens Park Rangers (England)",
+      "clubDisplayName": "Queens Park Rangers",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Queens Park Rangers F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Sheffield Wednesday (England)",
+      "clubDisplayName": "Sheffield Wednesday",
+      "seasonLabel": "1987–88",
+      "searchHits": [
+        "2024–25 Sheffield Wednesday F.C. season",
+        "1987–88 Arsenal F.C. season",
+        "List of Sheffield Wednesday F.C. seasons",
+        "Sheffield Wednesday F.C.",
+        "1987–88 Football League",
+        "1987–88 Liverpool F.C. season",
+        "1992–93 Sheffield Wednesday F.C. season",
+        "1987–88 Wimbledon F.C. season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Southampton (England)",
+      "clubDisplayName": "Southampton",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Southampton F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Tottenham Hotspur (England)",
+      "clubDisplayName": "Tottenham Hotspur",
+      "seasonLabel": "1987–88",
+      "searchHits": [
+        "2016–17 Tottenham Hotspur F.C. season",
+        "2018–19 Tottenham Hotspur F.C. season",
+        "2019–20 Tottenham Hotspur F.C. season",
+        "List of Tottenham Hotspur F.C. seasons",
+        "2014–15 Tottenham Hotspur F.C. season",
+        "2017–18 Tottenham Hotspur F.C. season",
+        "2020–21 Tottenham Hotspur F.C. season",
+        "Tottenham Hotspur F.C. Under-21s and Academy"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Watford FC (England)",
+      "clubDisplayName": "Watford FC",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Watford F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "West Ham United (England)",
+      "clubDisplayName": "West Ham United",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 West Ham United F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Wimbledon (England)",
+      "clubDisplayName": "Wimbledon",
+      "seasonLabel": "1987–88",
+      "resolved": {
+        "wikipediaSeasonTitle": "1987–88 Wimbledon F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Athletic Club (Spain)",
+      "clubDisplayName": "Athletic Club",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 Athletic Club season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Athletic Club (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Charlton Athletic F.C.\", expected \"Athletic Club\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Atlético Madrid (Spain)",
+      "clubDisplayName": "Atlético Madrid",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 Atlético Madrid season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "CD Numancia (Spain)",
+      "clubDisplayName": "CD Numancia",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "CD Numancia",
+        "2008–09 Real Madrid CF season",
+        "2008–09 La Liga",
+        "CD Numancia B",
+        "2008–09 Tercera División",
+        "Lago Junior",
+        "Jagoba Arrasate",
+        "Real Zaragoza"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Deportivo La Coruna (Spain)",
+      "clubDisplayName": "Deportivo La Coruna",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 Deportivo La Coruna season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Deportivo La Coruna (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Deportivo de La Coruña\", expected \"Deportivo La Coruna\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Espanyol (Spain)",
+      "clubDisplayName": "Espanyol",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "2008–09 RCD Espanyol season",
+        "2008–09 FC Barcelona season",
+        "2008–09 Liverpool F.C. season",
+        "2008–09 Manchester City F.C. season",
+        "2008–09 Manchester United F.C. season",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Segunda División B",
+        "2008–09 Valencia CF season"
+      ],
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 RCD Espanyol season",
+        "source": "search",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "FC Barcelona (Spain)",
+      "clubDisplayName": "FC Barcelona",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 FC Barcelona season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Getafe (Spain)",
+      "clubDisplayName": "Getafe",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "2008–09 FC Barcelona season",
+        "Getafe CF",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Valencia CF season",
+        "2008–09 Villarreal CF season",
+        "2008–09 La Liga",
+        "2008–09 Atlético Madrid season",
+        "2008–09 Real Betis season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Malaga CF (Spain)",
+      "clubDisplayName": "Malaga CF",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "2008–09 Real Madrid CF season",
+        "2008–09 Villarreal CF season",
+        "2008–09 Valencia CF season",
+        "Málaga CF",
+        "2008–09 Tercera División",
+        "Málaga CF Femenino",
+        "2008–09 La Liga",
+        "CD Málaga"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Mallorca (Spain)",
+      "clubDisplayName": "Mallorca",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "2008–09 FC Barcelona season",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Chelsea F.C. season",
+        "2008–09 Villarreal CF season",
+        "2008–09 Queens Park Rangers F.C. season",
+        "2008–09 Newcastle United F.C. season",
+        "2008–09 Segunda División B",
+        "2008–09 Valencia CF season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Osasuna (Spain)",
+      "clubDisplayName": "Osasuna",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "2008–09 FC Barcelona season",
+        "2008–09 Hull City A.F.C. season",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Segunda División B",
+        "2008–09 Arsenal F.C. season",
+        "2008–09 Stoke City F.C. season",
+        "CA Osasuna",
+        "2008–09 Villarreal CF season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Racing Santander (Spain)",
+      "clubDisplayName": "Racing Santander",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "2008–09 FC Barcelona season",
+        "Racing de Santander",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Atlético Madrid season",
+        "2008–09 UEFA Cup",
+        "2008–09 Segunda División B",
+        "2008–09 Manchester City F.C. season",
+        "2008–09 Valencia CF season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Real Betis (Spain)",
+      "clubDisplayName": "Real Betis",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 Real Betis season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Real Madrid (Spain)",
+      "clubDisplayName": "Real Madrid",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 Real Madrid CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Real Valladolid (Spain)",
+      "clubDisplayName": "Real Valladolid",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "2008–09 Real Madrid CF season",
+        "2008–09 FC Barcelona season",
+        "2008–09 La Liga",
+        "2007–08 Real Madrid CF season",
+        "Real Valladolid",
+        "2008–09 Real Betis season",
+        "2008–09 Atlético Madrid season",
+        "2008–09 Segunda División B"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Recreativo Huelva (Spain)",
+      "clubDisplayName": "Recreativo Huelva",
+      "seasonLabel": "2008–09",
+      "searchHits": [],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Sevilla (Spain)",
+      "clubDisplayName": "Sevilla",
+      "seasonLabel": "2008–09",
+      "searchHits": [
+        "2008–09 Arsenal F.C. season",
+        "2008–09 FC Barcelona season",
+        "2008–09 Inter Milan season",
+        "2008–09 AC Milan season",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Juventus FC season",
+        "2008–09 Valencia CF season",
+        "2008–09 Villarreal CF season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Sporting Gijon (Spain)",
+      "clubDisplayName": "Sporting Gijon",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 Sporting Gijon season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Sporting Gijon (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Sporting de Gijón\", expected \"Sporting Gijon\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Ud Almeria (Spain)",
+      "clubDisplayName": "Ud Almeria",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 UD Almería season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Valencia (Spain)",
+      "clubDisplayName": "Valencia",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 Valencia CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Villarreal (Spain)",
+      "clubDisplayName": "Villarreal",
+      "seasonLabel": "2008–09",
+      "resolved": {
+        "wikipediaSeasonTitle": "2008–09 Villarreal CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Afc Wimbledon (England)",
+      "clubDisplayName": "Afc Wimbledon",
+      "seasonLabel": "1998–99",
+      "searchHits": [],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Arsenal FC (England)",
+      "clubDisplayName": "Arsenal FC",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Arsenal F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Aston Villa (England)",
+      "clubDisplayName": "Aston Villa",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Aston Villa F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Blackburn Rovers (England)",
+      "clubDisplayName": "Blackburn Rovers",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Blackburn Rovers F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Charlton Athletic (England)",
+      "clubDisplayName": "Charlton Athletic",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Charlton Athletic F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Chelsea (England)",
+      "clubDisplayName": "Chelsea",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Chelsea F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Coventry City (England)",
+      "clubDisplayName": "Coventry City",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Coventry City F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Derby County (England)",
+      "clubDisplayName": "Derby County",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Derby County F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Everton (England)",
+      "clubDisplayName": "Everton",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Everton F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Leeds United (England)",
+      "clubDisplayName": "Leeds United",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Leeds United A.F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Leicester City (England)",
+      "clubDisplayName": "Leicester City",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Leicester City F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Liverpool (England)",
+      "clubDisplayName": "Liverpool",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Liverpool F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Manchester United (England)",
+      "clubDisplayName": "Manchester United",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Manchester United F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Middlesbrough FC (England)",
+      "clubDisplayName": "Middlesbrough FC",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Middlesbrough F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Newcastle United (England)",
+      "clubDisplayName": "Newcastle United",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Newcastle United F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Nottingham Forest (England)",
+      "clubDisplayName": "Nottingham Forest",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Nottingham Forest F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Sheffield Wednesday (England)",
+      "clubDisplayName": "Sheffield Wednesday",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Sheffield Wednesday F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Southampton (England)",
+      "clubDisplayName": "Southampton",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Southampton F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "Tottenham Hotspur (England)",
+      "clubDisplayName": "Tottenham Hotspur",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Tottenham Hotspur F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "schochasticsIdent": "West Ham United (England)",
+      "clubDisplayName": "West Ham United",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 West Ham United F.C. season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Athletic Club (Spain)",
+      "clubDisplayName": "Athletic Club",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Athletic Club season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Athletic Club (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Oldham Athletic A.F.C.\", expected \"Athletic Club\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Atlético Madrid (Spain)",
+      "clubDisplayName": "Atlético Madrid",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Atlético Madrid season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Celta de Vigo (Spain)",
+      "clubDisplayName": "Celta de Vigo",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Celta de Vigo season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Deportivo La Coruna (Spain)",
+      "clubDisplayName": "Deportivo La Coruna",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Deportivo La Coruna season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Deportivo La Coruna (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Deportivo de La Coruña\", expected \"Deportivo La Coruna\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Espanyol (Spain)",
+      "clubDisplayName": "Espanyol",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Espanyol season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "FC Barcelona (Spain)",
+      "clubDisplayName": "FC Barcelona",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 FC Barcelona season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Getafe (Spain)",
+      "clubDisplayName": "Getafe",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Getafe CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Granada CF (Spain)",
+      "clubDisplayName": "Granada CF",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Granada CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Las Palmas (Spain)",
+      "clubDisplayName": "Las Palmas",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Las Palmas season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Levante Ud (Spain)",
+      "clubDisplayName": "Levante Ud",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Levante UD season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Malaga CF (Spain)",
+      "clubDisplayName": "Malaga CF",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Málaga CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Rayo Vallecano (Spain)",
+      "clubDisplayName": "Rayo Vallecano",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Rayo Vallecano season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Real Betis (Spain)",
+      "clubDisplayName": "Real Betis",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Real Betis season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Real Madrid (Spain)",
+      "clubDisplayName": "Real Madrid",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Real Madrid CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Real Sociedad (Spain)",
+      "clubDisplayName": "Real Sociedad",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Real Sociedad season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Sd Eibar (Spain)",
+      "clubDisplayName": "Sd Eibar",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 SD Eibar season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Sevilla (Spain)",
+      "clubDisplayName": "Sevilla",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Sevilla FC season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Sporting Gijon (Spain)",
+      "clubDisplayName": "Sporting Gijon",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Sporting Gijon season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Sporting Gijon (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Sporting de Gijón\", expected \"Sporting Gijon\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Valencia (Spain)",
+      "clubDisplayName": "Valencia",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Valencia CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2015-16",
+      "schochasticsIdent": "Villarreal (Spain)",
+      "clubDisplayName": "Villarreal",
+      "seasonLabel": "2015–16",
+      "resolved": {
+        "wikipediaSeasonTitle": "2015–16 Villarreal CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Athletic Club (Spain)",
+      "clubDisplayName": "Athletic Club",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Athletic Club season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Athletic Club (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Charlton Athletic F.C.\", expected \"Athletic Club\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Atlético Madrid (Spain)",
+      "clubDisplayName": "Atlético Madrid",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Atlético Madrid season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "CD Tenerife (Spain)",
+      "clubDisplayName": "CD Tenerife",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "CD Tenerife",
+        "CD San Andrés (Tenerife)",
+        "1998–99 Atlético Madrid season",
+        "1998–99 RCD Mallorca season",
+        "CD Tenerife B",
+        "CD Vera (Tenerife)",
+        "1998–99 La Liga",
+        "2026–27 Copa del Rey"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "CF Extremadura (Spain)",
+      "clubDisplayName": "CF Extremadura",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 CF Extremadura season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Celta de Vigo (Spain)",
+      "clubDisplayName": "Celta de Vigo",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Celta de Vigo season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Deportivo Alavés (Spain)",
+      "clubDisplayName": "Deportivo Alavés",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Deportivo Alavés season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Deportivo La Coruna (Spain)",
+      "clubDisplayName": "Deportivo La Coruna",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Deportivo La Coruna season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Deportivo La Coruna (Spain)",
+      "pinRejected": [
+        "club name mismatch: title has \"Deportivo de La Coruña\", expected \"Deportivo La Coruna\""
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Espanyol (Spain)",
+      "clubDisplayName": "Espanyol",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "1998–99 RCD Espanyol season",
+        "1998–99 Juventus FC season",
+        "1998–99 FC Barcelona season",
+        "1998–99 La Liga",
+        "1998–99 Valencia CF season",
+        "1998–99 Atlético Madrid season",
+        "1998–99 RCD Mallorca season",
+        "1998–99 Real Madrid CF season"
+      ],
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 RCD Espanyol season",
+        "source": "search",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "FC Barcelona (Spain)",
+      "clubDisplayName": "FC Barcelona",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 FC Barcelona season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Mallorca (Spain)",
+      "clubDisplayName": "Mallorca",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 RCD Mallorca season",
+        "source": "candidate_title",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Racing Santander (Spain)",
+      "clubDisplayName": "Racing Santander",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "Racing de Santander",
+        "1998–99 FC Barcelona season",
+        "1998–99 Valencia CF season",
+        "1998–99 Atlético Madrid season",
+        "1998–99 Real Madrid CF season",
+        "1998–99 RCD Mallorca season",
+        "1998–99 La Liga",
+        "Rayo Cantabria"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Betis (Spain)",
+      "clubDisplayName": "Real Betis",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "Real Betis Baloncesto",
+        "1997–98 Real Betis season",
+        "List of Real Betis seasons",
+        "1998–99 RCD Mallorca season",
+        "Real Betis Cantera",
+        "1998–99 Valencia CF season",
+        "1997–98 Real Madrid CF season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Madrid (Spain)",
+      "clubDisplayName": "Real Madrid",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Real Madrid CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Oviedo (Spain)",
+      "clubDisplayName": "Real Oviedo",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "Real Oviedo",
+        "1998–99 La Liga",
+        "Real Oviedo Vetusta",
+        "1998–99 Valencia CF season",
+        "Real Ávila CF",
+        "1997–98 Real Madrid CF season",
+        "1998–99 FC Barcelona season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Sociedad (Spain)",
+      "clubDisplayName": "Real Sociedad",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "Real Sociedad B",
+        "1997–98 Real Sociedad season",
+        "1998–99 Valencia CF season",
+        "1998–99 FC Barcelona season",
+        "Real Sociedad C",
+        "Real Sociedad",
+        "1998–99 Atlético Madrid season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Valladolid (Spain)",
+      "clubDisplayName": "Real Valladolid",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "1998–99 Valencia CF season",
+        "1998–99 FC Barcelona season",
+        "1998–99 Atlético Madrid season",
+        "Real Ávila CF",
+        "Real Valladolid Promesas",
+        "1998–99 La Liga",
+        "1997–98 Real Madrid CF season"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Zaragoza (Spain)",
+      "clubDisplayName": "Real Zaragoza",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Real Zaragoza season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Ud Salamanca (Spain)",
+      "clubDisplayName": "Ud Salamanca",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "UD Salamanca",
+        "1998–99 RCD Mallorca season",
+        "Real Ávila CF",
+        "1998–99 La Liga",
+        "1998–99 Atlético Madrid season",
+        "1997–98 La Liga",
+        "UD Salamanca B",
+        "List of La Liga clubs"
+      ],
+      "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Valencia (Spain)",
+      "clubDisplayName": "Valencia",
+      "seasonLabel": "1998–99",
+      "resolved": {
+        "wikipediaSeasonTitle": "1998–99 Valencia CF season",
+        "source": "league_page_link",
+        "articleExists": true
+      }
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Villarreal (Spain)",
+      "clubDisplayName": "Villarreal",
+      "seasonLabel": "1998–99",
+      "searchHits": [
+        "1998–99 La Liga",
+        "Villarreal CF",
+        "1998–99 FC Barcelona season",
+        "1998–99 Real Madrid CF season",
+        "1998–99 Valencia CF season",
+        "1998–99 RCD Mallorca season",
+        "1998–99 Atlético Madrid season",
+        "1998–99 Segunda División"
+      ],
+      "notes": "search hits did not validate"
+    }
+  ]
+}

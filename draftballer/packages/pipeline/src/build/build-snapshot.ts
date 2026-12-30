@@ -26,6 +26,7 @@ import {
   extractInternationalSquadsFromHtml,
   extractSquadRowsFromSeasonHtml,
   fetchWikipediaHtml,
+  readPinnedWikipediaParse,
   resolveWikipediaTitle,
   writePinnedWikipediaParse,
 } from "../sources/wikipedia.js";
@@ -66,9 +67,10 @@ import {
   pointsRuleForLeague,
 } from "../sources/league-results.js";
 import {
-  leagueTablesMatch,
+  leagueTablesMatchWithClubMap,
   parseLeagueFinalTable,
 } from "../sources/wikipedia-league-table.js";
+import { validateClubSeasonPinTitle } from "../sources/club-season-pin.js";
 import {
   loadSourcesLock,
   wikipediaLockForClubSeason,
@@ -109,15 +111,6 @@ function seasonEndYear(label: string): number {
   if (!m) return 2000;
   const end = m[2]!.length === 2 ? 2000 + parseInt(m[2]!, 10) : parseInt(m[2]!, 10);
   return end;
-}
-
-function normalizeTeamLabel(label: string): string {
-  return label
-    .toLowerCase()
-    .replace(/\s*\([^)]*\)\s*/g, " ")
-    .replace(/\bfc\b/g, "")
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
 }
 
 function leagueFileHint(leagueId: string): string {
@@ -161,6 +154,17 @@ export async function runPipeline(options?: {
     options?.snapshotId ??
     `v1-${new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19)}Z`;
   const m1Config = m1CoverageEnabled(root, snapshotId) ? loadM1CoverageConfig(root) : null;
+  const m1ResultsClubMapPath = path.join(root, "data/curated/m1-results-club-map.json");
+  const m1ResultsClubMap = (() => {
+    if (!m1Config || !fs.existsSync(m1ResultsClubMapPath)) return null;
+    const raw = JSON.parse(fs.readFileSync(m1ResultsClubMapPath, "utf8")) as {
+      byLeagueSeason?: Record<
+        string,
+        Record<string, { wikipediaClubTitle?: string; clubDisplayName?: string }>
+      >;
+    };
+    return raw.byLeagueSeason ?? null;
+  })();
   const initialClubSpecs: M1ClubSeasonSpec[] = curated.clubSeasons.map((cs) => ({
     ...cs,
     inInitialCuratedPool: true,
@@ -183,6 +187,15 @@ export async function runPipeline(options?: {
       cs.wikipediaSeasonTitle,
     );
     const resolvedTitle = await resolveWikipediaTitle(locked?.title ?? cs.wikipediaSeasonTitle);
+    const pinPath = path.join(root, "data/pins/wikipedia-parse", `${cs.clubSeasonId}.json`);
+    const existingPin = readPinnedWikipediaParse(cs.clubSeasonId);
+    if (
+      existingPin &&
+      !validateClubSeasonPinTitle(existingPin.meta.title, cs.seasonLabel, cs.clubDisplayName)
+        .valid
+    ) {
+      fs.unlinkSync(pinPath);
+    }
     const { meta, html } = await fetchWikipediaHtml(resolvedTitle, locked?.revisionId, {
       pinId: cs.clubSeasonId,
     });
@@ -193,10 +206,33 @@ export async function runPipeline(options?: {
       licence: "CC-BY-SA-4.0",
       usedFor: `club-season squad ${cs.clubSeasonId}`,
     });
-    const squadRows = extractSquadRowsFromSeasonHtml(html).map((r) => ({
-      ...r,
-      nationality: sanitizeNationalityLabel(r.nationality),
-    }));
+    const squadRows = extractSquadRowsFromSeasonHtml(html).map((r) => {
+      const row = {
+        ...r,
+        nationality: sanitizeNationalityLabel(r.nationality),
+      };
+      if ((row.goals ?? 0) > 100) {
+        row.goals = undefined;
+        row.statsIncomplete = true;
+      }
+      if ((row.appearances ?? 0) > 50) {
+        row.appearances = undefined;
+        row.goals = undefined;
+        row.substituteAppearances = undefined;
+        row.starts = undefined;
+        row.statsIncomplete = true;
+      }
+      if (
+        row.goals !== undefined &&
+        row.appearances !== undefined &&
+        row.appearances > 0 &&
+        row.goals > row.appearances * 3
+      ) {
+        row.goals = undefined;
+        row.statsIncomplete = true;
+      }
+      return row;
+    });
     const wikiTitlesClub = squadRows
       .map((r) => r.wikipediaPlayerTitle)
       .filter((t): t is string => Boolean(t));
@@ -262,6 +298,7 @@ export async function runPipeline(options?: {
       wikipediaSeasonTitle: meta.title,
       inInitialCuratedPool: cs.inInitialCuratedPool,
       leagueSeasonId: cs.leagueSeasonId,
+      schochasticsIdent: cs.schochasticsIdent,
       squadCount: squadRows.length,
       completeness: {
         squad: squadStatus,
@@ -476,6 +513,7 @@ export async function runPipeline(options?: {
         ? computeStandings(bundle.matches, pointsRuleForLeague(ls.leagueId, endYear))
         : [];
       let finalTableMatchesSource = false;
+      let finalTableNotes: string | undefined;
       if (bundle && matchCount > 0) {
         const locked = sourcesLock?.wikipedia[ls.leagueSeasonId];
         const leagueTitle = await resolveWikipediaTitle(
@@ -494,7 +532,8 @@ export async function runPipeline(options?: {
           usedFor: `league-season results validation ${ls.leagueSeasonId}`,
         });
         const wikiTable = parseLeagueFinalTable(leagueHtml);
-        finalTableMatchesSource = leagueTablesMatch(
+        const clubMap = m1ResultsClubMap?.[ls.leagueSeasonId] ?? {};
+        const tableCompare = leagueTablesMatchWithClubMap(
           standings.map((s) => ({
             teamIdent: s.teamIdent,
             points: s.points,
@@ -502,33 +541,84 @@ export async function runPipeline(options?: {
             goalsAgainst: s.goalsAgainst,
           })),
           wikiTable,
-          normalizeTeamLabel,
+          clubMap,
         );
+        finalTableMatchesSource = tableCompare.match;
+        finalTableNotes = tableCompare.mismatches.length
+          ? tableCompare.mismatches.slice(0, 8).join("; ")
+          : undefined;
       }
+      const teamIdents = [...new Set(standings.map((s) => s.teamIdent))].sort();
       const clubsInLeague = catalogue.filter((c) => c.leagueSeasonId === ls.leagueSeasonId);
-      const eligibleClubCount = clubsInLeague.filter((c) => c.coverage?.eligible).length;
+      const catalogueIdents = new Set(
+        clubsInLeague.map((c) => (c as { schochasticsIdent?: string }).schochasticsIdent).filter(Boolean),
+      );
+      for (const ident of teamIdents) {
+        if (catalogueIdents.has(ident)) continue;
+        const mapRow = m1ResultsClubMap?.[ls.leagueSeasonId]?.[ident];
+        catalogue.push({
+          clubSeasonId:
+            mapRow && "clubSeasonId" in mapRow
+              ? String((mapRow as { clubSeasonId: string }).clubSeasonId)
+              : `unmapped-${ident.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`,
+          clubDisplayName: ident.replace(/\s*\([^)]+\)\s*$/, "").trim(),
+          seasonLabel: ls.seasonLabel,
+          leagueId: ls.leagueId,
+          leagueDisplayName: ls.leagueDisplayName,
+          divisionTier: 1,
+          wikipediaSeasonTitle: mapRow ? "" : "",
+          inInitialCuratedPool: false,
+          leagueSeasonId: ls.leagueSeasonId,
+          squadCount: 0,
+          completeness: {
+            squad: "missing",
+            playingTime: "missing",
+            results: "complete",
+            lineup: "missing",
+          },
+          coverage: {
+            eligible: false,
+            appearanceCoverageRate: 0,
+            playersWithPlayingTime: 0,
+            playersInSquad: 0,
+            leagueResultsJoined: Boolean(bundle && matchCount > 0),
+          },
+          notes: mapRow ? "Mapped but not ingested." : "No Wikipedia season article resolved.",
+          schochasticsIdent: ident,
+        } as ClubSeasonCatalogueEntry & { schochasticsIdent?: string });
+      }
+      const clubsInLeagueAll = catalogue.filter((c) => c.leagueSeasonId === ls.leagueSeasonId);
+      const eligibleClubCount = clubsInLeagueAll.filter((c) => c.coverage?.eligible).length;
+      const ingestedCount = clubsInLeagueAll.filter((c) => (c.squadCount ?? 0) > 0).length;
+      const mappedCount = teamIdents.filter(
+        (id) => m1ResultsClubMap?.[ls.leagueSeasonId]?.[id],
+      ).length;
       const expectedMatches =
         (ls as { expectedMatchCount?: number }).expectedMatchCount ??
-        (clubsInLeague.length > 0
-          ? clubsInLeague.length * (clubsInLeague.length - 1)
-          : 0);
+        (teamIdents.length > 0 ? teamIdents.length * (teamIdents.length - 1) : 0);
       leagueSeasonCatalogue.push({
         leagueSeasonId: ls.leagueSeasonId,
         leagueId: ls.leagueId,
         leagueDisplayName: ls.leagueDisplayName,
         seasonLabel: ls.seasonLabel,
         wikipediaLeagueSeasonTitle: ls.wikipediaLeagueSeasonTitle,
-        clubCount: clubsInLeague.length,
+        clubCount: clubsInLeagueAll.length,
         eligibleClubCount,
-        complete: eligibleClubCount === clubsInLeague.length && clubsInLeague.length > 0,
+        complete:
+          eligibleClubCount === clubsInLeagueAll.length && clubsInLeagueAll.length > 0,
         resultsMatchCount: matchCount,
         expectedMatchCount: expectedMatches,
         actualMatchCount: matchCount,
         matchCountValid: matchCount === expectedMatches,
+        resultsClubCount: teamIdents.length,
+        clubsMappedCount: mappedCount,
+        clubsIngestedCount: ingestedCount,
         finalTableMatchesSource,
+        finalTableNotes:
+          typeof finalTableNotes !== "undefined" ? finalTableNotes : undefined,
         notes:
-          eligibleClubCount < clubsInLeague.length
-            ? `Only ${eligibleClubCount}/${clubsInLeague.length} club-seasons met the 90% playing-time + results gate.`
+          eligibleClubCount < clubsInLeagueAll.length
+            ? `Only ${eligibleClubCount}/${clubsInLeagueAll.length} club-seasons met the 90% playing-time + results gate (${ingestedCount} ingested, ${mappedCount} mapped / ${teamIdents.length} in results).`
             : undefined,
       });
     }

@@ -1,0 +1,185 @@
+#!/usr/bin/env npx tsx
+/**
+ * Resolve every results club in the six M1 league seasons, validate pins, refresh config + map.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { draftballerRoot } from "../packages/pipeline/src/config/paths.js";
+import { clubSeasonIdFromParts } from "../packages/pipeline/src/util/club-season-id.js";
+import {
+  expectedRoundRobinMatchCount,
+  parseClubSeasonLinksFromLeaguePage,
+  stripResultsTeamSuffix,
+} from "../packages/pipeline/src/sources/wikipedia-league-club-links.js";
+import {
+  fetchWikipediaHtml,
+  readPinnedWikipediaParse,
+  resolveWikipediaTitle,
+  writePinnedWikipediaParse,
+} from "../packages/pipeline/src/sources/wikipedia.js";
+import { validateClubSeasonPinTitle } from "../packages/pipeline/src/sources/club-season-pin.js";
+import { resolveClubSeasonArticle } from "../packages/pipeline/src/sources/wikipedia-club-season-resolve.js";
+import { loadLeagueResultsFixture } from "../packages/pipeline/src/sources/league-results.js";
+
+type LeagueSeasonCfg = {
+  leagueSeasonId: string;
+  leagueId: string;
+  leagueDisplayName: string;
+  seasonLabel: string;
+  wikipediaLeagueSeasonTitle: string;
+  competitionCountry: string;
+  seasonStart: string;
+  seasonEnd: string;
+  clubCount?: number;
+  matchCount?: number;
+  expectedMatchCount?: number;
+  clubs: Array<{
+    clubSeasonId?: string;
+    clubDisplayName: string;
+    seasonLabel: string;
+    leagueId: string;
+    leagueDisplayName: string;
+    divisionTier: number;
+    leagueSeasonId: string;
+    wikipediaSeasonTitle?: string;
+    schochasticsIdent: string;
+    mappingSource?: string;
+    mappingNotes?: string;
+    articleExists?: boolean;
+  }>;
+};
+
+function teamsFromFixture(leagueSeasonId: string): string[] {
+  const bundle = loadLeagueResultsFixture(leagueSeasonId);
+  if (!bundle) return [];
+  const teams = new Set<string>();
+  for (const m of bundle.matches) {
+    teams.add(m.homeIdent);
+    teams.add(m.awayIdent);
+  }
+  return [...teams].sort();
+}
+
+async function main() {
+  const root = draftballerRoot();
+  const cfgPath = path.join(root, "data/curated/m1-coverage-1.json");
+  const raw = JSON.parse(fs.readFileSync(cfgPath, "utf8")) as {
+    schemaVersion: number;
+    leagueSeasons: LeagueSeasonCfg[];
+  };
+  const mappingReport: unknown[] = [];
+  const byLeague: Record<string, Record<string, unknown>> = {};
+  const pinDir = path.join(root, "data/pins/wikipedia-parse");
+
+  for (const ls of raw.leagueSeasons) {
+    const teams = teamsFromFixture(ls.leagueSeasonId);
+    const leagueTitle = await resolveWikipediaTitle(ls.wikipediaLeagueSeasonTitle);
+    const leagueHtml = await fetchWikipediaHtml(leagueTitle, undefined, { pinId: ls.leagueSeasonId });
+    writePinnedWikipediaParse(ls.leagueSeasonId, leagueHtml);
+    const links = parseClubSeasonLinksFromLeaguePage(leagueHtml.html, ls.seasonLabel);
+    const bundle = loadLeagueResultsFixture(ls.leagueSeasonId);
+    ls.matchCount = bundle?.matches.length ?? 0;
+    ls.expectedMatchCount = expectedRoundRobinMatchCount(teams.length);
+    ls.clubCount = teams.length;
+    ls.clubs = [];
+    byLeague[ls.leagueSeasonId] = {};
+
+    for (const ident of teams) {
+      const display = stripResultsTeamSuffix(ident);
+      const report = await resolveClubSeasonArticle({
+        schochasticsIdent: ident,
+        seasonLabel: ls.seasonLabel,
+        competitionCountry: ls.competitionCountry,
+        leaguePageHtml: leagueHtml.html,
+        leagueLinks: links,
+      });
+      mappingReport.push({ leagueSeasonId: ls.leagueSeasonId, ...report });
+      const clubSeasonId = clubSeasonIdFromParts(display, ls.seasonLabel);
+      if (report.resolved) {
+        const pinPath = path.join(pinDir, `${clubSeasonId}.json`);
+        const existing = readPinnedWikipediaParse(clubSeasonId);
+        const pinCheck = validateClubSeasonPinTitle(
+          existing?.meta.title ?? report.resolved.wikipediaSeasonTitle,
+          ls.seasonLabel,
+          display,
+        );
+        if (existing && !pinCheck.valid) {
+          fs.unlinkSync(pinPath);
+          console.error(`Removed invalid pin ${clubSeasonId}: ${pinCheck.reasons.join("; ")}`);
+        }
+        let title = report.resolved.wikipediaSeasonTitle;
+        try {
+          title = await resolveWikipediaTitle(title);
+        } catch {
+          /* keep */
+        }
+        try {
+          const clubPage = await fetchWikipediaHtml(title, undefined, { pinId: clubSeasonId });
+          const pageCheck = validateClubSeasonPinTitle(clubPage.meta.title, ls.seasonLabel, display);
+          if (!pageCheck.valid) {
+            mappingReport.push({
+              leagueSeasonId: ls.leagueSeasonId,
+              schochasticsIdent: ident,
+              pinRejected: pageCheck.reasons,
+            });
+            continue;
+          }
+          writePinnedWikipediaParse(clubSeasonId, clubPage);
+          ls.clubs.push({
+            clubSeasonId,
+            clubDisplayName: display,
+            seasonLabel: ls.seasonLabel,
+            leagueId: ls.leagueId,
+            leagueDisplayName: ls.leagueDisplayName,
+            divisionTier: 1,
+            leagueSeasonId: ls.leagueSeasonId,
+            wikipediaSeasonTitle: clubPage.meta.title,
+            schochasticsIdent: ident,
+            mappingSource: report.resolved.source,
+            articleExists: report.resolved.articleExists,
+          });
+          byLeague[ls.leagueSeasonId][ident] = {
+            schochasticsIdent: ident,
+            clubDisplayName: display,
+            wikipediaSeasonTitle: clubPage.meta.title,
+            wikipediaClubTitle: display,
+            clubSeasonId,
+            mappingSource: report.resolved.source,
+          };
+        } catch (e) {
+          mappingReport.push({
+            leagueSeasonId: ls.leagueSeasonId,
+            schochasticsIdent: ident,
+            fetchFailed: String(e),
+            resolvedTitle: title,
+          });
+        }
+      } else {
+        ls.clubs.push({
+          clubDisplayName: display,
+          seasonLabel: ls.seasonLabel,
+          leagueId: ls.leagueId,
+          leagueDisplayName: ls.leagueDisplayName,
+          divisionTier: 1,
+          leagueSeasonId: ls.leagueSeasonId,
+          schochasticsIdent: ident,
+          mappingNotes: report.notes,
+          articleExists: Boolean(report.searchHits?.length),
+        });
+      }
+    }
+  }
+
+  fs.writeFileSync(cfgPath, `${JSON.stringify({ schemaVersion: 2, leagueSeasons: raw.leagueSeasons }, null, 2)}\n`);
+  fs.writeFileSync(
+    path.join(root, "data/curated/m1-results-club-map.json"),
+    `${JSON.stringify({ schemaVersion: 1, byLeagueSeason: byLeague }, null, 2)}\n`,
+  );
+  fs.writeFileSync(
+    path.join(root, "data/curated/m1-mapping-report.json"),
+    `${JSON.stringify({ schemaVersion: 1, clubs: mappingReport }, null, 2)}\n`,
+  );
+  console.log("Expanded config for", raw.leagueSeasons.length, "leagues");
+}
+
+await main();

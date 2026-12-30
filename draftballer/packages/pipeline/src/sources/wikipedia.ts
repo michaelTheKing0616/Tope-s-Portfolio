@@ -26,11 +26,13 @@ import {
 } from "./wikipedia-table-utils.js";
 import { accentFold } from "@draftballer/data";
 import {
+  buildColumnDescriptors,
   extractRowCellTexts,
   findTotalAppsGoalsColumnIndices,
   identityColumnCountFromTable,
   parseAppearanceStat,
   parseGoalsStat,
+  statsFromRowByDescriptors,
   sumCompetitionColumns,
   type RowCompetitionStats,
 } from "./wikitable-grid.js";
@@ -477,14 +479,18 @@ function tableLooksLikeMultiCompetitionStats(
   const caption = table.find("caption").text();
   if (isSquadStatisticsCaption(caption)) return true;
   let appsHeaderCount = 0;
+  let sawCompetitionAppsPair = false;
   table.find("tr").each((__, tr) => {
     const headers = headerTexts($, $(tr));
-    appsHeaderCount = Math.max(
-      appsHeaderCount,
-      headers.filter((h) => h.includes("app")).length,
-    );
+    const appsInRow = headers.filter((h) => /^apps?\.?$/.test(h) || h.includes("app")).length;
+    appsHeaderCount = Math.max(appsHeaderCount, appsInRow);
+    const joined = headers.join(" ");
+    if (appsInRow >= 2) sawCompetitionAppsPair = true;
+    if (/fa premier|la liga|serie a|bundesliga|champions league|cup|total/.test(joined) && appsInRow >= 1) {
+      sawCompetitionAppsPair = true;
+    }
   });
-  return appsHeaderCount >= 3;
+  return appsHeaderCount >= 3 || sawCompetitionAppsPair;
 }
 
 function htmlHasMultiCompetitionStatsGrid(searchHtml: string): boolean {
@@ -590,29 +596,50 @@ function parseSquadTable(
   let substituteAppearances: number | undefined;
   let goals: number | undefined;
   let competitionStats: RowCompetitionStats[] | undefined;
-  if (multiCompStats) {
+    if (multiCompStats) {
     const cellTexts = extractRowCellTexts($, $tr);
-    competitionStats = sumCompetitionColumns($, table, cellTexts, identityCols);
+    const descriptors = buildColumnDescriptors($, table);
+    if (descriptors) {
+      const parsed = statsFromRowByDescriptors(cellTexts, descriptors, identityCols);
+      competitionStats = parsed.byCompetition;
+      if (parsed.total) {
+        if ((parsed.total.appearances ?? 0) > 0) {
+          appearances = parsed.total.appearances;
+          substituteAppearances = parsed.total.substituteAppearances;
+          goals = parsed.total.goals ?? goals;
+        }
+      }
+      const totalRow = competitionStats?.find((c) => /^total$/i.test(c.competition));
+      if (
+        (appearances === undefined || appearances === 0) &&
+        totalRow?.appearances !== undefined &&
+        totalRow.appearances > 0
+      ) {
+        appearances = totalRow.appearances;
+        substituteAppearances = totalRow.substituteAppearances;
+        goals = totalRow.goals ?? goals;
+      }
+    } else {
+      competitionStats = sumCompetitionColumns($, table, cellTexts, identityCols);
+    }
     if (totalCols) {
       const appsRaw = cellTexts[totalCols.appsIdx];
       const goalsRaw = cellTexts[totalCols.goalsIdx];
       const parsedApps = parseAppearanceStat(appsRaw);
-      appearances = parsedApps?.appearances ?? appearances;
-      substituteAppearances = parsedApps?.substituteAppearances;
-      goals = parseGoalsStat(goalsRaw) ?? goals;
-    } else {
-      const summed = competitionStats.reduce(
-        (acc, c) => ({
-          appearances: (acc.appearances ?? 0) + (c.appearances ?? 0),
-          substituteAppearances:
-            (acc.substituteAppearances ?? 0) + (c.substituteAppearances ?? 0),
-          goals: (acc.goals ?? 0) + (c.goals ?? 0),
-        }),
-        { appearances: 0, substituteAppearances: 0, goals: 0 },
-      );
-      appearances = summed.appearances;
-      substituteAppearances = summed.substituteAppearances;
-      goals = summed.goals;
+      if (appearances === undefined) {
+        appearances = parsedApps?.appearances;
+        substituteAppearances = parsedApps?.substituteAppearances;
+      }
+      if (goals === undefined) {
+        goals = parseGoalsStat(goalsRaw) ?? goals;
+      }
+    } else if (appearances === undefined && competitionStats?.length) {
+      const totalOnly = competitionStats.find((c) => c.competition === "Total");
+      if (totalOnly) {
+        appearances = totalOnly.appearances;
+        substituteAppearances = totalOnly.substituteAppearances;
+        goals = totalOnly.goals;
+      }
     }
   } else {
     if (headerIdxs.appsIdx >= 0) {
@@ -640,6 +667,21 @@ function parseSquadTable(
   const shirtNumber =
     headerIdxs.noIdx >= 0 ? parseIntLoose($(cells[headerIdxs.noIdx]).text()) : undefined;
   const age = headerIdxs.ageIdx >= 0 ? parseIntLoose($(cells[headerIdxs.ageIdx]).text()) : undefined;
+
+  const domesticLeagueStat = competitionStats?.find(
+    (c) =>
+      /la liga|premier league|serie a|bundesliga|football league|first division|division 1/i.test(
+        c.competition,
+      ) && !/champions|europa|uefa|cup/i.test(c.competition),
+  );
+  if (
+    domesticLeagueStat?.appearances !== undefined &&
+    (appearances === undefined || appearances > 50)
+  ) {
+    appearances = domesticLeagueStat.appearances;
+    substituteAppearances = domesticLeagueStat.substituteAppearances;
+    goals = domesticLeagueStat.goals ?? goals;
+  }
 
   const hasPlayingTime =
     appearances !== undefined || goals !== undefined || starts !== undefined;
@@ -691,44 +733,55 @@ function tableShouldBeParsedAsSquad(
   return isSquadStatisticsCaption(caption);
 }
 
-function parseSquadStatsMap(html: string): Map<string, { appearances?: number; goals?: number; starts?: number }> {
-  const stats = new Map<string, { appearances?: number; goals?: number; starts?: number }>();
-  const anchorIdx = html.search(/id="(Squad_stats|Squad_statistics)"/i);
-  if (anchorIdx < 0) return stats;
-  const slice = html.slice(anchorIdx, anchorIdx + 120_000);
-  const tableOpen = slice.search(/<table[^>]*wikitable/i);
-  if (tableOpen < 0) return stats;
-  const tableHtml = slice.slice(tableOpen);
-  const tableClose = tableHtml.search(/<\/table>/i);
-  if (tableClose < 0) return stats;
-  const $ = cheerio.load(`<div>${tableHtml.slice(0, tableClose + 8)}</div>`);
-  const table = $("table").first();
-  if (!table.length) return stats;
-
+function absorbStatsTable(
+  $: cheerio.CheerioAPI,
+  table: cheerio.Cheerio<Element>,
+  stats: Map<string, { appearances?: number; goals?: number; starts?: number }>,
+): void {
   let headerRowIdx = -1;
-  let nameCol = 3;
-  let startsCol = 4;
-  let appsCol = 5;
-  let goalsCol = 6;
-  table.find("tr").each((i, tr) => {
-    const headers = headerTexts($, $(tr));
-    if (headers.join(" ").includes("name") && headers.join(" ").includes("app")) {
+  let nameCol = -1;
+  let startsCol = -1;
+  let appsCol = -1;
+  let goalsCol = -1;
+  const trs = table.find("tr").toArray();
+  for (let i = 0; i < trs.length; i++) {
+    const headers = headerTexts($, $(trs[i]!));
+  if (
+      headers.some((h) => h.includes("player") || h === "name" || h === "nat") &&
+      (headers.some((h) => h.includes("app") || h === "total") ||
+        (i + 1 < trs.length &&
+          headerTexts($, $(trs[i + 1]!)).filter((h) => h.includes("app")).length >= 1))
+    ) {
       headerRowIdx = i;
-      nameCol = headerIndex(headers, "name");
+      nameCol = headerIndex(headers, "player", "name");
       startsCol = headerIndex(headers, "sts", "start");
-      appsCol = headerIndex(headers, "app", "total");
-      goalsCol = goalsColumnIndex(headers, appsCol);
+      const nextHeaders = i + 1 < trs.length ? headerTexts($, $(trs[i + 1]!)) : [];
+      appsCol = headerIndex(headers, "total", "app", "appear");
+      if (appsCol < 0 && nextHeaders.length) {
+        appsCol = nextHeaders.findIndex((h) => h.includes("app"));
+        goalsCol = appsCol >= 0 ? appsCol + 1 : -1;
+        headerRowIdx = i + 1;
+      } else {
+        goalsCol = goalsColumnIndex(headers, appsCol);
+      }
+      if (nameCol < 0) nameCol = 3;
+      break;
     }
-  });
-  if (headerRowIdx < 0) return stats;
+  }
+  if (headerRowIdx < 0 || appsCol < 0) return;
 
   table
     .find("tr")
     .slice(headerRowIdx + 1)
     .each((__, tr) => {
-      const cells = $(tr).find("td");
-      if (cells.length < 4) return;
-      const { displayName, wikipediaPlayerTitle } = wikiPlayerTitleFromCell($, $(cells[nameCol]));
+      const $tr = $(tr);
+      const cells = $tr.find("td, th[scope='row']");
+      if (!cells.filter("td").length && !$tr.find('th[scope="row"]').length) return;
+      const rowTh = $tr.find('th[scope="row"]').first();
+      const nameCell =
+        rowTh.length > 0 ? rowTh : nameCol >= 0 ? $(cells[nameCol]) : undefined;
+      if (!nameCell?.length) return;
+      const { displayName, wikipediaPlayerTitle } = wikiPlayerTitleFromCell($, nameCell);
       if (!displayName) return;
       const stat = {
         starts: startsCol >= 0 ? parseIntLoose($(cells[startsCol]).text()) : undefined,
@@ -741,7 +794,47 @@ function parseSquadStatsMap(html: string): Map<string, { appearances?: number; g
       keys.add(accentFold(displayName));
       for (const k of keys) stats.set(k, stat);
     });
+}
+
+function parseSquadStatsMap(html: string): Map<string, { appearances?: number; goals?: number; starts?: number }> {
+  const stats = new Map<string, { appearances?: number; goals?: number; starts?: number }>();
+  const $page = cheerio.load(html);
+  $page("table.wikitable").each((_, table) => {
+    const $table = $page(table);
+    let ok = false;
+    const trs = $table.find("tr").toArray();
+    for (let i = 0; i < trs.length; i++) {
+      const headers = headerTexts($page, $page(trs[i]!));
+      const next = i + 1 < trs.length ? headerTexts($page, $page(trs[i + 1]!)) : [];
+      if (
+        headers.some((h) => h.includes("player") || h === "name" || h === "nat") &&
+        (headers.some((h) => h.includes("app")) ||
+          next.filter((h) => h.includes("app")).length >= 1)
+      ) {
+        ok = true;
+        break;
+      }
+    }
+    if (ok) absorbStatsTable($page, $table, stats);
+  });
+  if (stats.size) return stats;
+
+  const anchorIdx = html.search(/id="(Squad_stats|Squad_statistics|Appearances)"/i);
+  if (anchorIdx < 0) return stats;
+  const slice = html.slice(anchorIdx, anchorIdx + 120_000);
+  const $ = cheerio.load(slice);
+  $("table.wikitable").each((_, table) => absorbStatsTable($, $(table), stats));
   return stats;
+}
+
+function preferMergedStat(
+  current: number | undefined,
+  incoming: number | undefined,
+): number | undefined {
+  if (incoming === undefined) return current;
+  if (current === undefined) return incoming;
+  if (incoming === 0 && current > 0) return current;
+  return incoming;
 }
 
 function mergeStats(
@@ -753,7 +846,7 @@ function mergeStats(
     const key = accentFold(r.wikipediaPlayerTitle ?? r.displayName);
     const stat = statsMap.get(key);
     if (!stat) continue;
-  const fillOnly = pageMultiGrid || Boolean(r.competitionStats?.length);
+  const fillOnly = pageMultiGrid && (Boolean(r.fromMultiCompGrid) || Boolean(r.competitionStats?.length));
   if (fillOnly) {
     if (r.appearances === undefined && stat.appearances !== undefined) {
       r.appearances = stat.appearances;
@@ -765,9 +858,9 @@ function mergeStats(
       r.starts = stat.starts;
     }
   } else {
-    r.appearances = stat.appearances ?? r.appearances;
-    r.goals = stat.goals ?? r.goals;
-    r.starts = stat.starts ?? r.starts;
+    r.appearances = preferMergedStat(r.appearances, stat.appearances);
+    r.goals = preferMergedStat(r.goals, stat.goals);
+    r.starts = preferMergedStat(r.starts, stat.starts);
   }
     r.statsIncomplete =
       r.appearances === undefined && r.goals === undefined && r.starts === undefined;
@@ -862,6 +955,85 @@ function dedupeSquadRows(rows: ParsedSquadRow[]): ParsedSquadRow[] {
     .sort((a, b) => a.displayName.localeCompare(b.displayName));
 }
 
+const ROLE_HEADING_RE =
+  /^(goalkeepers?|defenders?|midfielders?|forwards?|players)$/i;
+
+function defaultPositionForRoleHeading(label: string): string {
+  const l = label.toLowerCase();
+  if (l.startsWith("goal")) return "GK";
+  if (l.startsWith("def")) return "DF";
+  if (l.startsWith("mid")) return "MF";
+  if (l.startsWith("for")) return "FW";
+  return "unknown";
+}
+
+/** Squad listed as h3/h4 role headings with bullet lists (no wikitable). */
+function parseRoleHeadingListSquads(html: string): ParsedSquadRow[] {
+  const $ = cheerio.load(html);
+  const out: ParsedSquadRow[] = [];
+  const $root = $(".mw-parser-output").length
+    ? $(".mw-parser-output")
+    : $("body").length
+      ? $("body")
+      : $("html");
+  $root
+    .find("div.mw-heading h3, div.mw-heading h4, h3, h4")
+    .each((_, h) => {
+      const label = ($(h).text() || $(h).attr("id") || "")
+        .replace(/\s*\[edit\]\s*$/i, "")
+        .trim();
+      if (!ROLE_HEADING_RE.test(label)) return;
+      const role = defaultPositionForRoleHeading(label);
+      const headingWrap = $(h).closest("div.mw-heading");
+      const scope =
+        headingWrap.length > 0
+          ? headingWrap.nextUntil("div.mw-heading")
+          : $(h).nextUntil("h3, h4, div.mw-heading");
+      scope.find("ul li").each((__, li) => {
+        const $li = $(li);
+        const link = $li.find("a[href*='/wiki/']").filter((_, a) => !$(a).closest(".flagicon").length).first();
+        if (!link.length) return;
+        const picked = wikiPlayerTitleFromCell($, link);
+        if (!picked.displayName || !isPlausiblePlayerName(picked.displayName)) return;
+        if (isOrganizationSquadRow(picked.displayName, picked.wikipediaPlayerTitle)) return;
+        const nationality = nationalityFromProsePlayerLink($, link);
+        out.push({
+          displayName: picked.displayName,
+          wikipediaPlayerTitle: picked.wikipediaPlayerTitle,
+          positions: [role],
+          nationality,
+          statsIncomplete: true,
+        });
+      });
+    });
+  return out;
+}
+
+function applyAppearanceNullSemantics(
+  rows: ParsedSquadRow[],
+  statsMap: Map<string, { appearances?: number; goals?: number; starts?: number }>,
+): void {
+  const rosterLinked = rows.filter((r) => r.wikipediaPlayerTitle);
+  const statsKeys = new Set(statsMap.keys());
+  const rosterInStats = rosterLinked.filter((r) =>
+    statsKeys.has(accentFold(r.wikipediaPlayerTitle!)),
+  ).length;
+  const statsCoverSquad =
+    statsMap.size >= 11 &&
+    rosterLinked.length > 0 &&
+    rosterInStats / rosterLinked.length >= 0.85;
+  for (const r of rows) {
+    const key = accentFold(r.wikipediaPlayerTitle ?? r.displayName);
+    const inStats = statsKeys.has(key);
+    if (r.appearances !== undefined || r.goals !== undefined || r.starts !== undefined) continue;
+    if (statsCoverSquad && r.wikipediaPlayerTitle && !inStats) {
+      (r as ParsedSquadRow & { appearances?: number | null }).appearances = 0;
+      r.goals = 0;
+      r.statsIncomplete = false;
+    }
+  }
+}
+
 export function extractSquadRowsFromSeasonHtml(html: string): ParsedSquadRow[] {
   const slices = collectSquadSectionSlices(html);
   const searchHtml = slices.length ? slices.join("\n") : html;
@@ -876,8 +1048,13 @@ export function extractSquadRowsFromSeasonHtml(html: string): ParsedSquadRow[] {
     }
     rows.push(...parseSquadTable($, $table, { pageMultiGrid }));
   });
+  if (rows.length < 11) {
+    rows.push(...parseRoleHeadingListSquads(searchHtml));
+  }
   const deduped = dedupeSquadRows(rows);
-  mergeStats(deduped, parseSquadStatsMap(html), pageMultiGrid);
+  const statsMap = parseSquadStatsMap(html);
+  mergeStats(deduped, statsMap, pageMultiGrid);
+  applyAppearanceNullSemantics(deduped, statsMap);
   return deduped;
 }
 

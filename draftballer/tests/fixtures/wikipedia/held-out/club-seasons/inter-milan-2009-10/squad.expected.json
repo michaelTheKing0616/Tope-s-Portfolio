@@ -47,10 +47,10 @@
       ],
       "nationality": "Romania",
       "shirtNumber": 26,
-      "appearances": null,
-      "goals": null,
+      "appearances": 0,
+      "goals": 0,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "David Suazo",
@@ -190,7 +190,7 @@
       ],
       "nationality": "Argentina",
       "shirtNumber": 4,
-      "appearances": 53,
+      "appearances": 37,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -203,7 +203,7 @@
       ],
       "nationality": "Brazil",
       "shirtNumber": 12,
-      "appearances": 52,
+      "appearances": 38,
       "goals": null,
       "starts": null,
       "statsIncomplete": false
@@ -268,10 +268,10 @@
       ],
       "nationality": null,
       "shirtNumber": 30,
-      "appearances": null,
-      "goals": null,
+      "appearances": 27,
+      "goals": 2,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Marco Materazzi",
@@ -450,10 +450,10 @@
       ],
       "nationality": null,
       "shirtNumber": 51,
-      "appearances": null,
-      "goals": null,
+      "appearances": 0,
+      "goals": 0,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Walter Samuel",
