@@ -50,8 +50,14 @@
       "schochasticsIdent": "Deportivo La Coruna (Spain)",
       "clubDisplayName": "Deportivo de La Coruña",
       "seasonLabel": "2014–15",
+      "candidateTitlesTried": [
+        "2014–15 Deportivo de La Coruña CF season",
+        "2014–15 Deportivo de La Coruña FC season",
+        "2014–15 Deportivo de La Coruña season",
+        "2014–15 FC Deportivo de La Coruña season"
+      ],
       "resolved": {
-        "wikipediaSeasonTitle": "2014–15 Deportivo de La Coruña season",
+        "wikipediaSeasonTitle": "2014–15 Deportivo de La Coruña CF season",
         "source": "candidate_title",
         "articleExists": true
       }
@@ -237,17 +243,44 @@
       "schochasticsIdent": "Charlton Athletic (England)",
       "clubDisplayName": "Charlton Athletic F.C.",
       "seasonLabel": "1987–88",
+      "candidateTitlesTried": [
+        "1987–88 Charlton Athletic F.C. F.C. season",
+        "1987–88 Charlton Athletic F.C. season",
+        "1987–88 FC Charlton Athletic F.C. season"
+      ],
+      "searchQueryTried": "1987–88 Charlton Athletic F.C. season",
       "searchHits": [
         "List of Charlton Athletic F.C. seasons",
         "1987–88 Liverpool F.C. season",
-        "Charlton Athletic F.C.",
         "1987–88 Southampton F.C. season",
-        "1987–88 Manchester United F.C. season",
+        "Charlton Athletic F.C.",
         "1987–88 Queens Park Rangers F.C. season",
+        "1987–88 Manchester United F.C. season",
         "1987–88 Arsenal F.C. season",
         "AFC Bournemouth"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Charlton Athletic (England)",
+      "unresolved": true,
+      "searchQueryTried": "1987–88 Charlton Athletic F.C. season",
+      "searchHits": [
+        "List of Charlton Athletic F.C. seasons",
+        "1987–88 Liverpool F.C. season",
+        "1987–88 Southampton F.C. season",
+        "Charlton Athletic F.C.",
+        "1987–88 Queens Park Rangers F.C. season",
+        "1987–88 Manchester United F.C. season",
+        "1987–88 Arsenal F.C. season",
+        "AFC Bournemouth"
+      ],
+      "candidateTitlesTried": [
+        "1987–88 Charlton Athletic F.C. F.C. season",
+        "1987–88 Charlton Athletic F.C. season",
+        "1987–88 FC Charlton Athletic F.C. season"
+      ]
     },
     {
       "leagueSeasonId": "eng-first-division-1987-88",
@@ -265,17 +298,44 @@
       "schochasticsIdent": "Coventry City (England)",
       "clubDisplayName": "Coventry City F.C.",
       "seasonLabel": "1987–88",
+      "candidateTitlesTried": [
+        "1987–88 Coventry City F.C. F.C. season",
+        "1987–88 Coventry City F.C. season",
+        "1987–88 FC Coventry City F.C. season"
+      ],
+      "searchQueryTried": "1987–88 Coventry City F.C. season",
       "searchHits": [
-        "1987–88 Liverpool F.C. season",
         "Coventry",
-        "1987–88 Southampton F.C. season",
+        "1987–88 Liverpool F.C. season",
         "List of Coventry City F.C. seasons",
-        "1987–88 Arsenal F.C. season",
+        "1987–88 Southampton F.C. season",
         "Coventry R.F.C.",
-        "2023–24 Coventry City F.C. season",
+        "1987–88 Arsenal F.C. season",
+        "1987–88 Norwich City F.C. season",
         "1987–88 Wimbledon F.C. season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Coventry City (England)",
+      "unresolved": true,
+      "searchQueryTried": "1987–88 Coventry City F.C. season",
+      "searchHits": [
+        "Coventry",
+        "1987–88 Liverpool F.C. season",
+        "List of Coventry City F.C. seasons",
+        "1987–88 Southampton F.C. season",
+        "Coventry R.F.C.",
+        "1987–88 Arsenal F.C. season",
+        "1987–88 Norwich City F.C. season",
+        "1987–88 Wimbledon F.C. season"
+      ],
+      "candidateTitlesTried": [
+        "1987–88 Coventry City F.C. F.C. season",
+        "1987–88 Coventry City F.C. season",
+        "1987–88 FC Coventry City F.C. season"
+      ]
     },
     {
       "leagueSeasonId": "eng-first-division-1987-88",
@@ -379,17 +439,26 @@
       "schochasticsIdent": "Oxford United (England)",
       "clubDisplayName": "Oxford United F.C.",
       "seasonLabel": "1987–88",
-      "searchHits": [
-        "1987–88 Manchester United F.C. season",
-        "1987–88 West Ham United F.C. season",
-        "1987–88 Liverpool F.C. season",
-        "1987–88 Arsenal F.C. season",
-        "1987–88 Nottingham Forest F.C. season",
-        "1987–88 Wimbledon F.C. season",
-        "1987–88 Everton F.C. season",
-        "1987–88 Queens Park Rangers F.C. season"
+      "candidateTitlesTried": [
+        "1987–88 Oxford United F.C. F.C. season",
+        "1987–88 Oxford United F.C. season",
+        "1987–88 FC Oxford United F.C. season"
       ],
+      "searchQueryTried": "1987–88 Oxford United F.C. season",
+      "searchHits": [],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Oxford United (England)",
+      "unresolved": true,
+      "searchQueryTried": "1987–88 Oxford United F.C. season",
+      "searchHits": [],
+      "candidateTitlesTried": [
+        "1987–88 Oxford United F.C. F.C. season",
+        "1987–88 Oxford United F.C. season",
+        "1987–88 FC Oxford United F.C. season"
+      ]
     },
     {
       "leagueSeasonId": "eng-first-division-1987-88",
@@ -418,17 +487,44 @@
       "schochasticsIdent": "Sheffield Wednesday (England)",
       "clubDisplayName": "Sheffield Wednesday F.C.",
       "seasonLabel": "1987–88",
+      "candidateTitlesTried": [
+        "1987–88 Sheffield Wednesday F.C. F.C. season",
+        "1987–88 Sheffield Wednesday F.C. season",
+        "1987–88 FC Sheffield Wednesday F.C. season"
+      ],
+      "searchQueryTried": "1987–88 Sheffield Wednesday F.C. season",
       "searchHits": [
         "2024–25 Sheffield Wednesday F.C. season",
         "List of Sheffield Wednesday F.C. seasons",
         "Sheffield Wednesday F.C.",
         "1987–88 Liverpool F.C. season",
         "1987–88 Arsenal F.C. season",
-        "1987–88 Southampton F.C. season",
         "1987–88 Everton F.C. season",
+        "1987–88 Southampton F.C. season",
         "1987–88 Manchester United F.C. season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Sheffield Wednesday (England)",
+      "unresolved": true,
+      "searchQueryTried": "1987–88 Sheffield Wednesday F.C. season",
+      "searchHits": [
+        "2024–25 Sheffield Wednesday F.C. season",
+        "List of Sheffield Wednesday F.C. seasons",
+        "Sheffield Wednesday F.C.",
+        "1987–88 Liverpool F.C. season",
+        "1987–88 Arsenal F.C. season",
+        "1987–88 Everton F.C. season",
+        "1987–88 Southampton F.C. season",
+        "1987–88 Manchester United F.C. season"
+      ],
+      "candidateTitlesTried": [
+        "1987–88 Sheffield Wednesday F.C. F.C. season",
+        "1987–88 Sheffield Wednesday F.C. season",
+        "1987–88 FC Sheffield Wednesday F.C. season"
+      ]
     },
     {
       "leagueSeasonId": "eng-first-division-1987-88",
@@ -446,10 +542,16 @@
       "schochasticsIdent": "Tottenham Hotspur (England)",
       "clubDisplayName": "Tottenham Hotspur F.C.",
       "seasonLabel": "1987–88",
+      "candidateTitlesTried": [
+        "1987–88 Tottenham Hotspur F.C. F.C. season",
+        "1987–88 Tottenham Hotspur F.C. season",
+        "1987–88 FC Tottenham Hotspur F.C. season"
+      ],
+      "searchQueryTried": "1987–88 Tottenham Hotspur F.C. season",
       "searchHits": [
-        "2019–20 Tottenham Hotspur F.C. season",
         "2016–17 Tottenham Hotspur F.C. season",
         "2018–19 Tottenham Hotspur F.C. season",
+        "2019–20 Tottenham Hotspur F.C. season",
         "2014–15 Tottenham Hotspur F.C. season",
         "2017–18 Tottenham Hotspur F.C. season",
         "2020–21 Tottenham Hotspur F.C. season",
@@ -457,6 +559,27 @@
         "1986–87 Tottenham Hotspur F.C. season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "eng-first-division-1987-88",
+      "schochasticsIdent": "Tottenham Hotspur (England)",
+      "unresolved": true,
+      "searchQueryTried": "1987–88 Tottenham Hotspur F.C. season",
+      "searchHits": [
+        "2016–17 Tottenham Hotspur F.C. season",
+        "2018–19 Tottenham Hotspur F.C. season",
+        "2019–20 Tottenham Hotspur F.C. season",
+        "2014–15 Tottenham Hotspur F.C. season",
+        "2017–18 Tottenham Hotspur F.C. season",
+        "2020–21 Tottenham Hotspur F.C. season",
+        "List of Tottenham Hotspur F.C. seasons",
+        "1986–87 Tottenham Hotspur F.C. season"
+      ],
+      "candidateTitlesTried": [
+        "1987–88 Tottenham Hotspur F.C. F.C. season",
+        "1987–88 Tottenham Hotspur F.C. season",
+        "1987–88 FC Tottenham Hotspur F.C. season"
+      ]
     },
     {
       "leagueSeasonId": "eng-first-division-1987-88",
@@ -518,13 +641,20 @@
       "schochasticsIdent": "CD Numancia (Spain)",
       "clubDisplayName": "CD Numancia",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 CD Numancia CF season",
+        "2008–09 CD Numancia FC season",
+        "2008–09 CD Numancia season",
+        "2008–09 FC CD Numancia season"
+      ],
+      "searchQueryTried": "2008–09 CD Numancia season",
       "searchHits": [
         "CD Numancia",
         "2008–09 Real Madrid CF season",
-        "CD Numancia B",
         "2008–09 La Liga",
-        "Jagoba Arrasate",
+        "CD Numancia B",
         "2008–09 Tercera División",
+        "Jagoba Arrasate",
         "Lago Junior",
         "Real Zaragoza"
       ],
@@ -532,11 +662,39 @@
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "CD Numancia (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 CD Numancia season",
+      "searchHits": [
+        "CD Numancia",
+        "2008–09 Real Madrid CF season",
+        "2008–09 La Liga",
+        "CD Numancia B",
+        "2008–09 Tercera División",
+        "Jagoba Arrasate",
+        "Lago Junior",
+        "Real Zaragoza"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 CD Numancia CF season",
+        "2008–09 CD Numancia FC season",
+        "2008–09 CD Numancia season",
+        "2008–09 FC CD Numancia season"
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
       "schochasticsIdent": "Deportivo La Coruna (Spain)",
       "clubDisplayName": "Deportivo de La Coruña",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 Deportivo de La Coruña CF season",
+        "2008–09 Deportivo de La Coruña FC season",
+        "2008–09 Deportivo de La Coruña season",
+        "2008–09 FC Deportivo de La Coruña season"
+      ],
       "resolved": {
-        "wikipediaSeasonTitle": "2008–09 Deportivo de La Coruña season",
+        "wikipediaSeasonTitle": "2008–09 Deportivo de La Coruña CF season",
         "source": "candidate_title",
         "articleExists": true
       }
@@ -568,10 +726,17 @@
       "schochasticsIdent": "Getafe (Spain)",
       "clubDisplayName": "Getafe CF",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 Getafe CF FC season",
+        "2008–09 Getafe season",
+        "2008–09 Getafe CF season",
+        "2008–09 FC Getafe CF season"
+      ],
+      "searchQueryTried": "2008–09 Getafe CF season",
       "searchHits": [
         "2008–09 Real Madrid CF season",
-        "Real Ávila CF",
         "Getafe CF",
+        "Real Ávila CF",
         "Getafe CF B",
         "2008–09 Valencia CF season",
         "2008–09 Villarreal CF season",
@@ -582,13 +747,42 @@
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Getafe (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 Getafe CF season",
+      "searchHits": [
+        "2008–09 Real Madrid CF season",
+        "Getafe CF",
+        "Real Ávila CF",
+        "Getafe CF B",
+        "2008–09 Valencia CF season",
+        "2008–09 Villarreal CF season",
+        "2007–08 Real Madrid CF season",
+        "List of Getafe CF seasons"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 Getafe CF FC season",
+        "2008–09 Getafe season",
+        "2008–09 Getafe CF season",
+        "2008–09 FC Getafe CF season"
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
       "schochasticsIdent": "Malaga CF (Spain)",
       "clubDisplayName": "Málaga CF",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 Málaga CF FC season",
+        "2008–09 Málaga season",
+        "2008–09 Málaga CF season",
+        "2008–09 FC Málaga CF season"
+      ],
+      "searchQueryTried": "2008–09 Málaga CF season",
       "searchHits": [
         "2008–09 Real Madrid CF season",
-        "2008–09 Villarreal CF season",
         "Málaga CF",
+        "2008–09 Villarreal CF season",
         "2008–09 Valencia CF season",
         "2008–09 Tercera División",
         "Málaga CF Femenino",
@@ -599,16 +793,45 @@
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Malaga CF (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 Málaga CF season",
+      "searchHits": [
+        "2008–09 Real Madrid CF season",
+        "Málaga CF",
+        "2008–09 Villarreal CF season",
+        "2008–09 Valencia CF season",
+        "2008–09 Tercera División",
+        "Málaga CF Femenino",
+        "2008–09 La Liga",
+        "CD Málaga"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 Málaga CF FC season",
+        "2008–09 Málaga season",
+        "2008–09 Málaga CF season",
+        "2008–09 FC Málaga CF season"
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
       "schochasticsIdent": "Mallorca (Spain)",
       "clubDisplayName": "RCD Mallorca",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 RCD Mallorca CF season",
+        "2008–09 RCD Mallorca FC season",
+        "2008–09 RCD Mallorca season",
+        "2008–09 FC RCD Mallorca season"
+      ],
+      "searchQueryTried": "2008–09 RCD Mallorca season",
       "searchHits": [
         "2008–09 RCD Espanyol season",
         "RCD Mallorca",
         "2008–09 Real Madrid CF season",
         "RCD Mallorca B",
-        "Edson Ratinho",
         "2008–09 La Liga",
+        "Edson Ratinho",
         "2007–08 Real Madrid CF season",
         "2008–09 Copa del Rey"
       ],
@@ -616,9 +839,38 @@
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Mallorca (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 RCD Mallorca season",
+      "searchHits": [
+        "2008–09 RCD Espanyol season",
+        "RCD Mallorca",
+        "2008–09 Real Madrid CF season",
+        "RCD Mallorca B",
+        "2008–09 La Liga",
+        "Edson Ratinho",
+        "2007–08 Real Madrid CF season",
+        "2008–09 Copa del Rey"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 RCD Mallorca CF season",
+        "2008–09 RCD Mallorca FC season",
+        "2008–09 RCD Mallorca season",
+        "2008–09 FC RCD Mallorca season"
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
       "schochasticsIdent": "Osasuna (Spain)",
       "clubDisplayName": "CA Osasuna",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 CA Osasuna CF season",
+        "2008–09 CA Osasuna FC season",
+        "2008–09 CA Osasuna season",
+        "2008–09 FC CA Osasuna season"
+      ],
+      "searchQueryTried": "2008–09 CA Osasuna season",
       "searchHits": [
         "CA Osasuna",
         "2008–09 Hull City A.F.C. season",
@@ -627,26 +879,77 @@
         "2008–09 La Liga",
         "CA Osasuna B",
         "2008–09 RCD Espanyol season",
-        "2012–13 CA Osasuna season"
+        "Diego Martínez (Spanish footballer, born 1980)"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Osasuna (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 CA Osasuna season",
+      "searchHits": [
+        "CA Osasuna",
+        "2008–09 Hull City A.F.C. season",
+        "CA Osasuna Cantera",
+        "CA Osasuna Femenino",
+        "2008–09 La Liga",
+        "CA Osasuna B",
+        "2008–09 RCD Espanyol season",
+        "Diego Martínez (Spanish footballer, born 1980)"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 CA Osasuna CF season",
+        "2008–09 CA Osasuna FC season",
+        "2008–09 CA Osasuna season",
+        "2008–09 FC CA Osasuna season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
       "schochasticsIdent": "Racing Santander (Spain)",
       "clubDisplayName": "Racing de Santander",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 Racing de Santander CF season",
+        "2008–09 Racing de Santander FC season",
+        "2008–09 Racing de Santander season",
+        "2008–09 FC Racing de Santander season"
+      ],
+      "searchQueryTried": "2008–09 Racing de Santander season",
       "searchHits": [
-        "2008–09 FC Barcelona season",
         "Racing de Santander",
+        "2008–09 FC Barcelona season",
         "2008–09 Real Madrid CF season",
         "2008–09 Atlético Madrid season",
         "2008–09 Segunda División B",
         "2008–09 UEFA Cup",
-        "2008–09 La Liga",
-        "2008–09 Valencia CF season"
+        "2008–09 Valencia CF season",
+        "2008–09 Manchester City F.C. season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Racing Santander (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 Racing de Santander season",
+      "searchHits": [
+        "Racing de Santander",
+        "2008–09 FC Barcelona season",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Atlético Madrid season",
+        "2008–09 Segunda División B",
+        "2008–09 UEFA Cup",
+        "2008–09 Valencia CF season",
+        "2008–09 Manchester City F.C. season"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 Racing de Santander CF season",
+        "2008–09 Racing de Santander FC season",
+        "2008–09 Racing de Santander season",
+        "2008–09 FC Racing de Santander season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
@@ -675,51 +978,138 @@
       "schochasticsIdent": "Real Valladolid (Spain)",
       "clubDisplayName": "Real Valladolid",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 Real Valladolid CF season",
+        "2008–09 Real Valladolid FC season",
+        "2008–09 Real Valladolid season",
+        "2008–09 FC Real Valladolid season"
+      ],
+      "searchQueryTried": "2008–09 Real Valladolid season",
       "searchHits": [
         "2008–09 Real Madrid CF season",
         "2008–09 FC Barcelona season",
-        "2008–09 La Liga",
         "2007–08 Real Madrid CF season",
         "Real Valladolid",
+        "2008–09 La Liga",
         "2008–09 Real Betis season",
-        "2008–09 Atlético Madrid season",
-        "2008–09 Segunda División B"
+        "2008–09 Segunda División B",
+        "2008–09 Atlético Madrid season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Real Valladolid (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 Real Valladolid season",
+      "searchHits": [
+        "2008–09 Real Madrid CF season",
+        "2008–09 FC Barcelona season",
+        "2007–08 Real Madrid CF season",
+        "Real Valladolid",
+        "2008–09 La Liga",
+        "2008–09 Real Betis season",
+        "2008–09 Segunda División B",
+        "2008–09 Atlético Madrid season"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 Real Valladolid CF season",
+        "2008–09 Real Valladolid FC season",
+        "2008–09 Real Valladolid season",
+        "2008–09 FC Real Valladolid season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
       "schochasticsIdent": "Recreativo Huelva (Spain)",
       "clubDisplayName": "Recreativo de Huelva",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 Recreativo de Huelva CF season",
+        "2008–09 Recreativo de Huelva FC season",
+        "2008–09 Recreativo de Huelva season",
+        "2008–09 FC Recreativo de Huelva season"
+      ],
+      "searchQueryTried": "2008–09 Recreativo de Huelva season",
       "searchHits": [
         "Recreativo de Huelva",
         "2008–09 FC Barcelona season",
         "2008–09 Real Madrid CF season",
+        "2008–09 Tercera División",
         "2008–09 La Liga",
         "2008–09 Valencia CF season",
         "2008–09 Atlético Madrid season",
-        "2008–09 Tercera División",
         "Sporting de Huelva"
       ],
       "notes": "search hits did not validate"
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Recreativo Huelva (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 Recreativo de Huelva season",
+      "searchHits": [
+        "Recreativo de Huelva",
+        "2008–09 FC Barcelona season",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Tercera División",
+        "2008–09 La Liga",
+        "2008–09 Valencia CF season",
+        "2008–09 Atlético Madrid season",
+        "Sporting de Huelva"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 Recreativo de Huelva CF season",
+        "2008–09 Recreativo de Huelva FC season",
+        "2008–09 Recreativo de Huelva season",
+        "2008–09 FC Recreativo de Huelva season"
+      ]
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
       "schochasticsIdent": "Sevilla (Spain)",
       "clubDisplayName": "Sevilla",
       "seasonLabel": "2008–09",
+      "candidateTitlesTried": [
+        "2008–09 Sevilla CF season",
+        "2008–09 Sevilla FC season",
+        "2008–09 Sevilla season",
+        "2008–09 FC Sevilla season"
+      ],
+      "searchQueryTried": "2008–09 Sevilla season",
       "searchHits": [
         "2008–09 FC Barcelona season",
+        "2008–09 Inter Milan season",
         "2008–09 Arsenal F.C. season",
         "2008–09 AC Milan season",
-        "2008–09 Inter Milan season",
         "2008–09 Real Madrid CF season",
         "2008–09 Juventus FC season",
         "2008–09 Villarreal CF season",
         "2008–09 Valencia CF season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-2008-09",
+      "schochasticsIdent": "Sevilla (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "2008–09 Sevilla season",
+      "searchHits": [
+        "2008–09 FC Barcelona season",
+        "2008–09 Inter Milan season",
+        "2008–09 Arsenal F.C. season",
+        "2008–09 AC Milan season",
+        "2008–09 Real Madrid CF season",
+        "2008–09 Juventus FC season",
+        "2008–09 Villarreal CF season",
+        "2008–09 Valencia CF season"
+      ],
+      "candidateTitlesTried": [
+        "2008–09 Sevilla CF season",
+        "2008–09 Sevilla FC season",
+        "2008–09 Sevilla season",
+        "2008–09 FC Sevilla season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-2008-09",
@@ -990,6 +1380,12 @@
       "schochasticsIdent": "Athletic Club (Spain)",
       "clubDisplayName": "Athletic Bilbao",
       "seasonLabel": "2015–16",
+      "candidateTitlesTried": [
+        "2015–16 Athletic Bilbao CF season",
+        "2015–16 Athletic Bilbao FC season",
+        "2015–16 Athletic Bilbao season",
+        "2015–16 FC Athletic Bilbao season"
+      ],
       "resolved": {
         "wikipediaSeasonTitle": "2015–16 Athletic Bilbao season",
         "source": "candidate_title",
@@ -1023,6 +1419,12 @@
       "schochasticsIdent": "Deportivo La Coruna (Spain)",
       "clubDisplayName": "Deportivo de La Coruña",
       "seasonLabel": "2015–16",
+      "candidateTitlesTried": [
+        "2015–16 Deportivo de La Coruña CF season",
+        "2015–16 Deportivo de La Coruña FC season",
+        "2015–16 Deportivo de La Coruña season",
+        "2015–16 FC Deportivo de La Coruña season"
+      ],
       "resolved": {
         "wikipediaSeasonTitle": "2015–16 Deportivo de La Coruña season",
         "source": "candidate_title",
@@ -1078,6 +1480,12 @@
       "schochasticsIdent": "Las Palmas (Spain)",
       "clubDisplayName": "Las Palmas",
       "seasonLabel": "2015–16",
+      "candidateTitlesTried": [
+        "2015–16 Las Palmas CF season",
+        "2015–16 Las Palmas FC season",
+        "2015–16 Las Palmas season",
+        "2015–16 FC Las Palmas season"
+      ],
       "resolved": {
         "wikipediaSeasonTitle": "2015–16 Las Palmas season",
         "source": "candidate_title",
@@ -1232,17 +1640,46 @@
       "schochasticsIdent": "CD Tenerife (Spain)",
       "clubDisplayName": "CD Tenerife",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 CD Tenerife CF season",
+        "1998–99 CD Tenerife FC season",
+        "1998–99 CD Tenerife season",
+        "1998–99 FC CD Tenerife season"
+      ],
+      "searchQueryTried": "1998–99 CD Tenerife season",
       "searchHits": [
         "CD Tenerife",
+        "1998–99 Atlético Madrid season",
         "1998–99 La Liga",
         "1998–99 RCD Mallorca season",
-        "1998–99 Atlético Madrid season",
         "CD Tenerife B",
-        "CD Vera (Tenerife)",
         "CD San Andrés (Tenerife)",
+        "CD Vera (Tenerife)",
         "CD Marino"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "CD Tenerife (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "1998–99 CD Tenerife season",
+      "searchHits": [
+        "CD Tenerife",
+        "1998–99 Atlético Madrid season",
+        "1998–99 La Liga",
+        "1998–99 RCD Mallorca season",
+        "CD Tenerife B",
+        "CD San Andrés (Tenerife)",
+        "CD Vera (Tenerife)",
+        "CD Marino"
+      ],
+      "candidateTitlesTried": [
+        "1998–99 CD Tenerife CF season",
+        "1998–99 CD Tenerife FC season",
+        "1998–99 CD Tenerife season",
+        "1998–99 FC CD Tenerife season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-1998-99",
@@ -1282,6 +1719,12 @@
       "schochasticsIdent": "Deportivo La Coruna (Spain)",
       "clubDisplayName": "Deportivo de La Coruña",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 Deportivo de La Coruña CF season",
+        "1998–99 Deportivo de La Coruña FC season",
+        "1998–99 Deportivo de La Coruña season",
+        "1998–99 FC Deportivo de La Coruña season"
+      ],
       "resolved": {
         "wikipediaSeasonTitle": "1998–99 Deportivo de La Coruña season",
         "source": "candidate_title",
@@ -1315,8 +1758,14 @@
       "schochasticsIdent": "Mallorca (Spain)",
       "clubDisplayName": "RCD Mallorca",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 RCD Mallorca CF season",
+        "1998–99 RCD Mallorca FC season",
+        "1998–99 RCD Mallorca season",
+        "1998–99 FC RCD Mallorca season"
+      ],
       "resolved": {
-        "wikipediaSeasonTitle": "1998–99 RCD Mallorca season",
+        "wikipediaSeasonTitle": "1998–99 RCD Mallorca CF season",
         "source": "candidate_title",
         "articleExists": true
       }
@@ -1326,23 +1775,59 @@
       "schochasticsIdent": "Racing Santander (Spain)",
       "clubDisplayName": "Racing de Santander",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 Racing de Santander CF season",
+        "1998–99 Racing de Santander FC season",
+        "1998–99 Racing de Santander season",
+        "1998–99 FC Racing de Santander season"
+      ],
+      "searchQueryTried": "1998–99 Racing de Santander season",
       "searchHits": [
         "Racing de Santander",
         "1998–99 Valencia CF season",
         "1998–99 RCD Mallorca season",
+        "Rayo Cantabria",
         "1998–99 Real Madrid CF season",
         "1998–99 Atlético Madrid season",
-        "1998–99 FC Barcelona season",
-        "Rayo Cantabria",
-        "1998–99 Deportivo de La Coruña season"
+        "1998–99 La Liga",
+        "1998–99 Celta de Vigo season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Racing Santander (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "1998–99 Racing de Santander season",
+      "searchHits": [
+        "Racing de Santander",
+        "1998–99 Valencia CF season",
+        "1998–99 RCD Mallorca season",
+        "Rayo Cantabria",
+        "1998–99 Real Madrid CF season",
+        "1998–99 Atlético Madrid season",
+        "1998–99 La Liga",
+        "1998–99 Celta de Vigo season"
+      ],
+      "candidateTitlesTried": [
+        "1998–99 Racing de Santander CF season",
+        "1998–99 Racing de Santander FC season",
+        "1998–99 Racing de Santander season",
+        "1998–99 FC Racing de Santander season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-1998-99",
       "schochasticsIdent": "Real Betis (Spain)",
       "clubDisplayName": "Real Betis",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 Real Betis CF season",
+        "1998–99 Real Betis FC season",
+        "1998–99 Real Betis season",
+        "1998–99 FC Real Betis season"
+      ],
+      "searchQueryTried": "1998–99 Real Betis season",
       "searchHits": [
         "1998–99 Real Madrid CF season",
         "Real Betis Baloncesto",
@@ -1350,10 +1835,32 @@
         "1998–99 RCD Mallorca season",
         "List of Real Betis seasons",
         "Real Betis Cantera",
-        "1998–99 Valencia CF season",
-        "1998–99 La Liga"
+        "1997–98 Real Madrid CF season",
+        "1998–99 Valencia CF season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Betis (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "1998–99 Real Betis season",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "Real Betis Baloncesto",
+        "1997–98 Real Betis season",
+        "1998–99 RCD Mallorca season",
+        "List of Real Betis seasons",
+        "Real Betis Cantera",
+        "1997–98 Real Madrid CF season",
+        "1998–99 Valencia CF season"
+      ],
+      "candidateTitlesTried": [
+        "1998–99 Real Betis CF season",
+        "1998–99 Real Betis FC season",
+        "1998–99 Real Betis season",
+        "1998–99 FC Real Betis season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-1998-99",
@@ -1371,23 +1878,59 @@
       "schochasticsIdent": "Real Oviedo (Spain)",
       "clubDisplayName": "Real Oviedo",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 Real Oviedo CF season",
+        "1998–99 Real Oviedo FC season",
+        "1998–99 Real Oviedo season",
+        "1998–99 FC Real Oviedo season"
+      ],
+      "searchQueryTried": "1998–99 Real Oviedo season",
       "searchHits": [
         "1998–99 Real Madrid CF season",
-        "1998–99 La Liga",
         "Real Oviedo",
         "Real Oviedo Vetusta",
+        "1998–99 La Liga",
         "1998–99 Valencia CF season",
         "Real Ávila CF",
         "1997–98 Real Madrid CF season",
-        "1998–99 Atlético Madrid season"
+        "1998–99 FC Barcelona season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Oviedo (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "1998–99 Real Oviedo season",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "Real Oviedo",
+        "Real Oviedo Vetusta",
+        "1998–99 La Liga",
+        "1998–99 Valencia CF season",
+        "Real Ávila CF",
+        "1997–98 Real Madrid CF season",
+        "1998–99 FC Barcelona season"
+      ],
+      "candidateTitlesTried": [
+        "1998–99 Real Oviedo CF season",
+        "1998–99 Real Oviedo FC season",
+        "1998–99 Real Oviedo season",
+        "1998–99 FC Real Oviedo season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-1998-99",
       "schochasticsIdent": "Real Sociedad (Spain)",
       "clubDisplayName": "Real Sociedad",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 Real Sociedad CF season",
+        "1998–99 Real Sociedad FC season",
+        "1998–99 Real Sociedad season",
+        "1998–99 FC Real Sociedad season"
+      ],
+      "searchQueryTried": "1998–99 Real Sociedad season",
       "searchHits": [
         "1998–99 Real Madrid CF season",
         "Real Sociedad B",
@@ -1395,16 +1938,45 @@
         "1998–99 Valencia CF season",
         "1998–99 FC Barcelona season",
         "Real Sociedad",
-        "1998–99 Atlético Madrid season",
-        "Real Sociedad Cantera"
+        "Real Sociedad Cantera",
+        "1998–99 Atlético Madrid season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Sociedad (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "1998–99 Real Sociedad season",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "Real Sociedad B",
+        "1997–98 Real Sociedad season",
+        "1998–99 Valencia CF season",
+        "1998–99 FC Barcelona season",
+        "Real Sociedad",
+        "Real Sociedad Cantera",
+        "1998–99 Atlético Madrid season"
+      ],
+      "candidateTitlesTried": [
+        "1998–99 Real Sociedad CF season",
+        "1998–99 Real Sociedad FC season",
+        "1998–99 Real Sociedad season",
+        "1998–99 FC Real Sociedad season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-1998-99",
       "schochasticsIdent": "Real Valladolid (Spain)",
       "clubDisplayName": "Real Valladolid",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 Real Valladolid CF season",
+        "1998–99 Real Valladolid FC season",
+        "1998–99 Real Valladolid season",
+        "1998–99 FC Real Valladolid season"
+      ],
+      "searchQueryTried": "1998–99 Real Valladolid season",
       "searchHits": [
         "1998–99 Real Madrid CF season",
         "1998–99 Valencia CF season",
@@ -1412,10 +1984,32 @@
         "1998–99 Atlético Madrid season",
         "Real Valladolid Promesas",
         "Real Ávila CF",
-        "1997–98 Real Madrid CF season",
-        "1998–99 La Liga"
+        "1998–99 La Liga",
+        "Real Valladolid"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Real Valladolid (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "1998–99 Real Valladolid season",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "1998–99 Valencia CF season",
+        "1998–99 FC Barcelona season",
+        "1998–99 Atlético Madrid season",
+        "Real Valladolid Promesas",
+        "Real Ávila CF",
+        "1998–99 La Liga",
+        "Real Valladolid"
+      ],
+      "candidateTitlesTried": [
+        "1998–99 Real Valladolid CF season",
+        "1998–99 Real Valladolid FC season",
+        "1998–99 Real Valladolid season",
+        "1998–99 FC Real Valladolid season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-1998-99",
@@ -1433,17 +2027,46 @@
       "schochasticsIdent": "Ud Salamanca (Spain)",
       "clubDisplayName": "Ud Salamanca",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 Ud Salamanca CF season",
+        "1998–99 Ud Salamanca FC season",
+        "1998–99 Ud Salamanca season",
+        "1998–99 FC Ud Salamanca season"
+      ],
+      "searchQueryTried": "1998–99 Ud Salamanca season",
       "searchHits": [
         "UD Salamanca",
         "Real Ávila CF",
         "1998–99 RCD Mallorca season",
         "1998–99 La Liga",
-        "1997–98 La Liga",
         "1998–99 Atlético Madrid season",
+        "1997–98 La Liga",
         "List of La Liga clubs",
         "UD Salamanca B"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Ud Salamanca (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "1998–99 Ud Salamanca season",
+      "searchHits": [
+        "UD Salamanca",
+        "Real Ávila CF",
+        "1998–99 RCD Mallorca season",
+        "1998–99 La Liga",
+        "1998–99 Atlético Madrid season",
+        "1997–98 La Liga",
+        "List of La Liga clubs",
+        "UD Salamanca B"
+      ],
+      "candidateTitlesTried": [
+        "1998–99 Ud Salamanca CF season",
+        "1998–99 Ud Salamanca FC season",
+        "1998–99 Ud Salamanca season",
+        "1998–99 FC Ud Salamanca season"
+      ]
     },
     {
       "leagueSeasonId": "esp-la-liga-1998-99",
@@ -1461,17 +2084,46 @@
       "schochasticsIdent": "Villarreal (Spain)",
       "clubDisplayName": "Villarreal CF",
       "seasonLabel": "1998–99",
+      "candidateTitlesTried": [
+        "1998–99 Villarreal CF FC season",
+        "1998–99 Villarreal season",
+        "1998–99 Villarreal CF season",
+        "1998–99 FC Villarreal CF season"
+      ],
+      "searchQueryTried": "1998–99 Villarreal CF season",
       "searchHits": [
         "1998–99 Real Madrid CF season",
         "1998–99 La Liga",
-        "1998–99 Valencia CF season",
         "Villarreal CF",
+        "1998–99 Valencia CF season",
         "1998–99 CF Extremadura season",
         "Antequera CF",
-        "1998–99 Atlético Madrid season",
-        "1998–99 RCD Mallorca season"
+        "1998–99 RCD Mallorca season",
+        "1998–99 Atlético Madrid season"
       ],
       "notes": "search hits did not validate"
+    },
+    {
+      "leagueSeasonId": "esp-la-liga-1998-99",
+      "schochasticsIdent": "Villarreal (Spain)",
+      "unresolved": true,
+      "searchQueryTried": "1998–99 Villarreal CF season",
+      "searchHits": [
+        "1998–99 Real Madrid CF season",
+        "1998–99 La Liga",
+        "Villarreal CF",
+        "1998–99 Valencia CF season",
+        "1998–99 CF Extremadura season",
+        "Antequera CF",
+        "1998–99 RCD Mallorca season",
+        "1998–99 Atlético Madrid season"
+      ],
+      "candidateTitlesTried": [
+        "1998–99 Villarreal CF FC season",
+        "1998–99 Villarreal season",
+        "1998–99 Villarreal CF season",
+        "1998–99 FC Villarreal CF season"
+      ]
     }
   ]
 }

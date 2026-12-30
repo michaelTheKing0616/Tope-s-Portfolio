@@ -29,6 +29,8 @@ export type ClubSeasonResolveReport = {
   seasonLabel: string;
   resolved?: ResolvedClubSeason;
   searchHits?: string[];
+  searchQueryTried?: string;
+  candidateTitlesTried?: string[];
   notes?: string;
 };
 
@@ -56,6 +58,11 @@ function candidateSeasonTitles(
   if (countryHint === "england" || clubDisplayName.endsWith("United") || /\bF\.?C\.?\b/i.test(club)) {
     out.add(`${y} ${club} F.C. season`);
     out.add(`${y} ${club.replace(/\s+FC$/i, "")} F.C. season`);
+  }
+  if (countryHint === "spain" || /\b(CF|FC|UD|SD|CD)\b/i.test(club)) {
+    if (!/\bCF\b/i.test(club)) out.add(`${y} ${club} CF season`);
+    if (!/\bFC\b/i.test(club)) out.add(`${y} ${club} FC season`);
+    out.add(`${y} ${club.replace(/\s+CF$/i, "")} season`);
   }
   out.add(`${y} ${club} season`);
   out.add(`${y} FC ${club.replace(/^FC\s+/i, "")} season`);
@@ -162,11 +169,13 @@ export async function resolveClubSeasonArticle(options: {
     /* no list page */
   }
 
-  for (const candidate of candidateSeasonTitles(
+  const candidates = candidateSeasonTitles(
     seasonLabel,
     clubDisplayName,
     options.competitionCountry,
-  )) {
+  );
+  report.candidateTitlesTried = candidates;
+  for (const candidate of candidates) {
     const pinCheck = validateClubSeasonPinTitle(candidate, seasonLabel, clubDisplayName);
     if (!pinCheck.valid) continue;
     if (await titleLikelyExists(candidate)) {
@@ -181,6 +190,7 @@ export async function resolveClubSeasonArticle(options: {
 
   const y = seasonYearToken(seasonLabel);
   const searchQ = `${y} ${clubDisplayName} season`;
+  report.searchQueryTried = searchQ;
   try {
     const { fetchJson } = await import("../util/http.js");
     const API = "https://en.wikipedia.org/w/api.php";

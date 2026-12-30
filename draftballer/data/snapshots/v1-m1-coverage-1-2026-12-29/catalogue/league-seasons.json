@@ -15,8 +15,8 @@
     "resultsClubCount": 20,
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
-    "finalTableMatchesSource": false,
-    "finalTableNotes": "Ud Almeria (Spain) vs Almería: computed 32p 35-64, wiki 29p 35-64",
+    "finalTableMatchesSource": true,
+    "finalTableNotes": "Ud Almeria (Spain): applied 3p deduction (computed 32p → 29p, wiki 29p)",
     "notes": "Only 15/20 club-seasons met the 90% playing-time + results gate (20 ingested, 20 mapped / 20 in results)."
   },
   {
@@ -33,10 +33,10 @@
     "actualMatchCount": 420,
     "matchCountValid": true,
     "resultsClubCount": 21,
-    "clubsMappedCount": 15,
+    "clubsMappedCount": 21,
     "clubsIngestedCount": 13,
     "finalTableMatchesSource": true,
-    "notes": "Only 6/21 club-seasons met the 90% playing-time + results gate (13 ingested, 15 mapped / 21 in results)."
+    "notes": "Only 6/21 club-seasons met the 90% playing-time + results gate (13 ingested, 21 mapped / 21 in results)."
   },
   {
     "leagueSeasonId": "esp-la-liga-2008-09",
@@ -52,10 +52,10 @@
     "actualMatchCount": 380,
     "matchCountValid": true,
     "resultsClubCount": 20,
-    "clubsMappedCount": 11,
+    "clubsMappedCount": 20,
     "clubsIngestedCount": 10,
     "finalTableMatchesSource": true,
-    "notes": "Only 6/20 club-seasons met the 90% playing-time + results gate (10 ingested, 11 mapped / 20 in results)."
+    "notes": "Only 6/20 club-seasons met the 90% playing-time + results gate (10 ingested, 20 mapped / 20 in results)."
   },
   {
     "leagueSeasonId": "eng-premier-league-1998-99",
@@ -109,9 +109,9 @@
     "actualMatchCount": 380,
     "matchCountValid": true,
     "resultsClubCount": 20,
-    "clubsMappedCount": 12,
+    "clubsMappedCount": 20,
     "clubsIngestedCount": 12,
     "finalTableMatchesSource": true,
-    "notes": "Only 3/20 club-seasons met the 90% playing-time + results gate (12 ingested, 12 mapped / 20 in results)."
+    "notes": "Only 3/20 club-seasons met the 90% playing-time + results gate (12 ingested, 20 mapped / 20 in results)."
   }
 ]

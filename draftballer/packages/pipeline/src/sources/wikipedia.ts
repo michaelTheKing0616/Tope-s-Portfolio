@@ -765,6 +765,99 @@ function tableShouldBeParsedAsSquad(
   return isSquadStatisticsCaption(caption);
 }
 
+function tableLooksLikeGoalOrAppsRanking(
+  $: cheerio.CheerioAPI,
+  table: cheerio.Cheerio<Element>,
+): "goals" | null {
+  if (tableIsSquadListOrStats($, table)) return null;
+  let headers: string[] = [];
+  table.find("tr").each((__, tr) => {
+    const row = headerTexts($, $(tr));
+    const joined = row.join(" ");
+    if (!/\b(rank|#)\b/i.test(joined) || !/\bplayer\b/i.test(joined)) return;
+    if (!/la liga|premier league|serie a|bundes|copa|total|uefa|champions/i.test(joined)) return;
+    if (row.some((h) => h.includes("app") || h.includes("appear"))) return;
+    if (row.some((h) => /^no\.?$/.test(h) || h === "pos" || h === "position")) return;
+    headers = row;
+    return false;
+  });
+  if (!headers.length) return null;
+  return "goals";
+}
+
+function tableIsSquadListOrStats($: cheerio.CheerioAPI, table: cheerio.Cheerio<Element>): boolean {
+  let sawSquadShape = false;
+  table.find("tr").each((__, tr) => {
+    const headers = headerTexts($, $(tr));
+    if (
+      headers.some((h) => /^no\.?$/.test(h)) &&
+      headers.some((h) => h === "pos" || h.includes("position")) &&
+      headers.some((h) => h.includes("player") || h === "name")
+    ) {
+      sawSquadShape = true;
+      return false;
+    }
+  });
+  return sawSquadShape || tableShouldBeParsedAsSquad($, table);
+}
+
+function absorbGoalRankingTable(
+  $: cheerio.CheerioAPI,
+  table: cheerio.Cheerio<Element>,
+  stats: Map<string, { appearances?: number; goals?: number; starts?: number }>,
+): void {
+  let nameIdx = -1;
+  let totalIdx = -1;
+  table.find("tr").each((__, tr) => {
+    const headers = headerTexts($, $(tr));
+    if (!/\b(rank|#)\b/i.test(headers.join(" "))) return;
+    nameIdx = headerIndex(headers, "player", "name");
+    totalIdx = headers.findIndex((h) => /^total$/i.test(h));
+    if (nameIdx >= 0 && totalIdx >= 0) return false;
+  });
+  if (nameIdx < 0 || totalIdx < 0) return;
+
+  table.find("tr").each((__, tr) => {
+    const $tr = $(tr);
+    const cells = $tr.find("td, th[scope='row']");
+    if (!cells.filter("td").length && !$tr.find('th[scope="row"]').length) return;
+    const cellTexts = extractRowCellTexts($, $tr, table);
+    const nameCell =
+      $tr.find('th[scope="row"]').length && nameIdx === 0
+        ? $tr.find("td").eq(Math.max(0, nameIdx - 1))
+        : $tr.find("td, th[scope='row']").eq(nameIdx);
+    const fromRow = playerNameFromDataRow($, $tr);
+    const picked = fromRow.displayName
+      ? fromRow
+      : wikiPlayerTitleFromCell($, nameCell.length ? nameCell : $(cells[0]!));
+    const { displayName, wikipediaPlayerTitle } = picked;
+    if (!displayName || !isPlausiblePlayerName(displayName)) return;
+    const raw = cellTexts[totalIdx] ?? "";
+    const goals = parseGoalsStat(raw);
+    if (goals === undefined) return;
+    const keys = new Set<string>();
+    if (wikipediaPlayerTitle) keys.add(accentFold(wikipediaPlayerTitle));
+    keys.add(accentFold(displayName));
+    for (const k of keys) {
+      const prev = stats.get(k) ?? {};
+      stats.set(k, {
+        appearances: prev.appearances,
+        goals: preferMergedStatSimple(prev.goals, goals),
+        starts: prev.starts,
+      });
+    }
+  });
+}
+
+function preferMergedStatSimple(
+  current: number | undefined,
+  incoming: number | undefined,
+): number | undefined {
+  if (incoming === undefined) return current;
+  if (current === undefined) return incoming;
+  return Math.max(current, incoming);
+}
+
 function absorbStatsTable(
   $: cheerio.CheerioAPI,
   table: cheerio.Cheerio<Element>,
@@ -833,6 +926,10 @@ function parseSquadStatsMap(html: string): Map<string, { appearances?: number; g
   const $page = cheerio.load(html);
   $page("table.wikitable").each((_, table) => {
     const $table = $page(table);
+    if (tableLooksLikeGoalOrAppsRanking($page, $table)) {
+      absorbGoalRankingTable($page, $table, stats);
+      return;
+    }
     let ok = false;
     const trs = $table.find("tr").toArray();
     for (let i = 0; i < trs.length; i++) {
@@ -849,13 +946,33 @@ function parseSquadStatsMap(html: string): Map<string, { appearances?: number; g
     }
     if (ok) absorbStatsTable($page, $table, stats);
   });
-  if (stats.size) return stats;
+  if (!stats.size) {
+    const anchorIdx = html.search(
+      /id="(Squad_stats|Squad_statistics|Appearances_and_goals|Appearances)"/i,
+    );
+    if (anchorIdx >= 0) {
+      const slice = html.slice(anchorIdx, anchorIdx + 120_000);
+      const $ = cheerio.load(slice);
+      $("table.wikitable").each((_, table) => absorbStatsTable($, $(table), stats));
+    }
+  }
 
-  const anchorIdx = html.search(/id="(Squad_stats|Squad_statistics|Appearances)"/i);
-  if (anchorIdx < 0) return stats;
-  const slice = html.slice(anchorIdx, anchorIdx + 120_000);
-  const $ = cheerio.load(slice);
-  $("table.wikitable").each((_, table) => absorbStatsTable($, $(table), stats));
+  for (const heading of $page("h2, h3").toArray()) {
+    const title = $page(heading).text().replace(/\s*\[.*?\]\s*/g, "").trim();
+    if (!/^top scorers?$/i.test(title)) continue;
+    let el = $page(heading).next();
+    for (let depth = 0; depth < 12 && el.length; depth++) {
+      if (el.is("table.wikitable")) {
+        if (tableLooksLikeGoalOrAppsRanking($page, el)) {
+          absorbGoalRankingTable($page, el, stats);
+        }
+        break;
+      }
+      if (el.is("h2, h3")) break;
+      el = el.next();
+    }
+  }
+
   return stats;
 }
 

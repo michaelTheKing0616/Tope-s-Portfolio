@@ -184,6 +184,9 @@ export async function runPipeline(options?: {
   const wikiTitlesForQid: string[] = [];
 
   for (const cs of clubSeasonsToIngest) {
+    if (!cs.wikipediaSeasonTitle?.trim()) {
+      continue;
+    }
     const locked = wikipediaLockForClubSeason(
       sourcesLock,
       cs.clubSeasonId,
@@ -332,7 +335,9 @@ export async function runPipeline(options?: {
       notes:
         [
           playingTime === "missing"
-            ? "Wikipedia season page had squad list without per-season apps/goals for many rows."
+            ? /\bappearances\b/i.test(html) || /\btop scorers\b/i.test(html)
+              ? "Squad listed on season page but playing-time stats did not reach 90% coverage."
+              : "No per-season appearances or goals table on English Wikipedia season page (roster-only layout)."
             : undefined,
           cs.leagueSeasonId
             ? `statsIncomplete ${statsIncompleteBeforeCaps}→${statsIncompleteAfterCaps} after caps (league Pld ${leagueMatchesPlayed ?? "?"})`
@@ -370,6 +375,47 @@ export async function runPipeline(options?: {
         wikipediaRevisionId: meta.revisionId,
         wikipediaPageUrl: meta.pageUrl,
       });
+    }
+  }
+
+  if (m1Config) {
+    const catalogueIds = new Set(catalogue.map((c) => c.clubSeasonId));
+    for (const ls of m1Config.leagueSeasons) {
+      for (const c of ls.clubs) {
+        if (!c.clubSeasonId || catalogueIds.has(c.clubSeasonId) || c.wikipediaSeasonTitle?.trim()) {
+          continue;
+        }
+        const mapRow = m1ResultsClubMap?.[ls.leagueSeasonId]?.[c.schochasticsIdent ?? ""];
+        catalogue.push({
+          clubSeasonId: c.clubSeasonId,
+          clubDisplayName: c.clubDisplayName,
+          seasonLabel: c.seasonLabel,
+          leagueId: c.leagueId,
+          leagueDisplayName: c.leagueDisplayName,
+          divisionTier: c.divisionTier,
+          inInitialCuratedPool: false,
+          leagueSeasonId: ls.leagueSeasonId,
+          schochasticsIdent: c.schochasticsIdent,
+          squadCount: 0,
+          completeness: {
+            squad: "missing",
+            playingTime: "missing",
+            results: "complete",
+            lineup: "missing",
+          },
+          coverage: {
+            eligible: false,
+            appearanceCoverageRate: 0,
+            playersWithPlayingTime: 0,
+            playersInSquad: 0,
+            leagueResultsJoined: Boolean(
+              loadLeagueResultsFixture(ls.leagueSeasonId)?.matches.length,
+            ),
+          },
+          notes: c.mappingNotes ?? (mapRow as { mappingNotes?: string })?.mappingNotes ?? "No English season article.",
+        } as ClubSeasonCatalogueEntry & { schochasticsIdent?: string });
+        catalogueIds.add(c.clubSeasonId);
+      }
     }
   }
 
@@ -600,18 +646,47 @@ export async function runPipeline(options?: {
       );
       for (const ident of teamIdents) {
         if (catalogueIdents.has(ident)) continue;
-        const mapRow = m1ResultsClubMap?.[ls.leagueSeasonId]?.[ident];
+        const mapRow = m1ResultsClubMap?.[ls.leagueSeasonId]?.[ident] as
+          | { clubSeasonId?: string; mappingNotes?: string; noEnglishSeasonArticle?: boolean }
+          | undefined;
+        if (!mapRow?.clubSeasonId) {
+          catalogue.push({
+            clubSeasonId: `unmapped-${ident.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`,
+            clubDisplayName: ident.replace(/\s*\([^)]+\)\s*$/, "").trim(),
+            seasonLabel: ls.seasonLabel,
+            leagueId: ls.leagueId,
+            leagueDisplayName: ls.leagueDisplayName,
+            divisionTier: 1,
+            wikipediaSeasonTitle: "",
+            inInitialCuratedPool: false,
+            leagueSeasonId: ls.leagueSeasonId,
+            squadCount: 0,
+            completeness: {
+              squad: "missing",
+              playingTime: "missing",
+              results: "complete",
+              lineup: "missing",
+            },
+            coverage: {
+              eligible: false,
+              appearanceCoverageRate: 0,
+              playersWithPlayingTime: 0,
+              playersInSquad: 0,
+              leagueResultsJoined: Boolean(bundle && matchCount > 0),
+            },
+            notes: "Missing from m1-results-club-map.",
+            schochasticsIdent: ident,
+          } as ClubSeasonCatalogueEntry & { schochasticsIdent?: string });
+          continue;
+        }
         catalogue.push({
-          clubSeasonId:
-            mapRow && "clubSeasonId" in mapRow
-              ? String((mapRow as { clubSeasonId: string }).clubSeasonId)
-              : `unmapped-${ident.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`,
+          clubSeasonId: mapRow.clubSeasonId,
           clubDisplayName: ident.replace(/\s*\([^)]+\)\s*$/, "").trim(),
           seasonLabel: ls.seasonLabel,
           leagueId: ls.leagueId,
           leagueDisplayName: ls.leagueDisplayName,
           divisionTier: 1,
-          wikipediaSeasonTitle: mapRow ? "" : "",
+          wikipediaSeasonTitle: "",
           inInitialCuratedPool: false,
           leagueSeasonId: ls.leagueSeasonId,
           squadCount: 0,
@@ -628,7 +703,11 @@ export async function runPipeline(options?: {
             playersInSquad: 0,
             leagueResultsJoined: Boolean(bundle && matchCount > 0),
           },
-          notes: mapRow ? "Mapped but not ingested." : "No Wikipedia season article resolved.",
+          notes:
+            mapRow.mappingNotes ??
+            (mapRow.noEnglishSeasonArticle
+              ? "No English Wikipedia club-season article."
+              : "Mapped but not ingested."),
           schochasticsIdent: ident,
         } as ClubSeasonCatalogueEntry & { schochasticsIdent?: string });
       }

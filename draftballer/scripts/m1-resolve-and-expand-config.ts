@@ -117,41 +117,73 @@ async function main() {
         } catch {
           /* keep */
         }
+        let ingested = false;
         try {
           const clubPage = await fetchWikipediaHtml(title, undefined, { pinId: clubSeasonId });
-          const pageCheck = validateClubSeasonPinTitle(clubPage.meta.title, ls.seasonLabel, wikiClubTitle);
+          let pageCheck = validateClubSeasonPinTitle(
+            clubPage.meta.title,
+            ls.seasonLabel,
+            wikiClubTitle,
+          );
+          let pageToStore = clubPage;
           if (!pageCheck.valid) {
             mappingReport.push({
               leagueSeasonId: ls.leagueSeasonId,
               schochasticsIdent: ident,
               pinRejected: pageCheck.reasons,
             });
-            continue;
+            const fallback = await resolveClubSeasonArticle({
+              schochasticsIdent: ident,
+              seasonLabel: ls.seasonLabel,
+              leagueSeasonId: ls.leagueSeasonId,
+              competitionCountry: ls.competitionCountry,
+            });
+            Object.assign(report, fallback);
+            if (fallback.resolved) {
+              let fbTitle = fallback.resolved.wikipediaSeasonTitle;
+              try {
+                fbTitle = await resolveWikipediaTitle(fbTitle);
+              } catch {
+                /* keep */
+              }
+              pageToStore = await fetchWikipediaHtml(fbTitle, undefined, { pinId: clubSeasonId });
+              pageCheck = validateClubSeasonPinTitle(
+                pageToStore.meta.title,
+                ls.seasonLabel,
+                wikiClubTitle,
+              );
+              report.resolved = pageCheck.valid ? fallback.resolved : undefined;
+            } else {
+              report.resolved = undefined;
+            }
           }
-          writePinnedWikipediaParse(clubSeasonId, clubPage);
-          ls.clubs.push({
-            clubSeasonId,
-            clubDisplayName: display,
-            seasonLabel: ls.seasonLabel,
-            leagueId: ls.leagueId,
-            leagueDisplayName: ls.leagueDisplayName,
-            divisionTier: 1,
-            leagueSeasonId: ls.leagueSeasonId,
-            wikipediaSeasonTitle: clubPage.meta.title,
-            schochasticsIdent: ident,
-            mappingSource: report.resolved.source,
-            articleExists: report.resolved.articleExists,
-          });
-          byLeague[ls.leagueSeasonId][ident] = {
-            schochasticsIdent: ident,
-            clubDisplayName: display,
-            wikipediaSeasonTitle: clubPage.meta.title,
-            wikipediaClubTitle: wikiClubTitle,
-            wikipediaFinalTableLabel:
-              alias?.wikipediaFinalTableLabel ?? wikiClubTitle,
-            clubSeasonId,
-            mappingSource: report.resolved.source,
-          };
+          if (report.resolved && pageCheck.valid) {
+            writePinnedWikipediaParse(clubSeasonId, pageToStore);
+            ls.clubs.push({
+              clubSeasonId,
+              clubDisplayName: display,
+              seasonLabel: ls.seasonLabel,
+              leagueId: ls.leagueId,
+              leagueDisplayName: ls.leagueDisplayName,
+              divisionTier: 1,
+              leagueSeasonId: ls.leagueSeasonId,
+              wikipediaSeasonTitle: pageToStore.meta.title,
+              schochasticsIdent: ident,
+              mappingSource: report.resolved.source,
+              articleExists: report.resolved.articleExists,
+            });
+            byLeague[ls.leagueSeasonId][ident] = {
+              schochasticsIdent: ident,
+              clubDisplayName: display,
+              wikipediaSeasonTitle: pageToStore.meta.title,
+              wikipediaClubTitle: wikiClubTitle,
+              wikipediaFinalTableLabel:
+                alias?.wikipediaFinalTableLabel ?? wikiClubTitle,
+              clubSeasonId,
+              mappingSource: report.resolved.source,
+            };
+            ingested = true;
+          }
         } catch (e) {
           mappingReport.push({
             leagueSeasonId: ls.leagueSeasonId,
@@ -159,9 +191,25 @@ async function main() {
             fetchFailed: String(e),
             resolvedTitle: title,
           });
+          report.resolved = undefined;
         }
-      } else {
+        if (ingested) continue;
+      }
+      if (!report.resolved) {
+        const unresolvedNote = [
+          "No English Wikipedia club-season article.",
+          report.searchQueryTried ? `search: ${report.searchQueryTried}` : "",
+          report.searchHits?.length
+            ? `hits: ${report.searchHits.slice(0, 6).join("; ")}`
+            : "search: no hits",
+          report.candidateTitlesTried?.length
+            ? `candidates tried: ${report.candidateTitlesTried.slice(0, 4).join("; ")}…`
+            : "",
+        ]
+          .filter(Boolean)
+          .join(" ");
         ls.clubs.push({
+          clubSeasonId,
           clubDisplayName: display,
           seasonLabel: ls.seasonLabel,
           leagueId: ls.leagueId,
@@ -169,8 +217,29 @@ async function main() {
           divisionTier: 1,
           leagueSeasonId: ls.leagueSeasonId,
           schochasticsIdent: ident,
-          mappingNotes: report.notes,
-          articleExists: Boolean(report.searchHits?.length),
+          mappingNotes: unresolvedNote,
+          articleExists: false,
+        });
+        byLeague[ls.leagueSeasonId][ident] = {
+          schochasticsIdent: ident,
+          clubDisplayName: display,
+          clubSeasonId,
+          wikipediaClubTitle: wikiClubTitle,
+          wikipediaFinalTableLabel:
+            alias?.wikipediaFinalTableLabel ?? wikiClubTitle,
+          noEnglishSeasonArticle: true,
+          searchQueryTried: report.searchQueryTried,
+          searchHits: report.searchHits ?? [],
+          candidateTitlesTried: report.candidateTitlesTried ?? [],
+          mappingNotes: unresolvedNote,
+        };
+        mappingReport.push({
+          leagueSeasonId: ls.leagueSeasonId,
+          schochasticsIdent: ident,
+          unresolved: true,
+          searchQueryTried: report.searchQueryTried,
+          searchHits: report.searchHits,
+          candidateTitlesTried: report.candidateTitlesTried,
         });
       }
     }

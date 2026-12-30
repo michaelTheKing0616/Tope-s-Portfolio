@@ -20,7 +20,7 @@ export type ParsedLeagueTableRow = {
 
 export function cleanFinalTableTeamLabel(raw: string): string {
   return raw
-    .replace(/\[[a-z]\]/gi, "")
+    .replace(/\[[a-z\d]+\]/gi, "")
     .replace(/\s*\([^)]*\)\s*/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -169,12 +169,26 @@ export function parseLeagueTablePointDeductions(html: string): Map<string, numbe
 
   const deductions = new Map<string, number>();
   const applyNote = (teamLabel: string, noteText: string) => {
-    const dm = noteText.match(/(\d+)\s*points?\s*(?:deducted|deduction)/i);
+    const dm =
+      noteText.match(/(\d+)\s*points?\s*(?:deducted|deduction|dock)/i) ??
+      noteText.match(/(?:dock(?:ed)?|deduct(?:ed)?)\s+(\d+)\s*points?/i);
     if (dm) {
+      const pts = parseInt(dm[1]!, 10);
       const key = normalizeFinalTableTeamKey(teamLabel);
-      deductions.set(key, (deductions.get(key) ?? 0) + parseInt(dm[1]!, 10));
+      deductions.set(key, (deductions.get(key) ?? 0) + pts);
     }
   };
+
+  $("[id^='cite_note-']").each((_, el) => {
+    const text = $(el).text().replace(/\s+/g, " ").trim();
+    const docked = text.match(/^([^.;]+?)\s+was\s+dock(?:ed)?\s+(\d+)\s*points?/i);
+    if (docked) {
+      const team = cleanFinalTableTeamLabel(docked[1]!);
+      const pts = parseInt(docked[2]!, 10);
+      const key = normalizeFinalTableTeamKey(team);
+      deductions.set(key, (deductions.get(key) ?? 0) + pts);
+    }
+  });
 
   $("table.wikitable tr").each((_, tr) => {
     const label = teamLabelFromRow($, $(tr));
