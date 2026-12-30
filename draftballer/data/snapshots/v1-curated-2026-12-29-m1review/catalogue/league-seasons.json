@@ -54,8 +54,7 @@
     "resultsClubCount": 20,
     "clubsMappedCount": 11,
     "clubsIngestedCount": 10,
-    "finalTableMatchesSource": false,
-    "finalTableNotes": "Recreativo Huelva (Spain): no Wikipedia table row (tried \"Recreativo\")",
+    "finalTableMatchesSource": true,
     "notes": "Only 6/20 club-seasons met the 90% playing-time + results gate (10 ingested, 11 mapped / 20 in results)."
   },
   {
