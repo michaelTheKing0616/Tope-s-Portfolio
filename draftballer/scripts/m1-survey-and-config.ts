@@ -36,17 +36,89 @@ type Candidate = {
   seasonEnd: string;
 };
 
-const CANDIDATES: Candidate[] = [
-  {
-    leagueSeasonId: "eng-first-division-1987-88",
-    leagueId: "eng-first-division",
-    leagueDisplayName: "First Division",
-    seasonLabel: "1987–88",
-    wikipediaLeagueSeasonTitle: "1987–88 Football League",
+function plSeason(
+  startYear: number,
+  wikiTitle: string,
+  seasonEndYear?: number,
+): Candidate {
+  const endY = seasonEndYear ?? startYear + 1;
+  const label = `${startYear}–${String(endY).slice(-2)}`;
+  return {
+    leagueSeasonId: `eng-premier-league-${startYear}-${String(endY).slice(-2)}`,
+    leagueId: "eng-premier-league",
+    leagueDisplayName: "Premier League",
+    seasonLabel: label,
+    wikipediaLeagueSeasonTitle: wikiTitle,
     competitionCountry: "england",
-    seasonStart: "1987-08-01",
-    seasonEnd: "1988-05-31",
-  },
+    seasonStart: `${startYear}-08-01`,
+    seasonEnd: `${endY}-05-31`,
+  };
+}
+
+function laLigaSeason(startYear: number, endY?: number): Candidate {
+  const ey = endY ?? startYear + 1;
+  const label = `${startYear}–${String(ey).slice(-2)}`;
+  return {
+    leagueSeasonId: `esp-la-liga-${startYear}-${String(ey).slice(-2)}`,
+    leagueId: "esp-la-liga",
+    leagueDisplayName: "La Liga",
+    seasonLabel: label,
+    wikipediaLeagueSeasonTitle: `${label} La Liga`,
+    competitionCountry: "spain",
+    seasonStart: `${startYear}-08-01`,
+    seasonEnd: `${ey}-06-30`,
+  };
+}
+
+function bundesligaSeason(startYear: number): Candidate {
+  const label = `${startYear}–${String(startYear + 1).slice(-2)}`;
+  return {
+    leagueSeasonId: `de-bundesliga-${startYear}-${String(startYear + 1).slice(-2)}`,
+    leagueId: "de-bundesliga",
+    leagueDisplayName: "Bundesliga",
+    seasonLabel: label,
+    wikipediaLeagueSeasonTitle: `${label} Bundesliga`,
+    competitionCountry: "germany",
+    seasonStart: `${startYear}-08-01`,
+    seasonEnd: `${startYear + 1}-05-31`,
+  };
+}
+
+function serieASeason(startYear: number): Candidate {
+  const label = `${startYear}–${String(startYear + 1).slice(-2)}`;
+  return {
+    leagueSeasonId: `it-serie-a-${startYear}-${String(startYear + 1).slice(-2)}`,
+    leagueId: "it-serie-a",
+    leagueDisplayName: "Serie A",
+    seasonLabel: label,
+    wikipediaLeagueSeasonTitle: `${label} Serie A`,
+    competitionCountry: "italy",
+    seasonStart: `${startYear}-08-01`,
+    seasonEnd: `${startYear + 1}-06-30`,
+  };
+}
+
+function ligue1Season(startYear: number, wikiSuffix = "Ligue 1"): Candidate {
+  const label = `${startYear}–${String(startYear + 1).slice(-2)}`;
+  const wiki =
+    startYear < 2002
+      ? `${label} French Division 1`
+      : startYear === 2002
+        ? "2002–03 French Division 1"
+        : `${label} ${wikiSuffix}`;
+  return {
+    leagueSeasonId: `fra-ligue-1-${startYear}-${String(startYear + 1).slice(-2)}`,
+    leagueId: "fra-ligue-1",
+    leagueDisplayName: "Ligue 1",
+    seasonLabel: label,
+    wikipediaLeagueSeasonTitle: wiki,
+    competitionCountry: "france",
+    seasonStart: `${startYear}-08-01`,
+    seasonEnd: `${startYear + 1}-05-31`,
+  };
+}
+
+const CANDIDATES: Candidate[] = [
   {
     leagueSeasonId: "eng-premier-league-1998-99",
     leagueId: "eng-premier-league",
@@ -76,16 +148,6 @@ const CANDIDATES: Candidate[] = [
     competitionCountry: "england",
     seasonStart: "2014-08-01",
     seasonEnd: "2015-05-31",
-  },
-  {
-    leagueSeasonId: "esp-la-liga-1998-99",
-    leagueId: "esp-la-liga",
-    leagueDisplayName: "La Liga",
-    seasonLabel: "1998–99",
-    wikipediaLeagueSeasonTitle: "1998–99 La Liga",
-    competitionCountry: "spain",
-    seasonStart: "1998-08-01",
-    seasonEnd: "1999-06-30",
   },
   {
     leagueSeasonId: "esp-la-liga-2008-09",
@@ -167,7 +229,27 @@ const CANDIDATES: Candidate[] = [
     seasonStart: "1999-08-01",
     seasonEnd: "2000-05-31",
   },
+  ...[2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022].map(
+    (y) => (y === 2014 ? plSeason(2014, "2014–15 Premier League") : plSeason(y, y >= 2016 ? `${y}–${String(y + 1).slice(-2)} Premier League` : `${y}–${String(y + 1).slice(-2)} FA Premier League`)),
+  ),
+  ...[2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022].map(
+    laLigaSeason,
+  ),
+  ...[2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022].map(
+    bundesligaSeason,
+  ),
+  ...[2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022].map(
+    serieASeason,
+  ),
+  ...[2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022].map(
+    (y) => ligue1Season(y),
+  ),
 ];
+
+const MUST_INCLUDE_SEASONS = [
+  "esp-la-liga-2014-15",
+  "eng-premier-league-2015-16",
+] as const;
 
 function loadParquetTeams(
   competition: string,
@@ -308,11 +390,42 @@ async function main() {
     }
   }
   const linkOk = linkSurvey.filter((s) => s.matchCountOk);
+  const linkRanked = [...linkOk].sort(
+    (a, b) =>
+      b.mappedClubs / Math.max(b.clubCount, 1) - a.mappedClubs / Math.max(a.clubCount, 1) ||
+      b.mappedClubs - a.mappedClubs,
+  );
+  const ingestIds = new Set<string>(MUST_INCLUDE_SEASONS);
+  for (const s of linkRanked) {
+    if (ingestIds.size >= 36) break;
+    ingestIds.add(s.leagueSeasonId);
+  }
+  for (const id of [
+    "eng-premier-league-1998-99",
+    "eng-premier-league-2003-04",
+    "esp-la-liga-2008-09",
+    "esp-la-liga-2015-16",
+  ]) {
+    ingestIds.add(id);
+  }
 
   const survey: unknown[] = [];
   for (const base of linkOk) {
+    if (!ingestIds.has(base.leagueSeasonId)) continue;
     console.error(`Squad ingest ${base.leagueSeasonId}...`);
     survey.push(await ingestSquadsForSeason(base));
+  }
+  for (const base of linkOk) {
+    if (ingestIds.has(base.leagueSeasonId)) continue;
+    survey.push({
+      ...base,
+      eligibleClubs: 0,
+      clubs: base.teams.map((ident) => ({
+        schochasticsIdent: ident,
+        surveySkipped: true,
+        surveyLinkOnly: true,
+      })),
+    });
   }
 
   type SquadRow = Awaited<ReturnType<typeof ingestSquadsForSeason>>;
@@ -322,20 +435,36 @@ async function main() {
     (a, b) => eligibleScore(b) - eligibleScore(a) || b.mappedClubs - a.mappedClubs,
   );
 
-  const decadeTargets = new Set<number>();
+  const byId = new Map(squadRanked.map((s) => [s.leagueSeasonId, s]));
   const prePick: SquadRow[] = [];
-  for (const s of squadRanked) {
-    const d = decadeOf(s.seasonLabel);
-    if (!decadeTargets.has(d) && prePick.length < 6) {
-      prePick.push(s);
-      decadeTargets.add(d);
+  const pickedIds = new Set<string>();
+  for (const id of MUST_INCLUDE_SEASONS) {
+    const row = byId.get(id);
+    if (row && !pickedIds.has(id)) {
+      prePick.push(row);
+      pickedIds.add(id);
     }
+  }
+  const decadeTargets = new Set(prePick.map((s) => decadeOf(s.seasonLabel)));
+  const leagueTargets = new Set(prePick.map((s) => (s as Candidate).leagueId));
+  for (const s of squadRanked) {
+    if (prePick.length >= 6) break;
+    if (pickedIds.has(s.leagueSeasonId)) continue;
+    const d = decadeOf(s.seasonLabel);
+    const leagueId = (s as Candidate).leagueId;
+  const needDecade = decadeTargets.size < 3 && !decadeTargets.has(d);
+  const needLeague = leagueTargets.size < 3 && !leagueTargets.has(leagueId);
+  if (!needDecade && !needLeague && prePick.length >= 3) continue;
+    prePick.push(s);
+    pickedIds.add(s.leagueSeasonId);
+    decadeTargets.add(d);
+    leagueTargets.add(leagueId);
   }
   for (const s of squadRanked) {
     if (prePick.length >= 6) break;
-    if (prePick.some((p) => p.leagueSeasonId === s.leagueSeasonId)) continue;
+    if (pickedIds.has(s.leagueSeasonId)) continue;
     prePick.push(s);
-    decadeTargets.add(decadeOf(s.seasonLabel));
+    pickedIds.add(s.leagueSeasonId);
   }
   const pickedSurvey = prePick;
   fs.writeFileSync(

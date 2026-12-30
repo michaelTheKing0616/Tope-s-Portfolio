@@ -58,10 +58,18 @@ function normalizeHeaderLabel(text: string): string {
     .toLowerCase();
 }
 
+function isNoiseHeaderLabel(text: string): boolean {
+  const t = text.trim();
+  if (!t) return true;
+  if (t.includes("{") || t.includes("mw-parser-output") || t.includes(".tooltip")) return true;
+  return t.length > 64;
+}
+
 function metricFromHeader(label: string): StatMetric {
   if (/\b(app|appear)/.test(label)) return "apps";
   if (/\b(goal|gls)/.test(label)) return "goals";
   if (/\b(sts|start)/.test(label)) return "starts";
+  if (/\bsub\b/.test(label)) return "apps";
   if (/\b(discipline|book|card)/.test(label)) return "discipline";
   return "other";
 }
@@ -78,6 +86,8 @@ export function buildColumnDescriptors(
 ): ColumnDescriptor[] | null {
   const headerRows: Cheerio<Element>[] = [];
   let sawDataRow = false;
+  const ROLE_SECTION_ROW =
+    /^(goalkeepers?|defenders?|midfielders?|forwards?|players|management|other players)$/i;
   table.find("tr").each((__, tr) => {
     if (sawDataRow) return false;
     const cells = $(tr).find("th,td");
@@ -85,6 +95,13 @@ export function buildColumnDescriptors(
     if (hasTd) {
       sawDataRow = true;
       return false;
+    }
+    if (cells.length === 1) {
+      const lone = normalizeHeaderLabel(cells.first().text());
+      if (ROLE_SECTION_ROW.test(lone)) {
+        sawDataRow = true;
+        return false;
+      }
     }
     if (cells.length) headerRows.push($(tr));
   });
@@ -103,7 +120,8 @@ export function buildColumnDescriptors(
         rowSpanRemain.delete(`${r},${col}`);
         col++;
       }
-      const text = normalizeHeaderLabel($cell.text());
+      let text = normalizeHeaderLabel($cell.text());
+      if (isNoiseHeaderLabel($cell.text())) text = "";
       const colspan = parseInt($cell.attr("colspan") ?? "1", 10) || 1;
       const rowspan = parseInt($cell.attr("rowspan") ?? "1", 10) || 1;
       for (let c = 0; c < colspan; c++) {
@@ -322,6 +340,11 @@ export function sumCompetitionColumns(
   return stats;
 }
 
+function looksLikePositionCode(text: string): boolean {
+  const t = text.trim();
+  return /^(GK|DF|DFB|CB|LB|RB|WB|MF|CM|DM|AM|FW|CF|ST|LW|RW|F|D|M|G|A)$/i.test(t);
+}
+
 export function identityColumnCountFromTable($: CheerioAPI, table: Cheerio<Element>): number {
   const row1 = table.find("tr").first();
   let count = 0;
@@ -332,6 +355,23 @@ export function identityColumnCountFromTable($: CheerioAPI, table: Cheerio<Eleme
       count++;
     }
   });
+  if (count >= 2) return count;
+  let dataRow: Element | undefined;
+  table.find("tr").each((__, tr) => {
+    if (dataRow) return false;
+    const cells = $(tr).find("td");
+    if (cells.length >= 3 && $(tr).find('a[href*="/wiki/"]').length > 0) dataRow = tr;
+  });
+  if (dataRow) {
+    const cells = $(dataRow).find("td");
+    if (cells.length >= 2) {
+      const first = $(cells[0]!).text().trim();
+      const second = $(cells[1]!).text().trim();
+      if (looksLikePositionCode(first) && second.length > 1) {
+        return 2;
+      }
+    }
+  }
   return count || 3;
 }
 
@@ -365,6 +405,9 @@ export function statsFromRowByDescriptors(
         entry.substituteAppearances =
           (entry.substituteAppearances ?? 0) + (parsed.substituteAppearances ?? 0);
       }
+    } else if (desc.metric === "starts") {
+      const n = parseGoalsStat(raw);
+      if (n !== undefined) entry.appearances = (entry.appearances ?? 0) + n;
     } else if (desc.metric === "goals") {
       const g = parseGoalsStat(raw);
       if (g !== undefined) entry.goals = (entry.goals ?? 0) + g;

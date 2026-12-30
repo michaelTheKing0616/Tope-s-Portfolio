@@ -1,4 +1,5 @@
 {
+  "note": "auto-refreshed",
   "rows": [
     {
       "displayName": "Alen Stevanović",
@@ -46,11 +47,11 @@
         "DF"
       ],
       "nationality": "Romania",
-      "shirtNumber": 26,
+      "shirtNumber": null,
       "appearances": null,
-      "goals": 1,
+      "goals": null,
       "starts": null,
-      "statsIncomplete": false
+      "statsIncomplete": true
     },
     {
       "displayName": "David Suazo",
@@ -86,7 +87,7 @@
       ],
       "nationality": "Serbia",
       "shirtNumber": 5,
-      "appearances": 5,
+      "appearances": 42,
       "goals": 5,
       "starts": null,
       "statsIncomplete": false
@@ -112,8 +113,8 @@
       ],
       "nationality": "Argentina",
       "shirtNumber": 22,
-      "appearances": 30,
-      "goals": 25,
+      "appearances": 50,
+      "goals": 29,
       "starts": null,
       "statsIncomplete": false
     },
@@ -126,7 +127,7 @@
       "nationality": "Argentina",
       "shirtNumber": 19,
       "appearances": 45,
-      "goals": 3,
+      "goals": 4,
       "starts": null,
       "statsIncomplete": false
     },
@@ -164,7 +165,7 @@
       ],
       "nationality": "North Macedonia",
       "shirtNumber": 27,
-      "appearances": 3,
+      "appearances": 27,
       "goals": 3,
       "starts": null,
       "statsIncomplete": false
@@ -229,7 +230,7 @@
       ],
       "nationality": "Brazil",
       "shirtNumber": 6,
-      "appearances": 2,
+      "appearances": 47,
       "goals": 2,
       "starts": null,
       "statsIncomplete": false
@@ -254,11 +255,11 @@
         "DF"
       ],
       "nationality": "Brazil",
-      "shirtNumber": 13,
-      "appearances": 7,
-      "goals": 7,
+      "shirtNumber": null,
+      "appearances": null,
+      "goals": null,
       "starts": null,
-      "statsIncomplete": false
+      "statsIncomplete": true
     },
     {
       "displayName": "Mancini (Brazilian footballer)",
@@ -267,11 +268,11 @@
         "FW"
       ],
       "nationality": "Brazil",
-      "shirtNumber": 30,
-      "appearances": 27,
-      "goals": 2,
+      "shirtNumber": null,
+      "appearances": null,
+      "goals": null,
       "starts": null,
-      "statsIncomplete": false
+      "statsIncomplete": true
     },
     {
       "displayName": "Marco Materazzi",
@@ -294,8 +295,8 @@
       ],
       "nationality": "Italy",
       "shirtNumber": 45,
-      "appearances": 11,
-      "goals": 10,
+      "appearances": 38,
+      "goals": 11,
       "starts": null,
       "statsIncomplete": false
     },
@@ -321,7 +322,7 @@
       "nationality": "Kenya",
       "shirtNumber": 17,
       "appearances": 13,
-      "goals": 1,
+      "goals": 0,
       "starts": null,
       "statsIncomplete": false
     },
@@ -385,8 +386,8 @@
       ],
       "nationality": "Cameroon",
       "shirtNumber": 9,
-      "appearances": 16,
-      "goals": 16,
+      "appearances": 46,
+      "goals": 15,
       "starts": null,
       "statsIncomplete": false
     },
@@ -423,11 +424,11 @@
         "MF"
       ],
       "nationality": "Ghana",
-      "shirtNumber": 11,
-      "appearances": 1,
-      "goals": 1,
+      "shirtNumber": null,
+      "appearances": null,
+      "goals": null,
       "starts": null,
-      "statsIncomplete": false
+      "statsIncomplete": true
     },
     {
       "displayName": "Thiago Motta",
@@ -437,7 +438,7 @@
       ],
       "nationality": "Brazil",
       "shirtNumber": 8,
-      "appearances": 4,
+      "appearances": 38,
       "goals": 4,
       "starts": null,
       "statsIncomplete": false
@@ -450,10 +451,10 @@
       ],
       "nationality": null,
       "shirtNumber": 51,
-      "appearances": 0,
-      "goals": 0,
+      "appearances": null,
+      "goals": null,
       "starts": null,
-      "statsIncomplete": false
+      "statsIncomplete": true
     },
     {
       "displayName": "Walter Samuel",
@@ -476,7 +477,7 @@
       ],
       "nationality": "Netherlands",
       "shirtNumber": 10,
-      "appearances": 8,
+      "appearances": 40,
       "goals": 8,
       "starts": null,
       "statsIncomplete": false

@@ -24,29 +24,37 @@ for x in cfg["leagueSeasons"]:
 cat_by_id = {c["clubSeasonId"]: c for c in cat}
 
 
-def ineligible_reason(c: dict) -> str:
+def ineligible_class_and_reason(c: dict) -> tuple[str, str]:
     note = (c.get("notes") or "").strip()
     if note.startswith("No English Wikipedia"):
-        return "no English Wikipedia club-season article"
+        return "(a)", "no English Wikipedia club-season article"
+    if "stub" in note.lower() and "wikipedia" in note.lower():
+        return "(b)", note
     if "Missing from m1-results-club-map" in note:
-        return "not in m1-results-club-map"
+        return "(e)", "not in m1-results-club-map / catalogue mapping"
     if "roster-only" in note or "No per-season appearances" in note:
-        return "no stats on page (roster-only Wikipedia layout)"
+        return "(c)", "roster-only (no per-player appearances in English article)"
+    if "did not reach 90%" in note and "parser" in note.lower():
+        return "(d)", note
     if "did not reach 90%" in note:
-        return note
+        return "(d)", note
     cov = c.get("coverage") or {}
     n = by_club.get(c["clubSeasonId"], 0)
     rate = cov.get("appearanceCoverageRate")
     if n < 11:
-        return f"squad<{11} ({n} parsed rows)"
+        return "(c)", f"squad<{11} ({n} parsed rows)"
     if isinstance(rate, (int, float)) and rate < 0.9:
         pct = f"{rate:.1%}"
-        return f"appearance rate {pct} (<90%)"
+        return "(d)", f"appearance rate {pct} (<90%) — stats on page but below gate or parser miss"
     if not cov.get("leagueResultsJoined", True):
-        return "results not joined"
+        return "(e)", "results not joined"
     if c.get("completeness", {}).get("playingTime") == "missing":
-        return note or "no playing-time stats"
-    return note or "failed coverage gate"
+        return "(c)", note or "no playing-time stats"
+    return "(d)", note or "failed coverage gate"
+
+
+def ineligible_reason(c: dict) -> str:
+    return ineligible_class_and_reason(c)[1]
 
 
 print("## League seasons (ingested snapshot)\n")
@@ -70,9 +78,33 @@ for row in ls:
         f"{row['actualMatchCount']} | {row['matchCountValid']} | {row['finalTableMatchesSource']} | {row['complete']} |"
     )
 
+survey_path = ROOT / "data/curated/m1-survey-results.json"
+if survey_path.exists():
+    survey = json.loads(survey_path.read_text())
+    print("\n## Season survey (candidate leagues, English Wikipedia)\n")
+    print(
+        "| League season | Decade | Clubs | Mapped (league page) | Match count OK | "
+        "Squad surveyed | Eligible clubs | Eligible % |"
+    )
+    print("| --- | --- | --- | --- | --- | --- | --- | --- |")
+    for row in sorted(survey, key=lambda r: (-(r.get("eligibleClubs") or 0) / max(r.get("clubCount") or 1, 1), r.get("leagueSeasonId") or "")):
+        lid = row.get("leagueSeasonId") or ""
+        decade = f"{int((row.get('seasonLabel') or '2000')[:4])//10*10}s"
+        cc = row.get("clubCount") or 0
+        mapped = row.get("mappedClubs") or 0
+        elig = row.get("eligibleClubs") or 0
+        skipped = all((c.get("surveySkipped") for c in (row.get("clubs") or []) if isinstance(c, dict))) if row.get("clubs") else False
+        surveyed = "link only" if skipped else "yes"
+        pct = f"{100*elig/cc:.0f}%" if cc else "—"
+        m_ok = "yes" if row.get("matchCountOk") else "no"
+        print(
+            f"| `{lid}` | {decade} | {cc} | {mapped} | {m_ok} | {surveyed} | "
+            f"{elig} | {pct} |"
+        )
+
 print("\n## Ineligible clubs (M1 league seasons)\n")
-print("| Club season | League | Squad rows | Appearance rate | Reason |")
-print("| --- | --- | --- | --- | --- |")
+print("| Club season | League | Class | Squad rows | Appearance rate | Reason |")
+print("| --- | --- | --- | --- | --- | --- |")
 for c in sorted(cat, key=lambda x: (x.get("leagueSeasonId") or "", x["clubSeasonId"])):
     if not c.get("leagueSeasonId"):
         continue
@@ -82,7 +114,8 @@ for c in sorted(cat, key=lambda x: (x.get("leagueSeasonId") or "", x["clubSeason
     n = by_club.get(c["clubSeasonId"], 0)
     rate = cov.get("appearanceCoverageRate")
     rate_s = f"{rate:.0%}" if isinstance(rate, (int, float)) else "—"
-    print(f"| `{c['clubSeasonId']}` | `{c['leagueSeasonId']}` | {n} | {rate_s} | {ineligible_reason(c)} |")
+    klass, reason = ineligible_class_and_reason(c)
+    print(f"| `{c['clubSeasonId']}` | `{c['leagueSeasonId']}` | {klass} | {n} | {rate_s} | {reason} |")
 
 unmapped = [c for c in cat if c["clubSeasonId"].startswith("unmapped-")]
 if unmapped:
