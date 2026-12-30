@@ -32,11 +32,11 @@ export function m1CoverageConfigPath(root = draftballerRoot()): string {
   return path.join(root, "data/curated/m1-coverage-1.json");
 }
 
-export function m1CoverageEnabled(root = draftballerRoot(), snapshotId?: string): boolean {
+export function m1CoverageEnabled(_root = draftballerRoot(), snapshotId?: string): boolean {
   if (process.env.DRAFTBALLER_M1_COVERAGE === "0") return false;
   if (process.env.DRAFTBALLER_M1_COVERAGE === "1") return true;
   if (snapshotId?.startsWith("v1-m1-coverage")) return true;
-  return fs.existsSync(m1CoverageConfigPath(root));
+  return false;
 }
 
 export function loadM1CoverageConfig(root = draftballerRoot()): {
