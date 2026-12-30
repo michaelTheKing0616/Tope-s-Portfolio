@@ -1,5 +1,4 @@
 {
-  "note": "auto-refreshed",
   "rows": [
     {
       "displayName": "Alen Stevanović",
@@ -47,11 +46,11 @@
         "DF"
       ],
       "nationality": "Romania",
-      "shirtNumber": null,
+      "shirtNumber": 26,
       "appearances": null,
-      "goals": null,
+      "goals": 1,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "David Suazo",
@@ -255,11 +254,11 @@
         "DF"
       ],
       "nationality": "Brazil",
-      "shirtNumber": null,
-      "appearances": null,
-      "goals": null,
+      "shirtNumber": 13,
+      "appearances": 7,
+      "goals": 7,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Mancini (Brazilian footballer)",
@@ -268,11 +267,11 @@
         "FW"
       ],
       "nationality": "Brazil",
-      "shirtNumber": null,
-      "appearances": null,
-      "goals": null,
+      "shirtNumber": 30,
+      "appearances": 0,
+      "goals": 0,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Marco Materazzi",
@@ -322,7 +321,7 @@
       "nationality": "Kenya",
       "shirtNumber": 17,
       "appearances": 13,
-      "goals": 0,
+      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -387,7 +386,7 @@
       "nationality": "Cameroon",
       "shirtNumber": 9,
       "appearances": 46,
-      "goals": 15,
+      "goals": 16,
       "starts": null,
       "statsIncomplete": false
     },
@@ -424,11 +423,11 @@
         "MF"
       ],
       "nationality": "Ghana",
-      "shirtNumber": null,
-      "appearances": null,
-      "goals": null,
+      "shirtNumber": 11,
+      "appearances": 1,
+      "goals": 1,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Thiago Motta",
@@ -451,10 +450,10 @@
       ],
       "nationality": null,
       "shirtNumber": 51,
-      "appearances": null,
-      "goals": null,
+      "appearances": 0,
+      "goals": 0,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Walter Samuel",

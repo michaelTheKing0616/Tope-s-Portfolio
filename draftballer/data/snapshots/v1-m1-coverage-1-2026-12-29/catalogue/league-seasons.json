@@ -6,8 +6,8 @@
     "seasonLabel": "2014–15",
     "wikipediaLeagueSeasonTitle": "2014–15 La Liga",
     "clubCount": 20,
-    "eligibleClubCount": 14,
-    "complete": false,
+    "eligibleClubCount": 20,
+    "complete": true,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
@@ -16,8 +16,7 @@
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
     "finalTableMatchesSource": true,
-    "finalTableNotes": "Ud Almeria (Spain): applied 3p deduction (computed 32p → 29p, wiki 29p)",
-    "notes": "Only 14/20 club-seasons met the 90% playing-time + results gate (20 ingested, 20 mapped / 20 in results)."
+    "finalTableNotes": "Ud Almeria (Spain): applied 3p deduction (computed 32p → 29p, wiki 29p)"
   },
   {
     "leagueSeasonId": "eng-premier-league-2015-16",
@@ -26,8 +25,8 @@
     "seasonLabel": "2015–16",
     "wikipediaLeagueSeasonTitle": "2015–16 FA Premier League",
     "clubCount": 20,
-    "eligibleClubCount": 13,
-    "complete": false,
+    "eligibleClubCount": 20,
+    "complete": true,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
@@ -35,8 +34,7 @@
     "resultsClubCount": 20,
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
-    "finalTableMatchesSource": true,
-    "notes": "Only 13/20 club-seasons met the 90% playing-time + results gate (20 ingested, 20 mapped / 20 in results)."
+    "finalTableMatchesSource": true
   },
   {
     "leagueSeasonId": "eng-premier-league-1998-99",
@@ -45,17 +43,16 @@
     "seasonLabel": "1998–99",
     "wikipediaLeagueSeasonTitle": "1998–99 FA Premier League",
     "clubCount": 20,
-    "eligibleClubCount": 6,
-    "complete": false,
+    "eligibleClubCount": 20,
+    "complete": true,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
     "matchCountValid": true,
     "resultsClubCount": 20,
     "clubsMappedCount": 20,
-    "clubsIngestedCount": 19,
-    "finalTableMatchesSource": true,
-    "notes": "Only 6/20 club-seasons met the 90% playing-time + results gate (19 ingested, 20 mapped / 20 in results)."
+    "clubsIngestedCount": 20,
+    "finalTableMatchesSource": true
   },
   {
     "leagueSeasonId": "eng-premier-league-2008-09",
@@ -64,8 +61,8 @@
     "seasonLabel": "2008–09",
     "wikipediaLeagueSeasonTitle": "2008–09 FA Premier League",
     "clubCount": 20,
-    "eligibleClubCount": 16,
-    "complete": false,
+    "eligibleClubCount": 20,
+    "complete": true,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
@@ -73,8 +70,7 @@
     "resultsClubCount": 20,
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
-    "finalTableMatchesSource": true,
-    "notes": "Only 16/20 club-seasons met the 90% playing-time + results gate (20 ingested, 20 mapped / 20 in results)."
+    "finalTableMatchesSource": true
   },
   {
     "leagueSeasonId": "it-serie-a-2018-19",
@@ -93,7 +89,7 @@
     "clubsMappedCount": 20,
     "clubsIngestedCount": 19,
     "finalTableMatchesSource": false,
-    "finalTableNotes": "wiki table too short",
+    "finalTableNotes": "Chievo Verona (Italy) vs Chievo: computed 20p 25-75, wiki 17p 25-75",
     "notes": "Only 19/20 club-seasons met the 90% playing-time + results gate (19 ingested, 20 mapped / 20 in results)."
   },
   {
@@ -103,8 +99,8 @@
     "seasonLabel": "2018–19",
     "wikipediaLeagueSeasonTitle": "2018–19 Premier League",
     "clubCount": 20,
-    "eligibleClubCount": 16,
-    "complete": false,
+    "eligibleClubCount": 20,
+    "complete": true,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
@@ -112,7 +108,6 @@
     "resultsClubCount": 20,
     "clubsMappedCount": 20,
     "clubsIngestedCount": 20,
-    "finalTableMatchesSource": true,
-    "notes": "Only 16/20 club-seasons met the 90% playing-time + results gate (20 ingested, 20 mapped / 20 in results)."
+    "finalTableMatchesSource": true
   }
 ]

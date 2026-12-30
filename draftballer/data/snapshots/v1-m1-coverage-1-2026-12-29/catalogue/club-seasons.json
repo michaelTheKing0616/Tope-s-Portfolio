@@ -74,14 +74,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8275862068965517,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 24,
-      "playersInDenominator": 29,
+      "playersInDenominator": 24,
       "playersInSquad": 30,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 5→5 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "cordoba-cf-2014-15",
@@ -97,19 +97,19 @@
     "squadCount": 50,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 35,
-      "playersInDenominator": 50,
+      "playersInDenominator": 35,
       "playersInSquad": 50,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 15→15 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "deportivo-la-coruna-2014-15",
@@ -131,13 +131,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9032258064516129,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 28,
-      "playersInDenominator": 31,
+      "playersInDenominator": 28,
       "playersInSquad": 32,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "elche-cf-2014-15",
@@ -153,19 +153,19 @@
     "squadCount": 30,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7666666666666667,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 23,
-      "playersInDenominator": 30,
+      "playersInDenominator": 23,
       "playersInSquad": 30,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 7→7 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "espanyol-2014-15",
@@ -186,14 +186,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8285714285714286,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
-      "playersInDenominator": 35,
+      "playersInDenominator": 29,
       "playersInSquad": 36,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 6→6 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "fc-barcelona-2014-15",
@@ -215,13 +215,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9090909090909091,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 30,
-      "playersInDenominator": 33,
+      "playersInDenominator": 30,
       "playersInSquad": 33,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 3→4 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "getafe-2014-15",
@@ -262,7 +262,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Granada CF (Spain)",
-    "squadCount": 34,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -271,13 +271,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 1,
+      "appearanceCoverageRate": 0.918918918918919,
       "playersWithPlayingTime": 34,
-      "playersInDenominator": 34,
-      "playersInSquad": 34,
+      "playersInDenominator": 37,
+      "playersInSquad": 37,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "levante-ud-2014-15",
@@ -349,19 +349,19 @@
     "squadCount": 39,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.717948717948718,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 28,
-      "playersInDenominator": 39,
+      "playersInDenominator": 28,
       "playersInSquad": 39,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 11→11 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-madrid-2014-15",
@@ -374,7 +374,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Real Madrid (Spain)",
-    "squadCount": 30,
+    "squadCount": 32,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -383,13 +383,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 1,
+      "appearanceCoverageRate": 0.9375,
       "playersWithPlayingTime": 30,
-      "playersInDenominator": 30,
-      "playersInSquad": 30,
+      "playersInDenominator": 32,
+      "playersInSquad": 32,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+    "notes": "statsIncomplete 2→3 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-sociedad-2014-15",
@@ -411,13 +411,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9655172413793104,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 28,
-      "playersInDenominator": 29,
+      "playersInDenominator": 28,
       "playersInSquad": 30,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "sd-eibar-2014-15",
@@ -486,7 +486,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Ud Almeria (Spain)",
-    "squadCount": 30,
+    "squadCount": 29,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -498,7 +498,7 @@
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
       "playersInDenominator": 29,
-      "playersInSquad": 30,
+      "playersInSquad": 29,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
@@ -522,14 +522,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8571428571428571,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 24,
-      "playersInDenominator": 28,
+      "playersInDenominator": 24,
       "playersInSquad": 29,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 4→4 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "villarreal-2014-15",
@@ -570,7 +570,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-2015-16",
     "schochasticsIdent": "AFC Bournemouth (England)",
-    "squadCount": 31,
+    "squadCount": 29,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -580,9 +580,9 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 31,
-      "playersInDenominator": 31,
-      "playersInSquad": 31,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 29,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
@@ -634,9 +634,9 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7419354838709677,
-      "playersWithPlayingTime": 23,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 31,
       "playersInDenominator": 31,
       "playersInSquad": 33,
       "leagueResultsJoined": true
@@ -662,14 +662,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8888888888888888,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 24,
-      "playersInDenominator": 27,
+      "playersInDenominator": 24,
       "playersInSquad": 38,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "crystal-palace-2015-16",
@@ -719,13 +719,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9705882352941176,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 33,
-      "playersInDenominator": 34,
+      "playersInDenominator": 33,
       "playersInSquad": 35,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "leicester-city-2015-16",
@@ -747,13 +747,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9,
+      "appearanceCoverageRate": 0.9642857142857143,
       "playersWithPlayingTime": 27,
-      "playersInDenominator": 30,
+      "playersInDenominator": 28,
       "playersInSquad": 33,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
+    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "liverpool-2015-16",
@@ -781,7 +781,7 @@
       "playersInSquad": 42,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 1→12 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→11 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "manchester-city-2015-16",
@@ -878,7 +878,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-2015-16",
     "schochasticsIdent": "Norwich City (England)",
-    "squadCount": 40,
+    "squadCount": 32,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -886,14 +886,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7837837837837838,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
-      "playersInDenominator": 37,
-      "playersInSquad": 40,
+      "playersInDenominator": 29,
+      "playersInSquad": 32,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 8→8 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "southampton-2015-16",
@@ -962,7 +962,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-2015-16",
     "schochasticsIdent": "Sunderland Afc (England)",
-    "squadCount": 39,
+    "squadCount": 40,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -971,13 +971,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9705882352941176,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 33,
-      "playersInDenominator": 34,
-      "playersInSquad": 39,
+      "playersInDenominator": 33,
+      "playersInSquad": 40,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "swansea-city-2015-16",
@@ -990,7 +990,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-2015-16",
     "schochasticsIdent": "Swansea City (Wales)",
-    "squadCount": 15,
+    "squadCount": 45,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -998,11 +998,11 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.6666666666666666,
-      "playersWithPlayingTime": 10,
-      "playersInDenominator": 15,
-      "playersInSquad": 15,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 43,
+      "playersInDenominator": 43,
+      "playersInSquad": 45,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→5 after caps (league Pld 38)"
@@ -1027,13 +1027,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9629629629629629,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 26,
-      "playersInDenominator": 27,
+      "playersInDenominator": 26,
       "playersInSquad": 27,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "watford-fc-2015-16",
@@ -1049,19 +1049,19 @@
     "squadCount": 50,
     "completeness": {
       "squad": "complete",
-      "playingTime": "missing",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInDenominator": 50,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
       "playersInSquad": 50,
       "leagueResultsJoined": true
     },
-    "notes": "Squad listed on season page but playing-time stats did not reach 90% coverage. statsIncomplete 50→50 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "west-bromwich-albion-2015-16",
@@ -1082,14 +1082,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8333333333333334,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 30,
-      "playersInDenominator": 36,
+      "playersInDenominator": 30,
       "playersInSquad": 36,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 6→6 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "west-ham-united-2015-16",
@@ -1110,14 +1110,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8918918918918919,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 33,
-      "playersInDenominator": 37,
+      "playersInDenominator": 33,
       "playersInSquad": 37,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 4→4 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "afc-wimbledon-1998-99",
@@ -1189,19 +1189,19 @@
     "squadCount": 36,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7777777777777778,
+      "eligible": true,
+      "appearanceCoverageRate": 0.9333333333333333,
       "playersWithPlayingTime": 28,
-      "playersInDenominator": 36,
+      "playersInDenominator": 30,
       "playersInSquad": 36,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 8→8 after caps (league Pld 38)"
+    "notes": "statsIncomplete 2→2 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "blackburn-rovers-1998-99",
@@ -1217,19 +1217,19 @@
     "squadCount": 46,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.6739130434782609,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
-      "playersInDenominator": 46,
+      "playersInDenominator": 31,
       "playersInSquad": 46,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 15→15 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "charlton-athletic-1998-99",
@@ -1245,19 +1245,19 @@
     "squadCount": 47,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.6170212765957447,
+      "eligible": true,
+      "appearanceCoverageRate": 0.90625,
       "playersWithPlayingTime": 29,
-      "playersInDenominator": 47,
+      "playersInDenominator": 32,
       "playersInSquad": 47,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 18→18 after caps (league Pld 38)"
+    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "chelsea-1998-99",
@@ -1273,19 +1273,19 @@
     "squadCount": 44,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.6590909090909091,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
-      "playersInDenominator": 44,
+      "playersInDenominator": 29,
       "playersInSquad": 44,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 15→15 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "coventry-city-1998-99",
@@ -1301,19 +1301,19 @@
     "squadCount": 49,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.6326530612244898,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
-      "playersInDenominator": 49,
+      "playersInDenominator": 31,
       "playersInSquad": 49,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 18→18 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "derby-county-1998-99",
@@ -1335,13 +1335,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.967741935483871,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 30,
-      "playersInDenominator": 31,
+      "playersInDenominator": 30,
       "playersInSquad": 32,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "everton-1998-99",
@@ -1357,19 +1357,19 @@
     "squadCount": 53,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.6730769230769231,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 35,
-      "playersInDenominator": 52,
+      "playersInDenominator": 35,
       "playersInSquad": 53,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 17→17 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "leeds-united-1998-99",
@@ -1382,7 +1382,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Leeds United (England)",
-    "squadCount": 30,
+    "squadCount": 24,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -1390,14 +1390,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 24,
-      "playersInDenominator": 30,
-      "playersInSquad": 30,
+      "playersInDenominator": 24,
+      "playersInSquad": 24,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 6→6 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "leicester-city-1998-99",
@@ -1413,19 +1413,19 @@
     "squadCount": 34,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7058823529411765,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 24,
-      "playersInDenominator": 34,
+      "playersInDenominator": 24,
       "playersInSquad": 34,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 10→10 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "liverpool-1998-99",
@@ -1446,14 +1446,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8064516129032258,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 25,
-      "playersInDenominator": 31,
+      "playersInDenominator": 25,
       "playersInSquad": 31,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 6→6 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "manchester-united-1998-99",
@@ -1464,13 +1464,24 @@
     "divisionTier": 1,
     "wikipediaSeasonTitle": "1998–99 Manchester United F.C. season",
     "inInitialCuratedPool": true,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Manchester United (England)",
     "squadCount": 32,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
-      "results": "partial",
+      "results": "complete",
       "lineup": "missing"
-    }
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 32,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "middlesbrough-fc-1998-99",
@@ -1486,19 +1497,19 @@
     "squadCount": 39,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7948717948717948,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
-      "playersInDenominator": 39,
+      "playersInDenominator": 31,
       "playersInSquad": 39,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 8→8 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "newcastle-united-1998-99",
@@ -1520,13 +1531,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9714285714285714,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 34,
-      "playersInDenominator": 35,
+      "playersInDenominator": 34,
       "playersInSquad": 35,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "nottingham-forest-1998-99",
@@ -1542,19 +1553,19 @@
     "squadCount": 55,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.6181818181818182,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 34,
-      "playersInDenominator": 55,
+      "playersInDenominator": 34,
       "playersInSquad": 55,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 21→21 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "sheffield-wednesday-1998-99",
@@ -1575,14 +1586,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8857142857142857,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
-      "playersInDenominator": 35,
+      "playersInDenominator": 31,
       "playersInSquad": 35,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 4→4 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "southampton-1998-99",
@@ -1626,19 +1637,19 @@
     "squadCount": 44,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7045454545454546,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
-      "playersInDenominator": 44,
+      "playersInDenominator": 31,
       "playersInSquad": 44,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 13→13 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "west-ham-united-1998-99",
@@ -1716,8 +1727,8 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.95,
-      "playersWithPlayingTime": 57,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 60,
       "playersInDenominator": 60,
       "playersInSquad": 60,
       "leagueResultsJoined": true
@@ -1800,13 +1811,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.90625,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
-      "playersInDenominator": 32,
+      "playersInDenominator": 29,
       "playersInSquad": 32,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "everton-2008-09",
@@ -1884,13 +1895,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9117647058823529,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
-      "playersInDenominator": 34,
+      "playersInDenominator": 31,
       "playersInSquad": 41,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "liverpool-2008-09",
@@ -1939,9 +1950,9 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.23529411764705882,
-      "playersWithPlayingTime": 8,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 34,
       "playersInDenominator": 34,
       "playersInSquad": 34,
       "leagueResultsJoined": true
@@ -2018,19 +2029,19 @@
     "squadCount": 46,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.6304347826086957,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
-      "playersInDenominator": 46,
+      "playersInDenominator": 29,
       "playersInSquad": 46,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 17→17 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "portsmouth-fc-2008-09",
@@ -2102,19 +2113,19 @@
     "squadCount": 45,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.7111111111111111,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 32,
-      "playersInDenominator": 45,
+      "playersInDenominator": 32,
       "playersInSquad": 45,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 13→13 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "tottenham-hotspur-2008-09",
@@ -2183,7 +2194,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-2008-09",
     "schochasticsIdent": "West Ham United (England)",
-    "squadCount": 40,
+    "squadCount": 46,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -2191,14 +2202,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.85,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 34,
-      "playersInDenominator": 40,
-      "playersInSquad": 40,
+      "playersInDenominator": 34,
+      "playersInSquad": 46,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 6→6 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "wigan-athletic-2008-09",
@@ -2239,7 +2250,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "it-serie-a-2018-19",
     "schochasticsIdent": "Acf Fiorentina (Italy)",
-    "squadCount": 34,
+    "squadCount": 33,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -2251,7 +2262,7 @@
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
       "playersInDenominator": 31,
-      "playersInSquad": 34,
+      "playersInSquad": 33,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
@@ -2351,7 +2362,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "it-serie-a-2018-19",
     "schochasticsIdent": "Empoli (Italy)",
-    "squadCount": 38,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -2363,7 +2374,7 @@
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
       "playersInDenominator": 31,
-      "playersInSquad": 38,
+      "playersInSquad": 37,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
@@ -2379,7 +2390,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "it-serie-a-2018-19",
     "schochasticsIdent": "Frosinone Calcio (Italy)",
-    "squadCount": 37,
+    "squadCount": 38,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -2391,7 +2402,7 @@
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 35,
       "playersInDenominator": 35,
-      "playersInSquad": 37,
+      "playersInSquad": 38,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→6 after caps (league Pld 38)"
@@ -2407,7 +2418,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "it-serie-a-2018-19",
     "schochasticsIdent": "Genoa (Italy)",
-    "squadCount": 36,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -2417,9 +2428,9 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 32,
-      "playersInDenominator": 32,
-      "playersInSquad": 36,
+      "playersWithPlayingTime": 33,
+      "playersInDenominator": 33,
+      "playersInSquad": 37,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
@@ -2501,8 +2512,8 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 32,
-      "playersInDenominator": 32,
+      "playersWithPlayingTime": 33,
+      "playersInDenominator": 33,
       "playersInSquad": 35,
       "leagueResultsJoined": true
     },
@@ -2585,8 +2596,8 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 36,
-      "playersInDenominator": 36,
+      "playersWithPlayingTime": 37,
+      "playersInDenominator": 37,
       "playersInSquad": 39,
       "leagueResultsJoined": true
     },
@@ -2613,8 +2624,8 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInDenominator": 26,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
       "playersInSquad": 28,
       "leagueResultsJoined": true
     },
@@ -2669,8 +2680,8 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
-      "playersInDenominator": 27,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
       "playersInSquad": 29,
       "leagueResultsJoined": true
     },
@@ -2780,13 +2791,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.90625,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
-      "playersInDenominator": 32,
+      "playersInDenominator": 29,
       "playersInSquad": 33,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "arsenal-fc-2018-19",
@@ -2835,14 +2846,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8235294117647058,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 28,
-      "playersInDenominator": 34,
+      "playersInDenominator": 28,
       "playersInSquad": 35,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 6→6 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "burnley-fc-2018-19",
@@ -2892,13 +2903,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9642857142857143,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 27,
-      "playersInDenominator": 28,
+      "playersInDenominator": 27,
       "playersInSquad": 28,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "chelsea-2018-19",
@@ -2921,8 +2932,8 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 25,
-      "playersInDenominator": 25,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
       "playersInSquad": 34,
       "leagueResultsJoined": true
     },
@@ -2976,13 +2987,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9285714285714286,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 26,
-      "playersInDenominator": 28,
+      "playersInDenominator": 26,
       "playersInSquad": 28,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 2→2 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "fulham-2018-19",
@@ -3087,14 +3098,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.78125,
-      "playersWithPlayingTime": 25,
-      "playersInDenominator": 32,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
       "playersInSquad": 36,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 6→25 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→19 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "manchester-city-2018-19",
@@ -3171,14 +3182,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0.8,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 28,
-      "playersInDenominator": 35,
+      "playersInDenominator": 28,
       "playersInSquad": 35,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 7→7 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "southampton-2018-19",
@@ -3228,13 +3239,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9393939393939394,
+      "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 31,
-      "playersInDenominator": 33,
+      "playersInDenominator": 31,
       "playersInSquad": 33,
       "leagueResultsJoined": true
     },
-    "notes": "statsIncomplete 2→2 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "watford-fc-2018-19",
@@ -3303,22 +3314,22 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-2018-19",
     "schochasticsIdent": "Wolverhampton Wanderers (England)",
-    "squadCount": 30,
+    "squadCount": 33,
     "completeness": {
       "squad": "complete",
-      "playingTime": "missing",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInDenominator": 30,
-      "playersInSquad": 30,
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 22,
+      "playersInDenominator": 22,
+      "playersInSquad": 33,
       "leagueResultsJoined": true
     },
-    "notes": "Squad listed on season page but playing-time stats did not reach 90% coverage. statsIncomplete 30→30 after caps (league Pld 38)"
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "fc-barcelona-2008-09",
@@ -3435,37 +3446,10 @@
     "squadCount": 37,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "partial",
       "lineup": "missing"
     }
-  },
-  {
-    "clubSeasonId": "manchester-united-1998-99",
-    "clubDisplayName": "Manchester United",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "Mapped but not ingested.",
-    "schochasticsIdent": "Manchester United (England)"
   },
   {
     "clubSeasonId": "chievo-verona-2018-19",

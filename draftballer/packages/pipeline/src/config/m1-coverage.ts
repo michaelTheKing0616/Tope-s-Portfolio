@@ -78,7 +78,14 @@ export function mergedClubSeasonSpecs(
   const byId = new Map<string, M1ClubSeasonSpec>();
   for (const c of m1) byId.set(c.clubSeasonId, c);
   for (const c of initial) {
-    byId.set(c.clubSeasonId, { ...c, inInitialCuratedPool: true });
+    const m1Row = byId.get(c.clubSeasonId);
+    byId.set(c.clubSeasonId, {
+      ...m1Row,
+      ...c,
+      leagueSeasonId: m1Row?.leagueSeasonId ?? c.leagueSeasonId,
+      schochasticsIdent: m1Row?.schochasticsIdent ?? c.schochasticsIdent,
+      inInitialCuratedPool: true,
+    });
   }
   return [...byId.values()];
 }

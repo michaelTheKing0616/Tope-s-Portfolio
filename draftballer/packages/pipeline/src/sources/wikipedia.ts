@@ -242,9 +242,9 @@ export type ParsedSquadRow = {
 };
 
 const SQUAD_SECTION_ANCHOR =
-  /id="(Current_squad|First[-_]team_squad|Squad_statistics|Squad_stats|First_team_squad|Squad|Players_used|Appearances)"/gi;
+  /id="(Current_squad|First[-_]team_squad|Squad_statistics|Squad_stats|First_team_squad|Squad|Players_used|Appearances|Statistics)"/gi;
 const SQUAD_SECTION_HEADING =
-  /^(current squad|first[- ]team squad|squad statistics|squad stats|squad information|squad|players$|players used|appearances(?:\s+and\s+goals)?|squad, appearances and goals|squad list|roster|senior squad|team squad|first team)\s*$/i;
+  /^(current squad|first[- ]team squad|squad statistics|squad stats|squad information|squad|statistics|players$|players used|appearances(?:\s+and\s+goals)?|squad, appearances and goals|squad list|roster|senior squad|team squad|first team)\s*$/i;
 const EXCLUDED_SQUAD_SECTION =
   /^(from the youth|youth squad|reserve|reserves|reserve squad|other players|player statistics|barcelona b|\bb team\b|academy|loan|loaned out|women|femin|u19|u-19|under-19|under 19|development)\b/i;
 
@@ -554,7 +554,9 @@ function tableLooksLikeMultiCompetitionStats(
     ) {
       sawStartsSubGoalSubheaders = true;
     }
-    const appsInRow = headers.filter((h) => /^apps?\.?$/.test(h) || h.includes("app")).length;
+    const appsInRow = headers.filter(
+      (h) => /^apps?\.?$/.test(h) || h.includes("app") || /^p\.?$/.test(h) || h === "pld",
+    ).length;
     appsHeaderCount = Math.max(appsHeaderCount, appsInRow);
     const joined = headers.join(" ");
     if (
@@ -1023,13 +1025,17 @@ function absorbStatsTable(
     });
 }
 
-function parseSquadStatsMap(html: string): Map<string, { appearances?: number; goals?: number; starts?: number }> {
+export function parseSquadStatsMap(html: string): Map<string, { appearances?: number; goals?: number; starts?: number }> {
   const stats = new Map<string, { appearances?: number; goals?: number; starts?: number }>();
   const $page = cheerio.load(html);
   $page("table.wikitable").each((_, table) => {
     const $table = $page(table);
     if (tableLooksLikeGoalOrAppsRanking($page, $table)) {
       absorbGoalRankingTable($page, $table, stats);
+      return;
+    }
+    if (tableLooksLikeMultiCompetitionStats($page, $table)) {
+      absorbStatsTable($page, $table, stats);
       return;
     }
     let ok = false;
@@ -1050,7 +1056,7 @@ function parseSquadStatsMap(html: string): Map<string, { appearances?: number; g
   });
   if (!stats.size) {
     const anchorIdx = html.search(
-      /id="(Squad_stats|Squad_statistics|Appearances_and_goals|Appearances)"/i,
+      /id="(Squad_stats|Squad_statistics|Appearances_and_goals|Appearances|Statistics)"/i,
     );
     if (anchorIdx >= 0) {
       const slice = html.slice(anchorIdx, anchorIdx + 120_000);
@@ -1237,9 +1243,33 @@ function parseRoleHeadingListSquads(html: string): ParsedSquadRow[] {
   return out;
 }
 
+function augmentStatsMapFromSquadRows(
+  stats: Map<string, { appearances?: number; goals?: number; starts?: number }>,
+  rows: ParsedSquadRow[],
+): void {
+  for (const r of rows) {
+    const apps =
+      r.allCompetitionAppearances ?? r.appearances ?? r.leagueAppearances ?? undefined;
+  const goals = r.allCompetitionGoals ?? r.goals ?? r.leagueGoals ?? undefined;
+    if (apps === undefined && goals === undefined && r.starts === undefined) continue;
+    const keys = new Set<string>();
+    if (r.wikipediaPlayerTitle) keys.add(accentFold(r.wikipediaPlayerTitle));
+    keys.add(accentFold(r.displayName));
+    for (const k of keys) {
+      const prev = stats.get(k) ?? {};
+      stats.set(k, {
+        appearances: preferMergedStat(prev.appearances, apps),
+        goals: preferMergedStat(prev.goals, goals),
+        starts: preferMergedStat(prev.starts, r.starts),
+      });
+    }
+  }
+}
+
 function applyAppearanceNullSemantics(
   rows: ParsedSquadRow[],
   statsMap: Map<string, { appearances?: number; goals?: number; starts?: number }>,
+  pageMultiGrid = false,
 ): void {
   const rosterLinked = rows.filter((r) => r.wikipediaPlayerTitle);
   const statsKeys = new Set(statsMap.keys());
@@ -1247,15 +1277,17 @@ function applyAppearanceNullSemantics(
     statsKeys.has(accentFold(r.wikipediaPlayerTitle!)),
   ).length;
   const statsWithApps = [...statsMap.values()].filter((s) => s.appearances !== undefined).length;
-  const statsCoverSquad =
-    statsWithApps >= 11 &&
-    rosterLinked.length > 0 &&
-    rosterInStats / rosterLinked.length >= 0.85;
+  /** Squad list + separate multi-comp stats table: anyone not in the stats grid had 0 apps. */
+  const exhaustiveListedStatsTable =
+    pageMultiGrid &&
+    statsWithApps >= 15 &&
+    rosterLinked.length > statsWithApps &&
+    rosterInStats >= statsWithApps * 0.85;
   for (const r of rows) {
     const key = accentFold(r.wikipediaPlayerTitle ?? r.displayName);
     const inStats = statsKeys.has(key);
     if (r.appearances !== undefined || r.goals !== undefined || r.starts !== undefined) continue;
-    if (statsCoverSquad && r.wikipediaPlayerTitle && !inStats) {
+    if (exhaustiveListedStatsTable && r.wikipediaPlayerTitle && !inStats) {
       (r as ParsedSquadRow & { appearances?: number | null }).appearances = 0;
       r.goals = 0;
       r.statsIncomplete = false;
@@ -1306,10 +1338,13 @@ export function extractSquadRowsFromSeasonHtml(html: string): ParsedSquadRow[] {
     meaningfulApps < 11 ||
     (sparseZeroApps && meaningfulApps < 15) ||
     (pageMultiGrid && meaningfulApps < Math.min(deduped.length * 0.55, 14));
+  const statsMap = parseSquadStatsMap(html);
+  augmentStatsMapFromSquadRows(statsMap, deduped);
   if (shouldMergeSecondaryStats) {
-    const statsMap = parseSquadStatsMap(html);
     mergeStats(deduped, statsMap, pageMultiGrid);
-    applyAppearanceNullSemantics(deduped, statsMap);
+  }
+  if (statsMap.size) {
+    applyAppearanceNullSemantics(deduped, statsMap, pageMultiGrid);
   }
   return trimOversizedSquad(deduped);
 }

@@ -222,12 +222,20 @@ export async function runPipeline(options?: {
             pointsRuleForLeague(cs.leagueId, seasonEndYear(cs.seasonLabel)),
           ).find((s) => s.teamIdent === cs.schochasticsIdent)?.played
         : undefined;
+    const extracted = extractSquadRowsFromSeasonHtml(html).map((r) => ({
+      ...r,
+      nationality: sanitizeNationalityLabel(r.nationality),
+    }));
+    const playingCovFromExtract = evaluateClubPlayingTimeCoverage(
+      extracted.map((r) => ({
+        appearances: r.appearances,
+        leagueAppearances: r.leagueAppearances,
+        allCompetitionAppearances: r.allCompetitionAppearances,
+        starts: r.starts,
+      })),
+    );
     let statsIncompleteBeforeCaps = 0;
-    const squadRows = extractSquadRowsFromSeasonHtml(html).map((r) => {
-      const row = {
-        ...r,
-        nationality: sanitizeNationalityLabel(r.nationality),
-      };
+    const squadRows = extracted.map((row) => {
       if (row.statsIncomplete) statsIncompleteBeforeCaps += 1;
       const capped = applySeasonStatCaps(row, leagueMatchesPlayed);
       if (capped.statsIncomplete) row.statsIncomplete = true;
@@ -289,14 +297,7 @@ export async function runPipeline(options?: {
       resultsFixture && resultsFixture.matches.length > 0
         ? "complete"
         : leagueResultsCoverage(schochDir, leagueFileHint(cs.leagueId), endYear);
-    const playingCov = evaluateClubPlayingTimeCoverage(
-      squadRows.map((r) => ({
-        appearances: r.appearances,
-        leagueAppearances: r.leagueAppearances,
-        allCompetitionAppearances: r.allCompetitionAppearances,
-        starts: r.starts,
-      })),
-    );
+    const playingCov = playingCovFromExtract;
     const leagueResultsJoined = Boolean(resultsFixture && resultsFixture.matches.length > 0);
     const coverageEligible = isClubSeasonCoverageEligible({
       ...playingCov,
@@ -614,7 +615,6 @@ export async function runPipeline(options?: {
           }
         > = { ...(m1ResultsClubMap?.[ls.leagueSeasonId] ?? {}) };
         for (const ident of [...new Set(standings.map((s) => s.teamIdent))]) {
-          if (clubMap[ident]?.wikipediaFinalTableLabel) continue;
           const alias = m1ClubAliasForIdent(ls.leagueSeasonId, ident);
           if (!alias) continue;
           clubMap[ident] = {
@@ -644,11 +644,15 @@ export async function runPipeline(options?: {
       const catalogueIdents = new Set(
         clubsInLeague.map((c) => (c as { schochasticsIdent?: string }).schochasticsIdent).filter(Boolean),
       );
+      const catalogueClubIds = new Set(clubsInLeague.map((c) => c.clubSeasonId));
       for (const ident of teamIdents) {
         if (catalogueIdents.has(ident)) continue;
         const mapRow = m1ResultsClubMap?.[ls.leagueSeasonId]?.[ident] as
           | { clubSeasonId?: string; mappingNotes?: string; noEnglishSeasonArticle?: boolean }
           | undefined;
+        if (mapRow?.clubSeasonId && catalogueClubIds.has(mapRow.clubSeasonId)) {
+          continue;
+        }
         if (!mapRow?.clubSeasonId) {
           catalogue.push({
             clubSeasonId: `unmapped-${ident.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`,

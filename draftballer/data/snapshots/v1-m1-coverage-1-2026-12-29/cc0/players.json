@@ -4177,6 +4177,20 @@
     ]
   },
   {
+    "playerId": "p-cb",
+    "displayName": "CB",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "unknown"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-daniel-candeias",
     "displayName": "Daniel Candeias",
     "nationalities": [
@@ -4474,6 +4488,20 @@
     ]
   },
   {
+    "playerId": "p-rb",
+    "displayName": "RB",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "unknown"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-riki-footballer-born-1980",
     "displayName": "Riki (footballer, born 1980)",
     "nationalities": [
@@ -4481,6 +4509,20 @@
     ],
     "positions": [
       "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-rm",
+    "displayName": "RM",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "unknown"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -5926,6 +5968,20 @@
     ]
   },
   {
+    "playerId": "p-am",
+    "displayName": "AM",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "unknown"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-angel-di-maria",
     "wikidataQid": "Q251683",
     "displayName": "Ángel Di María",
@@ -6169,6 +6225,20 @@
     "licence": "CC0",
     "sourceIds": [
       "wikidata:Q969423"
+    ]
+  },
+  {
+    "playerId": "p-lb",
+    "displayName": "LB",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "unknown"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
     ]
   },
   {
@@ -7899,20 +7969,6 @@
     ]
   },
   {
-    "playerId": "p-yeray",
-    "displayName": "Yeray",
-    "nationalities": [
-      "Spain"
-    ],
-    "positions": [
-      "GK"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-alvaro-negredo",
     "displayName": "Álvaro Negredo",
     "nationalities": [
@@ -8742,20 +8798,6 @@
     ]
   },
   {
-    "playerId": "p-jordan-lee",
-    "displayName": "Jordan Lee",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-joshua-king-footballer-born-1992",
     "displayName": "Joshua King (footballer, born 1992)",
     "nationalities": [
@@ -8833,20 +8875,6 @@
     ],
     "positions": [
       "MF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-matt-butcher",
-    "displayName": "Matt Butcher",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -9748,7 +9776,7 @@
       "England"
     ],
     "positions": [
-      "FW"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -13973,34 +14001,6 @@
     ]
   },
   {
-    "playerId": "p-cameron-norman",
-    "displayName": "Cameron Norman",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-carlton-morris",
-    "displayName": "Carlton Morris",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "FW"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-declan-rudd",
     "displayName": "Declan Rudd",
     "nationalities": [
@@ -14088,7 +14088,7 @@
     "playerId": "p-harry-toffolo",
     "displayName": "Harry Toffolo",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
       "DF"
@@ -14106,20 +14106,6 @@
     ],
     "positions": [
       "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-jacob-murphy",
-    "displayName": "Jacob Murphy",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "FW"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -14155,41 +14141,13 @@
     ]
   },
   {
-    "playerId": "p-josh-murphy",
-    "displayName": "Josh Murphy",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "FW"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-kyle-lafferty",
     "displayName": "Kyle Lafferty",
     "nationalities": [
-      "Northern Ireland"
+      "Unknown"
     ],
     "positions": [
       "FW"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-louis-thompson",
-    "displayName": "Louis Thompson",
-    "nationalities": [
-      "Wales"
-    ],
-    "positions": [
-      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -14225,20 +14183,6 @@
     ]
   },
   {
-    "playerId": "p-michael-turner-footballer-born-1983",
-    "displayName": "Michael Turner (footballer, born 1983)",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-nathan-redmond",
     "displayName": "Nathan Redmond",
     "nationalities": [
@@ -14253,24 +14197,10 @@
     ]
   },
   {
-    "playerId": "p-remi-matthews",
-    "displayName": "Remi Matthews",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "GK"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-ricky-van-wolfswinkel",
     "displayName": "Ricky van Wolfswinkel",
     "nationalities": [
-      "Netherlands"
+      "Unknown"
     ],
     "positions": [
       "FW"
@@ -14365,24 +14295,10 @@
     ]
   },
   {
-    "playerId": "p-tony-andreu",
-    "displayName": "Tony Andreu",
-    "nationalities": [
-      "France"
-    ],
-    "positions": [
-      "MF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-vadis-odjidja-ofoe",
     "displayName": "Vadis Odjidja-Ofoe",
     "nationalities": [
-      "Belgium"
+      "Unknown"
     ],
     "positions": [
       "MF"
@@ -15312,9 +15228,9 @@
   },
   {
     "playerId": "p-billy-jones-footballer-born-1987",
-    "displayName": "Billy Jones (footballer, born 1987)",
+    "displayName": "Billy Jones (footballer born 1987)",
     "nationalities": [
-      "England"
+      "Unknown"
     ],
     "positions": [
       "DF"
@@ -15847,6 +15763,51 @@
     ]
   },
   {
+    "playerId": "p-alberto-paloschi",
+    "displayName": "Alberto Paloschi",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-andre-ayew",
+    "wikidataQid": "Q516921",
+    "displayName": "André Ayew",
+    "birthDate": "1989-12-17",
+    "nationalities": [
+      "Ghana"
+    ],
+    "positions": [
+      "wing half"
+    ],
+    "heightCm": 176,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q516921"
+    ]
+  },
+  {
+    "playerId": "p-angel-rangel",
+    "displayName": "Àngel Rangel",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-argentina",
     "displayName": "Argentina",
     "nationalities": [
@@ -15854,6 +15815,34 @@
     ],
     "positions": [
       "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ashley-williams-footballer",
+    "displayName": "Ashley Williams (footballer)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-bafetimbi-gomis",
+    "displayName": "Bafétimbi Gomis",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -15875,6 +15864,34 @@
     ]
   },
   {
+    "playerId": "p-eder-portuguese-footballer",
+    "displayName": "Éder (Portuguese footballer)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-federico-fernandez-footballer",
+    "displayName": "Federico Fernández (footballer)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-france",
     "displayName": "France",
     "nationalities": [
@@ -15889,6 +15906,34 @@
     ]
   },
   {
+    "playerId": "p-franck-tabanou",
+    "displayName": "Franck Tabanou",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-gerhard-tremmel",
+    "displayName": "Gerhard Tremmel",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-ghana",
     "displayName": "Ghana",
     "nationalities": [
@@ -15896,6 +15941,20 @@
     ],
     "positions": [
       "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-gylfi-sigur-sson",
+    "displayName": "Gylfi Sigurðsson",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -15924,6 +15983,233 @@
     ],
     "positions": [
       "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-jack-cork",
+    "wikidataQid": "Q438025",
+    "displayName": "Jack Cork",
+    "birthDate": "1989-06-25",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "midfielder"
+    ],
+    "heightCm": 183,
+    "licence": "CC0",
+    "sourceIds": [
+      "wikidata:Q438025"
+    ]
+  },
+  {
+    "playerId": "p-jay-fulton",
+    "displayName": "Jay Fulton",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-jefferson-montero",
+    "displayName": "Jefferson Montero",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-jordi-amat-footballer",
+    "displayName": "Jordi Amat (footballer)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ki-sung-yueng",
+    "displayName": "Ki Sung-yueng",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-kristoffer-nordfeldt",
+    "displayName": "Kristoffer Nordfeldt",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-kyle-bartley",
+    "displayName": "Kyle Bartley",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-kyle-naughton",
+    "displayName": "Kyle Naughton",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-leon-britton",
+    "displayName": "Leon Britton",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-leroy-fer",
+    "displayName": "Leroy Fer",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-liam-shephard",
+    "displayName": "Liam Shephard",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ukasz-fabianski",
+    "displayName": "Łukasz Fabiański",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-marvin-emnes",
+    "displayName": "Marvin Emnes",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-matt-grimes",
+    "displayName": "Matt Grimes",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-modou-barrow",
+    "displayName": "Modou Barrow",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-neil-taylor-footballer",
+    "displayName": "Neil Taylor (footballer)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -15973,6 +16259,20 @@
     ]
   },
   {
+    "playerId": "p-stephen-kingsley",
+    "displayName": "Stephen Kingsley",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-sweden",
     "displayName": "Sweden",
     "nationalities": [
@@ -16008,6 +16308,20 @@
     ],
     "positions": [
       "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-wayne-routledge",
+    "displayName": "Wayne Routledge",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -22192,7 +22506,7 @@
       "Unknown"
     ],
     "positions": [
-      "DF"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -22983,7 +23297,7 @@
       "Unknown"
     ],
     "positions": [
-      "MF"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -23061,20 +23375,6 @@
     ]
   },
   {
-    "playerId": "p-alan-maybury",
-    "displayName": "Alan Maybury",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-alan-smith-footballer-born-1980",
     "displayName": "Alan Smith (footballer, born 1980)",
     "nationalities": [
@@ -23096,20 +23396,6 @@
     ],
     "positions": [
       "MF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-andy-gray-footballer-born-1977",
-    "displayName": "Andy Gray (footballer, born 1977)",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "FW"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -23263,20 +23549,6 @@
     ]
   },
   {
-    "playerId": "p-jason-blunt",
-    "displayName": "Jason Blunt",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "MF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-jimmy-floyd-hasselbaink",
     "displayName": "Jimmy Floyd Hasselbaink",
     "nationalities": [
@@ -23319,50 +23591,8 @@
     ]
   },
   {
-    "playerId": "p-lee-matthews-footballer",
-    "displayName": "Lee Matthews (footballer)",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "FW"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-lee-sharpe",
-    "displayName": "Lee Sharpe",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "FW"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-lucas-radebe",
     "displayName": "Lucas Radebe",
-    "nationalities": [
-      "Unknown"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-mark-jackson-footballer-born-1977",
-    "displayName": "Mark Jackson (footballer, born 1977)",
     "nationalities": [
       "Unknown"
     ],
@@ -25805,6 +26035,20 @@
     ]
   },
   {
+    "playerId": "p-andy-gray-footballer-born-1977",
+    "displayName": "Andy Gray (footballer, born 1977)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-andy-johnson-footballer-born-1974",
     "displayName": "Andy Johnson (footballer, born 1974)",
     "nationalities": [
@@ -26458,7 +26702,7 @@
       "Unknown"
     ],
     "positions": [
-      "DF"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -26486,7 +26730,7 @@
       "Unknown"
     ],
     "positions": [
-      "MF"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -28581,20 +28825,6 @@
     ],
     "positions": [
       "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-ukasz-fabianski",
-    "displayName": "Łukasz Fabiański",
-    "nationalities": [
-      "Poland"
-    ],
-    "positions": [
-      "GK"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -31632,6 +31862,20 @@
     ]
   },
   {
+    "playerId": "p-michael-turner-footballer-born-1983",
+    "displayName": "Michael Turner (footballer, born 1983)",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-nathan-doyle",
     "displayName": "Nathan Doyle",
     "nationalities": [
@@ -32921,20 +33165,6 @@
     ],
     "positions": [
       "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-marvin-emnes",
-    "displayName": "Marvin Emnes",
-    "nationalities": [
-      "Netherlands"
-    ],
-    "positions": [
-      "FW"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -35592,10 +35822,24 @@
     "playerId": "p-jimmy-walker-footballer-born-1973",
     "displayName": "Jimmy Walker (footballer, born 1973)",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-john-paintsil",
+    "displayName": "John Paintsil",
+    "nationalities": [
+      "Ghana"
+    ],
+    "positions": [
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -35732,6 +35976,20 @@
     ]
   },
   {
+    "playerId": "p-richard-wright-footballer",
+    "displayName": "Richard Wright (footballer)",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-robert-green",
     "displayName": "Robert Green",
     "nationalities": [
@@ -35763,7 +36021,7 @@
     "playerId": "p-tony-stokes",
     "displayName": "Tony Stokes",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "MF"
@@ -36246,20 +36504,6 @@
     "licence": "CC0",
     "sourceIds": [
       "wikidata:Q21005806"
-    ]
-  },
-  {
-    "playerId": "p-federico-brancolini",
-    "displayName": "Federico Brancolini",
-    "nationalities": [
-      "Italy"
-    ],
-    "positions": [
-      "GK"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
     ]
   },
   {
@@ -38040,20 +38284,6 @@
     ]
   },
   {
-    "playerId": "p-gianluca-saro",
-    "displayName": "Gianluca Saro",
-    "nationalities": [
-      "Italy"
-    ],
-    "positions": [
-      "GK"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-giovanni-di-lorenzo",
     "displayName": "Giovanni Di Lorenzo",
     "nationalities": [
@@ -38614,6 +38844,20 @@
     ]
   },
   {
+    "playerId": "p-luca-materese",
+    "displayName": "Luca Materese",
+    "nationalities": [
+      "Italy"
+    ],
+    "positions": [
+      "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-luca-paganini",
     "displayName": "Luca Paganini",
     "nationalities": [
@@ -39025,6 +39269,20 @@
   {
     "playerId": "p-ionut-radu",
     "displayName": "Ionuț Radu",
+    "nationalities": [
+      "Romania"
+    ],
+    "positions": [
+      "GK"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-ionut-radu-footballer-born-1997",
+    "displayName": "Ionuț Radu (footballer, born 1997)",
     "nationalities": [
       "Romania"
     ],
@@ -42035,20 +42293,6 @@
     "displayName": "Žan Celar",
     "nationalities": [
       "Slovenia"
-    ],
-    "positions": [
-      "FW"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-alberto-paloschi",
-    "displayName": "Alberto Paloschi",
-    "nationalities": [
-      "Italy"
     ],
     "positions": [
       "FW"
@@ -45135,23 +45379,6 @@
     ]
   },
   {
-    "playerId": "p-jack-cork",
-    "wikidataQid": "Q438025",
-    "displayName": "Jack Cork",
-    "birthDate": "1989-06-25",
-    "nationalities": [
-      "England"
-    ],
-    "positions": [
-      "midfielder"
-    ],
-    "heightCm": 183,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q438025"
-    ]
-  },
-  {
     "playerId": "p-james-tarkowski",
     "displayName": "James Tarkowski",
     "nationalities": [
@@ -45477,6 +45704,20 @@
     ]
   },
   {
+    "playerId": "p-josh-murphy",
+    "displayName": "Josh Murphy",
+    "nationalities": [
+      "England"
+    ],
+    "positions": [
+      "MF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-junior-hoilett",
     "wikidataQid": "Q376313",
     "displayName": "Junior Hoilett",
@@ -45570,7 +45811,7 @@
       "England"
     ],
     "positions": [
-      "FW"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -46084,20 +46325,6 @@
     ],
     "positions": [
       "FW"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
-    "playerId": "p-gylfi-sigur-sson",
-    "displayName": "Gylfi Sigurðsson",
-    "nationalities": [
-      "Iceland"
-    ],
-    "positions": [
-      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -48089,20 +48316,6 @@
     ]
   },
   {
-    "playerId": "p-federico-fernandez-footballer",
-    "displayName": "Federico Fernández (footballer)",
-    "nationalities": [
-      "Argentina"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikipedia:name-only"
-    ]
-  },
-  {
     "playerId": "p-florian-lejeune",
     "displayName": "Florian Lejeune",
     "nationalities": [
@@ -48145,13 +48358,13 @@
     ]
   },
   {
-    "playerId": "p-javier-manquillo",
-    "displayName": "Javier Manquillo",
+    "playerId": "p-jacob-murphy",
+    "displayName": "Jacob Murphy",
     "nationalities": [
-      "Spain"
+      "England"
     ],
     "positions": [
-      "DF"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -48159,13 +48372,13 @@
     ]
   },
   {
-    "playerId": "p-ki-sung-yueng",
-    "displayName": "Ki Sung-yueng",
+    "playerId": "p-javier-manquillo",
+    "displayName": "Javier Manquillo",
     "nationalities": [
-      "South Korea"
+      "Spain"
     ],
     "positions": [
-      "MF"
+      "DF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -49119,6 +49332,20 @@
     ]
   },
   {
+    "playerId": "p-danny-batth",
+    "displayName": "Danny Batth",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "DF"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
     "playerId": "p-diogo-jota",
     "displayName": "Diogo Jota",
     "nationalities": [
@@ -49167,7 +49394,7 @@
       "Portugal"
     ],
     "positions": [
-      "FW"
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -49283,6 +49510,20 @@
     ],
     "positions": [
       "FW"
+    ],
+    "licence": "CC0",
+    "sourceIds": [
+      "wikipedia:name-only"
+    ]
+  },
+  {
+    "playerId": "p-paulinho-footballer-born-december-1997",
+    "displayName": "Paulinho (footballer, born December 1997)",
+    "nationalities": [
+      "Unknown"
+    ],
+    "positions": [
+      "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
@@ -54553,20 +54794,6 @@
     ]
   },
   {
-    "playerId": "p-john-paintsil",
-    "displayName": "John Paintsil",
-    "nationalities": [
-      "GHA"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "openfootball:world-cup-2010"
-    ]
-  },
-  {
     "playerId": "p-john-mensah",
     "displayName": "John Mensah",
     "nationalities": [
@@ -54681,20 +54908,6 @@
   {
     "playerId": "p-sulley-muntari",
     "displayName": "Sulley Muntari",
-    "nationalities": [
-      "GHA"
-    ],
-    "positions": [
-      "MF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "openfootball:world-cup-2010"
-    ]
-  },
-  {
-    "playerId": "p-andre-ayew",
-    "displayName": "André Ayew",
     "nationalities": [
       "GHA"
     ],

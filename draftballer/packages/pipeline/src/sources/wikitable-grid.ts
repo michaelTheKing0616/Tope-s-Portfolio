@@ -67,6 +67,8 @@ function isNoiseHeaderLabel(text: string): boolean {
 
 function metricFromHeader(label: string): StatMetric {
   if (/\b(app|appear)/.test(label)) return "apps";
+  if (/^(p|p\.|pld|played)$/.test(label)) return "apps";
+  if (/^(g|g\.|gls)$/.test(label)) return "goals";
   if (/\b(goal|gls)/.test(label)) return "goals";
   if (/\b(sts|start)/.test(label)) return "starts";
   if (/\bsub\b/.test(label)) return "apps";
@@ -152,7 +154,14 @@ export function buildColumnDescriptors(
     const sub = parts[parts.length - 1] ?? "";
     let competition = competitionFromHeader(top);
     let metric = metricFromHeader(sub || top);
-    if (metric === "other" && metricFromHeader(top) !== "other") {
+    if (
+      /^(p|p\.|pld|g|g\.|gls)$/.test(top) &&
+      sub &&
+      !/^(p|p\.|pld|g|g\.|gls)$/.test(sub)
+    ) {
+      competition = competitionFromHeader(sub);
+      metric = metricFromHeader(top);
+    } else if (metric === "other" && metricFromHeader(top) !== "other") {
       metric = metricFromHeader(top);
     }
     if (/^(total|overall)$/i.test(competition) || top === "total") {
@@ -162,7 +171,7 @@ export function buildColumnDescriptors(
       competition = "Career";
       metric = "other";
     }
-    if (!parts.some((p) => /app|goal|start|discipline|book/.test(p))) {
+    if (!parts.some((p) => /app|goal|start|discipline|book|^p\.?$|^g\.?$|pld|played/.test(p))) {
       descriptors.push({ competition: competition || "info", metric: "other" });
     } else {
       descriptors.push({ competition, metric });

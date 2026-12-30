@@ -29,7 +29,9 @@ export function cleanFinalTableTeamLabel(raw: string): string {
 function teamLabelFromRow(_$: cheerio.CheerioAPI, tr: cheerio.Cheerio<Element>): string {
   const rowHeader = tr.find('th[scope="row"]').first();
   if (rowHeader.length) {
-    return cleanFinalTableTeamLabel(rowHeader.text().replace(/\[[\d]+\]/g, "").trim());
+    const label = cleanFinalTableTeamLabel(rowHeader.text().replace(/\[[\d]+\]/g, "").trim());
+    if (/^\d{1,2}$/.test(label)) return "";
+    return label;
   }
   return "";
 }
@@ -70,7 +72,12 @@ export function parseLeagueFinalTable(html: string): ParsedLeagueTableRow[] {
     $table.find("tr").each((_i, tr) => {
       const headers = headerTexts($, $(tr));
       const joined = headers.join(" ");
-      if (!joined.includes("team") && !headers.some((h) => h === "club")) return;
+      if (
+        !headers.some((h) => /^team\b/.test(h) || h === "club" || h.startsWith("club")) &&
+        !joined.includes("team")
+      ) {
+        return;
+      }
       if (leagueTableColumnIndex(headers, "points") < 0) return;
       cols = {
         team: leagueTableColumnIndex(headers, "team"),

@@ -25,9 +25,13 @@ export function leagueTableColumnIndex(headers: string[], kind: string): number 
     case "team":
       return word(/^team$/) >= 0
         ? word(/^team$/)
-        : word(/^club$/) >= 0
-          ? word(/^club$/)
-          : -1;
+        : norm.findIndex((h) => h.startsWith("team")) >= 0
+          ? norm.findIndex((h) => h.startsWith("team"))
+          : word(/^club$/) >= 0
+            ? word(/^club$/)
+            : norm.findIndex((h) => h.startsWith("club")) >= 0
+              ? norm.findIndex((h) => h.startsWith("club"))
+              : -1;
     case "played":
       return word(/^pld\.?$/) >= 0
         ? word(/^pld\.?$/)

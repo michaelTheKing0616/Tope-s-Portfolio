@@ -1005,7 +1005,9 @@
   },
   {
     "playerId": "p-clyde-wijnhard",
-    "clubSeasonId": "ajax-1994-95"
+    "clubSeasonId": "ajax-1994-95",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-danny-blind",
@@ -1141,7 +1143,9 @@
   },
   {
     "playerId": "p-adrian-pettigrew",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-andriy-shevchenko",
@@ -1151,7 +1155,9 @@
   },
   {
     "playerId": "p-anthony-grant-english-footballer",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-arjen-robben",
@@ -1202,11 +1208,15 @@
   },
   {
     "playerId": "p-glen-johnson-english-footballer",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-harry-worley",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-henrique-hilario",
@@ -1215,11 +1225,15 @@
   },
   {
     "playerId": "p-jack-cork",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-jimmy-smith-footballer-born-1987",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-joe-cole",
@@ -1259,7 +1273,9 @@
   },
   {
     "playerId": "p-michael-mancienne",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-michael-woods-footballer-born-1990",
@@ -1299,7 +1315,9 @@
   },
   {
     "playerId": "p-robert-huth",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-salomon-kalou",
@@ -1333,10 +1351,14 @@
   },
   {
     "playerId": "p-william-gallas",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   },
   {
     "playerId": "p-yves-ma-kalambay",
-    "clubSeasonId": "chelsea-2006-07"
+    "clubSeasonId": "chelsea-2006-07",
+    "appearances": 0,
+    "goals": 0
   }
 ]
