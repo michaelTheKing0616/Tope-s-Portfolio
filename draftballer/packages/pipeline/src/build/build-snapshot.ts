@@ -79,6 +79,11 @@ import {
   wikipediaLockForClubSeason,
   wikipediaLockForTournament,
 } from "../config/sources-lock.js";
+import { resolveClubSeasonPageWithFallback } from "../sources/wikipedia-club-season-fallback.js";
+import {
+  fetchWikipediaHtmlForLang,
+  type WikiFallbackLang,
+} from "../sources/wikipedia-locale.js";
 
 type CuratedPool = {
   id: string;
@@ -180,19 +185,35 @@ export async function runPipeline(options?: {
     licence: "CC-BY-SA-4.0";
     usedFor: string;
   }> = [];
+  const nonEnglishClubSeasonSources: Array<{
+    clubSeasonId: string;
+    wikiLanguage: string;
+    pageTitle: string;
+    pageUrl: string;
+  }> = [];
 
   const wikiTitlesForQid: string[] = [];
 
   for (const cs of clubSeasonsToIngest) {
-    if (!cs.wikipediaSeasonTitle?.trim()) {
+    const m1LeagueClub = Boolean(cs.leagueSeasonId && m1Config);
+    if (!cs.wikipediaSeasonTitle?.trim() && !m1LeagueClub) {
       continue;
     }
     const locked = wikipediaLockForClubSeason(
       sourcesLock,
       cs.clubSeasonId,
-      cs.wikipediaSeasonTitle,
+      cs.wikipediaSeasonTitle ?? "",
     );
-    const resolvedTitle = await resolveWikipediaTitle(locked?.title ?? cs.wikipediaSeasonTitle);
+    const mapRow =
+      cs.leagueSeasonId && cs.schochasticsIdent && m1ResultsClubMap
+        ? (m1ResultsClubMap[cs.leagueSeasonId]?.[cs.schochasticsIdent] as
+            | { wikipediaClubTitle?: string }
+            | undefined)
+        : undefined;
+    const aliasRow =
+      cs.schochasticsIdent && cs.leagueSeasonId
+        ? m1ClubAliasForIdent(cs.leagueSeasonId, cs.schochasticsIdent)
+        : undefined;
     const pinPath = path.join(root, "data/pins/wikipedia-parse", `${cs.clubSeasonId}.json`);
     const existingPin = readPinnedWikipediaParse(cs.clubSeasonId);
     if (
@@ -202,15 +223,59 @@ export async function runPipeline(options?: {
     ) {
       fs.unlinkSync(pinPath);
     }
-    const { meta, html } = await fetchWikipediaHtml(resolvedTitle, locked?.revisionId, {
-      pinId: cs.clubSeasonId,
-    });
+
+    let meta: Awaited<ReturnType<typeof fetchWikipediaHtml>>["meta"];
+    let html: string;
+    let sourceLanguage: WikiFallbackLang = "en";
+
+    if (locked?.revisionId && locked.title) {
+      const lang = (locked.wikiLanguage ?? "en") as WikiFallbackLang;
+      const pinned = await fetchWikipediaHtmlForLang(lang, locked.title, locked.revisionId, {
+        pinId: cs.clubSeasonId,
+      });
+      meta = pinned.meta;
+      html = pinned.html;
+      sourceLanguage = lang;
+    } else {
+      const resolved = await resolveClubSeasonPageWithFallback({
+        clubSeasonId: cs.clubSeasonId,
+        clubDisplayName: cs.clubDisplayName,
+        seasonLabel: cs.seasonLabel,
+        leagueId: cs.leagueId,
+        wikipediaSeasonTitle: cs.wikipediaSeasonTitle || locked?.title,
+        wikipediaClubTitle: mapRow?.wikipediaClubTitle ?? aliasRow?.wikipediaClubTitle,
+      });
+      if (!resolved) continue;
+      meta = resolved.meta;
+      html = resolved.html;
+      sourceLanguage = resolved.sourceLanguage;
+    }
+
+  if (sourceLanguage === "en" && cs.wikipediaSeasonTitle?.trim()) {
+      const resolvedTitle = await resolveWikipediaTitle(meta.title);
+      if (resolvedTitle !== meta.title) {
+        const enRefetch = await fetchWikipediaHtml(resolvedTitle, meta.revisionId, {
+          pinId: cs.clubSeasonId,
+        });
+        meta = enRefetch.meta;
+        html = enRefetch.html;
+      }
+    }
+
     writePinnedWikipediaParse(cs.clubSeasonId, { meta, html });
+    if (sourceLanguage !== "en") {
+      nonEnglishClubSeasonSources.push({
+        clubSeasonId: cs.clubSeasonId,
+        wikiLanguage: sourceLanguage,
+        pageTitle: meta.title,
+        pageUrl: meta.pageUrl,
+      });
+    }
     attributionCcBySa.push({
       pageTitle: meta.title,
       pageUrl: meta.pageUrl,
       licence: "CC-BY-SA-4.0",
-      usedFor: `club-season squad ${cs.clubSeasonId}`,
+      usedFor: `club-season squad ${cs.clubSeasonId}${sourceLanguage !== "en" ? ` (${sourceLanguage}.wikipedia.org)` : ""}`,
     });
     const fixtureBundle = cs.leagueSeasonId
       ? loadLeagueResultsFixture(cs.leagueSeasonId)
@@ -222,18 +287,12 @@ export async function runPipeline(options?: {
             pointsRuleForLeague(cs.leagueId, seasonEndYear(cs.seasonLabel)),
           ).find((s) => s.teamIdent === cs.schochasticsIdent)?.played
         : undefined;
-    const extracted = extractSquadRowsFromSeasonHtml(html).map((r) => ({
+    const extracted = extractSquadRowsFromSeasonHtml(html, {
+      wikiLanguage: sourceLanguage,
+    }).map((r) => ({
       ...r,
       nationality: sanitizeNationalityLabel(r.nationality),
     }));
-    const playingCovFromExtract = evaluateClubPlayingTimeCoverage(
-      extracted.map((r) => ({
-        appearances: r.appearances,
-        leagueAppearances: r.leagueAppearances,
-        allCompetitionAppearances: r.allCompetitionAppearances,
-        starts: r.starts,
-      })),
-    );
     let statsIncompleteBeforeCaps = 0;
     const squadRows = extracted.map((row) => {
       if (row.statsIncomplete) statsIncompleteBeforeCaps += 1;
@@ -255,7 +314,10 @@ export async function runPipeline(options?: {
     const wikiTitlesClub = squadRows
       .map((r) => r.wikipediaPlayerTitle)
       .filter((t): t is string => Boolean(t));
-    const titleToQidClub = await fetchWikidataQidsForTitles([...new Set(wikiTitlesClub)]);
+    const titleToQidClub = await fetchWikidataQidsForTitles(
+      [...new Set(wikiTitlesClub)],
+      sourceLanguage,
+    );
     const squadValidationRows = squadRows.map((r) => {
       const qid = r.wikipediaPlayerTitle
         ? titleToQidClub.get(r.wikipediaPlayerTitle)
@@ -297,7 +359,14 @@ export async function runPipeline(options?: {
       resultsFixture && resultsFixture.matches.length > 0
         ? "complete"
         : leagueResultsCoverage(schochDir, leagueFileHint(cs.leagueId), endYear);
-    const playingCov = playingCovFromExtract;
+    const playingCov = evaluateClubPlayingTimeCoverage(
+      squadRows.map((r) => ({
+        appearances: r.appearances,
+        leagueAppearances: r.leagueAppearances,
+        allCompetitionAppearances: r.allCompetitionAppearances,
+        starts: r.starts,
+      })),
+    );
     const leagueResultsJoined = Boolean(resultsFixture && resultsFixture.matches.length > 0);
     const coverageEligible = isClubSeasonCoverageEligible({
       ...playingCov,
@@ -342,6 +411,9 @@ export async function runPipeline(options?: {
             : undefined,
           cs.leagueSeasonId
             ? `statsIncomplete ${statsIncompleteBeforeCaps}→${statsIncompleteAfterCaps} after caps (league Pld ${leagueMatchesPlayed ?? "?"})`
+            : undefined,
+          sourceLanguage !== "en"
+            ? `Wikipedia squad source: ${sourceLanguage}.wikipedia.org (${meta.pageUrl})`
             : undefined,
         ]
           .filter(Boolean)

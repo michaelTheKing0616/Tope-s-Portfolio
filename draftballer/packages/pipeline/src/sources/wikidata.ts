@@ -245,7 +245,10 @@ export async function fetchIdentitiesForQids(qids: string[]): Promise<Map<string
   return map;
 }
 
-export async function fetchWikidataQidsForTitles(titles: string[]): Promise<Map<string, string>> {
+export async function fetchWikidataQidsForTitles(
+  titles: string[],
+  wikiLanguage = "en",
+): Promise<Map<string, string>> {
   const map = new Map<string, string>();
   if (!titles.length) return map;
   const fixture = loadWikidataFixture();
@@ -259,7 +262,11 @@ export async function fetchWikidataQidsForTitles(titles: string[]): Promise<Map<
   const chunkSize = 40;
   for (let i = 0; i < titles.length; i += chunkSize) {
     const chunk = titles.slice(i, i + chunkSize);
-    const url = `${WIKIPEDIA_API}?action=query&redirects&prop=pageprops&ppprop=wikibase_item&titles=${chunk.map((t) => encodeURIComponent(t)).join("|")}&format=json&origin=*`;
+    const api =
+      wikiLanguage === "en"
+        ? WIKIPEDIA_API
+        : `https://${wikiLanguage}.wikipedia.org/w/api.php`;
+    const url = `${api}?action=query&redirects&prop=pageprops&ppprop=wikibase_item&titles=${chunk.map((t) => encodeURIComponent(t)).join("|")}&format=json&origin=*`;
     const data = await fetchJson<{
       query?: {
         redirects?: Array<{ from: string; to: string }>;

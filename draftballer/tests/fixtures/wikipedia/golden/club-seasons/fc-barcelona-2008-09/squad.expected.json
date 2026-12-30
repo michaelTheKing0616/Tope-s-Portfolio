@@ -22,7 +22,7 @@
       "nationality": "Spain",
       "shirtNumber": 25,
       "appearances": 1,
-      "goals": null,
+      "goals": 0,
       "starts": 1,
       "statsIncomplete": false
     },
@@ -48,7 +48,7 @@
       "nationality": "Belarus",
       "shirtNumber": 21,
       "appearances": 36,
-      "goals": null,
+      "goals": 0,
       "starts": 19,
       "statsIncomplete": false
     },
@@ -126,7 +126,7 @@
       "nationality": "France",
       "shirtNumber": 22,
       "appearances": 32,
-      "goals": null,
+      "goals": 0,
       "starts": 31,
       "statsIncomplete": false
     },
@@ -138,10 +138,10 @@
       ],
       "nationality": "Argentina",
       "shirtNumber": 18,
-      "appearances": null,
-      "goals": null,
+      "appearances": 27,
+      "goals": 1,
       "starts": null,
-      "statsIncomplete": true
+      "statsIncomplete": false
     },
     {
       "displayName": "Gerard Piqué",
@@ -178,7 +178,7 @@
       "nationality": "Spain",
       "shirtNumber": 13,
       "appearances": 11,
-      "goals": null,
+      "goals": 0,
       "starts": 11,
       "statsIncomplete": false
     },
@@ -217,7 +217,7 @@
       "nationality": "Uruguay",
       "shirtNumber": 2,
       "appearances": 23,
-      "goals": null,
+      "goals": 0,
       "starts": 16,
       "statsIncomplete": false
     },
@@ -243,7 +243,7 @@
       "nationality": "Spain",
       "shirtNumber": 27,
       "appearances": 14,
-      "goals": null,
+      "goals": 0,
       "starts": 6,
       "statsIncomplete": false
     },
@@ -347,7 +347,7 @@
       "nationality": "Spain",
       "shirtNumber": 29,
       "appearances": 12,
-      "goals": null,
+      "goals": 0,
       "starts": 6,
       "statsIncomplete": false
     },
@@ -360,7 +360,7 @@
       "nationality": "Spain",
       "shirtNumber": 1,
       "appearances": 49,
-      "goals": null,
+      "goals": 0,
       "starts": 49,
       "statsIncomplete": false
     },

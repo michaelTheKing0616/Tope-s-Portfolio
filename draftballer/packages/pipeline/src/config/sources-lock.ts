@@ -5,6 +5,9 @@ import { draftballerRoot } from "./paths.js";
 export type WikipediaLockEntry = {
   title: string;
   revisionId: number;
+  wikiLanguage?: string;
+  pageUrl?: string;
+  licence?: string;
 };
 
 export type GitLockEntry = {

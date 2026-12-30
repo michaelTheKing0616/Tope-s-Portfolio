@@ -1,7 +1,21 @@
 import type { Cheerio, CheerioAPI } from "cheerio";
 import type { Element } from "domhandler";
+import { normalizeWikiHeaderLabel } from "./wikipedia-header-i18n.js";
+import { wikiTableCellVisibleText } from "./wikipedia-table-utils.js";
 
-export type StatMetric = "apps" | "goals" | "starts" | "discipline" | "other";
+export type StatMetric = "apps" | "goals" | "starts" | "subs" | "discipline" | "other";
+
+const MAX_SYNTHETIC_TOTAL_APPS = 80;
+
+let headerWikiLanguage = "en";
+
+export function setWikitableHeaderLanguage(lang: string): void {
+  headerWikiLanguage = lang || "en";
+}
+
+export function getWikitableHeaderLanguage(): string {
+  return headerWikiLanguage;
+}
 
 export type ColumnDescriptor = {
   competition: string;
@@ -51,11 +65,13 @@ export function parseGoalsStat(raw: string | undefined): number | undefined {
 }
 
 function normalizeHeaderLabel(text: string): string {
-  return text
-    .replace(/\[[\d]+\]/g, "")
-    .replace(/\s+/g, " ")
-    .trim()
-    .toLowerCase();
+  return normalizeWikiHeaderLabel(
+    text
+      .replace(/\[[\d]+\]/g, "")
+      .replace(/\s+/g, " ")
+      .trim(),
+    headerWikiLanguage,
+  );
 }
 
 function isNoiseHeaderLabel(text: string): boolean {
@@ -67,11 +83,11 @@ function isNoiseHeaderLabel(text: string): boolean {
 
 function metricFromHeader(label: string): StatMetric {
   if (/\b(app|appear)/.test(label)) return "apps";
-  if (/^(p|p\.|pld|played)$/.test(label)) return "apps";
-  if (/^(g|g\.|gls)$/.test(label)) return "goals";
+  if (/^(p|p\.|pld|played|apps?)$/.test(label)) return "apps";
+  if (/^(g|g\.|gls|goals?)$/.test(label)) return "goals";
   if (/\b(goal|gls)/.test(label)) return "goals";
   if (/\b(sts|start)/.test(label)) return "starts";
-  if (/\bsub\b/.test(label)) return "apps";
+  if (/^sub\b|\bsub$/.test(label)) return "subs";
   if (/\b(discipline|book|card)/.test(label)) return "discipline";
   return "other";
 }
@@ -95,14 +111,25 @@ export function buildColumnDescriptors(
     const cells = $(tr).find("th,td");
     const hasTd = cells.filter("td").length > 0;
     if (hasTd) {
-      sawDataRow = true;
-      return false;
+      const labels = cells
+        .toArray()
+        .map((cell) => normalizeHeaderLabel($(cell).text()))
+        .filter(Boolean);
+      const headerishTd =
+        !$(tr).find('a[href*="/wiki/"]').length &&
+        labels.length >= 4 &&
+        labels.some((h) => h === "player" || h.includes("player")) &&
+        (labels.some((h) => /^start$/i.test(h)) ||
+          labels.some((h) => /premier league|fa cup|league cup|total/.test(h)));
+      if (!headerishTd) {
+        sawDataRow = true;
+        return false;
+      }
     }
     if (cells.length === 1) {
       const lone = normalizeHeaderLabel(cells.first().text());
       if (ROLE_SECTION_ROW.test(lone)) {
-        sawDataRow = true;
-        return false;
+        return;
       }
     }
     if (cells.length) headerRows.push($(tr));
@@ -164,7 +191,11 @@ export function buildColumnDescriptors(
     } else if (metric === "other" && metricFromHeader(top) !== "other") {
       metric = metricFromHeader(top);
     }
-    if (/^(total|overall)$/i.test(competition) || top === "total") {
+    if (
+      /^(total|overall|totals?\s*all)/i.test(competition) ||
+      top === "total" ||
+      /totals?\s*all\s*competitions/i.test(competition.replace(/\s+/g, " "))
+    ) {
       competition = "Total";
     }
     if (/career|club total|at club|all time/i.test(parts.join(" "))) {
@@ -210,7 +241,7 @@ export function expandRowToLogicalCells(
 
   tr.children("th,td").each((__, cell) => {
     const $cell = $(cell);
-    const text = $cell.text().replace(/\s+/g, " ").trim();
+    const text = wikiTableCellVisibleText($, $cell);
     const colspan = parseInt($cell.attr("colspan") ?? "1", 10) || 1;
     const rowspan = parseInt($cell.attr("rowspan") ?? "1", 10) || 1;
     place(text, colspan, rowspan);
@@ -249,7 +280,7 @@ export function extractRowCellTexts(
   }
   const out: string[] = [];
   tr.find("td, th[scope='row']").each((__, cell) => {
-    out.push($(cell).text().replace(/\s+/g, " ").trim());
+    out.push(wikiTableCellVisibleText($, $(cell)));
   });
   return out;
 }
@@ -259,6 +290,8 @@ export type RowCompetitionStats = {
   appearances?: number;
   substituteAppearances?: number;
   goals?: number;
+  /** Parsed from Start subcolumns before apps are derived. */
+  starts?: number;
 };
 
 /** Locate Total apps/goals cells in a multi-competition squad statistics row. */
@@ -273,6 +306,18 @@ export function findTotalAppsGoalsColumnIndices(
   });
   if (!headerRows.length) return null;
   const row1 = headerRows[0]!;
+  const row2 = headerRows[headerRows.length - 1]!;
+  const subLabels = row2
+    .find("th")
+    .toArray()
+    .map((th) => normalizeHeaderLabel($(th).text()));
+  if (
+    subLabels.some((h) => /^starts?$/.test(h)) &&
+    subLabels.some((h) => /^sub$/.test(h)) &&
+    !subLabels.some((h) => h.includes("app") || h.includes("goal"))
+  ) {
+    return null;
+  }
 
   let compIndex = 0;
   let totalCompIndex = -1;
@@ -355,12 +400,22 @@ function looksLikePositionCode(text: string): boolean {
 }
 
 export function identityColumnCountFromTable($: CheerioAPI, table: Cheerio<Element>): number {
-  const row1 = table.find("tr").first();
+  let row1: Cheerio<Element> | undefined;
+  table.find("tr").each((__, tr) => {
+    if (row1) return false;
+    if ($(tr).find("td").length) return;
+    const thCount = $(tr).find("th").length;
+    if (thCount >= 3) row1 = $(tr);
+  });
+  if (!row1) row1 = table.find("tr").first();
   let count = 0;
   row1.find("th").each((__, th) => {
     const colspan = parseInt($(th).attr("colspan") ?? "1", 10) || 1;
     const label = normalizeHeaderLabel($(th).text());
-    if (colspan === 1 && /^(no\.|no|pos\.|pos|name|nat\.|nat|player)/.test(label)) {
+    if (
+      colspan === 1 &&
+      /^(no\.|no|pos\.|pos|name|nat\.|nat|nation|nationality|player|#)/.test(label)
+    ) {
       count++;
     }
   });
@@ -410,21 +465,42 @@ export function statsFromRowByDescriptors(
     if (desc.metric === "apps") {
       const parsed = parseAppearanceStat(raw);
       if (parsed) {
-        entry.appearances = (entry.appearances ?? 0) + parsed.appearances;
-        entry.substituteAppearances =
-          (entry.substituteAppearances ?? 0) + (parsed.substituteAppearances ?? 0);
+        entry.appearances = parsed.appearances;
+        entry.substituteAppearances = parsed.substituteAppearances;
       }
     } else if (desc.metric === "starts") {
       const n = parseGoalsStat(raw);
-      if (n !== undefined) entry.appearances = (entry.appearances ?? 0) + n;
+      if (n !== undefined) entry.starts = n;
+    } else if (desc.metric === "subs") {
+      const parsed = parseAppearanceStat(raw);
+      if (parsed?.substituteAppearances !== undefined) {
+        entry.substituteAppearances = parsed.substituteAppearances;
+      } else {
+        const n = parseGoalsStat(raw);
+        if (n !== undefined) entry.substituteAppearances = n;
+      }
     } else if (desc.metric === "goals") {
       const g = parseGoalsStat(raw);
       if (g !== undefined) entry.goals = (entry.goals ?? 0) + g;
     }
   }
 
+  for (const entry of compMap.values()) {
+    const subs = entry.substituteAppearances ?? 0;
+    if (entry.starts !== undefined) {
+      entry.appearances = entry.starts + subs;
+    } else if (entry.appearances !== undefined && subs > 0) {
+      entry.appearances = entry.appearances + subs;
+      entry.substituteAppearances = subs;
+    } else if (subs > 0 && entry.appearances === undefined) {
+      entry.appearances = subs;
+    }
+  }
+
   let total = compMap.get("Total");
-  if (!total) {
+  const explicitTotalHasApps =
+    total?.appearances !== undefined && (total.appearances ?? 0) > 0;
+  if (!explicitTotalHasApps) {
     const comps = byCompetition.filter(
       (c) =>
         c.competition !== "Total" &&
@@ -432,12 +508,25 @@ export function statsFromRowByDescriptors(
         c.competition !== "Career",
     );
     if (comps.length) {
-      total = {
-        competition: "Total",
-        appearances: comps.reduce((s, c) => s + (c.appearances ?? 0), 0),
-        substituteAppearances: comps.reduce((s, c) => s + (c.substituteAppearances ?? 0), 0),
-        goals: comps.reduce((s, c) => s + (c.goals ?? 0), 0),
-      };
+      const summedApps = comps.reduce((s, c) => s + (c.appearances ?? 0), 0);
+      if (summedApps <= MAX_SYNTHETIC_TOTAL_APPS) {
+        total = {
+          competition: "Total",
+          appearances: summedApps,
+          substituteAppearances: comps.reduce((s, c) => s + (c.substituteAppearances ?? 0), 0),
+          goals: comps.reduce((s, c) => s + (c.goals ?? 0), 0),
+        };
+      }
+    }
+  }
+
+  if (total && (total.appearances ?? 0) > MAX_SYNTHETIC_TOTAL_APPS) {
+    const explicit = compMap.get("Total");
+    if (explicit && (explicit.appearances ?? 0) <= MAX_SYNTHETIC_TOTAL_APPS) {
+      total = explicit;
+    } else {
+      total.appearances = undefined;
+      total.substituteAppearances = undefined;
     }
   }
 

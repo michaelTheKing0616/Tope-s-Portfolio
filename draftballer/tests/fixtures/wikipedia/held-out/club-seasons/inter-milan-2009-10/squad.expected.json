@@ -87,7 +87,7 @@
       "nationality": "Serbia",
       "shirtNumber": 5,
       "appearances": 42,
-      "goals": 5,
+      "goals": 3,
       "starts": null,
       "statsIncomplete": false
     },
@@ -113,7 +113,7 @@
       "nationality": "Argentina",
       "shirtNumber": 22,
       "appearances": 50,
-      "goals": 29,
+      "goals": 22,
       "starts": null,
       "statsIncomplete": false
     },
@@ -230,7 +230,7 @@
       "nationality": "Brazil",
       "shirtNumber": 6,
       "appearances": 47,
-      "goals": 2,
+      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -255,8 +255,8 @@
       ],
       "nationality": "Brazil",
       "shirtNumber": 13,
-      "appearances": 7,
-      "goals": 7,
+      "appearances": null,
+      "goals": 6,
       "starts": null,
       "statsIncomplete": false
     },
@@ -295,7 +295,7 @@
       "nationality": "Italy",
       "shirtNumber": 45,
       "appearances": 38,
-      "goals": 11,
+      "goals": 9,
       "starts": null,
       "statsIncomplete": false
     },
@@ -321,7 +321,7 @@
       "nationality": "Kenya",
       "shirtNumber": 17,
       "appearances": 13,
-      "goals": 1,
+      "goals": 0,
       "starts": null,
       "statsIncomplete": false
     },
@@ -386,7 +386,7 @@
       "nationality": "Cameroon",
       "shirtNumber": 9,
       "appearances": 46,
-      "goals": 16,
+      "goals": 12,
       "starts": null,
       "statsIncomplete": false
     },
@@ -424,7 +424,7 @@
       ],
       "nationality": "Ghana",
       "shirtNumber": 11,
-      "appearances": 1,
+      "appearances": null,
       "goals": 1,
       "starts": null,
       "statsIncomplete": false
@@ -477,7 +477,7 @@
       "nationality": "Netherlands",
       "shirtNumber": 10,
       "appearances": 40,
-      "goals": 8,
+      "goals": 4,
       "starts": null,
       "statsIncomplete": false
     }

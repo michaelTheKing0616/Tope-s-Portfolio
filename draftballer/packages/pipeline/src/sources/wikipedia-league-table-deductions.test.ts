@@ -37,4 +37,14 @@ describe("league table point deductions", () => {
     );
     expect(compare.match).toBe(true);
   });
+
+  it("parses Chievo three-point deduction from 2018–19 Serie A pin", () => {
+    const pinPath = path.join(
+      draftballerRoot(),
+      "data/pins/wikipedia-parse/it-serie-a-2018-19.json",
+    );
+    const pin = JSON.parse(fs.readFileSync(pinPath, "utf8")) as { html: string };
+    const ded = parseLeagueTablePointDeductions(pin.html);
+    expect(ded.get("chievo")).toBe(3);
+  });
 });

@@ -10,7 +10,10 @@ const lockPath = path.join(root, "data/sources.lock.json");
 const pinsDir = path.join(root, "data/pins/wikipedia-parse");
 const lock = JSON.parse(fs.readFileSync(lockPath, "utf8")) as {
   schemaVersion: number;
-  wikipedia: Record<string, { title: string; revisionId: number }>;
+  wikipedia: Record<
+    string,
+    { title: string; revisionId: number; wikiLanguage?: string; pageUrl?: string; licence?: string }
+  >;
   git: Record<string, unknown>;
 };
 
@@ -20,19 +23,33 @@ if (!cfg) throw new Error("m1-coverage-1.json missing");
 for (const ls of cfg.leagueSeasons) {
   const pin = path.join(pinsDir, `${ls.leagueSeasonId}.json`);
   if (fs.existsSync(pin)) {
-    const { meta } = JSON.parse(fs.readFileSync(pin, "utf8")) as { meta: { title: string; revisionId?: number } };
+    const { meta } = JSON.parse(fs.readFileSync(pin, "utf8")) as {
+      meta: { title: string; revisionId?: number; wikiLanguage?: string; pageUrl?: string; licence?: string };
+    };
     if (meta.revisionId) {
-      lock.wikipedia[ls.leagueSeasonId] = { title: meta.title, revisionId: meta.revisionId };
+      lock.wikipedia[ls.leagueSeasonId] = {
+        title: meta.title,
+        revisionId: meta.revisionId,
+        wikiLanguage: meta.wikiLanguage ?? "en",
+        pageUrl: meta.pageUrl,
+        licence: meta.licence ?? "CC-BY-SA-4.0",
+      };
     }
   }
   for (const club of ls.clubs) {
     const cpin = path.join(pinsDir, `${club.clubSeasonId}.json`);
     if (!fs.existsSync(cpin)) continue;
     const { meta } = JSON.parse(fs.readFileSync(cpin, "utf8")) as {
-      meta: { title: string; revisionId?: number };
+      meta: { title: string; revisionId?: number; wikiLanguage?: string; pageUrl?: string; licence?: string };
     };
     if (meta.revisionId) {
-      lock.wikipedia[club.clubSeasonId] = { title: meta.title, revisionId: meta.revisionId };
+      lock.wikipedia[club.clubSeasonId] = {
+        title: meta.title,
+        revisionId: meta.revisionId,
+        wikiLanguage: meta.wikiLanguage ?? "en",
+        pageUrl: meta.pageUrl,
+        licence: meta.licence ?? "CC-BY-SA-4.0",
+      };
     }
   }
 }

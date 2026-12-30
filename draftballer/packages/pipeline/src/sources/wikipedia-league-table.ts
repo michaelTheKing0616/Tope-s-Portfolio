@@ -188,12 +188,24 @@ export function parseLeagueTablePointDeductions(html: string): Map<string, numbe
 
   $("[id^='cite_note-']").each((_, el) => {
     const text = $(el).text().replace(/\s+/g, " ").trim();
-    const docked = text.match(/^([^.;]+?)\s+was\s+dock(?:ed)?\s+(\d+)\s*points?/i);
+    const docked = text.match(
+      /^([^.;]+?)\s+was\s+(?:dock(?:ed)?|deducted)\s+(\d+)\s*points?/i,
+    );
     if (docked) {
       const team = cleanFinalTableTeamLabel(docked[1]!);
       const pts = parseInt(docked[2]!, 10);
       const key = normalizeFinalTableTeamKey(team);
       deductions.set(key, (deductions.get(key) ?? 0) + pts);
+    } else {
+      const were = text.match(
+        /^([^.;]+?)\s+were\s+(?:dock(?:ed)?|deducted)\s+(\d+)\s*points?/i,
+      );
+      if (were) {
+        const team = cleanFinalTableTeamLabel(were[1]!);
+        const pts = parseInt(were[2]!, 10);
+        const key = normalizeFinalTableTeamKey(team);
+        deductions.set(key, (deductions.get(key) ?? 0) + pts);
+      }
     }
   });
 

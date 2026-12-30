@@ -40,6 +40,14 @@ export function parseIntLoose(raw: string | undefined): number | undefined {
   return Number.isFinite(n) ? n : undefined;
 }
 
+/** Strip sort keys / hidden padding digits used in some enwiki appearance cells (e.g. 23⟨hidden⟩0⟩(0)). */
+export function wikiTableCellVisibleText(_$: CheerioAPI, cell: Cheerio<Element>): string {
+  const $c = cell.clone();
+  $c.find('[aria-hidden="true"], .sortkey').remove();
+  $c.find('[style*="visibility:hidden"], [style*="visibility: hidden"]').remove();
+  return $c.text().replace(/\[[\d]+\]/g, "").replace(/\s+/g, " ").trim();
+}
+
 export function headerTexts($: CheerioAPI, row: Cheerio<Element>): string[] {
   return row
     .find("th,td")

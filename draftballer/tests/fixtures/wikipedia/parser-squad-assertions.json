@@ -114,7 +114,7 @@
           "name": "Victor Valdés",
           "position": "GK",
           "appearances": 49,
-          "goals": null,
+          "goals": 0,
           "nationality": "Spain",
           "provenance": {
             "table": "season squad / appearances grid",
@@ -345,7 +345,7 @@
         {
           "name": "David Beckham",
           "position": "MF",
-          "appearances": 53,
+          "appearances": 55,
           "goals": 9,
           "nationality": null,
           "provenance": {
@@ -356,7 +356,7 @@
         {
           "name": "Roy Keane",
           "position": "MF",
-          "appearances": 53,
+          "appearances": 55,
           "goals": 5,
           "nationality": null,
           "provenance": {
@@ -367,7 +367,7 @@
         {
           "name": "Andy Cole",
           "position": "FW",
-          "appearances": 43,
+          "appearances": 50,
           "goals": 24,
           "nationality": null,
           "provenance": {
@@ -389,7 +389,7 @@
         {
           "name": "Ryan Giggs",
           "position": "MF",
-          "appearances": 36,
+          "appearances": 41,
           "goals": 10,
           "nationality": null,
           "provenance": {

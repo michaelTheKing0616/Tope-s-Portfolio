@@ -33,6 +33,7 @@ import {
   parseAppearanceStat,
   parseGoalsStat,
   statsFromRowByDescriptors,
+  setWikitableHeaderLanguage,
   sumCompetitionColumns,
   type RowCompetitionStats,
 } from "./wikitable-grid.js";
@@ -42,6 +43,8 @@ export type WikipediaPageMeta = {
   pageid: number;
   revisionId?: number;
   pageUrl: string;
+  wikiLanguage?: string;
+  licence?: string;
 };
 
 type ParseResponse = {
@@ -545,14 +548,12 @@ function tableLooksLikeMultiCompetitionStats(
   let appsHeaderCount = 0;
   let sawCompetitionAppsPair = false;
   let sawStartsSubGoalSubheaders = false;
+  let sawStartSubColumnPair = false;
   table.find("tr").each((__, tr) => {
     const headers = headerTexts($, $(tr));
-    if (
-      headers.some((h) => /^starts?$/.test(h)) &&
-      headers.some((h) => /^sub$/.test(h)) &&
-      headers.some((h) => h.includes("goal"))
-    ) {
-      sawStartsSubGoalSubheaders = true;
+    if (headers.some((h) => /^starts?$/.test(h)) && headers.some((h) => /^sub$/.test(h))) {
+      sawStartSubColumnPair = true;
+      if (headers.some((h) => h.includes("goal"))) sawStartsSubGoalSubheaders = true;
     }
     const appsInRow = headers.filter(
       (h) => /^apps?\.?$/.test(h) || h.includes("app") || /^p\.?$/.test(h) || h === "pld",
@@ -566,11 +567,18 @@ function tableLooksLikeMultiCompetitionStats(
       sawCompetitionAppsPair = true;
     }
     if (appsInRow >= 2) sawCompetitionAppsPair = true;
-    if (/fa premier|la liga|serie a|bundesliga|champions league|cup|total/.test(joined) && appsInRow >= 1) {
-      sawCompetitionAppsPair = true;
+    if (/fa premier|premier league|la liga|serie a|bundesliga|champions league|cup|total/.test(joined)) {
+      if (appsInRow >= 1 || headers.some((h) => h.includes("player") || h === "name")) {
+        sawCompetitionAppsPair = true;
+      }
     }
   });
-  return appsHeaderCount >= 3 || sawCompetitionAppsPair || sawStartsSubGoalSubheaders;
+  return (
+    appsHeaderCount >= 3 ||
+    sawCompetitionAppsPair ||
+    sawStartsSubGoalSubheaders ||
+    sawStartSubColumnPair
+  );
 }
 
 function htmlHasMultiCompetitionStatsGrid(searchHtml: string): boolean {
@@ -679,11 +687,19 @@ function parseSquadTable(
       return;
     }
     if (isOrganizationSquadRow(displayName, wikipediaPlayerTitle)) return;
+    if (
+      /^(england|spain|france|germany|italy|scotland|wales|northern ireland|republic of ireland|brazil|argentina|ghana|nigeria|cameroon|ivory coast|portugal|netherlands|belgium)$/i.test(
+        displayName.trim(),
+      )
+    ) {
+      return;
+    }
 
   let posRaw =
     headerIdxs.posIdx >= 0 ? positionTextFromCell($, $(cells[headerIdxs.posIdx])) : "";
   if (posRaw.trim() === "=" && lastRolePosition !== "unknown") posRaw = lastRolePosition;
   const positions = [normalizePositionLabel(posRaw)];
+  if (positions.some((p) => /: unknown$/i.test(p) && !/^(GK|DF|MF|FW)\b/i.test(p))) return;
   if (positions[0] !== "unknown") lastRolePosition = positions[0];
   const nationality =
     headerIdxs.natIdx >= 0 ? nationalityFromCell($, $(cells[headerIdxs.natIdx])) : undefined;
@@ -1021,7 +1037,14 @@ function absorbStatsTable(
       const keys = new Set<string>();
       if (wikipediaPlayerTitle) keys.add(accentFold(wikipediaPlayerTitle));
       keys.add(accentFold(displayName));
-      for (const k of keys) stats.set(k, stat);
+      for (const k of keys) {
+        const prev = stats.get(k) ?? {};
+        stats.set(k, {
+          appearances: pickMergedStat(prev.appearances, sanitizeMergedStat(stat.appearances)),
+          goals: pickMergedStat(prev.goals, sanitizeMergedStat(stat.goals)),
+          starts: pickMergedStat(prev.starts, sanitizeMergedStat(stat.starts)),
+        });
+      }
     });
 }
 
@@ -1084,15 +1107,36 @@ export function parseSquadStatsMap(html: string): Map<string, { appearances?: nu
   return stats;
 }
 
+const MERGE_STAT_SANITY_MAX = 80;
+
+function sanitizeMergedStat(value: number | undefined): number | undefined {
+  if (value === undefined) return undefined;
+  if (value > MERGE_STAT_SANITY_MAX) return undefined;
+  return value;
+}
+
 function preferMergedStat(
   current: number | undefined,
   incoming: number | undefined,
 ): number | undefined {
-  if (incoming === undefined) return current;
-  if (current === undefined) return incoming;
+  if (incoming === undefined) return sanitizeMergedStat(current);
+  if (current === undefined) return sanitizeMergedStat(incoming);
   if (incoming === 0 && current > 0) return current;
   if (current === 0 && incoming > 0) return incoming;
-  return Math.max(current, incoming);
+  const hi = Math.max(current, incoming);
+  const lo = Math.min(current, incoming);
+  if (hi > MERGE_STAT_SANITY_MAX && lo <= MERGE_STAT_SANITY_MAX) return lo;
+  if (hi > 2 * lo && lo > 0 && hi > 50) return lo;
+  return sanitizeMergedStat(hi);
+}
+
+function pickMergedStat(a?: number, b?: number): number | undefined {
+  const aOk = sanitizeMergedStat(a) !== undefined;
+  const bOk = sanitizeMergedStat(b) !== undefined;
+  if (aOk && bOk) return preferMergedStat(a, b);
+  if (aOk) return a;
+  if (bOk) return b;
+  return undefined;
 }
 
 function mergeStats(
@@ -1126,7 +1170,23 @@ function mergeStats(
 }
 
 function mergeSquadRowPair(prev: ParsedSquadRow, next: ParsedSquadRow): ParsedSquadRow {
-  const pick = (a?: number, b?: number) => preferMergedStat(a, b);
+  const preferStats =
+    next.fromMultiCompGrid &&
+    (sanitizeMergedStat(next.allCompetitionAppearances ?? next.appearances) !== undefined ||
+      sanitizeMergedStat(next.goals) !== undefined)
+      ? next
+      : prev.fromMultiCompGrid &&
+          (sanitizeMergedStat(prev.allCompetitionAppearances ?? prev.appearances) !== undefined ||
+            sanitizeMergedStat(prev.goals) !== undefined)
+        ? prev
+        : undefined;
+  const pick = (field: keyof ParsedSquadRow) => {
+    const a = prev[field] as number | undefined;
+    const b = next[field] as number | undefined;
+    if (preferStats === next) return sanitizeMergedStat(b) ?? pickMergedStat(a, b);
+    if (preferStats === prev) return sanitizeMergedStat(a) ?? pickMergedStat(a, b);
+    return pickMergedStat(a, b);
+  };
   const positions = next.positions.some((p) => p !== "unknown") ? next.positions : prev.positions;
   const merged: ParsedSquadRow = {
     ...prev,
@@ -1136,22 +1196,20 @@ function mergeSquadRowPair(prev: ParsedSquadRow, next: ParsedSquadRow): ParsedSq
     positions,
     nationality: next.nationality ?? prev.nationality,
     shirtNumber: next.shirtNumber ?? prev.shirtNumber,
-    appearances: pick(prev.appearances, next.appearances),
+    appearances: pick("appearances"),
     substituteAppearances: next.substituteAppearances ?? prev.substituteAppearances,
-    goals: pick(prev.goals, next.goals),
-    leagueAppearances: pick(prev.leagueAppearances, next.leagueAppearances),
-    leagueGoals: pick(prev.leagueGoals, next.leagueGoals),
-    allCompetitionAppearances: pick(
-      prev.allCompetitionAppearances,
-      next.allCompetitionAppearances,
-    ),
-    allCompetitionGoals: pick(prev.allCompetitionGoals, next.allCompetitionGoals),
-    starts: pick(prev.starts, next.starts),
-    competitionStats: prev.competitionStats ?? next.competitionStats,
+    goals: pick("goals"),
+    leagueAppearances: pick("leagueAppearances"),
+    leagueGoals: pick("leagueGoals"),
+    allCompetitionAppearances: pick("allCompetitionAppearances"),
+    allCompetitionGoals: pick("allCompetitionGoals"),
+    starts: pick("starts"),
+    competitionStats:
+      preferStats?.competitionStats ?? prev.competitionStats ?? next.competitionStats,
     statsIncomplete:
-      pick(prev.appearances, next.appearances) === undefined &&
-      pick(prev.goals, next.goals) === undefined &&
-      pick(prev.starts, next.starts) === undefined,
+      pick("appearances") === undefined &&
+      pick("goals") === undefined &&
+      pick("starts") === undefined,
     fromMultiCompGrid: Boolean(prev.fromMultiCompGrid || next.fromMultiCompGrid),
   };
   return merged;
@@ -1295,7 +1353,11 @@ function applyAppearanceNullSemantics(
   }
 }
 
-export function extractSquadRowsFromSeasonHtml(html: string): ParsedSquadRow[] {
+export function extractSquadRowsFromSeasonHtml(
+  html: string,
+  options?: { wikiLanguage?: string },
+): ParsedSquadRow[] {
+  setWikitableHeaderLanguage(options?.wikiLanguage ?? "en");
   const slices = collectSquadSectionSlices(html);
   const searchHtml = slices.length ? slices.join("\n") : html;
   const pageMultiGridInSlice = htmlHasMultiCompetitionStatsGrid(searchHtml);
@@ -1334,19 +1396,40 @@ export function extractSquadRowsFromSeasonHtml(html: string): ParsedSquadRow[] {
   ).length;
   const sparseZeroApps =
     deduped.filter((r) => r.appearances === 0).length >= 8 && meaningfulApps < 11;
+  const statsMap = parseSquadStatsMap(html);
+  augmentStatsMapFromSquadRows(statsMap, deduped);
   const shouldMergeSecondaryStats =
     meaningfulApps < 11 ||
     (sparseZeroApps && meaningfulApps < 15) ||
     (pageMultiGrid && meaningfulApps < Math.min(deduped.length * 0.55, 14));
-  const statsMap = parseSquadStatsMap(html);
-  augmentStatsMapFromSquadRows(statsMap, deduped);
-  if (shouldMergeSecondaryStats) {
+  const rosterNeedsGridStats =
+    pageMultiGrid &&
+    deduped.some((r) => {
+      if (!r.wikipediaPlayerTitle) return false;
+      if (
+        sanitizeMergedStat(r.appearances) !== undefined ||
+        sanitizeMergedStat(r.allCompetitionAppearances) !== undefined ||
+        (r.starts ?? 0) > 0
+      ) {
+        return false;
+      }
+      const s = statsMap.get(accentFold(r.wikipediaPlayerTitle));
+      return Boolean(
+        s &&
+          (sanitizeMergedStat(s.appearances) !== undefined ||
+            sanitizeMergedStat(s.starts) !== undefined),
+      );
+    });
+  if (shouldMergeSecondaryStats || rosterNeedsGridStats) {
     mergeStats(deduped, statsMap, pageMultiGrid);
   }
   if (statsMap.size) {
     applyAppearanceNullSemantics(deduped, statsMap, pageMultiGrid);
   }
-  return trimOversizedSquad(deduped);
+  const withoutNationLabelRows = deduped.filter(
+    (r) => !r.positions.some((p) => /: unknown$/i.test(p) && !/^(GK|DF|MF|FW)\b/i.test(p)),
+  );
+  return trimOversizedSquad(withoutNationLabelRows);
 }
 
 function trimOversizedSquad(rows: ParsedSquadRow[]): ParsedSquadRow[] {
