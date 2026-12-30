@@ -1,7 +1,6 @@
 #!/usr/bin/env npx tsx
 /** Parse every committed Wikipedia pin once and write data/pin-derived/squad-rows caches. */
 import fs from "node:fs";
-import path from "node:path";
 import { draftballerRoot } from "../packages/pipeline/src/config/paths.js";
 import { sourcesLockPath } from "../packages/pipeline/src/config/sources-lock.js";
 import { extractSquadRowsFromSeasonHtml, readPinnedWikipediaParse } from "../packages/pipeline/src/sources/wikipedia.js";

@@ -183,7 +183,7 @@ function pinHasEligibleSquad(pinId: string, lang: string, matchOk: boolean): boo
   });
 }
 
-async function ensureLeaguePin(c: Step5Candidate, matchOk: boolean): Promise<string> {
+async function ensureLeaguePin(c: Step5Candidate): Promise<string> {
   const existing = readPinnedWikipediaParse(c.leagueSeasonId);
   if (existing?.html) return existing.meta.title;
   const leagueTitle = await resolveWikipediaTitle(c.wikipediaLeagueSeasonTitle);
@@ -202,7 +202,7 @@ async function main(): Promise<void> {
     const { teams, matchCount } = loadParquetTeams(c.competitionCountry, c.seasonStart, c.seasonEnd);
     const expected = expectedRoundRobinMatchCount(teams.length);
     const matchOk = matchCount === expected;
-    const leagueTitle = await ensureLeaguePin(c, matchOk);
+    const leagueTitle = await ensureLeaguePin(c);
     const leaguePin = readPinnedWikipediaParse(c.leagueSeasonId)!;
     const links = parseClubSeasonLinksFromLeaguePage(leaguePin.html, c.seasonLabel);
     const clubs: Array<Record<string, unknown>> = [];

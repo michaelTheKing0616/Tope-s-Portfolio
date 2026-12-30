@@ -327,7 +327,7 @@ export async function runPipeline(options?: {
         : undefined;
 
     if (!draftballerOffline() && sourceLanguage === "en") {
-      let previewExtracted = extractClubSquadRows(
+      const previewExtracted = extractClubSquadRows(
         cs.clubSeasonId,
         html,
         meta.revisionId,

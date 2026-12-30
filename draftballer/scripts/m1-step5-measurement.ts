@@ -7,10 +7,6 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { evaluateClubPlayingTimeCoverage, isClubSeasonCoverageEligible } from "@draftballer/data";
 import { draftballerRoot } from "../packages/pipeline/src/config/paths.js";
-import {
-  computeStandings,
-  pointsRuleForLeague,
-} from "../packages/pipeline/src/sources/league-results.js";
 import { applySeasonStatCaps } from "../packages/pipeline/src/sources/season-stat-limits.js";
 import {
   leagueTablesMatchWithClubMap,
@@ -53,13 +49,6 @@ type Step5SurveySeason = {
     error?: string;
   }>;
 };
-
-function seasonEndYear(seasonLabel: string): number {
-  const m = seasonLabel.match(/(\d{4})[–-](\d{2}|\d{4})/);
-  if (!m) return new Date().getFullYear();
-  const start = parseInt(m[1]!, 10);
-  return m[2]!.length === 2 ? start + 1 : parseInt(m[2]!, 10);
-}
 
 function loadParquetStandings(
   competition: string,

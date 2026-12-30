@@ -115,7 +115,7 @@ for (const id of needed) {
   }
 }
 
-for (const [id, entry] of Object.entries(lock.wikipedia)) {
+for (const id of Object.keys(lock.wikipedia)) {
   if (needed.has(id)) continue;
   const fromPin = pinMeta(id);
   if (fromPin) {
