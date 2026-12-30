@@ -566,7 +566,7 @@
     "displayName": "Víctor Sánchez (footballer, born 1987)",
     "shirtNumber": 29,
     "positions": [
-      "MF"
+      "DF"
     ],
     "nationality": "Spain",
     "appearances": 12,
@@ -3709,28 +3709,9 @@
       "FW"
     ],
     "nationality": "Netherlands",
-    "appearances": 0,
-    "goals": 0,
-    "statsIncomplete": false,
+    "statsIncomplete": true,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Clyde Wijnhard",
-    "wikipediaSeasonPageTitle": "1994–95 AFC Ajax season",
-    "wikipediaRevisionId": 1388276224,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1994%E2%80%9395_AFC_Ajax_season"
-  },
-  {
-    "playerId": "p-dan-petersen",
-    "clubSeasonId": "ajax-1994-95",
-    "displayName": "Dan Petersen",
-    "positions": [
-      "DF"
-    ],
-    "nationality": "Netherlands",
-    "appearances": 0,
-    "goals": 0,
-    "statsIncomplete": false,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Dan Petersen",
     "wikipediaSeasonPageTitle": "1994–95 AFC Ajax season",
     "wikipediaRevisionId": 1388276224,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1994%E2%80%9395_AFC_Ajax_season"
@@ -4150,40 +4131,6 @@
     "statsIncomplete": false,
     "licence": "CC-BY-SA-4.0",
     "wikipediaPlayerTitle": "Sonny Silooy",
-    "wikipediaSeasonPageTitle": "1994–95 AFC Ajax season",
-    "wikipediaRevisionId": 1388276224,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1994%E2%80%9395_AFC_Ajax_season"
-  },
-  {
-    "playerId": "p-stanley-menzo",
-    "clubSeasonId": "ajax-1994-95",
-    "displayName": "Stanley Menzo",
-    "positions": [
-      "GK"
-    ],
-    "nationality": "Netherlands",
-    "appearances": 0,
-    "goals": 0,
-    "statsIncomplete": false,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Stanley Menzo",
-    "wikipediaSeasonPageTitle": "1994–95 AFC Ajax season",
-    "wikipediaRevisionId": 1388276224,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1994%E2%80%9395_AFC_Ajax_season"
-  },
-  {
-    "playerId": "p-stefan-pettersson-footballer",
-    "clubSeasonId": "ajax-1994-95",
-    "displayName": "Stefan Pettersson (footballer)",
-    "positions": [
-      "MF"
-    ],
-    "nationality": "Sweden",
-    "appearances": 0,
-    "goals": 0,
-    "statsIncomplete": false,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Stefan Pettersson (footballer)",
     "wikipediaSeasonPageTitle": "1994–95 AFC Ajax season",
     "wikipediaRevisionId": 1388276224,
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/1994%E2%80%9395_AFC_Ajax_season"

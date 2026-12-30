@@ -2982,21 +2982,6 @@
     ]
   },
   {
-    "playerId": "p-dan-petersen",
-    "wikidataQid": "Q677511",
-    "displayName": "Dan Petersen",
-    "nationalities": [
-      "Netherlands"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q677511"
-    ]
-  },
-  {
     "playerId": "p-danny-blind",
     "wikidataQid": "Q434702",
     "displayName": "Danny Blind",
@@ -3328,40 +3313,6 @@
     "licence": "CC0",
     "sourceIds": [
       "wikidata:Q1383680"
-    ]
-  },
-  {
-    "playerId": "p-stanley-menzo",
-    "wikidataQid": "Q945295",
-    "displayName": "Stanley Menzo",
-    "birthDate": "1963-10-15",
-    "nationalities": [
-      "Netherlands"
-    ],
-    "positions": [
-      "goalkeeper"
-    ],
-    "heightCm": 187,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q945295"
-    ]
-  },
-  {
-    "playerId": "p-stefan-pettersson-footballer",
-    "wikidataQid": "Q764704",
-    "displayName": "Stefan Pettersson",
-    "birthDate": "1963-03-22",
-    "nationalities": [
-      "Sweden"
-    ],
-    "positions": [
-      "forward"
-    ],
-    "heightCm": 182,
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q764704"
     ]
   },
   {
