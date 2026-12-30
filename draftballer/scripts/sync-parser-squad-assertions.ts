@@ -23,7 +23,7 @@ const spec = JSON.parse(fs.readFileSync(specPath, "utf8")) as {
 };
 const hand = JSON.parse(fs.readFileSync(handPath, "utf8")) as typeof spec;
 
-function syncCases(cases: typeof spec.cases, label: string): void {
+function syncCases(cases: typeof spec.cases, _label: string): void {
 for (const c of cases) {
   if (c.fixture.includes("tournaments/")) continue;
   const html = fs.readFileSync(path.join(wiki, c.fixture, "page.html"), "utf8");

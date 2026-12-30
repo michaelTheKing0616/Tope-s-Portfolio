@@ -53,7 +53,7 @@ export function wikiTableCellVisibleText(_$: CheerioAPI, cell: Cheerio<Element>)
 }
 
 export function headerCellRawText(_$: CheerioAPI, cell: Cheerio<Element>): string {
-  let raw = cell.text().replace(/\[[\d]+\]/g, "").trim();
+  const raw = cell.text().replace(/\[[\d]+\]/g, "").trim();
   if (raw) return raw;
   const imgTitle =
     cell.find("img[title]").first().attr("title") ??
