@@ -69,8 +69,8 @@
         {
           "name": "Samuel Eto'o",
           "position": "FW",
-          "appearances": 52,
-          "goals": 36,
+          "appearances": 30,
+          "goals": 30,
           "nationality": "Cameroon",
           "provenance": {
             "table": "season squad / appearances grid",
@@ -80,8 +80,8 @@
         {
           "name": "Lionel Messi",
           "position": "FW",
-          "appearances": 51,
-          "goals": 38,
+          "appearances": null,
+          "goals": null,
           "nationality": "Argentina",
           "provenance": {
             "table": "season squad / appearances grid",
@@ -91,8 +91,8 @@
         {
           "name": "Sergio Busquets",
           "position": "MF",
-          "appearances": 41,
-          "goals": 3,
+          "appearances": 0,
+          "goals": 0,
           "nationality": "Spain",
           "provenance": {
             "table": "season squad / appearances grid",
@@ -102,8 +102,8 @@
         {
           "name": "Rafael Márquez",
           "position": "DF",
-          "appearances": 37,
-          "goals": 3,
+          "appearances": null,
+          "goals": 8,
           "nationality": "Mexico",
           "provenance": {
             "table": "season squad / appearances grid",
@@ -113,7 +113,7 @@
         {
           "name": "Victor Valdés",
           "position": "GK",
-          "appearances": 49,
+          "appearances": null,
           "goals": 0,
           "nationality": "Spain",
           "provenance": {

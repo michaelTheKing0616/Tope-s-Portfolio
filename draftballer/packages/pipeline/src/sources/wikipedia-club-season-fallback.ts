@@ -1,6 +1,7 @@
+import { evaluateClubPlayingTimeCoverage } from "@draftballer/data";
 import { fetchWikidataQidsForTitles } from "./wikidata.js";
 import { validateClubSeasonPinTitle } from "./club-season-pin.js";
-import { listPlayerLinksInSquadSections } from "./wikipedia.js";
+import { extractSquadRowsFromSeasonHtml } from "./wikipedia.js";
 import {
   fallbackLanguageChain,
   fetchWikipediaHtmlForLang,
@@ -38,9 +39,19 @@ function seasonTokens(seasonLabel: string): string[] {
   return [enDash, hyphen, seasonLabel];
 }
 
-function pageHasUsableSquad(html: string): boolean {
-  const links = listPlayerLinksInSquadSections(html);
-  return links.length >= 8;
+/** Require a stat-backed squad (not EN roster-only) before accepting a Wikipedia page. */
+export function pageHasUsableSquad(html: string, wikiLanguage: WikiFallbackLang = "en"): boolean {
+  const rows = extractSquadRowsFromSeasonHtml(html, { wikiLanguage });
+  if (rows.length < 11) return false;
+  const cov = evaluateClubPlayingTimeCoverage(
+    rows.map((r) => ({
+      appearances: r.appearances,
+      leagueAppearances: r.leagueAppearances,
+      allCompetitionAppearances: r.allCompetitionAppearances,
+      starts: r.starts,
+    })),
+  );
+  return cov.rate >= 0.9;
 }
 
 async function tryLangTitle(
@@ -55,7 +66,7 @@ async function tryLangTitle(
   const pinCheck = validateClubSeasonPinTitle(resolved, seasonLabel, clubDisplayName);
   if (!pinCheck.valid) return undefined;
   const { meta, html } = await fetchWikipediaHtmlForLang(lang, resolved, undefined, { pinId });
-  if (!pageHasUsableSquad(html)) return undefined;
+  if (!pageHasUsableSquad(html, lang)) return undefined;
   return {
     meta: { ...meta, wikiLanguage: lang, licence: "CC-BY-SA-4.0" },
     html,
@@ -122,14 +133,21 @@ async function searchLangForSeasonWithLocalizedClub(
   return searchLangForSeason(lang, input);
 }
 
+export type ClubSeasonFallbackOptions = {
+  /** Languages to skip (e.g. after EN roster-only failed the 90% gate). */
+  skipLanguages?: WikiFallbackLang[];
+};
+
 /** EN first, then home-league language, then remaining CC BY-SA Wikipedias. */
 export async function resolveClubSeasonPageWithFallback(
   input: ClubSeasonPageResolveInput,
+  options?: ClubSeasonFallbackOptions,
 ): Promise<ResolvedClubSeasonPage | undefined> {
   const home = homeWikiLanguageForLeague(input.leagueId);
   const chain = fallbackLanguageChain(home);
+  const skip = new Set(options?.skipLanguages ?? []);
 
-  if (input.wikipediaSeasonTitle?.trim()) {
+  if (!skip.has("en") && input.wikipediaSeasonTitle?.trim()) {
     const en = await tryLangTitle(
       "en",
       input.wikipediaSeasonTitle,
@@ -140,11 +158,13 @@ export async function resolveClubSeasonPageWithFallback(
     if (en) return { ...en, resolvedVia: "en_config" };
   }
 
-  const enSearch = await searchLangForSeason("en", input);
-  if (enSearch) return enSearch;
+  if (!skip.has("en")) {
+    const enSearch = await searchLangForSeason("en", input);
+    if (enSearch) return enSearch;
+  }
 
   for (const lang of chain) {
-    if (lang === "en") continue;
+    if (lang === "en" || skip.has(lang)) continue;
     const viaSearch = await searchLangForSeasonWithLocalizedClub(lang, input);
     if (viaSearch) return viaSearch;
   }

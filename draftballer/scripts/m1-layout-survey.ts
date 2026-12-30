@@ -5,13 +5,32 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { evaluateClubPlayingTimeCoverage } from "@draftballer/data";
 import { draftballerRoot } from "../packages/pipeline/src/config/paths.js";
 import { loadM1CoverageConfig } from "../packages/pipeline/src/config/m1-coverage.js";
 import {
   fingerprintSquadStatsLayoutFromHtml,
   type SquadStatsLayoutId,
 } from "../packages/pipeline/src/sources/wikipedia-layout-fingerprint.js";
-import { readPinnedWikipediaParse } from "../packages/pipeline/src/sources/wikipedia.js";
+import {
+  extractSquadRowsFromSeasonHtml,
+  readPinnedWikipediaParse,
+} from "../packages/pipeline/src/sources/wikipedia.js";
+import type { WikiFallbackLang } from "../packages/pipeline/src/sources/wikipedia-locale.js";
+import { applySeasonStatCaps } from "../packages/pipeline/src/sources/season-stat-limits.js";
+import {
+  computeStandings,
+  loadLeagueResultsFixture,
+  pointsRuleForLeague,
+} from "../packages/pipeline/src/sources/league-results.js";
+
+function seasonEndYear(seasonLabel: string): number {
+  const m = seasonLabel.match(/(\d{4})[–-](\d{2}|\d{4})/);
+  if (!m) return new Date().getFullYear();
+  const start = parseInt(m[1]!, 10);
+  const end = m[2]!.length === 2 ? start + 1 : parseInt(m[2]!, 10);
+  return end;
+}
 
 const STEP5_EXTRA_LEAGUE_SEASONS = [
   "eng-first-division-1987-88",
@@ -24,11 +43,9 @@ type Row = {
   layoutId: SquadStatsLayoutId;
   detail?: string;
   pinned: boolean;
+  parseRate: number;
+  squadRows: number;
 };
-
-function pinsDir(root: string): string {
-  return path.join(root, "data/pins/wikipedia-parse");
-}
 
 function collectClubSeasonIds(root: string): Array<{ clubSeasonId: string; leagueSeasonId: string }> {
   const cfg = loadM1CoverageConfig(root);
@@ -69,6 +86,41 @@ function collectClubSeasonIds(root: string): Array<{ clubSeasonId: string; leagu
   });
 }
 
+function appearanceParseRate(
+  html: string,
+  wikiLanguage: WikiFallbackLang,
+  clubSeasonId: string,
+  leagueSeasonId: string,
+  root: string,
+): { rate: number; squadRows: number } {
+  const cfg = loadM1CoverageConfig(root);
+  const club = cfg?.leagueSeasons
+    .flatMap((ls) => ls.clubs.map((c) => ({ ...c, leagueSeasonId: ls.leagueSeasonId })))
+    .find((c) => c.clubSeasonId === clubSeasonId);
+  const fixtureBundle = leagueSeasonId ? loadLeagueResultsFixture(leagueSeasonId) : undefined;
+  const leagueMatchesPlayed =
+    fixtureBundle && fixtureBundle.matches.length > 0 && club
+      ? computeStandings(
+          fixtureBundle.matches,
+          pointsRuleForLeague(club.leagueId, seasonEndYear(club.seasonLabel)),
+        ).find((s) => s.teamIdent === club.schochasticsIdent)?.played
+      : undefined;
+
+  const extracted = extractSquadRowsFromSeasonHtml(html, { wikiLanguage });
+  const cov = evaluateClubPlayingTimeCoverage(
+    extracted.map((r) => {
+      const capped = applySeasonStatCaps(r, leagueMatchesPlayed);
+      return {
+        appearances: capped.allCompetitionAppearances ?? capped.appearances,
+        leagueAppearances: capped.leagueAppearances,
+        allCompetitionAppearances: capped.allCompetitionAppearances,
+        starts: capped.starts,
+      };
+    }),
+  );
+  return { rate: cov.rate, squadRows: extracted.length };
+}
+
 function main(): void {
   const root = draftballerRoot();
   const pairs = collectClubSeasonIds(root);
@@ -81,16 +133,28 @@ function main(): void {
         leagueSeasonId,
         layoutId: "no-squad-table",
         pinned: false,
+        parseRate: 0,
+        squadRows: 0,
       });
       continue;
     }
+    const lang = (pin.meta.wikiLanguage ?? "en") as WikiFallbackLang;
     const fp = fingerprintSquadStatsLayoutFromHtml(pin.html);
+    const { rate, squadRows } = appearanceParseRate(
+      pin.html,
+      lang,
+      clubSeasonId,
+      leagueSeasonId,
+      root,
+    );
     rows.push({
       clubSeasonId,
       leagueSeasonId,
       layoutId: fp.layoutId,
       detail: fp.detail,
       pinned: true,
+      parseRate: rate,
+      squadRows,
     });
   }
 
@@ -102,16 +166,27 @@ function main(): void {
   }
 
   console.log("## Squad stats layout survey\n");
-  console.log("| Layout | Clubs | Example club seasons |");
-  console.log("| --- | ---: | --- |");
+  console.log(
+    "Parse rate = post-cap appearance coverage on the pinned page (same 90% gate denominator as ingest).\n",
+  );
+  console.log(
+    "| Layout | Clubs | Min parse % | Avg parse % | Below 100% | Example club seasons |",
+  );
+  console.log("| --- | ---: | ---: | ---: | ---: | --- |");
   for (const [layoutId, members] of [...groups.entries()].sort(
     (a, b) => b[1].length - a[1].length,
   )) {
+    const rates = members.map((m) => m.parseRate);
+    const minPct = Math.round(Math.min(...rates) * 100);
+    const avgPct = Math.round((rates.reduce((a, b) => a + b, 0) / rates.length) * 100);
+    const below100 = members.filter((m) => m.parseRate < 1).length;
     const examples = members
       .slice(0, 4)
       .map((m) => `\`${m.clubSeasonId}\``)
       .join(", ");
-    console.log(`| \`${layoutId}\` | ${members.length} | ${examples} |`);
+    console.log(
+      `| \`${layoutId}\` | ${members.length} | ${minPct}% | ${avgPct}% | ${below100} | ${examples} |`,
+    );
   }
   console.log("\n<details><summary>Full club list by layout</summary>\n");
   for (const [layoutId, members] of [...groups.entries()].sort((a, b) =>
@@ -121,7 +196,10 @@ function main(): void {
     for (const m of members.sort((a, b) => a.clubSeasonId.localeCompare(b.clubSeasonId))) {
       const pin = m.pinned ? "pin" : "no pin";
       const detail = m.detail ? ` — ${m.detail}` : "";
-      console.log(`- \`${m.clubSeasonId}\` (${m.leagueSeasonId}, ${pin})${detail}`);
+      const pct = Math.round(m.parseRate * 100);
+      console.log(
+        `- \`${m.clubSeasonId}\` (${m.leagueSeasonId}, ${pin}, parse ${pct}%, ${m.squadRows} rows)${detail}`,
+      );
     }
   }
   console.log("\n</details>");

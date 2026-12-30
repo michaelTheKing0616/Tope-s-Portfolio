@@ -216,8 +216,10 @@ export async function runPipeline(options?: {
         : undefined;
     const pinPath = path.join(root, "data/pins/wikipedia-parse", `${cs.clubSeasonId}.json`);
     const existingPin = readPinnedWikipediaParse(cs.clubSeasonId);
+    const pinLang = existingPin?.meta.wikiLanguage ?? "en";
     if (
       existingPin &&
+      pinLang === "en" &&
       !validateClubSeasonPinTitle(existingPin.meta.title, cs.seasonLabel, cs.clubDisplayName)
         .valid
     ) {
@@ -237,18 +239,25 @@ export async function runPipeline(options?: {
       html = pinned.html;
       sourceLanguage = lang;
     } else {
-      const resolved = await resolveClubSeasonPageWithFallback({
-        clubSeasonId: cs.clubSeasonId,
-        clubDisplayName: cs.clubDisplayName,
-        seasonLabel: cs.seasonLabel,
-        leagueId: cs.leagueId,
-        wikipediaSeasonTitle: cs.wikipediaSeasonTitle || locked?.title,
-        wikipediaClubTitle: mapRow?.wikipediaClubTitle ?? aliasRow?.wikipediaClubTitle,
-      });
-      if (!resolved) continue;
-      meta = resolved.meta;
-      html = resolved.html;
-      sourceLanguage = resolved.sourceLanguage;
+      const onDiskPin = readPinnedWikipediaParse(cs.clubSeasonId);
+      if (onDiskPin?.html && onDiskPin.meta.revisionId) {
+        meta = onDiskPin.meta;
+        html = onDiskPin.html;
+        sourceLanguage = (onDiskPin.meta.wikiLanguage ?? "en") as WikiFallbackLang;
+      } else {
+        const resolved = await resolveClubSeasonPageWithFallback({
+          clubSeasonId: cs.clubSeasonId,
+          clubDisplayName: cs.clubDisplayName,
+          seasonLabel: cs.seasonLabel,
+          leagueId: cs.leagueId,
+          wikipediaSeasonTitle: cs.wikipediaSeasonTitle || locked?.title,
+          wikipediaClubTitle: mapRow?.wikipediaClubTitle ?? aliasRow?.wikipediaClubTitle,
+        });
+        if (!resolved) continue;
+        meta = resolved.meta;
+        html = resolved.html;
+        sourceLanguage = resolved.sourceLanguage;
+      }
     }
 
   if (sourceLanguage === "en" && cs.wikipediaSeasonTitle?.trim()) {
@@ -259,6 +268,63 @@ export async function runPipeline(options?: {
         });
         meta = enRefetch.meta;
         html = enRefetch.html;
+      }
+    }
+
+    const fixtureBundleEarly = cs.leagueSeasonId
+      ? loadLeagueResultsFixture(cs.leagueSeasonId)
+      : undefined;
+    const leagueResultsJoinedEarly = Boolean(
+      fixtureBundleEarly && fixtureBundleEarly.matches.length > 0,
+    );
+    const previewExtracted = extractSquadRowsFromSeasonHtml(html, {
+      wikiLanguage: sourceLanguage,
+    }).map((r) => ({
+      ...r,
+      nationality: sanitizeNationalityLabel(r.nationality),
+    }));
+    const previewRows = previewExtracted.map((row) => {
+      const capped = applySeasonStatCaps(
+        row,
+        fixtureBundleEarly && fixtureBundleEarly.matches.length > 0
+          ? computeStandings(
+              fixtureBundleEarly.matches,
+              pointsRuleForLeague(cs.leagueId, seasonEndYear(cs.seasonLabel)),
+            ).find((s) => s.teamIdent === cs.schochasticsIdent)?.played
+          : undefined,
+      );
+      return {
+        appearances: capped.allCompetitionAppearances ?? capped.appearances ?? undefined,
+        leagueAppearances: capped.leagueAppearances ?? undefined,
+        allCompetitionAppearances: capped.allCompetitionAppearances ?? undefined,
+        starts: capped.starts,
+      };
+    });
+    const previewCov = evaluateClubPlayingTimeCoverage(previewRows);
+    if (
+      sourceLanguage === "en" &&
+      previewRows.length >= 11 &&
+      !isClubSeasonCoverageEligible({
+        ...previewCov,
+        hasSquad: true,
+        leagueResultsJoined: leagueResultsJoinedEarly,
+      })
+    ) {
+      const alt = await resolveClubSeasonPageWithFallback(
+        {
+          clubSeasonId: cs.clubSeasonId,
+          clubDisplayName: cs.clubDisplayName,
+          seasonLabel: cs.seasonLabel,
+          leagueId: cs.leagueId,
+          wikipediaSeasonTitle: cs.wikipediaSeasonTitle,
+          wikipediaClubTitle: mapRow?.wikipediaClubTitle ?? aliasRow?.wikipediaClubTitle,
+        },
+        { skipLanguages: ["en"] },
+      );
+      if (alt) {
+        meta = alt.meta;
+        html = alt.html;
+        sourceLanguage = alt.sourceLanguage;
       }
     }
 

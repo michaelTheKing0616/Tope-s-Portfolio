@@ -1,58 +1,6 @@
 {
   "rows": [
     {
-      "displayName": "Abraham González (footballer)",
-      "wikipediaPlayerTitle": "Abraham González (footballer)",
-      "positions": [
-        "MF"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 35,
-      "appearances": 2,
-      "goals": null,
-      "starts": null,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Albert Jorquera",
-      "wikipediaPlayerTitle": "Albert Jorquera",
-      "positions": [
-        "GK"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 25,
-      "appearances": 1,
-      "goals": 0,
-      "starts": 1,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Alberto Botía",
-      "wikipediaPlayerTitle": "Alberto Botía",
-      "positions": [
-        "DF"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 37,
-      "appearances": 1,
-      "goals": null,
-      "starts": null,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Alexander Hleb",
-      "wikipediaPlayerTitle": "Alexander Hleb",
-      "positions": [
-        "MF"
-      ],
-      "nationality": "Belarus",
-      "shirtNumber": 21,
-      "appearances": 36,
-      "goals": 0,
-      "starts": 19,
-      "statsIncomplete": false
-    },
-    {
       "displayName": "Andrés Iniesta",
       "wikipediaPlayerTitle": "Andrés Iniesta",
       "positions": [
@@ -60,9 +8,9 @@
       ],
       "nationality": "Spain",
       "shirtNumber": 8,
-      "appearances": 43,
-      "goals": 5,
-      "starts": 38,
+      "appearances": null,
+      "goals": 17,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -73,9 +21,9 @@
       ],
       "nationality": "Spain",
       "shirtNumber": 11,
-      "appearances": 42,
-      "goals": 10,
-      "starts": 18,
+      "appearances": 54,
+      "goals": 12,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -86,9 +34,9 @@
       ],
       "nationality": "Spain",
       "shirtNumber": 5,
-      "appearances": 45,
-      "goals": 1,
-      "starts": 41,
+      "appearances": null,
+      "goals": 4,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -99,9 +47,9 @@
       ],
       "nationality": "Brazil",
       "shirtNumber": 20,
-      "appearances": 54,
-      "goals": 5,
-      "starts": 52,
+      "appearances": 0,
+      "goals": 0,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -112,9 +60,9 @@
       ],
       "nationality": "Iceland",
       "shirtNumber": 7,
-      "appearances": 34,
-      "goals": 4,
-      "starts": 17,
+      "appearances": 72,
+      "goals": 13,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -125,21 +73,8 @@
       ],
       "nationality": "France",
       "shirtNumber": 22,
-      "appearances": 32,
+      "appearances": 40,
       "goals": 0,
-      "starts": 31,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Gabriel Milito",
-      "wikipediaPlayerTitle": "Gabriel Milito",
-      "positions": [
-        "DF"
-      ],
-      "nationality": "Argentina",
-      "shirtNumber": 18,
-      "appearances": 27,
-      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -151,21 +86,8 @@
       ],
       "nationality": "Spain",
       "shirtNumber": 3,
-      "appearances": 45,
-      "goals": 3,
-      "starts": 44,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Jeffrén Suárez",
-      "wikipediaPlayerTitle": "Jeffrén Suárez",
-      "positions": [
-        "FW"
-      ],
-      "nationality": "Venezuela",
-      "shirtNumber": 31,
-      "appearances": 2,
-      "goals": null,
+      "appearances": 0,
+      "goals": 0,
       "starts": null,
       "statsIncomplete": false
     },
@@ -177,9 +99,9 @@
       ],
       "nationality": "Spain",
       "shirtNumber": 13,
-      "appearances": 11,
+      "appearances": 3,
       "goals": 0,
-      "starts": 11,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -190,23 +112,10 @@
       ],
       "nationality": "Argentina",
       "shirtNumber": 10,
-      "appearances": 51,
-      "goals": 38,
-      "starts": 41,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Marc Muniesa",
-      "wikipediaPlayerTitle": "Marc Muniesa",
-      "positions": [
-        "DF"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 46,
-      "appearances": 1,
+      "appearances": null,
       "goals": null,
       "starts": null,
-      "statsIncomplete": false
+      "statsIncomplete": true
     },
     {
       "displayName": "Martín Cáceres",
@@ -216,35 +125,9 @@
       ],
       "nationality": "Uruguay",
       "shirtNumber": 2,
-      "appearances": 23,
+      "appearances": 0,
       "goals": 0,
-      "starts": 16,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Oier Olazábal",
-      "wikipediaPlayerTitle": "Oier Olazábal",
-      "positions": [
-        "GK"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 41,
-      "appearances": 1,
-      "goals": null,
-      "starts": 1,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Pedro (footballer, born 1987)",
-      "wikipediaPlayerTitle": "Pedro (footballer, born 1987)",
-      "positions": [
-        "FW"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 27,
-      "appearances": 14,
-      "goals": 0,
-      "starts": 6,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -255,9 +138,9 @@
       ],
       "nationality": "Mexico",
       "shirtNumber": 4,
-      "appearances": 37,
-      "goals": 3,
-      "starts": 36,
+      "appearances": null,
+      "goals": 8,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -268,9 +151,9 @@
       ],
       "nationality": "Cameroon",
       "shirtNumber": 9,
-      "appearances": 52,
-      "goals": 36,
-      "starts": 46,
+      "appearances": 30,
+      "goals": 30,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -281,9 +164,9 @@
       ],
       "nationality": "Spain",
       "shirtNumber": 28,
-      "appearances": 41,
-      "goals": 3,
-      "starts": 31,
+      "appearances": 0,
+      "goals": 0,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -294,34 +177,8 @@
       ],
       "nationality": "Mali",
       "shirtNumber": 15,
-      "appearances": 46,
-      "goals": 6,
-      "starts": 29,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Sylvinho",
-      "wikipediaPlayerTitle": "Sylvinho",
-      "positions": [
-        "DF"
-      ],
-      "nationality": "Brazil",
-      "shirtNumber": 16,
-      "appearances": 30,
-      "goals": 1,
-      "starts": 22,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Thiago Alcântara",
-      "wikipediaPlayerTitle": "Thiago Alcântara",
-      "positions": [
-        "MF"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 44,
-      "appearances": 1,
-      "goals": null,
+      "appearances": 0,
+      "goals": 0,
       "starts": null,
       "statsIncomplete": false
     },
@@ -333,22 +190,22 @@
       ],
       "nationality": "France",
       "shirtNumber": 14,
-      "appearances": 42,
-      "goals": 26,
-      "starts": 36,
+      "appearances": 59,
+      "goals": 31,
+      "starts": null,
       "statsIncomplete": false
     },
     {
       "displayName": "Víctor Sánchez (footballer, born 1987)",
       "wikipediaPlayerTitle": "Víctor Sánchez (footballer, born 1987)",
       "positions": [
-        "DF"
+        "MF"
       ],
       "nationality": "Spain",
       "shirtNumber": 29,
-      "appearances": 12,
+      "appearances": 0,
       "goals": 0,
-      "starts": 6,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -359,22 +216,9 @@
       ],
       "nationality": "Spain",
       "shirtNumber": 1,
-      "appearances": 49,
+      "appearances": null,
       "goals": 0,
-      "starts": 49,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Víctor Vázquez Solsona",
-      "wikipediaPlayerTitle": "Víctor Vázquez Solsona",
-      "positions": [
-        "MF"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 30,
-      "appearances": 1,
-      "goals": null,
-      "starts": 1,
+      "starts": null,
       "statsIncomplete": false
     },
     {
@@ -385,23 +229,10 @@
       ],
       "nationality": "Spain",
       "shirtNumber": 6,
-      "appearances": 54,
-      "goals": 10,
-      "starts": 49,
-      "statsIncomplete": false
-    },
-    {
-      "displayName": "Xavi Torres",
-      "wikipediaPlayerTitle": "Xavi Torres",
-      "positions": [
-        "MF"
-      ],
-      "nationality": "Spain",
-      "shirtNumber": 45,
-      "appearances": 2,
+      "appearances": null,
       "goals": null,
-      "starts": 2,
-      "statsIncomplete": false
+      "starts": null,
+      "statsIncomplete": true
     },
     {
       "displayName": "Yaya Touré",
@@ -411,9 +242,9 @@
       ],
       "nationality": "Ivory Coast",
       "shirtNumber": 24,
-      "appearances": 43,
-      "goals": 3,
-      "starts": 39,
+      "appearances": 32,
+      "goals": 2,
+      "starts": null,
       "statsIncomplete": false
     }
   ]

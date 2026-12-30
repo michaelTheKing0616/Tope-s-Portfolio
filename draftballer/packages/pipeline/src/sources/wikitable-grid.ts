@@ -1,7 +1,10 @@
 import type { Cheerio, CheerioAPI } from "cheerio";
 import type { Element } from "domhandler";
-import { normalizeWikiHeaderLabel } from "./wikipedia-header-i18n.js";
-import { wikiTableCellVisibleText } from "./wikipedia-table-utils.js";
+import {
+  normalizeWikiHeaderLabel,
+  setActiveWikiHeaderLanguage,
+} from "./wikipedia-header-i18n.js";
+import { headerCellRawText, wikiTableCellVisibleText } from "./wikipedia-table-utils.js";
 
 export type StatMetric = "apps" | "goals" | "starts" | "subs" | "discipline" | "other";
 
@@ -11,6 +14,7 @@ let headerWikiLanguage = "en";
 
 export function setWikitableHeaderLanguage(lang: string): void {
   headerWikiLanguage = lang || "en";
+  setActiveWikiHeaderLanguage(headerWikiLanguage);
 }
 
 export function getWikitableHeaderLanguage(): string {
@@ -82,10 +86,10 @@ function isNoiseHeaderLabel(text: string): boolean {
 }
 
 function metricFromHeader(label: string): StatMetric {
-  if (/\b(app|appear)/.test(label)) return "apps";
+  if (/\b(app|appear|presenze|partite|spiele|partidos)/.test(label)) return "apps";
   if (/^(p|p\.|pld|played|apps?)$/.test(label)) return "apps";
   if (/^(g|g\.|gls|goals?)$/.test(label)) return "goals";
-  if (/\b(goal|gls)/.test(label)) return "goals";
+  if (/\b(goal|gls|reti|gol|tore|but)/.test(label)) return "goals";
   if (/\b(sts|start)/.test(label)) return "starts";
   if (/^sub\b|\bsub$/.test(label)) return "subs";
   if (/\b(discipline|book|card)/.test(label)) return "discipline";
@@ -149,8 +153,8 @@ export function buildColumnDescriptors(
         rowSpanRemain.delete(`${r},${col}`);
         col++;
       }
-      let text = normalizeHeaderLabel($cell.text());
-      if (isNoiseHeaderLabel($cell.text())) text = "";
+      let text = normalizeHeaderLabel(headerCellRawText($, $cell));
+      if (isNoiseHeaderLabel(headerCellRawText($, $cell))) text = "";
       const colspan = parseInt($cell.attr("colspan") ?? "1", 10) || 1;
       const rowspan = parseInt($cell.attr("rowspan") ?? "1", 10) || 1;
       for (let c = 0; c < colspan; c++) {
@@ -310,7 +314,7 @@ export function findTotalAppsGoalsColumnIndices(
   const subLabels = row2
     .find("th")
     .toArray()
-    .map((th) => normalizeHeaderLabel($(th).text()));
+    .map((th) => normalizeHeaderLabel(headerCellRawText($, $(th))));
   if (
     subLabels.some((h) => /^starts?$/.test(h)) &&
     subLabels.some((h) => /^sub$/.test(h)) &&
@@ -367,7 +371,7 @@ export function sumCompetitionColumns(
 
   const subLabels: string[] = [];
   row2.find("th").each((__, th) => {
-    subLabels.push(normalizeHeaderLabel($(th).text()));
+    subLabels.push(normalizeHeaderLabel(headerCellRawText($, $(th))));
   });
 
   const stats: RowCompetitionStats[] = [];
@@ -497,13 +501,16 @@ export function statsFromRowByDescriptors(
     }
   }
 
-  let total = compMap.get("Total");
+  let total =
+    compMap.get("Total") ??
+    compMap.get("total") ??
+    [...compMap.values()].find((c) => /^total$/i.test(c.competition));
   const explicitTotalHasApps =
     total?.appearances !== undefined && (total.appearances ?? 0) > 0;
   if (!explicitTotalHasApps) {
     const comps = byCompetition.filter(
       (c) =>
-        c.competition !== "Total" &&
+        !/^total$/i.test(c.competition) &&
         c.competition !== "Discipline" &&
         c.competition !== "Career",
     );
@@ -521,7 +528,10 @@ export function statsFromRowByDescriptors(
   }
 
   if (total && (total.appearances ?? 0) > MAX_SYNTHETIC_TOTAL_APPS) {
-    const explicit = compMap.get("Total");
+    const explicit =
+      compMap.get("Total") ??
+      compMap.get("total") ??
+      [...compMap.values()].find((c) => /^total$/i.test(c.competition));
     if (explicit && (explicit.appearances ?? 0) <= MAX_SYNTHETIC_TOTAL_APPS) {
       total = explicit;
     } else {

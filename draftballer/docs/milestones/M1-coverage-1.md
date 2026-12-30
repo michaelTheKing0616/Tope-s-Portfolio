@@ -1,78 +1,207 @@
 # M1 coverage expansion — part 1 (full league seasons)
 
 **Branch:** `cursor/draftballer-m0-m1-aa58`  
-**Expanded snapshot:** `v1-m1-coverage-1-2026-12-29` (pinned English Wikipedia HTML + `sources.lock.json`)  
+**Expanded snapshot:** `v1-m1-coverage-1-2026-12-29` (pinned Wikipedia HTML + `sources.lock.json`; Italian fallback for Chievo)  
 **Curated wheel (fast drift):** `v1-curated-2026-12-29-m1review`
 
-## Season selection (English Wikipedia survey)
+## Six ingested seasons (stored members + wiki final table)
 
-Dropped **`eng-first-division-1987-88`** and **`esp-la-liga-1998-99`** (missing articles / roster-only pages on en.wikipedia.org). Surveyed **2005–2023** across Premier League, La Liga, Bundesliga, Serie A, and Ligue 1 via `scripts/m1-survey-and-config.ts`; full survey table below.
+Eligible counts recompute from `catalogue/club-seasons.json` (`coverage.eligible`) after post-cap ingest.
 
-**Kept:** `esp-la-liga-2014-15` (Oblak / Miranda). **Sterling era:** `eng-premier-league-2015-16`.
-
-**Six ingested seasons** (La Liga, Premier League, Serie A — decades 1990s–2010s):
-
-| League season | Snapshot eligible | Final table |
+| League season | Eligible (stored) | Wiki table |
 | --- | --- | --- |
 | `esp-la-liga-2014-15` | 20/20 | OK (Almería −3p) |
 | `eng-premier-league-2015-16` | 20/20 | OK |
 | `eng-premier-league-1998-99` | 20/20 | OK |
-| `eng-premier-league-2008-09` | 20/20 | OK |
-| `it-serie-a-2018-19` | 19/20 | Chievo −3p vs computed GF/GA (no EN club-season article) |
+| `eng-premier-league-2008-09` | 20/20 | OK (Aston Villa: squad-information + infobox merge) |
+| `it-serie-a-2018-19` | 20/20 | OK (Chievo −3p, `it.wikipedia.org` pin) |
 | `eng-premier-league-2018-19` | 20/20 | OK |
 
-Non-English Wikipedias (**es / de / it / fr**) were not used in this pass; note for follow-up on class (a)/(c) clubs.
+**Non-English squad sources (six seasons):** `chievo-verona-2018-19` → `it`.
 
-## Parser fixes (class (d)/(e))
+## Parser / gate notes
 
-| Layout | Fixture | Fix |
-| --- | --- | --- |
-| PL 1998–99 rowspan multi-comp (Total + FA Premier League…) | `golden/pl-1998-99-multi-comp-snippet` | `wikitable-grid` descriptors, `Statistics` h2 slice, exhaustive roster null-fill |
-| Legacy Apps / Starts / Sub | `golden/legacy-appearances-starts-sub-norwich` | Dale Gordon **21** total apps (row alignment) |
-| Watford-style **P** / **G** per competition | (pinned `watford-fc-2015-16`) | `metricFromHeader` + competition row merge |
-| Serie A final table (Pos in `th[scope=row]`) | pinned `it-serie-a-2018-19` | `parseLeagueFinalTable` + `m1-club-aliases.json` |
+- **90% gate** uses post-cap stored members (`evaluateClubPlayingTimeCoverage` + `applySeasonStatCaps`); regression: `coverage-gate-stored-members.test.ts`.
+- **Nationality-aggregate tables** skipped (`isNationalityAggregateTable`); Fulham 2009–10 / Santos 1962 audits in tests.
+- **Squad-information pages** (career App + Transfer fee): skip career apps when `since` < season start and apps > 80; infobox league top-scorer signal; roster-only layout goal floor (≤38 apps from season goals column).
+- **`sources.lock.json`:** live `wikipedia` pins + `wikipediaDropped` for step-5-only seasons (e.g. `eng-first-division-1987-88`).
 
-### Class (d)/(e) appearance rates (`1eaefcf` → committed snapshot)
+## Squad stats layout survey (six seasons + step-5 candidates)
 
-Rates from `catalogue/club-seasons.json` → `coverage.appearanceCoverageRate`; eligible = **90% gate** on pre-cap Wikipedia parse. Only clubs whose rate or eligibility changed on seasons still in the six-league config:
+Post-cap parse rate on pinned HTML (`scripts/m1-layout-survey.ts`).
 
-| Club season | League season | Rate before | Rate after | Eligible before | Eligible after |
-| --- | --- | --- | --- | --- | --- |
-| `afc-wimbledon-1998-99` | `eng-premier-league-1998-99` | 74% | 100% | no | yes |
-| `arsenal-fc-1998-99` | `eng-premier-league-1998-99` | 100% | 96% | yes | yes |
-| `aston-villa-1998-99` | `eng-premier-league-1998-99` | 80% | 93% | no | yes |
-| `blackburn-rovers-1998-99` | `eng-premier-league-1998-99` | 67% | 100% | no | yes |
-| `charlton-athletic-1998-99` | `eng-premier-league-1998-99` | 0% | 91% | no | yes |
-| `chelsea-1998-99` | `eng-premier-league-1998-99` | 66% | 100% | no | yes |
-| `coventry-city-1998-99` | `eng-premier-league-1998-99` | 63% | 100% | no | yes |
-| `everton-1998-99` | `eng-premier-league-1998-99` | 19% | 100% | no | yes |
-| `leeds-united-1998-99` | `eng-premier-league-1998-99` | 80% | 100% | no | yes |
-| `leicester-city-1998-99` | `eng-premier-league-1998-99` | 29% | 100% | no | yes |
-| `liverpool-1998-99` | `eng-premier-league-1998-99` | 74% | 100% | no | yes |
-| `manchester-united-1998-99` | `eng-premier-league-1998-99` | 0% | 100% | no | yes |
-| `middlesbrough-fc-1998-99` | `eng-premier-league-1998-99` | 11% | 100% | no | yes |
-| `newcastle-united-1998-99` | `eng-premier-league-1998-99` | 57% | 100% | no | yes |
-| `nottingham-forest-1998-99` | `eng-premier-league-1998-99` | 0% | 100% | no | yes |
-| `sheffield-wednesday-1998-99` | `eng-premier-league-1998-99` | 74% | 100% | no | yes |
-| `tottenham-hotspur-1998-99` | `eng-premier-league-1998-99` | 70% | 100% | no | yes |
-| `celta-de-vigo-2014-15` | `esp-la-liga-2014-15` | 83% | 100% | no | yes |
-| `cordoba-cf-2014-15` | `esp-la-liga-2014-15` | 70% | 100% | no | yes |
-| `elche-cf-2014-15` | `esp-la-liga-2014-15` | 77% | 100% | no | yes |
-| `espanyol-2014-15` | `esp-la-liga-2014-15` | 83% | 100% | no | yes |
-| `rayo-vallecano-2014-15` | `esp-la-liga-2014-15` | 72% | 100% | no | yes |
+## Squad stats layout survey
 
-League eligible totals on overlapping seasons: `eng-premier-league-1998-99` **4/20 → 20/20**; `esp-la-liga-2014-15` **15/20 → 20/20**. Other ingested seasons were not in the `1eaefcf` M1 snapshot at full club count. Norwich **Dale Gordon** row drift (`legacy-appearances-starts-sub-norwich` golden): **21** total apps vs prior **0** from misaligned Apps/Starts/Sub columns.
+Parse rate = post-cap appearance coverage on the pinned page (same 90% gate denominator as ingest).
 
-- Section slices: `Statistics`, first-team squad; `trimOversizedSquad` when >60 rows.
-- Coverage **90% gate** uses pre-cap Wikipedia parse; `applySeasonStatCaps` still flags bad rows in members.
-- **es / de / it / fr** Wikipedias not used (follow-up for class (a)/(c)).
+| Layout | Clubs | Min parse % | Avg parse % | Below 100% | Example club seasons |
+| --- | ---: | ---: | ---: | ---: | --- |
+| `multi-comp-apps-goals` | 112 | 91% | 100% | 5 | `athletic-club-2014-15`, `celta-de-vigo-2014-15`, `cordoba-cf-2014-15`, `deportivo-la-coruna-2014-15` |
+| `simple-apps-goals` | 3 | 100% | 100% | 0 | `aston-villa-2015-16`, `blackburn-rovers-2008-09`, `portsmouth-fc-2008-09` |
+| `multi-comp-apps-sub-goals` | 3 | 97% | 100% | 1 | `norwich-city-2015-16`, `swansea-city-2015-16`, `liverpool-2018-19` |
+| `roster-only` | 2 | 82% | 91% | 1 | `atletico-madrid-2014-15`, `aston-villa-2008-09` |
+
+<details><summary>Full club list by layout</summary>
+
+
+### multi-comp-apps-goals (112)
+
+- `acf-fiorentina-2018-19` (it-serie-a-2018-19, pin, parse 100%, 33 rows) — no.|pos|nat|player|Total|serie a
+- `afc-bournemouth-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 29 rows) — no.|pos|nat|player|Total|premier league
+- `afc-bournemouth-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 33 rows) — no.|pos|nat|player|Total|premier league
+- `afc-wimbledon-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 33 rows) — no.|pos.|nat.|name|fa premier league|fa cup
+- `arsenal-fc-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 30 rows) — no.|pos.|nat.|name|fa premier league|fa cup
+- `arsenal-fc-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 35 rows) — no.|pos|nat|player|Total|premier league
+- `arsenal-fc-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 30 rows) — no.|pos.|nat.|name|premier league|fa cup
+- `arsenal-fc-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 36 rows) — no.|pos.|nat.|name|premier league|fa cup
+- `aston-villa-1998-99` (eng-premier-league-1998-99, pin, parse 97%, 36 rows) — no.|pos|nat|player|Total|fa premier league
+- `atalanta-2018-19` (it-serie-a-2018-19, pin, parse 100%, 31 rows) — no.|pos|nat|player|Total|serie a
+- `athletic-club-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 26 rows) — no.|pos.|nat.|name|league|cup
+- `blackburn-rovers-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 46 rows) — no.|pos|nat|player|Total|fa premier league
+- `bologna-2018-19` (it-serie-a-2018-19, pin, parse 100%, 32 rows) — no.|pos|nat|player|Total|serie a
+- `bolton-wanderers-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 33 rows) — no.|pos.|name|league|fa cup|league cup
+- `brighton-hove-albion-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 35 rows) — no.|pos|nat|player|Total|premier league
+- `burnley-fc-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 32 rows) — no.|pos.|nat.|name|league|fa cup
+- `cagliari-2018-19` (it-serie-a-2018-19, pin, parse 100%, 33 rows) — no.|pos|nat|player|Total|serie a
+- `cardiff-city-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 28 rows) — no.|pos|nat|player|Total|premier league
+- `celta-de-vigo-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|la liga
+- `charlton-athletic-1998-99` (eng-premier-league-1998-99, pin, parse 91%, 47 rows) — no.|pos.|name|league|fa cup|league cup
+- `chelsea-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 44 rows) — no.|pos|nat|player|Total|fa premier league
+- `chelsea-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 32 rows) — no.|pos|nat|player|Total|premier league
+- `chelsea-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 38 rows) — no.|pos.|name|premier league|fa cup|league cup
+- `chelsea-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 34 rows) — no.|pos.|player|premier league|fa cup|efl cup
+- `chievo-verona-2018-19` (it-serie-a-2018-19, pin, parse 100%, 37 rows) — competizione|punti|in casa|in trasferta|Total|dr
+- `cordoba-cf-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 50 rows) — no.|pos|nat|player|Total|la liga
+- `coventry-city-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 49 rows) — no.|pos|nat|player|Total|fa premier league
+- `crystal-palace-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|premier league
+- `crystal-palace-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 31 rows) — no.|pos|nat|player|Total|premier league
+- `deportivo-la-coruna-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 32 rows) — no.|pos|nat|player|Total|la liga
+- `derby-county-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 32 rows) — no.|pos.|name|league|fa cup|league cup
+- `elche-cf-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|la liga
+- `empoli-2018-19` (it-serie-a-2018-19, pin, parse 100%, 37 rows) — no.|pos|nat|name|Total|serie a
+- `espanyol-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 36 rows) — no.|pos|nat|player|Total|la liga
+- `everton-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 53 rows) — no.|pos.|name|league|fa cup|league cup
+- `everton-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 32 rows) — no.|pos|nat|player|Total|premier league
+- `everton-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 35 rows) — no.|pos|nat|player|Total|premier league
+- `everton-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 28 rows) — no.|pos|nat|player|Total|premier league
+- `fc-barcelona-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 33 rows) — no.|pos|nat|player|Total|la liga
+- `frosinone-calcio-2018-19` (it-serie-a-2018-19, pin, parse 100%, 37 rows) — no.|pos|nat|player|Total|serie a
+- `fulham-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 43 rows) — no.|pos.|name|league|fa cup|carling cup
+- `fulham-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 32 rows) — no.|pos|nat|player|Total|premier league
+- `genoa-2018-19` (it-serie-a-2018-19, pin, parse 100%, 36 rows) — no.|pos|nat|player|Total|serie a
+- `getafe-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 29 rows) — no.|pos|nat|player|Total|la liga
+- `granada-cf-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 34 rows) — no.|pos|nat|player|Total|la liga
+- `huddersfield-town-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 31 rows) — no.|pos.|name|league|fa cup|efl cup
+- `hull-city-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 40 rows) — no.|pos.|name|league|fa cup|league cup
+- `inter-2018-19` (it-serie-a-2018-19, pin, parse 100%, 28 rows) — no.|pos|nat|player|Total|serie a
+- `juventus-fc-2018-19` (it-serie-a-2018-19, pin, parse 100%, 31 rows) — no.|pos|nat|player|Total|serie a
+- `lazio-2018-19` (it-serie-a-2018-19, pin, parse 100%, 35 rows) — no.|pos|nat|player|Total|serie a
+- `leeds-united-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 24 rows) — no.|pos.|name|league|fa cup|league cup
+- `leicester-city-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 34 rows) — no.|pos.|name|league|fa cup|league cup
+- `leicester-city-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 32 rows) — no.|pos|nat|player|Total|premier league
+- `leicester-city-2018-19` (eng-premier-league-2018-19, pin, parse 97%, 37 rows) — no.|pos|nat|player|Total|premier league
+- `levante-ud-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|la liga
+- `liverpool-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 31 rows) — no.|pos|nat|player|Total|premier league
+- `liverpool-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 28 rows) — no.|pos.|nat.|name|premier league|fa cup
+- `liverpool-2015-16` (eng-premier-league-2015-16, pin, parse 98%, 40 rows) — no.|pos.|nat.|name|premier league|fa cup
+- `malaga-cf-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|la liga
+- `manchester-city-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 34 rows) — no.|pos.|player|premier league|uefa cup|fa cup
+- `manchester-city-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 33 rows) — no.|nat.|player|pos.|premier league|fa cup
+- `manchester-city-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 31 rows) — no.|nat.|player|pos.|premier league|fa cup
+- `manchester-united-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 32 rows) — no.|pos.|name|league|fa cup|league cup
+- `manchester-united-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 48 rows) — no.|pos.|name|league|fa cup|league cup
+- `manchester-united-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 45 rows) — no.|pos.|name|league|fa cup|league cup
+- `manchester-united-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 39 rows) — no.|pos.|name|league|fa cup|league cup
+- `middlesbrough-fc-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 39 rows) — no.|pos.|name|league|fa cup|league cup
+- `middlesbrough-fc-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 36 rows) — no.|pos|nat|player|Total|premier league
+- `milan-2018-19` (it-serie-a-2018-19, pin, parse 100%, 31 rows) — no.|pos|nat|player|Total|serie a
+- `napoli-2018-19` (it-serie-a-2018-19, pin, parse 100%, 26 rows) — no.|pos|nat|player|Total|serie a
+- `newcastle-united-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 35 rows) — no.|pos.|name|league|fa cup|league cup
+- `newcastle-united-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 46 rows) — no.|pos.|name|league|fa cup|league cup
+- `newcastle-united-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 32 rows) — no.|pos|nat|player|Total|premier league
+- `newcastle-united-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 35 rows) — no.|pos|nat|player|Total|premier league
+- `nottingham-forest-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 55 rows) — no.|pos.|name|league|fa cup|league cup
+- `parma-2018-19` (it-serie-a-2018-19, pin, parse 100%, 39 rows) — no.|pos|nat|player|Total|serie a
+- `rayo-vallecano-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 39 rows) — no.|pos|nat|player|Total|la liga
+- `real-madrid-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|la liga
+- `real-sociedad-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|la liga
+- `roma-2018-19` (it-serie-a-2018-19, pin, parse 100%, 28 rows) — no.|pos|nat|player|Total|serie a
+- `sampdoria-2018-19` (it-serie-a-2018-19, pin, parse 100%, 29 rows) — no.|pos|nat|player|Total|serie a
+- `sassuolo-calcio-2018-19` (it-serie-a-2018-19, pin, parse 100%, 32 rows) — no.|pos|nat|player|Total|serie a
+- `sd-eibar-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 24 rows) — no.|pos|nat|player|Total|la liga
+- `sevilla-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 31 rows) — no.|pos|nat|player|Total|la liga
+- `sheffield-wednesday-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 35 rows) — no.|pos|nat|player|Total|fa premier league
+- `southampton-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 33 rows) — no.|name|pos.|nat.|league|fa cup
+- `southampton-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 29 rows) — unknown|pos.|nat.|name|league|fa cup
+- `southampton-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 33 rows) — unknown|pos.|nat.|name|league|fa cup
+- `spal-ferrara-2018-19` (it-serie-a-2018-19, pin, parse 100%, 36 rows) — no.|pos|nat|player|Total|serie a
+- `stoke-city-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 36 rows) — no.|pos.|name|league|fa cup|league cup
+- `stoke-city-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 28 rows) — no.|pos.|name|premier league|fa cup|league cup
+- `sunderland-afc-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 45 rows) — no.|pos|nat|player|Total|premier league
+- `sunderland-afc-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 39 rows) — no.|pos|nat|player|Total|premier league
+- `torino-2018-19` (it-serie-a-2018-19, pin, parse 100%, 28 rows) — no.|pos|nat|player|Total|serie a
+- `tottenham-hotspur-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 44 rows) — no.|pos|nat|player|Total|fa premier league
+- `tottenham-hotspur-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 36 rows) — no.|pos.|name|premier league|fa cup|league cup
+- `tottenham-hotspur-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 27 rows) — no.|pos.|name|premier league|fa cup|league cup
+- `tottenham-hotspur-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 33 rows) — no.|pos.|name|premier league|fa cup|efl cup
+- `ud-almeria-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 29 rows) — no.|pos|nat|player|Total|la liga
+- `udinese-2018-19` (it-serie-a-2018-19, pin, parse 100%, 37 rows) — no.|pos|nat|player|Total|serie a
+- `valencia-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 29 rows) — no.|pos|nat|player|Total|la liga
+- `villarreal-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 26 rows) — no.|pos|nat|player|Total|liga
+- `watford-fc-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 46 rows) — no.|pos|name|premier league|fa cup|league cup
+- `watford-fc-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 27 rows) — no.|pos|nat|player|Total|premier league
+- `west-bromwich-albion-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|premier league
+- `west-bromwich-albion-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 36 rows) — no.|pos|nat|player|Total|premier league
+- `west-ham-united-1998-99` (eng-premier-league-1998-99, pin, parse 100%, 30 rows) — no.|west ham united xi 1998–1999|player|position|lge apps|lge gls
+- `west-ham-united-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 46 rows) — no.|pos|nat|player|Total|premier league
+- `west-ham-united-2015-16` (eng-premier-league-2015-16, pin, parse 97%, 37 rows) — no.|pos.|name|league|fa cup|league cup
+- `west-ham-united-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 30 rows) — no.|pos|nat|player|Total|premier league
+- `wigan-athletic-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 34 rows) — no.|pos|nat|player|Total|premier league
+- `wolverhampton-wanderers-2018-19` (eng-premier-league-2018-19, pin, parse 100%, 32 rows) — no.|pos|name|league|fa cup|league cup
+
+### multi-comp-apps-sub-goals (3)
+
+- `liverpool-2018-19` (eng-premier-league-2018-19, pin, parse 104%, 37 rows) — no.|pos.|nat.|player|premier league|fa cup
+- `norwich-city-2015-16` (eng-premier-league-2015-16, pin, parse 97%, 33 rows) — unknown|pos|player|premier league|fa cup|league cup
+- `swansea-city-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 30 rows) — unknown|pos|player|premier league|fa cup|league cup
+
+### roster-only (2)
+
+- `aston-villa-2008-09` (eng-premier-league-2008-09, pin, parse 82%, 26 rows) — idCols=3
+- `atletico-madrid-2014-15` (esp-la-liga-2014-15, pin, parse 100%, 24 rows) — idCols=4
+
+### simple-apps-goals (3)
+
+- `aston-villa-2015-16` (eng-premier-league-2015-16, pin, parse 100%, 37 rows)
+- `blackburn-rovers-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 39 rows)
+- `portsmouth-fc-2008-09` (eng-premier-league-2008-09, pin, parse 100%, 38 rows)
+
+</details>
+
+
+## Step 5 measurement (post-parser + language fallback)
+
+Eligible = post-cap 90% gate on pinned Wikipedia HTML (snapshot members when ingested, else live parse).
+
+| League season | Eligible | Table match | Languages used |
+| --- | ---: | :---: | --- |
+| `esp-la-liga-2008-09` | 0/20 | no | en |
+| `esp-la-liga-2010-11` | 0/20 | no | en |
+| `esp-la-liga-2011-12` | 0/20 | no | en |
+| `esp-la-liga-2015-16` | 0/20 | no | en |
+| `esp-la-liga-1998-99` | 0/20 | no | en |
+| `de-bundesliga-2012-13` | 0/18 | no | en |
+| `de-bundesliga-2013-14` | 0/18 | no | en |
+| `it-serie-a-2015-16` | 0/20 | no | en |
+| `fra-ligue-1-2015-16` | 0/20 | no | en |
+| `eng-first-division-1987-88` | 0/22 | no | en |
+
 
 ```bash
 python3 scripts/m1-export-coverage-report.py
 ```
 
 <!-- BEGIN GENERATED: m1-export-coverage-report.py -->
-
 ## League seasons (ingested snapshot)
 
 | League season | Decade | Clubs (results) | Mapped in config | In catalogue | With squad ingest | Eligible | Matches | n×(n−1) OK | Wiki table OK | League complete |
@@ -81,12 +210,10 @@ python3 scripts/m1-export-coverage-report.py
 | `eng-premier-league-2015-16` | 2010s | 20 | 20 | 20 | 20 | 20/20 | 380 | True | True | True |
 | `eng-premier-league-1998-99` | 1990s | 20 | 20 | 20 | 20 | 20/20 | 380 | True | True | True |
 | `eng-premier-league-2008-09` | 2000s | 20 | 20 | 20 | 20 | 20/20 | 380 | True | True | True |
-| `it-serie-a-2018-19` | 2010s | 20 | 20 | 20 | 19 | 19/20 | 380 | True | False | False |
+| `it-serie-a-2018-19` | 2010s | 20 | 20 | 20 | 20 | 20/20 | 380 | True | True | True |
 | `eng-premier-league-2018-19` | 2010s | 20 | 20 | 20 | 20 | 20/20 | 380 | True | True | True |
 
 ## Season survey (candidate leagues, English Wikipedia)
-
-Survey probe at config time (`m1-survey-results.json`); **Eligible %** is pre-parser snapshot sampling, not post-ingest `v1-m1-coverage-1-2026-12-29` eligibility.
 
 | League season | Decade | Clubs | Mapped (league page) | Match count OK | Squad surveyed | Eligible clubs | Eligible % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -165,13 +292,13 @@ Survey probe at config time (`m1-survey-results.json`); **Eligible %** is pre-pa
 
 | Club season | League | Class | Squad rows | Appearance rate | Reason |
 | --- | --- | --- | --- | --- | --- |
-| `chievo-verona-2018-19` | `it-serie-a-2018-19` | (a) | 0 | 0% | no English Wikipedia club-season article |
+
 <!-- END GENERATED: m1-export-coverage-report.py -->
 
 ```bash
 cd draftballer
-npm ci && npm test                    # 23 files, 216 tests
+npm ci && npm test
+npm run data-quality
 DRAFTBALLER_M1_COVERAGE=0 npm run snapshot-drift
 DRAFTBALLER_SNAPSHOT_ID=v1-m1-coverage-1-2026-12-29 DRAFTBALLER_M1_COVERAGE=1 npm run snapshot-drift
-DRAFTBALLER_M1_COVERAGE=1 npm run pipeline -- v1-m1-coverage-1-2026-12-29
 ```

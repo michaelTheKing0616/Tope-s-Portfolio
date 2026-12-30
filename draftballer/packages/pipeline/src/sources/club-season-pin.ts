@@ -20,7 +20,7 @@ export function validateClubSeasonPinTitle(
   if (!pageTitle.startsWith(seasonToken)) {
     reasons.push(`title does not start with season ${seasonToken}`);
   }
-  if (!/\sseason\s*$/i.test(pageTitle)) {
+  if (!/\sseason\s*$/i.test(pageTitle) && !/\d{4}[-–]\d{4}$/.test(pageTitle.trim())) {
     reasons.push("title does not end with 'season'");
   }
   if (LIST_PAGE_RE.test(pageTitle)) {

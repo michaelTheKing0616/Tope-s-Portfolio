@@ -9,7 +9,7 @@ export type M1ClubSeasonSpec = {
   leagueId: string;
   leagueDisplayName: string;
   divisionTier: number;
-  wikipediaSeasonTitle: string;
+  wikipediaSeasonTitle?: string;
   leagueSeasonId?: string;
   schochasticsIdent?: string;
   inInitialCuratedPool: boolean;
@@ -51,7 +51,7 @@ export function loadM1CoverageConfig(root = draftballerRoot()): {
     leagueSeasons: raw.leagueSeasons.map((ls) => ({
       ...ls,
       clubs: ls.clubs
-        .filter((c) => c.clubSeasonId && c.wikipediaSeasonTitle)
+        .filter((c) => Boolean(c.clubSeasonId))
         .map((c) => {
           const {
             surveySquadCount: _a,

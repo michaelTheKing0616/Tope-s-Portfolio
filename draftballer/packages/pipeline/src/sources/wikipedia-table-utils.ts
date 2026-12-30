@@ -1,4 +1,8 @@
 import { canonicalCountryLabel } from "@draftballer/data";
+import {
+  getActiveWikiHeaderLanguage,
+  normalizeWikiHeaderLabel,
+} from "./wikipedia-header-i18n.js";
 import type { Cheerio, CheerioAPI } from "cheerio";
 import type { Element } from "domhandler";
 
@@ -48,10 +52,21 @@ export function wikiTableCellVisibleText(_$: CheerioAPI, cell: Cheerio<Element>)
   return $c.text().replace(/\[[\d]+\]/g, "").replace(/\s+/g, " ").trim();
 }
 
+export function headerCellRawText(_$: CheerioAPI, cell: Cheerio<Element>): string {
+  let raw = cell.text().replace(/\[[\d]+\]/g, "").trim();
+  if (raw) return raw;
+  const imgTitle =
+    cell.find("img[title]").first().attr("title") ??
+    cell.find("img[alt]").first().attr("alt") ??
+    cell.find("a[title]").first().attr("title");
+  return imgTitle?.replace(/\[[\d]+\]/g, "").trim() ?? "";
+}
+
 export function headerTexts($: CheerioAPI, row: Cheerio<Element>): string[] {
+  const lang = getActiveWikiHeaderLanguage();
   return row
     .find("th,td")
-    .map((__, el) => $(el).text().replace(/\[[\d]+\]/g, "").trim().toLowerCase())
+    .map((__, el) => normalizeWikiHeaderLabel(headerCellRawText($, $(el)), lang))
     .get();
 }
 
@@ -114,23 +129,51 @@ function isFlagOnlyWikiLink(link: Cheerio<Element>): boolean {
   return link.find("img").length > 0 || /^Flag of /i.test(link.attr("title") ?? "");
 }
 
+/** Country, federation, or geography articles — not footballers. */
+export function isLikelyNationOrGeographyArticleTitle(title: string): boolean {
+  const t = title.trim();
+  if (!t || /\bfootballer\b/i.test(t) || /\(born/i.test(t)) return false;
+  if (isLikelyClubArticleTitle(t)) return false;
+  if (/\b(national football team|football association|federation)\b/i.test(t)) return true;
+  const canon = canonicalCountryLabel(t);
+  return canon !== undefined && canon.length > 0;
+}
+
 export function wikiPlayerTitleFromCell(
   $: CheerioAPI,
   cell: Cheerio<Element>,
 ): { displayName: string; wikipediaPlayerTitle?: string } {
+  const tagName = cell.prop("tagName")?.toLowerCase();
+  if (tagName === "a" && cell.attr("href")?.includes("/wiki/")) {
+    const href = cell.attr("href");
+    const titleFromHref = href?.includes("/wiki/") ? decodeWikiHref(href) : undefined;
+    if (!isFlagOnlyWikiLink(cell) && !(titleFromHref && isLikelyNationOrGeographyArticleTitle(titleFromHref))) {
+      const wikipediaPlayerTitle = titleFromHref;
+      const displayName =
+        (cell.attr("title")?.trim() ||
+          cell.text().replace(/\s+/g, " ").trim()) ??
+        "";
+      if (displayName && isPlausiblePlayerName(displayName)) {
+        return { displayName, wikipediaPlayerTitle };
+      }
+    }
+    return { displayName: "", wikipediaPlayerTitle: undefined };
+  }
   const links = cell.find('a[href*="/wiki/"]');
-  let pick = links.first();
-  if (links.length > 1) {
-    links.each((__, el) => {
-      const $el = $(el);
-      const href = $el.attr("href");
-      const titleFromHref = href?.includes("/wiki/") ? decodeWikiHref(href) : undefined;
-      if (isFlagOnlyWikiLink($el)) return;
-      if (titleFromHref && isLikelyClubArticleTitle(titleFromHref)) return;
-      if (/captain \(association football\)/i.test(titleFromHref ?? "")) return;
-      pick = $el;
-      return false;
-    });
+  let pick: Cheerio<Element> | undefined;
+  links.each((__, el) => {
+    const $el = $(el);
+    const href = $el.attr("href");
+    const titleFromHref = href?.includes("/wiki/") ? decodeWikiHref(href) : undefined;
+    if (isFlagOnlyWikiLink($el)) return;
+    if (titleFromHref && isLikelyClubArticleTitle(titleFromHref)) return;
+    if (titleFromHref && isLikelyNationOrGeographyArticleTitle(titleFromHref)) return;
+    if (/captain \(association football\)/i.test(titleFromHref ?? "")) return;
+    pick = $el;
+    return false;
+  });
+  if (!pick || !pick.length) {
+    return { displayName: "", wikipediaPlayerTitle: undefined };
   }
   const href = pick.attr("href");
   let wikipediaPlayerTitle: string | undefined;
@@ -304,10 +347,19 @@ export function isSquadLikeTable(headers: string[]): boolean {
   if (/\b(moving to|transfer fee|transfer window)\b/.test(h) && headers.some((x) => x.includes("name") || x.includes("player"))) {
     return false;
   }
-  const hasName = headers.some((h) => h.includes("player") || h.includes("name"));
+  const hasName = headers.some(
+    (h) => h.includes("player") || h.includes("name") || h.includes("giocatore"),
+  );
   const hasPos = headers.some((h) => h.includes("pos") || h === "p");
   const hasApps = headers.some(
-    (h) => h.includes("app") || h.includes("appear") || h.includes("goal") || h.includes("gls"),
+    (h) =>
+      h.includes("app") ||
+      h.includes("appear") ||
+      h.includes("presenze") ||
+      h.includes("partite") ||
+      h.includes("goal") ||
+      h.includes("gls") ||
+      h.includes("reti"),
   );
   return hasName && (hasPos || hasApps);
 }

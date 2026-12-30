@@ -8,12 +8,20 @@ import { loadM1CoverageConfig } from "../packages/pipeline/src/config/m1-coverag
 const root = draftballerRoot();
 const lockPath = path.join(root, "data/sources.lock.json");
 const pinsDir = path.join(root, "data/pins/wikipedia-parse");
+type WikiPin = {
+  title: string;
+  revisionId: number;
+  wikiLanguage?: string;
+  pageUrl?: string;
+  licence?: string;
+  droppedFromM1?: boolean;
+  droppedReason?: string;
+};
+
 const lock = JSON.parse(fs.readFileSync(lockPath, "utf8")) as {
   schemaVersion: number;
-  wikipedia: Record<
-    string,
-    { title: string; revisionId: number; wikiLanguage?: string; pageUrl?: string; licence?: string }
-  >;
+  wikipedia: Record<string, WikiPin>;
+  wikipediaDropped?: Record<string, WikiPin>;
   git: Record<string, unknown>;
 };
 
@@ -52,6 +60,41 @@ for (const ls of cfg.leagueSeasons) {
       };
     }
   }
+}
+
+const activeIds = new Set<string>();
+for (const ls of cfg.leagueSeasons) {
+  activeIds.add(ls.leagueSeasonId);
+  for (const club of ls.clubs) activeIds.add(club.clubSeasonId);
+}
+const droppedLeagueIds = new Set(["eng-first-division-1987-88", "esp-la-liga-1998-99"]);
+lock.wikipediaDropped = lock.wikipediaDropped ?? {};
+const surveyPath = path.join(root, "data/curated/m1-survey-results.json");
+const surveyClubIds = new Set<string>();
+if (fs.existsSync(surveyPath)) {
+  const survey = JSON.parse(fs.readFileSync(surveyPath, "utf8")) as {
+    candidates?: Array<{ leagueSeasonId: string; clubs?: Array<{ clubSeasonId?: string }> }>;
+  };
+  for (const cand of survey.candidates ?? []) {
+    if (!droppedLeagueIds.has(cand.leagueSeasonId)) continue;
+    for (const club of cand.clubs ?? []) {
+      if (club.clubSeasonId) surveyClubIds.add(club.clubSeasonId);
+    }
+  }
+}
+for (const [key, entry] of Object.entries({ ...lock.wikipedia })) {
+  if (activeIds.has(key)) continue;
+  const isDropped =
+    droppedLeagueIds.has(key) ||
+    surveyClubIds.has(key) ||
+    (key.endsWith("-1987-88") && !activeIds.has(key));
+  if (!isDropped) continue;
+  lock.wikipediaDropped[key] = {
+    ...entry,
+    droppedFromM1: true,
+    droppedReason: "Step-5 / survey candidate only — not in six-season M1 ingest",
+  };
+  delete lock.wikipedia[key];
 }
 
 fs.writeFileSync(lockPath, `${JSON.stringify(lock, null, 2)}\n`, "utf8");

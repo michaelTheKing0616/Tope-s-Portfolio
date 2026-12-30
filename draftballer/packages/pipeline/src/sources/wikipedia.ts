@@ -23,8 +23,17 @@ import {
   posColumnLooksLikeSquadNumbers,
   shirtNumberColumnIndex,
   wikiPlayerTitleFromCell,
+  isLikelyNationOrGeographyArticleTitle,
 } from "./wikipedia-table-utils.js";
-import { accentFold } from "@draftballer/data";
+import {
+  fingerprintSquadStatsLayoutFromHtml,
+  isNationalityAggregateTable,
+} from "./wikipedia-layout-fingerprint.js";
+import {
+  accentFold,
+  CLUB_APPEARANCE_COVERAGE_THRESHOLD,
+  evaluateClubPlayingTimeCoverage,
+} from "@draftballer/data";
 import {
   buildColumnDescriptors,
   extractRowCellTexts,
@@ -247,7 +256,7 @@ export type ParsedSquadRow = {
 const SQUAD_SECTION_ANCHOR =
   /id="(Current_squad|First[-_]team_squad|Squad_statistics|Squad_stats|First_team_squad|Squad|Players_used|Appearances|Statistics)"/gi;
 const SQUAD_SECTION_HEADING =
-  /^(current squad|first[- ]team squad|squad statistics|squad stats|squad information|squad|statistics|players$|players used|appearances(?:\s+and\s+goals)?|squad, appearances and goals|squad list|roster|senior squad|team squad|first team)\s*$/i;
+  /^(current squad|first[- ]team squad|squad statistics|squad stats|squad information|squad|statistics|players$|players used|appearances(?:\s+and\s+goals)?|squad, appearances and goals|squad list|roster|senior squad|team squad|first team|rosa|statistiche(?:\s+dei\s+giocatori)?|plantilla|plantel|kader|effectif|statistiques(?:\s+des\s+joueurs)?)\s*$/i;
 const EXCLUDED_SQUAD_SECTION =
   /^(from the youth|youth squad|reserve|reserves|reserve squad|other players|player statistics|barcelona b|\bb team\b|academy|loan|loaned out|women|femin|u19|u-19|under-19|under 19|development)\b/i;
 
@@ -383,23 +392,42 @@ function playerNameFromDataRow($: cheerio.CheerioAPI, tr: cheerio.Cheerio<Elemen
   const rowHeader = tr.find('th[scope="row"]').first();
   if (rowHeader.length) {
     const fromRow = wikiPlayerTitleFromCell($, rowHeader);
-    if (fromRow.displayName && isPlausiblePlayerName(fromRow.displayName)) return fromRow;
+    if (
+      fromRow.displayName &&
+      isPlausiblePlayerName(fromRow.displayName) &&
+      !isLikelyNationOrGeographyArticleTitle(fromRow.displayName) &&
+      !(fromRow.wikipediaPlayerTitle && isLikelyNationOrGeographyArticleTitle(fromRow.wikipediaPlayerTitle))
+    ) {
+      return fromRow;
+    }
   }
   const fnCell = tr.find("td.fn").first();
   if (fnCell.length) {
-    return wikiPlayerTitleFromCell($, fnCell);
-  }
-  const cells = tr.find("td");
-  if (cells.length >= 2) {
-    const first = $(cells[0]!).text().trim();
-    if (/^(GK|DF|DFB|CB|LB|RB|WB|MF|CM|DM|AM|FW|CF|ST|LW|RW|F|D|M|G|A)$/i.test(first)) {
-      const picked = wikiPlayerTitleFromCell($, $(cells[1]!));
-      if (picked.displayName && isPlausiblePlayerName(picked.displayName)) {
-        return picked;
-      }
+    const fromFn = wikiPlayerTitleFromCell($, fnCell);
+    if (
+      fromFn.displayName &&
+      isPlausiblePlayerName(fromFn.displayName) &&
+      !(fromFn.wikipediaPlayerTitle && isLikelyNationOrGeographyArticleTitle(fromFn.wikipediaPlayerTitle))
+    ) {
+      return fromFn;
     }
   }
-  return { displayName: "", wikipediaPlayerTitle: undefined };
+  const cells = tr.find("td, th[scope='row']");
+  let best: { displayName: string; wikipediaPlayerTitle?: string } = {
+    displayName: "",
+    wikipediaPlayerTitle: undefined,
+  };
+  cells.each((__, cell) => {
+    const picked = wikiPlayerTitleFromCell($, $(cell));
+    if (!picked.displayName || !isPlausiblePlayerName(picked.displayName)) return;
+    if (isLikelyNationOrGeographyArticleTitle(picked.displayName)) return;
+    if (picked.wikipediaPlayerTitle && isLikelyNationOrGeographyArticleTitle(picked.wikipediaPlayerTitle)) {
+      return;
+    }
+    best = picked;
+    return false;
+  });
+  return best;
 }
 
 const POSITION_ARTICLE_TITLES = new Set([
@@ -410,9 +438,39 @@ const POSITION_ARTICLE_TITLES = new Set([
   "wing half",
 ]);
 
+const COMPETITION_ARTICLE_TITLES = new Set([
+  "serie a",
+  "coppa italia",
+  "coppa uefa",
+  "uefa champions league",
+  "premier league",
+  "la liga",
+  "bundesliga",
+  "ligue 1",
+  "fa cup",
+  "copa del rey",
+  "dfb-pokal",
+]);
+
+function isCompetitionSeasonArticleTitle(title: string): boolean {
+  const s = title.trim().toLowerCase();
+  if (!s) return false;
+  if (/\bin english football\b/.test(s)) return true;
+  if (/^\d{4}[-–]\d{2,4}\s/.test(s)) {
+    return /\b(fa premier league|fa cup|football league cup|league cup|uefa|champions league|coppa|premier league|la liga|bundesliga|serie a|ligue 1)\b/.test(
+      s,
+    );
+  }
+  return false;
+}
+
 function isOrganizationSquadRow(displayName: string, wikipediaPlayerTitle?: string): boolean {
   const d = displayName.trim().toLowerCase();
   const t = wikipediaPlayerTitle?.trim().toLowerCase();
+  if (isCompetitionSeasonArticleTitle(displayName) || (wikipediaPlayerTitle && isCompetitionSeasonArticleTitle(wikipediaPlayerTitle))) {
+    return true;
+  }
+  if (COMPETITION_ARTICLE_TITLES.has(d) || (t && COMPETITION_ARTICLE_TITLES.has(t))) return true;
   if (POSITION_ARTICLE_TITLES.has(d) || (t && POSITION_ARTICLE_TITLES.has(t))) return true;
   if (/\(association football\)/i.test(displayName)) return true;
   if (wikipediaPlayerTitle && /\(association football\)/i.test(wikipediaPlayerTitle)) return true;
@@ -561,14 +619,17 @@ function tableLooksLikeMultiCompetitionStats(
     appsHeaderCount = Math.max(appsHeaderCount, appsInRow);
     const joined = headers.join(" ");
     if (
-      headers.some((h) => h.includes("player") || h === "name") &&
+      headers.some((h) => h.includes("player") || h === "name" || h.includes("giocatore")) &&
       headers.some((h) => /^league$/.test(h))
     ) {
       sawCompetitionAppsPair = true;
     }
     if (appsInRow >= 2) sawCompetitionAppsPair = true;
     if (/fa premier|premier league|la liga|serie a|bundesliga|champions league|cup|total/.test(joined)) {
-      if (appsInRow >= 1 || headers.some((h) => h.includes("player") || h === "name")) {
+      if (
+        appsInRow >= 1 ||
+        headers.some((h) => h.includes("player") || h === "name" || h.includes("giocatore"))
+      ) {
         sawCompetitionAppsPair = true;
       }
     }
@@ -579,6 +640,52 @@ function tableLooksLikeMultiCompetitionStats(
     sawStartsSubGoalSubheaders ||
     sawStartSubColumnPair
   );
+}
+
+function buildInitialMultiCompHeaderIdxs(
+  $: cheerio.CheerioAPI,
+  table: cheerio.Cheerio<Element>,
+  identityCols: number,
+): {
+  nameIdx: number;
+  posIdx: number;
+  natIdx: number;
+  ageIdx: number;
+  appsIdx: number;
+  goalsIdx: number;
+  legacyIconGoalsCol: boolean;
+  startsIdx: number;
+  noIdx: number;
+} {
+  let nameIdx = Math.max(0, identityCols - 1);
+  let posIdx = identityCols >= 3 ? 0 : -1;
+  let natIdx = identityCols >= 4 ? 1 : -1;
+  let noIdx = identityCols >= 4 ? 2 : identityCols >= 2 ? 0 : -1;
+  table.find("tr").each((__, tr) => {
+    if ($(tr).find("td").length) return;
+    const headers = headerTexts($, $(tr));
+    if (!headers.length) return;
+    const nameFromHeader = headerIndex(headers, "player", "name");
+    const posFromHeader = headerIndex(headers, "pos");
+    const natFromHeader = headerIndex(headers, "nat");
+    const noFromHeader = shirtNumberColumnIndex(headers);
+    if (nameFromHeader >= 0) nameIdx = nameFromHeader;
+    if (posFromHeader >= 0) posIdx = posFromHeader;
+    if (natFromHeader >= 0) natIdx = natFromHeader;
+    if (noFromHeader >= 0) noIdx = noFromHeader;
+    return false;
+  });
+  return {
+    nameIdx,
+    posIdx,
+    natIdx,
+    ageIdx: -1,
+    appsIdx: -1,
+    goalsIdx: -1,
+    legacyIconGoalsCol: false,
+    startsIdx: -1,
+    noIdx,
+  };
 }
 
 function htmlHasMultiCompetitionStatsGrid(searchHtml: string): boolean {
@@ -596,12 +703,14 @@ function parseSquadTable(
   table: cheerio.Cheerio<Element>,
   _options?: { pageMultiGrid?: boolean },
 ): ParsedSquadRow[] {
+  if (isNationalityAggregateTable($, table)) {
+    return [];
+  }
   const rows: ParsedSquadRow[] = [];
   const multiCompStats = tableLooksLikeMultiCompetitionStats($, table);
   const identityCols = multiCompStats ? identityColumnCountFromTable($, table) : 0;
   const totalCols = multiCompStats ? findTotalAppsGoalsColumnIndices($, table) : null;
   let lastRolePosition = "unknown";
-  const presetIdentity = multiCompStats ? identityColumnCountFromTable($, table) : 0;
   let headerIdxs: {
     nameIdx: number;
     posIdx: number;
@@ -613,17 +722,7 @@ function parseSquadTable(
     startsIdx: number;
     noIdx: number;
   } | null = multiCompStats
-    ? {
-        nameIdx: presetIdentity >= 3 ? 2 : 1,
-        posIdx: presetIdentity >= 2 ? 1 : -1,
-        natIdx: presetIdentity >= 4 ? 2 : -1,
-        ageIdx: -1,
-        appsIdx: -1,
-        goalsIdx: -1,
-        legacyIconGoalsCol: false,
-        startsIdx: -1,
-        noIdx: presetIdentity > 0 ? 0 : -1,
-      }
+    ? buildInitialMultiCompHeaderIdxs($, table, identityCols)
     : null;
 
   table.find("tr").each((__, tr) => {
@@ -688,9 +787,8 @@ function parseSquadTable(
     }
     if (isOrganizationSquadRow(displayName, wikipediaPlayerTitle)) return;
     if (
-      /^(england|spain|france|germany|italy|scotland|wales|northern ireland|republic of ireland|brazil|argentina|ghana|nigeria|cameroon|ivory coast|portugal|netherlands|belgium)$/i.test(
-        displayName.trim(),
-      )
+      isLikelyNationOrGeographyArticleTitle(displayName) ||
+      (wikipediaPlayerTitle && isLikelyNationOrGeographyArticleTitle(wikipediaPlayerTitle))
     ) {
       return;
     }
@@ -945,10 +1043,84 @@ function preferMergedStatSimple(
   return Math.max(current, incoming);
 }
 
+function seasonStartYearFromHtml(html: string): number | undefined {
+  const m =
+    html.match(/\b(20\d{2})[–-]\d{2}\b/) ?? html.match(/\b(19\d{2})[–-]\d{2}\b/);
+  return m ? parseInt(m[1]!, 10) : undefined;
+}
+
+function tableIsSquadInformationStats(headers: string[]): boolean {
+  const joined = headers.join(" ");
+  return (
+    joined.includes("transfer fee") &&
+    (joined.includes("since") || joined.includes("when the player")) &&
+    joined.includes("app")
+  );
+}
+
+function squadSliceHasMultiCompetitionStatsGrid(html: string): boolean {
+  const slices = collectSquadSectionSlices(html);
+  const searchHtml = slices.length ? slices.join("\n") : html;
+  return htmlHasMultiCompetitionStatsGrid(searchHtml);
+}
+
+function absorbInfoboxLeagueGoalscorerSignals(
+  $: cheerio.CheerioAPI,
+  stats: Map<string, { appearances?: number; goals?: number; starts?: number }>,
+  html: string,
+): void {
+  const hasSquadInformationTable =
+    /transfer fee/i.test(html) &&
+    (/title="Appearances"/i.test(html) || /app\(gs\/sub\)/i.test(html));
+  const multiCompInSquadSlice = squadSliceHasMultiCompetitionStatsGrid(html);
+  if (multiCompInSquadSlice && !hasSquadInformationTable) return;
+  $(".infobox tr").each((_, tr) => {
+    const label = $(tr).find("th").text().replace(/\s+/g, " ").trim().toLowerCase();
+    if (!label.includes("goalscor")) return;
+    const td = $(tr).find("td");
+    const leagueBlock = td
+      .find("span")
+      .filter((__, span) => /league:/i.test($(span).text()))
+      .first();
+    const scope = leagueBlock.length ? leagueBlock : td;
+    scope.find("a[href*='/wiki/']").each((__, a) => {
+      const title = $(a).attr("title") ?? $(a).text();
+      const display = $(a).text().trim();
+      const after = $(a).next().text();
+      const scopeText = scope.text().replace(/\s+/g, " ");
+      const m =
+        after.match(/\((\d+)\)/) ??
+        (display
+          ? scopeText.match(new RegExp(`${display.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*\\((\\d+)\\)`))
+          : null);
+      if (!m || !title) return;
+      const leagueGoals = parseInt(m[1]!, 10);
+      if (!Number.isFinite(leagueGoals) || leagueGoals <= 0) return;
+      const appearances =
+        multiCompInSquadSlice && !hasSquadInformationTable
+          ? undefined
+          : Math.max(leagueGoals, 1);
+      const goals =
+        multiCompInSquadSlice && !hasSquadInformationTable ? undefined : leagueGoals;
+      const keys = new Set<string>([accentFold(title)]);
+      if (display) keys.add(accentFold(display));
+      for (const k of keys) {
+        const prev = stats.get(k) ?? {};
+        stats.set(k, {
+          appearances: preferMergedStat(prev.appearances, appearances),
+          goals: preferMergedStat(prev.goals, goals),
+          starts: prev.starts,
+        });
+      }
+    });
+  });
+}
+
 function absorbStatsTable(
   $: cheerio.CheerioAPI,
   table: cheerio.Cheerio<Element>,
   stats: Map<string, { appearances?: number; goals?: number; starts?: number }>,
+  context?: { seasonStartYear?: number; allowSquadInformationGoalFloor?: boolean },
 ): void {
   if (tableLooksLikeMultiCompetitionStats($, table)) {
     const identityCols = identityColumnCountFromTable($, table);
@@ -963,10 +1135,12 @@ function absorbStatsTable(
         const parsed = statsFromRowByDescriptors(cellTexts, descriptors, identityCols);
         const apps =
           parsed.total?.appearances ??
-          parsed.byCompetition.find((c) => /^total$/i.test(c.competition))?.appearances;
+          parsed.byCompetition.find((c) => /^total$/i.test(c.competition))?.appearances ??
+          parsed.byCompetition.find((c) => /serie a/i.test(c.competition))?.appearances;
         const goals =
           parsed.total?.goals ??
-          parsed.byCompetition.find((c) => /^total$/i.test(c.competition))?.goals;
+          parsed.byCompetition.find((c) => /^total$/i.test(c.competition))?.goals ??
+          parsed.byCompetition.find((c) => /serie a/i.test(c.competition))?.goals;
         if (apps === undefined && goals === undefined) return;
         const keys = new Set<string>();
         if (fromRow.wikipediaPlayerTitle) keys.add(accentFold(fromRow.wikipediaPlayerTitle));
@@ -988,6 +1162,8 @@ function absorbStatsTable(
   let startsCol = -1;
   let appsCol = -1;
   let goalsCol = -1;
+  let sinceCol = -1;
+  let headerShape: string[] = [];
   const trs = table.find("tr").toArray();
   for (let i = 0; i < trs.length; i++) {
     const headers = headerTexts($, $(trs[i]!));
@@ -998,8 +1174,10 @@ function absorbStatsTable(
           headerTexts($, $(trs[i + 1]!)).filter((h) => h.includes("app")).length >= 1))
     ) {
       headerRowIdx = i;
+      headerShape = headers;
       nameCol = headerIndex(headers, "player", "name");
       startsCol = headerIndex(headers, "sts", "start");
+      sinceCol = headerIndex(headers, "since");
       const nextHeaders = i + 1 < trs.length ? headerTexts($, $(trs[i + 1]!)) : [];
       appsCol = headerIndex(headers, "total", "app", "appear");
       if (appsCol < 0 && nextHeaders.length) {
@@ -1014,6 +1192,8 @@ function absorbStatsTable(
     }
   }
   if (headerRowIdx < 0 || appsCol < 0) return;
+  const squadInformation = tableIsSquadInformationStats(headerShape);
+  const seasonStartYear = context?.seasonStartYear;
 
   table
     .find("tr")
@@ -1028,11 +1208,35 @@ function absorbStatsTable(
       if (!nameCell?.length) return;
       const { displayName, wikipediaPlayerTitle } = wikiPlayerTitleFromCell($, nameCell);
       if (!displayName) return;
+      let appearances =
+        appsCol >= 0 ? parseAppearanceStat($(cells[appsCol]).text())?.appearances : undefined;
+      let goals = goalsCol >= 0 ? parseGoalsStat($(cells[goalsCol]).text()) : undefined;
+      if (squadInformation && seasonStartYear != null && sinceCol >= 0) {
+        const sinceYear = parseIntLoose($(cells[sinceCol]).text());
+        if (
+          sinceYear != null &&
+          sinceYear < seasonStartYear &&
+          (appearances ?? 0) > MERGE_STAT_SANITY_MAX
+        ) {
+          appearances = undefined;
+          if ((goals ?? 0) > 25) goals = undefined;
+        }
+        if (
+          context?.allowSquadInformationGoalFloor &&
+          appearances === undefined &&
+          goals != null &&
+          goals > 0 &&
+          goals <= 38 &&
+          sinceYear != null &&
+          sinceYear < seasonStartYear
+        ) {
+          appearances = goals;
+        }
+      }
       const stat = {
         starts: startsCol >= 0 ? parseIntLoose($(cells[startsCol]).text()) : undefined,
-        appearances:
-          appsCol >= 0 ? parseAppearanceStat($(cells[appsCol]).text())?.appearances : undefined,
-        goals: goalsCol >= 0 ? parseGoalsStat($(cells[goalsCol]).text()) : undefined,
+        appearances,
+        goals,
       };
       const keys = new Set<string>();
       if (wikipediaPlayerTitle) keys.add(accentFold(wikipediaPlayerTitle));
@@ -1050,7 +1254,18 @@ function absorbStatsTable(
 
 export function parseSquadStatsMap(html: string): Map<string, { appearances?: number; goals?: number; starts?: number }> {
   const stats = new Map<string, { appearances?: number; goals?: number; starts?: number }>();
+  const seasonStartYear = seasonStartYearFromHtml(html);
   const $page = cheerio.load(html);
+  absorbInfoboxLeagueGoalscorerSignals($page, stats, html);
+  const hasSquadInformationTable =
+    /transfer fee/i.test(html) &&
+    (/title="Appearances"/i.test(html) || /app\(gs\/sub\)/i.test(html));
+  const statsContext = {
+    seasonStartYear,
+    allowSquadInformationGoalFloor:
+      hasSquadInformationTable &&
+      fingerprintSquadStatsLayoutFromHtml(html).layoutId === "roster-only",
+  };
   $page("table.wikitable").each((_, table) => {
     const $table = $page(table);
     if (tableLooksLikeGoalOrAppsRanking($page, $table)) {
@@ -1058,7 +1273,7 @@ export function parseSquadStatsMap(html: string): Map<string, { appearances?: nu
       return;
     }
     if (tableLooksLikeMultiCompetitionStats($page, $table)) {
-      absorbStatsTable($page, $table, stats);
+      absorbStatsTable($page, $table, stats, statsContext);
       return;
     }
     let ok = false;
@@ -1066,8 +1281,10 @@ export function parseSquadStatsMap(html: string): Map<string, { appearances?: nu
     for (let i = 0; i < trs.length; i++) {
       const headers = headerTexts($page, $page(trs[i]!));
       const next = i + 1 < trs.length ? headerTexts($page, $page(trs[i + 1]!)) : [];
+      const hasPlayerCol = (hs: string[]) =>
+        hs.some((h) => h.includes("player") || h === "name" || h.includes("giocatore"));
       if (
-        headers.some((h) => h.includes("player") || h === "name" || h === "nat") &&
+        hasPlayerCol(headers) &&
         (headers.some((h) => h.includes("app")) ||
           next.filter((h) => h.includes("app")).length >= 1)
       ) {
@@ -1075,16 +1292,23 @@ export function parseSquadStatsMap(html: string): Map<string, { appearances?: nu
         break;
       }
     }
-    if (ok) absorbStatsTable($page, $table, stats);
+    if (ok) absorbStatsTable($page, $table, stats, statsContext);
   });
-  if (!stats.size) {
+  if (stats.size < 12) {
     const anchorIdx = html.search(
-      /id="(Squad_stats|Squad_statistics|Appearances_and_goals|Appearances|Statistics)"/i,
+      /id="(Squad_stats|Squad_statistics|Appearances_and_goals|Appearances|Statistics|Statistiche[^"]*)"/i,
     );
     if (anchorIdx >= 0) {
-      const slice = html.slice(anchorIdx, anchorIdx + 120_000);
+      const slice = html.slice(anchorIdx, anchorIdx + 150_000);
       const $ = cheerio.load(slice);
-      $("table.wikitable").each((_, table) => absorbStatsTable($, $(table), stats));
+      $("table.wikitable").each((_, table) => {
+        const $table = $(table);
+        if (tableLooksLikeMultiCompetitionStats($, $table)) {
+          absorbStatsTable($, $table, stats, statsContext);
+          return;
+        }
+        absorbStatsTable($, $table, stats, statsContext);
+      });
     }
   }
 
@@ -1398,10 +1622,29 @@ export function extractSquadRowsFromSeasonHtml(
     deduped.filter((r) => r.appearances === 0).length >= 8 && meaningfulApps < 11;
   const statsMap = parseSquadStatsMap(html);
   augmentStatsMapFromSquadRows(statsMap, deduped);
+  const preMergeCoverage = evaluateClubPlayingTimeCoverage(
+    deduped.map((r) => ({
+      appearances: r.appearances,
+      leagueAppearances: r.leagueAppearances,
+      allCompetitionAppearances: r.allCompetitionAppearances,
+      starts: r.starts,
+    })),
+  );
+  const rosterCareerGoalsWithoutApps = deduped.some(
+    (r) =>
+      (r.goals ?? 0) > 0 &&
+      r.appearances == null &&
+      r.leagueAppearances == null &&
+      r.allCompetitionAppearances == null &&
+      (r.starts ?? 0) <= 0,
+  );
   const shouldMergeSecondaryStats =
     meaningfulApps < 11 ||
     (sparseZeroApps && meaningfulApps < 15) ||
-    (pageMultiGrid && meaningfulApps < Math.min(deduped.length * 0.55, 14));
+    (pageMultiGrid && meaningfulApps < Math.min(deduped.length * 0.55, 14)) ||
+    (rosterCareerGoalsWithoutApps &&
+      preMergeCoverage.playersInSquad >= 11 &&
+      preMergeCoverage.rate < CLUB_APPEARANCE_COVERAGE_THRESHOLD);
   const rosterNeedsGridStats =
     pageMultiGrid &&
     deduped.some((r) => {
@@ -1420,7 +1663,9 @@ export function extractSquadRowsFromSeasonHtml(
             sanitizeMergedStat(s.starts) !== undefined),
       );
     });
-  if (shouldMergeSecondaryStats || rosterNeedsGridStats) {
+  const forceLocaleStatsMerge =
+    Boolean(options?.wikiLanguage && options.wikiLanguage !== "en" && statsMap.size >= 15);
+  if (shouldMergeSecondaryStats || rosterNeedsGridStats || forceLocaleStatsMerge) {
     mergeStats(deduped, statsMap, pageMultiGrid);
   }
   if (statsMap.size) {
@@ -1539,15 +1784,22 @@ function parseInternationalTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<E
     if (!headerIdxs || headerIdxs.nameIdx < 0) return;
     const cells = $(tr).find("td, th[scope='row']");
     if (!cells.length || cells.filter("td").length === 0) return;
-    const fromRow = playerNameFromDataRow($, $(tr));
-    let displayName = fromRow.displayName;
-    let wikipediaPlayerTitle = fromRow.wikipediaPlayerTitle;
-    if (!displayName && headerIdxs.nameIdx >= 0) {
-      const picked = wikiPlayerTitleFromCell($, $(cells[headerIdxs.nameIdx]));
-      displayName = picked.displayName;
-      wikipediaPlayerTitle = picked.wikipediaPlayerTitle;
+    const picked = wikiPlayerTitleFromCell($, $(cells[headerIdxs.nameIdx]));
+    let displayName = picked.displayName;
+    let wikipediaPlayerTitle = picked.wikipediaPlayerTitle;
+    if (!displayName) {
+      const fromRow = playerNameFromDataRow($, $(tr));
+      displayName = fromRow.displayName;
+      wikipediaPlayerTitle = fromRow.wikipediaPlayerTitle;
     }
     if (!displayName || /^\(\d{4}-\d{2}-\d{2}\)/.test(displayName.trim())) return;
+    if (isOrganizationSquadRow(displayName, wikipediaPlayerTitle)) return;
+    if (
+      isLikelyNationOrGeographyArticleTitle(displayName) ||
+      (wikipediaPlayerTitle && isLikelyNationOrGeographyArticleTitle(wikipediaPlayerTitle))
+    ) {
+      return;
+    }
     const posRaw = headerIdxs.posIdx >= 0 ? $(cells[headerIdxs.posIdx]).text().trim() : "";
     if (!isPlausiblePlayerName(displayName)) return;
     if (!wikipediaPlayerTitle && normalizePositionLabel(posRaw) === "unknown") {

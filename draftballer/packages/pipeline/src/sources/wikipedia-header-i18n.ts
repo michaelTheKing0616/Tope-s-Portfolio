@@ -1,3 +1,13 @@
+let activeWikiHeaderLanguage = "en";
+
+export function setActiveWikiHeaderLanguage(lang: string): void {
+  activeWikiHeaderLanguage = lang || "en";
+}
+
+export function getActiveWikiHeaderLanguage(): string {
+  return activeWikiHeaderLanguage;
+}
+
 /** Map non-EN wikitable header tokens to normalized English keys used by parsers. */
 const APPS = new Set([
   "apps",
