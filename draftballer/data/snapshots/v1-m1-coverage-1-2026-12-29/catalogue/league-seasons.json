@@ -6,18 +6,18 @@
     "seasonLabel": "2014–15",
     "wikipediaLeagueSeasonTitle": "2014–15 La Liga",
     "clubCount": 20,
-    "eligibleClubCount": 17,
+    "eligibleClubCount": 15,
     "complete": false,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
     "matchCountValid": true,
     "resultsClubCount": 20,
-    "clubsMappedCount": 18,
-    "clubsIngestedCount": 18,
-    "finalTableMatchesSource": true,
-    "finalTableNotes": "Ud Almeria (Spain): points deduction? computed 32p, wiki 29p (GF-GA 35-64 agree)",
-    "notes": "Only 17/20 club-seasons met the 90% playing-time + results gate (18 ingested, 18 mapped / 20 in results)."
+    "clubsMappedCount": 20,
+    "clubsIngestedCount": 20,
+    "finalTableMatchesSource": false,
+    "finalTableNotes": "Ud Almeria (Spain) vs Almería: computed 32p 35-64, wiki 29p 35-64",
+    "notes": "Only 15/20 club-seasons met the 90% playing-time + results gate (20 ingested, 20 mapped / 20 in results)."
   },
   {
     "leagueSeasonId": "eng-first-division-1987-88",
@@ -26,7 +26,7 @@
     "seasonLabel": "1987–88",
     "wikipediaLeagueSeasonTitle": "1987–88 Football League",
     "clubCount": 21,
-    "eligibleClubCount": 9,
+    "eligibleClubCount": 6,
     "complete": false,
     "resultsMatchCount": 420,
     "expectedMatchCount": 420,
@@ -36,7 +36,7 @@
     "clubsMappedCount": 15,
     "clubsIngestedCount": 13,
     "finalTableMatchesSource": true,
-    "notes": "Only 9/21 club-seasons met the 90% playing-time + results gate (13 ingested, 15 mapped / 21 in results)."
+    "notes": "Only 6/21 club-seasons met the 90% playing-time + results gate (13 ingested, 15 mapped / 21 in results)."
   },
   {
     "leagueSeasonId": "esp-la-liga-2008-09",
@@ -45,17 +45,18 @@
     "seasonLabel": "2008–09",
     "wikipediaLeagueSeasonTitle": "2008–09 La Liga",
     "clubCount": 20,
-    "eligibleClubCount": 4,
+    "eligibleClubCount": 6,
     "complete": false,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
     "matchCountValid": true,
     "resultsClubCount": 20,
-    "clubsMappedCount": 8,
-    "clubsIngestedCount": 7,
-    "finalTableMatchesSource": true,
-    "notes": "Only 4/20 club-seasons met the 90% playing-time + results gate (7 ingested, 8 mapped / 20 in results)."
+    "clubsMappedCount": 11,
+    "clubsIngestedCount": 10,
+    "finalTableMatchesSource": false,
+    "finalTableNotes": "Recreativo Huelva (Spain): no Wikipedia table row (tried \"Recreativo\")",
+    "notes": "Only 6/20 club-seasons met the 90% playing-time + results gate (10 ingested, 11 mapped / 20 in results)."
   },
   {
     "leagueSeasonId": "eng-premier-league-1998-99",
@@ -64,17 +65,17 @@
     "seasonLabel": "1998–99",
     "wikipediaLeagueSeasonTitle": "1998–99 FA Premier League",
     "clubCount": 20,
-    "eligibleClubCount": 16,
+    "eligibleClubCount": 4,
     "complete": false,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
     "matchCountValid": true,
     "resultsClubCount": 20,
-    "clubsMappedCount": 19,
-    "clubsIngestedCount": 18,
+    "clubsMappedCount": 20,
+    "clubsIngestedCount": 19,
     "finalTableMatchesSource": true,
-    "notes": "Only 16/20 club-seasons met the 90% playing-time + results gate (18 ingested, 19 mapped / 20 in results)."
+    "notes": "Only 4/20 club-seasons met the 90% playing-time + results gate (19 ingested, 20 mapped / 20 in results)."
   },
   {
     "leagueSeasonId": "esp-la-liga-2015-16",
@@ -83,17 +84,17 @@
     "seasonLabel": "2015–16",
     "wikipediaLeagueSeasonTitle": "2015–16 La Liga",
     "clubCount": 20,
-    "eligibleClubCount": 6,
+    "eligibleClubCount": 8,
     "complete": false,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
     "matchCountValid": true,
     "resultsClubCount": 20,
-    "clubsMappedCount": 17,
-    "clubsIngestedCount": 17,
+    "clubsMappedCount": 20,
+    "clubsIngestedCount": 20,
     "finalTableMatchesSource": true,
-    "notes": "Only 6/20 club-seasons met the 90% playing-time + results gate (17 ingested, 17 mapped / 20 in results)."
+    "notes": "Only 8/20 club-seasons met the 90% playing-time + results gate (20 ingested, 20 mapped / 20 in results)."
   },
   {
     "leagueSeasonId": "esp-la-liga-1998-99",
@@ -102,16 +103,16 @@
     "seasonLabel": "1998–99",
     "wikipediaLeagueSeasonTitle": "1998–99 La Liga",
     "clubCount": 20,
-    "eligibleClubCount": 9,
+    "eligibleClubCount": 3,
     "complete": false,
     "resultsMatchCount": 380,
     "expectedMatchCount": 380,
     "actualMatchCount": 380,
     "matchCountValid": true,
     "resultsClubCount": 20,
-    "clubsMappedCount": 10,
-    "clubsIngestedCount": 10,
+    "clubsMappedCount": 12,
+    "clubsIngestedCount": 12,
     "finalTableMatchesSource": true,
-    "notes": "Only 9/20 club-seasons met the 90% playing-time + results gate (10 ingested, 10 mapped / 20 in results)."
+    "notes": "Only 3/20 club-seasons met the 90% playing-time + results gate (12 ingested, 12 mapped / 20 in results)."
   }
 ]

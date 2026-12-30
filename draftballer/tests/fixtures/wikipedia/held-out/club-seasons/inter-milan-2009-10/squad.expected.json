@@ -1,8 +1,8 @@
 {
   "rows": [
     {
-      "displayName": "Alen Stevanovic",
-      "wikipediaPlayerTitle": "Alen Stevanovic",
+      "displayName": "Alen Stevanović",
+      "wikipediaPlayerTitle": "Alen Stevanović",
       "positions": [
         "MF"
       ],
@@ -47,8 +47,8 @@
       ],
       "nationality": "Romania",
       "shirtNumber": 26,
-      "appearances": 0,
-      "goals": 0,
+      "appearances": null,
+      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -86,7 +86,7 @@
       ],
       "nationality": "Serbia",
       "shirtNumber": 5,
-      "appearances": 42,
+      "appearances": 5,
       "goals": 5,
       "starts": null,
       "statsIncomplete": false
@@ -112,8 +112,8 @@
       ],
       "nationality": "Argentina",
       "shirtNumber": 22,
-      "appearances": 50,
-      "goals": 29,
+      "appearances": 30,
+      "goals": 25,
       "starts": null,
       "statsIncomplete": false
     },
@@ -126,7 +126,7 @@
       "nationality": "Argentina",
       "shirtNumber": 19,
       "appearances": 45,
-      "goals": 4,
+      "goals": 3,
       "starts": null,
       "statsIncomplete": false
     },
@@ -164,14 +164,14 @@
       ],
       "nationality": "North Macedonia",
       "shirtNumber": 27,
-      "appearances": 27,
+      "appearances": 3,
       "goals": 3,
       "starts": null,
       "statsIncomplete": false
     },
     {
-      "displayName": "Ivan Cordoba",
-      "wikipediaPlayerTitle": "Ivan Cordoba",
+      "displayName": "Iván Córdoba",
+      "wikipediaPlayerTitle": "Iván Córdoba",
       "positions": [
         "DF"
       ],
@@ -190,7 +190,7 @@
       ],
       "nationality": "Argentina",
       "shirtNumber": 4,
-      "appearances": 37,
+      "appearances": 53,
       "goals": 0,
       "starts": null,
       "statsIncomplete": false
@@ -203,7 +203,7 @@
       ],
       "nationality": "Brazil",
       "shirtNumber": 12,
-      "appearances": 38,
+      "appearances": 52,
       "goals": null,
       "starts": null,
       "statsIncomplete": false
@@ -229,7 +229,7 @@
       ],
       "nationality": "Brazil",
       "shirtNumber": 6,
-      "appearances": 47,
+      "appearances": 2,
       "goals": 2,
       "starts": null,
       "statsIncomplete": false
@@ -253,10 +253,10 @@
       "positions": [
         "DF"
       ],
-      "nationality": null,
+      "nationality": "Brazil",
       "shirtNumber": 13,
       "appearances": 7,
-      "goals": null,
+      "goals": 7,
       "starts": null,
       "statsIncomplete": false
     },
@@ -264,9 +264,9 @@
       "displayName": "Mancini (Brazilian footballer)",
       "wikipediaPlayerTitle": "Mancini (Brazilian footballer)",
       "positions": [
-        "unknown"
+        "FW"
       ],
-      "nationality": null,
+      "nationality": "Brazil",
       "shirtNumber": 30,
       "appearances": 27,
       "goals": 2,
@@ -294,14 +294,14 @@
       ],
       "nationality": "Italy",
       "shirtNumber": 45,
-      "appearances": 38,
-      "goals": 11,
+      "appearances": 11,
+      "goals": 10,
       "starts": null,
       "statsIncomplete": false
     },
     {
-      "displayName": "Marko Arnautovic",
-      "wikipediaPlayerTitle": "Marko Arnautovic",
+      "displayName": "Marko Arnautović",
+      "wikipediaPlayerTitle": "Marko Arnautović",
       "positions": [
         "FW"
       ],
@@ -321,7 +321,7 @@
       "nationality": "Kenya",
       "shirtNumber": 17,
       "appearances": 13,
-      "goals": 0,
+      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -385,8 +385,8 @@
       ],
       "nationality": "Cameroon",
       "shirtNumber": 9,
-      "appearances": 46,
-      "goals": 15,
+      "appearances": 16,
+      "goals": 16,
       "starts": null,
       "statsIncomplete": false
     },
@@ -422,10 +422,10 @@
       "positions": [
         "MF"
       ],
-      "nationality": null,
+      "nationality": "Ghana",
       "shirtNumber": 11,
       "appearances": 1,
-      "goals": null,
+      "goals": 1,
       "starts": null,
       "statsIncomplete": false
     },
@@ -437,7 +437,7 @@
       ],
       "nationality": "Brazil",
       "shirtNumber": 8,
-      "appearances": 38,
+      "appearances": 4,
       "goals": 4,
       "starts": null,
       "statsIncomplete": false
@@ -476,7 +476,7 @@
       ],
       "nationality": "Netherlands",
       "shirtNumber": 10,
-      "appearances": 40,
+      "appearances": 8,
       "goals": 8,
       "starts": null,
       "statsIncomplete": false

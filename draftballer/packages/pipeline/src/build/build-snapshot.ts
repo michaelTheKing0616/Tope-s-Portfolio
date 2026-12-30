@@ -66,11 +66,14 @@ import {
   loadLeagueResultsFixture,
   pointsRuleForLeague,
 } from "../sources/league-results.js";
+import { applySeasonStatCaps } from "../sources/season-stat-limits.js";
 import {
   leagueTablesMatchWithClubMap,
   parseLeagueFinalTable,
+  parseLeagueTablePointDeductions,
 } from "../sources/wikipedia-league-table.js";
 import { validateClubSeasonPinTitle } from "../sources/club-season-pin.js";
+import { m1ClubAliasForIdent } from "../sources/m1-club-aliases.js";
 import {
   loadSourcesLock,
   wikipediaLockForClubSeason,
@@ -206,33 +209,38 @@ export async function runPipeline(options?: {
       licence: "CC-BY-SA-4.0",
       usedFor: `club-season squad ${cs.clubSeasonId}`,
     });
+    const fixtureBundle = cs.leagueSeasonId
+      ? loadLeagueResultsFixture(cs.leagueSeasonId)
+      : undefined;
+    const leagueMatchesPlayed =
+      fixtureBundle && fixtureBundle.matches.length > 0
+        ? computeStandings(
+            fixtureBundle.matches,
+            pointsRuleForLeague(cs.leagueId, seasonEndYear(cs.seasonLabel)),
+          ).find((s) => s.teamIdent === cs.schochasticsIdent)?.played
+        : undefined;
+    let statsIncompleteBeforeCaps = 0;
     const squadRows = extractSquadRowsFromSeasonHtml(html).map((r) => {
       const row = {
         ...r,
         nationality: sanitizeNationalityLabel(r.nationality),
       };
-      if ((row.goals ?? 0) > 100) {
-        row.goals = undefined;
-        row.statsIncomplete = true;
+      if (row.statsIncomplete) statsIncompleteBeforeCaps += 1;
+      const capped = applySeasonStatCaps(row, leagueMatchesPlayed);
+      if (capped.statsIncomplete) row.statsIncomplete = true;
+      if (capped.statsIncompleteReason) {
+        row.statsIncompleteReason = capped.statsIncompleteReason;
       }
-      if ((row.appearances ?? 0) > 50) {
-        row.appearances = undefined;
-        row.goals = undefined;
-        row.substituteAppearances = undefined;
-        row.starts = undefined;
-        row.statsIncomplete = true;
-      }
-      if (
-        row.goals !== undefined &&
-        row.appearances !== undefined &&
-        row.appearances > 0 &&
-        row.goals > row.appearances * 3
-      ) {
-        row.goals = undefined;
-        row.statsIncomplete = true;
-      }
+      row.leagueAppearances = capped.leagueAppearances ?? undefined;
+      row.leagueGoals = capped.leagueGoals ?? undefined;
+      row.allCompetitionAppearances = capped.allCompetitionAppearances ?? undefined;
+      row.allCompetitionGoals = capped.allCompetitionGoals ?? undefined;
+      row.appearances =
+        capped.allCompetitionAppearances ?? capped.appearances ?? undefined;
+      row.goals = capped.allCompetitionGoals ?? capped.goals ?? undefined;
       return row;
     });
+    const statsIncompleteAfterCaps = squadRows.filter((r) => r.statsIncomplete).length;
     const wikiTitlesClub = squadRows
       .map((r) => r.wikipediaPlayerTitle)
       .filter((t): t is string => Boolean(t));
@@ -279,7 +287,12 @@ export async function runPipeline(options?: {
         ? "complete"
         : leagueResultsCoverage(schochDir, leagueFileHint(cs.leagueId), endYear);
     const playingCov = evaluateClubPlayingTimeCoverage(
-      squadRows.map((r) => ({ appearances: r.appearances, starts: r.starts })),
+      squadRows.map((r) => ({
+        appearances: r.appearances,
+        leagueAppearances: r.leagueAppearances,
+        allCompetitionAppearances: r.allCompetitionAppearances,
+        starts: r.starts,
+      })),
     );
     const leagueResultsJoined = Boolean(resultsFixture && resultsFixture.matches.length > 0);
     const coverageEligible = isClubSeasonCoverageEligible({
@@ -310,15 +323,23 @@ export async function runPipeline(options?: {
         ? {
             eligible: coverageEligible,
             appearanceCoverageRate: playingCov.rate,
-            playersWithPlayingTime: playingCov.playersWithAppearancesOrStarts,
+            playersWithPlayingTime: playingCov.playersWithPlayingTime,
+            playersInDenominator: playingCov.playersInDenominator,
             playersInSquad: playingCov.playersInSquad,
             leagueResultsJoined,
           }
         : undefined,
       notes:
-        playingTime === "missing"
-          ? "Wikipedia season page had squad list without per-season apps/goals for many rows."
-          : undefined,
+        [
+          playingTime === "missing"
+            ? "Wikipedia season page had squad list without per-season apps/goals for many rows."
+            : undefined,
+          cs.leagueSeasonId
+            ? `statsIncomplete ${statsIncompleteBeforeCaps}→${statsIncompleteAfterCaps} after caps (league Pld ${leagueMatchesPlayed ?? "?"})`
+            : undefined,
+        ]
+          .filter(Boolean)
+          .join(" ") || undefined,
     });
 
     for (const row of squadRows) {
@@ -336,8 +357,13 @@ export async function runPipeline(options?: {
         appearances: row.appearances,
         substituteAppearances: row.substituteAppearances,
         goals: row.goals,
+        leagueAppearances: row.leagueAppearances,
+        leagueGoals: row.leagueGoals,
+        allCompetitionAppearances: row.allCompetitionAppearances,
+        allCompetitionGoals: row.allCompetitionGoals,
         starts: row.starts,
         statsIncomplete: row.statsIncomplete,
+        statsIncompleteReason: row.statsIncompleteReason,
         licence: "CC-BY-SA-4.0",
         wikipediaPlayerTitle: row.wikipediaPlayerTitle,
         wikipediaSeasonPageTitle: meta.title,
@@ -532,7 +558,25 @@ export async function runPipeline(options?: {
           usedFor: `league-season results validation ${ls.leagueSeasonId}`,
         });
         const wikiTable = parseLeagueFinalTable(leagueHtml);
-        const clubMap = m1ResultsClubMap?.[ls.leagueSeasonId] ?? {};
+        const pointDeductions = parseLeagueTablePointDeductions(leagueHtml);
+        const clubMap: Record<
+          string,
+          {
+            wikipediaClubTitle?: string;
+            wikipediaFinalTableLabel?: string;
+            clubDisplayName?: string;
+          }
+        > = { ...(m1ResultsClubMap?.[ls.leagueSeasonId] ?? {}) };
+        for (const ident of [...new Set(standings.map((s) => s.teamIdent))]) {
+          if (clubMap[ident]?.wikipediaFinalTableLabel) continue;
+          const alias = m1ClubAliasForIdent(ls.leagueSeasonId, ident);
+          if (!alias) continue;
+          clubMap[ident] = {
+            ...clubMap[ident],
+            wikipediaClubTitle: alias.wikipediaClubTitle,
+            wikipediaFinalTableLabel: alias.wikipediaFinalTableLabel,
+          };
+        }
         const tableCompare = leagueTablesMatchWithClubMap(
           standings.map((s) => ({
             teamIdent: s.teamIdent,
@@ -542,6 +586,7 @@ export async function runPipeline(options?: {
           })),
           wikiTable,
           clubMap,
+          pointDeductions,
         );
         finalTableMatchesSource = tableCompare.match;
         finalTableNotes = tableCompare.mismatches.length

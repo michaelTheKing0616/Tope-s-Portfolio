@@ -4,14 +4,25 @@
 **Expanded snapshot:** `v1-m1-coverage-1-2026-12-29` (reproducible via pinned Wikipedia HTML + `sources.lock.json`)  
 **Curated wheel (fast drift):** `v1-curated-2026-12-29-m1review`
 
+## Review `3b3e1c0` fixes (same six seasons)
+
+| Area | Change |
+| --- | --- |
+| 90% eligibility gate | `coverage-gates.ts`: denominator = squad minus members with **exactly** 0 appearances; numerator = apps or starts **> 0** (null = missing). `coverage-gates.test.ts` covers half-null → ineligible. |
+| Multi-comp tables | `wikitable-grid.ts` expands rowspan/colspan before descriptors; `playerNameFromDataRow` ignores numeric shirt `th[scope=row]`; golden `multi-comp-rowspan` fixture. |
+| League vs all-comp stats | Separate `leagueAppearances` / `leagueGoals` / `allCompetitionAppearances` / `allCompetitionGoals`; ignore Career/club-total columns; `applySeasonStatCaps` (league apps ≤ league Pld, all-comp apps ≤ 80, goals caps + ratio). Catalogue `notes`: `statsIncomplete before→after caps`. |
+| Section choice | Senior “Squad, appearances and goals” / first-team sections; exclude youth, B, reserves, academy, loan-out-only (e.g. Barcelona 2014–15 → 33-row senior squad). |
+| Club mapping | `m1-club-aliases.json` per-ident Wikipedia titles + final-table labels; no fuzzy table matching; era override Wimbledon (`Afc Wimbledon` → `Wimbledon F.C.` 1998–99). |
+| Standings | `parseLeagueTablePointDeductions` from table footnotes; compare applies deductions to computed points. |
+| Dedupe | Merge rows by `wikipediaPlayerTitle`, then display name only when unique. |
+
 ## Review `64ff1bf` fixes (same six seasons)
 
 | Area | Change |
 | --- | --- |
-| League final table | `th[scope=row]` team cells, exact header columns (`league-table-headers.ts`), top-flight table scoring, fuzzy club map + Athletic Bilbao / AFC Wimbledon aliases; GF–GA must match Wikipedia; documented point deductions (e.g. Almería 2014–15: 32p computed vs 29p wiki) |
-| Pins | `club-season-pin.ts` validation; invalid pins removed (Barcelona B, Derby list page, etc.); `club-season-pins.test.ts` over all pins |
-| Club → season mapping | `wikipedia-club-season-resolve.ts` + `m1-resolve-and-expand-config.ts`; `m1-mapping-report.json` for unmapped clubs |
-| Appearances | Role-heading squads, roster↔stats merge by player link, multi-comp Total column, sanitizer for bogus career totals in ingest |
+| League final table | `th[scope=row]` team cells, exact header columns (`league-table-headers.ts`), top-flight table scoring; GF–GA must match Wikipedia |
+| Pins | `club-season-pin.ts` validation; `club-season-pins.test.ts` validates pin title vs resolved Wikipedia club name |
+| Club → season mapping | `wikipedia-club-season-resolve.ts` + `m1-resolve-and-expand-config.ts`; `m1-mapping-report.json` |
 | Catalogue | Every results club per league season (`resultsClubCount`, `clubsMappedCount`, `clubsIngestedCount`, `eligibleClubCount`) |
 
 ## Before / after (ingested snapshot metrics)
@@ -42,14 +53,16 @@
 
 ## Current league-season catalogue
 
-| League season | Decade | Clubs in config | In catalogue | Eligible | Matches | n×(n−1) OK | Wiki final table OK | League complete |
+| League season | Decade | Clubs in config | In catalogue | Eligible | Matches | n×(n−1) OK | Wiki table OK | League complete |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `esp-la-liga-2014-15` | 2010s | 18 | 20 | 17/20 | 380 | True | True | False |
-| `eng-first-division-1987-88` | 1980s | 20 | 21 | 9/21 | 420 | True | True | False |
-| `esp-la-liga-2008-09` | 2000s | 17 | 20 | 4/20 | 380 | True | True | False |
-| `eng-premier-league-1998-99` | 1990s | 20 | 20 | 16/20 | 380 | True | True | False |
-| `esp-la-liga-2015-16` | 2010s | 17 | 20 | 6/20 | 380 | True | True | False |
-| `esp-la-liga-1998-99` | 1990s | 18 | 20 | 9/20 | 380 | True | True | False |
+| `esp-la-liga-2014-15` | 2010s | 20 | 20 | 15/20 | 380 | True | False* | False |
+| `eng-first-division-1987-88` | 1980s | 20 | 21 | 6/21 | 420 | True | True | False |
+| `esp-la-liga-2008-09` | 2000s | 20 | 20 | 6/20 | 380 | True | False* | False |
+| `eng-premier-league-1998-99` | 1990s | 20 | 20 | 4/20 | 380 | True | True | False |
+| `esp-la-liga-2015-16` | 2010s | 20 | 20 | 8/20 | 380 | True | True | False |
+| `esp-la-liga-1998-99` | 1990s | 20 | 20 | 3/20 | 380 | True | True | False |
+
+\*After `3b3e1c0` pass: La Liga 2014–15 may still report Almería points until footnote parsing matches pinned league HTML; 2008–09 until `Recreativo de Huelva` final-table label matches. Rebuild after `m1-resolve-and-expand-config.ts` to clear `unmapped-*` catalogue rows.
 
 **Results fixture:** `data/fixtures/league-results/m1-coverage-1.json` (schochastics / ODC-BY).  
 **Club map:** `data/curated/m1-results-club-map.json`.
@@ -62,12 +75,21 @@ python3 scripts/m1-export-coverage-report.py
 
 ## Ineligible clubs (remaining)
 
-| Club season | League | Squad rows | Appearance rate | Reason |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `esp-la-liga-2014-15` | 2010s | 20 | 20 | 15/20 | 380 | True | False | False |
+| `eng-first-division-1987-88` | 1980s | 20 | 21 | 6/21 | 420 | True | True | False |
+| `esp-la-liga-2008-09` | 2000s | 20 | 20 | 6/20 | 380 | True | False | False |
+| `eng-premier-league-1998-99` | 1990s | 20 | 20 | 4/20 | 380 | True | True | False |
+| `esp-la-liga-2015-16` | 2010s | 20 | 20 | 8/20 | 380 | True | True | False |
+| `esp-la-liga-1998-99` | 1990s | 20 | 20 | 3/20 | 380 | True | True | False |
 | --- | --- | --- | --- | --- |
 | `arsenal-fc-1987-88` | `eng-first-division-1987-88` | 22 | 0% | appearance rate <90%; no playing-time stats |
 | `chelsea-1987-88` | `eng-first-division-1987-88` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `everton-1987-88` | `eng-first-division-1987-88` | 23 | 0% | appearance rate <90%; no playing-time stats |
-| `portsmouth-fc-1987-88` | `eng-first-division-1987-88` | 27 | 0% | appearance rate <90%; no playing-time stats |
+| `norwich-city-1987-88` | `eng-first-division-1987-88` | 25 | 17% | appearance rate <90% |
+| `nottingham-forest-1987-88` | `eng-first-division-1987-88` | 37 | 68% | appearance rate <90% |
+| `portsmouth-fc-1987-88` | `eng-first-division-1987-88` | 25 | 0% | appearance rate <90%; no playing-time stats |
+| `queens-park-rangers-1987-88` | `eng-first-division-1987-88` | 27 | 85% | appearance rate <90% |
 | `unmapped-charlton-athletic-england-` | `eng-first-division-1987-88` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-coventry-city-england-` | `eng-first-division-1987-88` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-derby-county-england-` | `eng-first-division-1987-88` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
@@ -76,14 +98,31 @@ python3 scripts/m1-export-coverage-report.py
 | `unmapped-tottenham-hotspur-england-` | `eng-first-division-1987-88` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `watford-fc-1987-88` | `eng-first-division-1987-88` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `wimbledon-1987-88` | `eng-first-division-1987-88` | 28 | 0% | appearance rate <90%; no playing-time stats |
-| `charlton-athletic-1998-99` | `eng-premier-league-1998-99` | 49 | 0% | appearance rate <90% |
+| `afc-wimbledon-1998-99` | `eng-premier-league-1998-99` | 43 | 74% | appearance rate <90% |
+| `aston-villa-1998-99` | `eng-premier-league-1998-99` | 36 | 80% | appearance rate <90% |
+| `blackburn-rovers-1998-99` | `eng-premier-league-1998-99` | 46 | 67% | appearance rate <90% |
+| `charlton-athletic-1998-99` | `eng-premier-league-1998-99` | 47 | 0% | appearance rate <90% |
+| `chelsea-1998-99` | `eng-premier-league-1998-99` | 44 | 66% | appearance rate <90% |
+| `coventry-city-1998-99` | `eng-premier-league-1998-99` | 49 | 63% | appearance rate <90% |
+| `everton-1998-99` | `eng-premier-league-1998-99` | 52 | 19% | appearance rate <90% |
+| `leeds-united-1998-99` | `eng-premier-league-1998-99` | 30 | 80% | appearance rate <90% |
+| `leicester-city-1998-99` | `eng-premier-league-1998-99` | 34 | 29% | appearance rate <90% |
+| `liverpool-1998-99` | `eng-premier-league-1998-99` | 34 | 74% | appearance rate <90% |
 | `manchester-united-1998-99` | `eng-premier-league-1998-99` | 32 | 0% | appearance rate <90%; no playing-time stats |
+| `middlesbrough-fc-1998-99` | `eng-premier-league-1998-99` | 39 | 11% | appearance rate <90% |
+| `newcastle-united-1998-99` | `eng-premier-league-1998-99` | 45 | 57% | appearance rate <90% |
 | `nottingham-forest-1998-99` | `eng-premier-league-1998-99` | 54 | 0% | appearance rate <90% |
-| `unmapped-afc-wimbledon-england-` | `eng-premier-league-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
-| `cf-extremadura-1998-99` | `esp-la-liga-1998-99` | 27 | 0% | appearance rate <90%; no playing-time stats |
-| `unmapped-athletic-club-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
+| `sheffield-wednesday-1998-99` | `eng-premier-league-1998-99` | 42 | 74% | appearance rate <90% |
+| `tottenham-hotspur-1998-99` | `eng-premier-league-1998-99` | 44 | 70% | appearance rate <90% |
+| `athletic-club-1998-99` | `esp-la-liga-1998-99` | 25 | 0% | appearance rate <90%; no playing-time stats |
+| `atletico-madrid-1998-99` | `esp-la-liga-1998-99` | 39 | 78% | appearance rate <90% |
+| `celta-de-vigo-1998-99` | `esp-la-liga-1998-99` | 32 | 71% | appearance rate <90% |
+| `cf-extremadura-1998-99` | `esp-la-liga-1998-99` | 22 | 0% | appearance rate <90%; no playing-time stats |
+| `deportivo-la-coruna-1998-99` | `esp-la-liga-1998-99` | 43 | 56% | appearance rate <90% |
+| `fc-barcelona-1998-99` | `esp-la-liga-1998-99` | 38 | 74% | appearance rate <90% |
+| `mallorca-1998-99` | `esp-la-liga-1998-99` | 35 | 64% | appearance rate <90% |
+| `real-madrid-1998-99` | `esp-la-liga-1998-99` | 45 | 68% | appearance rate <90% |
 | `unmapped-cd-tenerife-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
-| `unmapped-deportivo-la-coruna-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-racing-santander-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-real-betis-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-real-oviedo-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
@@ -91,12 +130,12 @@ python3 scripts/m1-export-coverage-report.py
 | `unmapped-real-valladolid-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-ud-salamanca-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-villarreal-spain-` | `esp-la-liga-1998-99` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
+| `valencia-1998-99` | `esp-la-liga-1998-99` | 41 | 64% | appearance rate <90% |
 | `atletico-madrid-2008-09` | `esp-la-liga-2008-09` | 24 | 0% | appearance rate <90%; no playing-time stats |
 | `fc-barcelona-2008-09` | `esp-la-liga-2008-09` | 32 | 0% | appearance rate <90%; no playing-time stats |
-| `real-betis-2008-09` | `esp-la-liga-2008-09` | 28 | 0% | appearance rate <90%; no playing-time stats |
-| `unmapped-athletic-club-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
+| `real-betis-2008-09` | `esp-la-liga-2008-09` | 27 | 0% | appearance rate <90%; no playing-time stats |
+| `ud-almeria-2008-09` | `esp-la-liga-2008-09` | 34 | 71% | appearance rate <90% |
 | `unmapped-cd-numancia-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
-| `unmapped-deportivo-la-coruna-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-getafe-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-malaga-cf-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-mallorca-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
@@ -105,25 +144,24 @@ python3 scripts/m1-export-coverage-report.py
 | `unmapped-real-valladolid-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-recreativo-huelva-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `unmapped-sevilla-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
-| `unmapped-sporting-gijon-spain-` | `esp-la-liga-2008-09` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
 | `villarreal-2008-09` | `esp-la-liga-2008-09` | 34 | 0% | appearance rate <90%; no playing-time stats |
-| `fc-barcelona-2014-15` | `esp-la-liga-2014-15` | 10 | 100% | squad<11 (10 parsed rows) |
-| `unmapped-athletic-club-spain-` | `esp-la-liga-2014-15` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
-| `unmapped-deportivo-la-coruna-spain-` | `esp-la-liga-2014-15` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
+| `celta-de-vigo-2014-15` | `esp-la-liga-2014-15` | 30 | 83% | appearance rate <90% |
+| `cordoba-cf-2014-15` | `esp-la-liga-2014-15` | 50 | 70% | appearance rate <90% |
+| `elche-cf-2014-15` | `esp-la-liga-2014-15` | 30 | 77% | appearance rate <90% |
+| `espanyol-2014-15` | `esp-la-liga-2014-15` | 36 | 83% | appearance rate <90% |
+| `rayo-vallecano-2014-15` | `esp-la-liga-2014-15` | 39 | 72% | appearance rate <90% |
 | `celta-de-vigo-2015-16` | `esp-la-liga-2015-16` | 21 | 0% | appearance rate <90%; no playing-time stats |
+| `deportivo-la-coruna-2015-16` | `esp-la-liga-2015-16` | 28 | 0% | appearance rate <90%; no playing-time stats |
 | `espanyol-2015-16` | `esp-la-liga-2015-16` | 33 | 0% | appearance rate <90%; no playing-time stats |
-| `fc-barcelona-2015-16` | `esp-la-liga-2015-16` | 7 | 100% | squad<11 (7 parsed rows) |
-| `getafe-2015-16` | `esp-la-liga-2015-16` | 24 | 0% | appearance rate <90%; no playing-time stats |
+| `getafe-2015-16` | `esp-la-liga-2015-16` | 23 | 0% | appearance rate <90%; no playing-time stats |
 | `granada-cf-2015-16` | `esp-la-liga-2015-16` | 37 | 0% | appearance rate <90%; no playing-time stats |
 | `las-palmas-2015-16` | `esp-la-liga-2015-16` | 35 | 0% | appearance rate <90%; no playing-time stats |
 | `levante-ud-2015-16` | `esp-la-liga-2015-16` | 26 | 0% | appearance rate <90%; no playing-time stats |
 | `malaga-cf-2015-16` | `esp-la-liga-2015-16` | 31 | 0% | appearance rate <90%; no playing-time stats |
 | `rayo-vallecano-2015-16` | `esp-la-liga-2015-16` | 28 | 0% | appearance rate <90%; no playing-time stats |
 | `real-betis-2015-16` | `esp-la-liga-2015-16` | 34 | 0% | appearance rate <90%; no playing-time stats |
-| `sd-eibar-2015-16` | `esp-la-liga-2015-16` | 40 | 0% | appearance rate <90% |
-| `unmapped-athletic-club-spain-` | `esp-la-liga-2015-16` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
-| `unmapped-deportivo-la-coruna-spain-` | `esp-la-liga-2015-16` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
-| `unmapped-sporting-gijon-spain-` | `esp-la-liga-2015-16` | 0 | 0% | squad<11 (0 parsed rows); no playing-time stats |
+| `sd-eibar-2015-16` | `esp-la-liga-2015-16` | 37 | 0% | appearance rate <90%; no playing-time stats |
+| `villarreal-2015-16` | `esp-la-liga-2015-16` | 33 | 85% | appearance rate <90% |
 
 ## Build & CI
 
@@ -150,6 +188,6 @@ Supporting scripts:
 ## Fresh-clone verification
 
 ```text
-npm ci && npm test          → 21 files, 181 tests
+npm ci && npm test          → 22 files, 192 tests
 npm run data-quality        → integrity on latest snapshot (M1 when present)
 ```

@@ -1,5 +1,33 @@
 [
   {
+    "clubSeasonId": "athletic-club-2014-15",
+    "clubDisplayName": "Athletic Club",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Athletic Bilbao season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Athletic Club (Spain)",
+    "squadCount": 26,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 25,
+      "playersInDenominator": 25,
+      "playersInSquad": 26,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
     "clubSeasonId": "atletico-madrid-2014-15",
     "clubDisplayName": "Atlético Madrid",
     "seasonLabel": "2014–15",
@@ -10,20 +38,22 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Atlético Madrid (Spain)",
-    "squadCount": 22,
+    "squadCount": 24,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 11,
-      "playersInSquad": 22,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 24,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→10 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "celta-de-vigo-2014-15",
@@ -44,12 +74,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.8275862068965517,
       "playersWithPlayingTime": 24,
+      "playersInDenominator": 29,
       "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 5→7 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "cordoba-cf-2014-15",
@@ -62,7 +94,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Cordoba CF (Spain)",
-    "squadCount": 48,
+    "squadCount": 50,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -70,12 +102,42 @@
       "lineup": "missing"
     },
     "coverage": {
+      "eligible": false,
+      "appearanceCoverageRate": 0.7,
+      "playersWithPlayingTime": 35,
+      "playersInDenominator": 50,
+      "playersInSquad": 50,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 15→15 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "deportivo-la-coruna-2014-15",
+    "clubDisplayName": "Deportivo La Coruna",
+    "seasonLabel": "2014–15",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2014–15 Deportivo de La Coruña season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2014-15",
+    "schochasticsIdent": "Deportivo La Coruna (Spain)",
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 33,
-      "playersInSquad": 48,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 32,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "elche-cf-2014-15",
@@ -96,12 +158,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.7666666666666667,
       "playersWithPlayingTime": 23,
+      "playersInDenominator": 30,
       "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 7→7 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "espanyol-2014-15",
@@ -114,7 +178,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Espanyol (Spain)",
-    "squadCount": 34,
+    "squadCount": 36,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -122,12 +186,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
-      "playersInSquad": 34,
+      "eligible": false,
+      "appearanceCoverageRate": 0.8285714285714286,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 35,
+      "playersInSquad": 36,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 6→6 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "fc-barcelona-2014-15",
@@ -140,20 +206,22 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "FC Barcelona (Spain)",
-    "squadCount": 10,
+    "squadCount": 33,
     "completeness": {
-      "squad": "partial",
-      "playingTime": "partial",
+      "squad": "complete",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
+      "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 7,
-      "playersInSquad": 10,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 33,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→3 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "getafe-2014-15",
@@ -166,7 +234,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Getafe (Spain)",
-    "squadCount": 27,
+    "squadCount": 29,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -176,10 +244,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
-      "playersInSquad": 27,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 29,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "granada-cf-2014-15",
@@ -192,7 +262,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Granada CF (Spain)",
-    "squadCount": 38,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -201,11 +271,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 1,
+      "appearanceCoverageRate": 0.918918918918919,
       "playersWithPlayingTime": 34,
-      "playersInSquad": 38,
+      "playersInDenominator": 37,
+      "playersInSquad": 37,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 3→3 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "levante-ud-2014-15",
@@ -218,7 +290,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Levante Ud (Spain)",
-    "squadCount": 26,
+    "squadCount": 30,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -228,10 +300,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInSquad": 26,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "malaga-cf-2014-15",
@@ -244,7 +318,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Malaga CF (Spain)",
-    "squadCount": 26,
+    "squadCount": 30,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -254,10 +328,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 23,
-      "playersInSquad": 26,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "rayo-vallecano-2014-15",
@@ -270,7 +346,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Rayo Vallecano (Spain)",
-    "squadCount": 37,
+    "squadCount": 39,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -278,12 +354,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInSquad": 37,
+      "eligible": false,
+      "appearanceCoverageRate": 0.717948717948718,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 39,
+      "playersInSquad": 39,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 11→11 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-madrid-2014-15",
@@ -296,7 +374,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Real Madrid (Spain)",
-    "squadCount": 34,
+    "squadCount": 32,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -305,11 +383,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 1,
+      "appearanceCoverageRate": 0.9375,
       "playersWithPlayingTime": 30,
-      "playersInSquad": 34,
+      "playersInDenominator": 32,
+      "playersInSquad": 32,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 2→5 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-sociedad-2014-15",
@@ -322,7 +402,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Real Sociedad (Spain)",
-    "squadCount": 27,
+    "squadCount": 30,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -332,10 +412,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInSquad": 27,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "sd-eibar-2014-15",
@@ -348,7 +430,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Sd Eibar (Spain)",
-    "squadCount": 23,
+    "squadCount": 24,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -358,10 +440,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 23,
-      "playersInSquad": 23,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 24,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "sevilla-2014-15",
@@ -374,7 +458,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Sevilla (Spain)",
-    "squadCount": 30,
+    "squadCount": 31,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -384,10 +468,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 28,
-      "playersInSquad": 30,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 31,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→10 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "ud-almeria-2014-15",
@@ -411,9 +497,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
       "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→2 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "valencia-2014-15",
@@ -426,7 +514,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2014-15",
     "schochasticsIdent": "Valencia (Spain)",
-    "squadCount": 26,
+    "squadCount": 29,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -436,10 +524,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 22,
-      "playersInSquad": 26,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
+      "playersInSquad": 29,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→8 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "villarreal-2014-15",
@@ -463,9 +553,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 21,
+      "playersInDenominator": 21,
       "playersInSquad": 26,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "arsenal-fc-1987-88",
@@ -489,10 +581,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 22,
       "playersInSquad": 22,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 22→22 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "chelsea-1987-88",
@@ -516,10 +609,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 0,
       "playersInSquad": 0,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 0→0 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "everton-1987-88",
@@ -543,10 +637,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 23,
       "playersInSquad": 23,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 23→23 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "liverpool-1987-88",
@@ -570,9 +665,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 22,
+      "playersInDenominator": 22,
       "playersInSquad": 22,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "luton-town-1987-88",
@@ -595,10 +692,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 23,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
       "playersInSquad": 28,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "manchester-united-1987-88",
@@ -622,9 +721,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 21,
+      "playersInDenominator": 21,
       "playersInSquad": 22,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "newcastle-united-1987-88",
@@ -648,9 +749,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 23,
+      "playersInDenominator": 23,
       "playersInSquad": 24,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "norwich-city-1987-88",
@@ -671,12 +774,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 6,
+      "eligible": false,
+      "appearanceCoverageRate": 0.16666666666666666,
+      "playersWithPlayingTime": 2,
+      "playersInDenominator": 12,
       "playersInSquad": 25,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 10→10 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "nottingham-forest-1987-88",
@@ -689,7 +794,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-first-division-1987-88",
     "schochasticsIdent": "Nottingham Forest (England)",
-    "squadCount": 40,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -697,12 +802,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.6764705882352942,
       "playersWithPlayingTime": 23,
-      "playersInSquad": 40,
+      "playersInDenominator": 34,
+      "playersInSquad": 37,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 11→11 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "portsmouth-fc-1987-88",
@@ -715,7 +822,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-first-division-1987-88",
     "schochasticsIdent": "Portsmouth FC (England)",
-    "squadCount": 27,
+    "squadCount": 25,
     "completeness": {
       "squad": "complete",
       "playingTime": "missing",
@@ -726,10 +833,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
-      "playersInSquad": 27,
+      "playersInDenominator": 25,
+      "playersInSquad": 25,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 25→25 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "queens-park-rangers-1987-88",
@@ -745,17 +853,19 @@
     "squadCount": 27,
     "completeness": {
       "squad": "complete",
-      "playingTime": "partial",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 15,
+      "eligible": false,
+      "appearanceCoverageRate": 0.8518518518518519,
+      "playersWithPlayingTime": 23,
+      "playersInDenominator": 27,
       "playersInSquad": 27,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→4 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "southampton-1987-88",
@@ -768,7 +878,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-first-division-1987-88",
     "schochasticsIdent": "Southampton (England)",
-    "squadCount": 27,
+    "squadCount": 26,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -778,10 +888,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 21,
-      "playersInSquad": 27,
+      "playersWithPlayingTime": 19,
+      "playersInDenominator": 19,
+      "playersInSquad": 26,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "watford-fc-1987-88",
@@ -805,10 +917,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 0,
       "playersInSquad": 0,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 0→0 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "west-ham-united-1987-88",
@@ -832,9 +945,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
       "playersInSquad": 25,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 40)"
   },
   {
     "clubSeasonId": "wimbledon-1987-88",
@@ -858,10 +973,39 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 28,
       "playersInSquad": 28,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 28→28 after caps (league Pld 40)"
+  },
+  {
+    "clubSeasonId": "athletic-club-2008-09",
+    "clubDisplayName": "Athletic Club",
+    "seasonLabel": "2008–09",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Athletic Bilbao season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2008-09",
+    "schochasticsIdent": "Athletic Club (Spain)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "atletico-madrid-2008-09",
@@ -885,10 +1029,39 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 24,
       "playersInSquad": 24,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 24→24 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "deportivo-la-coruna-2008-09",
+    "clubDisplayName": "Deportivo La Coruna",
+    "seasonLabel": "2008–09",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Deportivo de La Coruña season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2008-09",
+    "schochasticsIdent": "Deportivo La Coruna (Spain)",
+    "squadCount": 38,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
+      "playersInSquad": 38,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "espanyol-2008-09",
@@ -901,7 +1074,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2008-09",
     "schochasticsIdent": "Espanyol (Spain)",
-    "squadCount": 27,
+    "squadCount": 28,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -911,10 +1084,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 26,
-      "playersInSquad": 27,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
+      "playersInSquad": 28,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "fc-barcelona-2008-09",
@@ -944,7 +1119,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2008-09",
     "schochasticsIdent": "Real Betis (Spain)",
-    "squadCount": 28,
+    "squadCount": 27,
     "completeness": {
       "squad": "complete",
       "playingTime": "missing",
@@ -955,10 +1130,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
-      "playersInSquad": 28,
+      "playersInDenominator": 27,
+      "playersInSquad": 27,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 27→27 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-madrid-2008-09",
@@ -980,11 +1156,41 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 1,
+      "appearanceCoverageRate": 0.96875,
       "playersWithPlayingTime": 31,
+      "playersInDenominator": 32,
       "playersInSquad": 32,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 1→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "sporting-gijon-2008-09",
+    "clubDisplayName": "Sporting Gijon",
+    "seasonLabel": "2008–09",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 Sporting de Gijón season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2008-09",
+    "schochasticsIdent": "Sporting Gijon (Spain)",
+    "squadCount": 27,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 27,
+      "playersInDenominator": 27,
+      "playersInSquad": 27,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "ud-almeria-2008-09",
@@ -997,7 +1203,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2008-09",
     "schochasticsIdent": "Ud Almeria (Spain)",
-    "squadCount": 39,
+    "squadCount": 34,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1005,12 +1211,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.7058823529411765,
       "playersWithPlayingTime": 24,
-      "playersInSquad": 39,
+      "playersInDenominator": 34,
+      "playersInSquad": 34,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 10→13 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "valencia-2008-09",
@@ -1033,10 +1241,12 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
       "playersInSquad": 37,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "villarreal-2008-09",
@@ -1060,10 +1270,39 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 34,
       "playersInSquad": 34,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 34→34 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "afc-wimbledon-1998-99",
+    "clubDisplayName": "Afc Wimbledon",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Wimbledon F.C. season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "eng-premier-league-1998-99",
+    "schochasticsIdent": "Afc Wimbledon (England)",
+    "squadCount": 43,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "partial",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": false,
+      "appearanceCoverageRate": 0.7352941176470589,
+      "playersWithPlayingTime": 25,
+      "playersInDenominator": 34,
+      "playersInSquad": 43,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 9→9 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "arsenal-fc-1998-99",
@@ -1087,9 +1326,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
       "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "aston-villa-1998-99",
@@ -1110,12 +1351,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.8,
       "playersWithPlayingTime": 28,
+      "playersInDenominator": 35,
       "playersInSquad": 36,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 7→9 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "blackburn-rovers-1998-99",
@@ -1136,12 +1379,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.6739130434782609,
       "playersWithPlayingTime": 31,
+      "playersInDenominator": 46,
       "playersInSquad": 46,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 15→15 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "charlton-athletic-1998-99",
@@ -1154,7 +1399,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Charlton Athletic (England)",
-    "squadCount": 49,
+    "squadCount": 47,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1165,9 +1410,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
-      "playersInSquad": 49,
+      "playersInDenominator": 18,
+      "playersInSquad": 47,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 18→18 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "chelsea-1998-99",
@@ -1180,7 +1427,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Chelsea (England)",
-    "squadCount": 45,
+    "squadCount": 44,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1188,12 +1435,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.6590909090909091,
       "playersWithPlayingTime": 29,
-      "playersInSquad": 45,
+      "playersInDenominator": 44,
+      "playersInSquad": 44,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 15→15 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "coventry-city-1998-99",
@@ -1206,7 +1455,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Coventry City (England)",
-    "squadCount": 55,
+    "squadCount": 49,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1214,12 +1463,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.6326530612244898,
       "playersWithPlayingTime": 31,
-      "playersInSquad": 55,
+      "playersInDenominator": 49,
+      "playersInSquad": 49,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 18→20 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "derby-county-1998-99",
@@ -1243,9 +1494,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 5,
+      "playersInDenominator": 5,
       "playersInSquad": 35,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "everton-1998-99",
@@ -1258,7 +1511,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Everton (England)",
-    "squadCount": 53,
+    "squadCount": 52,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1266,12 +1519,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.19047619047619047,
       "playersWithPlayingTime": 4,
-      "playersInSquad": 53,
+      "playersInDenominator": 21,
+      "playersInSquad": 52,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 17→17 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "leeds-united-1998-99",
@@ -1292,12 +1547,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.8,
       "playersWithPlayingTime": 24,
+      "playersInDenominator": 30,
       "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 6→6 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "leicester-city-1998-99",
@@ -1310,7 +1567,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Leicester City (England)",
-    "squadCount": 39,
+    "squadCount": 34,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1318,12 +1575,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.2857142857142857,
       "playersWithPlayingTime": 4,
-      "playersInSquad": 39,
+      "playersInDenominator": 14,
+      "playersInSquad": 34,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 10→14 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "liverpool-1998-99",
@@ -1344,12 +1603,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.7352941176470589,
       "playersWithPlayingTime": 25,
+      "playersInDenominator": 34,
       "playersInSquad": 34,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 9→17 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "manchester-united-1998-99",
@@ -1379,7 +1640,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Middlesbrough FC (England)",
-    "squadCount": 41,
+    "squadCount": 39,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1387,12 +1648,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.1111111111111111,
       "playersWithPlayingTime": 1,
-      "playersInSquad": 41,
+      "playersInDenominator": 9,
+      "playersInSquad": 39,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 8→8 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "newcastle-united-1998-99",
@@ -1405,7 +1668,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Newcastle United (England)",
-    "squadCount": 48,
+    "squadCount": 45,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1413,12 +1676,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.5714285714285714,
       "playersWithPlayingTime": 16,
-      "playersInSquad": 48,
+      "playersInDenominator": 28,
+      "playersInSquad": 45,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 12→12 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "nottingham-forest-1998-99",
@@ -1442,9 +1707,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 21,
       "playersInSquad": 54,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 21→21 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "sheffield-wednesday-1998-99",
@@ -1457,7 +1724,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Sheffield Wednesday (England)",
-    "squadCount": 44,
+    "squadCount": 42,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -1465,12 +1732,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.7380952380952381,
       "playersWithPlayingTime": 31,
-      "playersInSquad": 44,
+      "playersInDenominator": 42,
+      "playersInSquad": 42,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 11→17 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "southampton-1998-99",
@@ -1483,7 +1752,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-1998-99",
     "schochasticsIdent": "Southampton (England)",
-    "squadCount": 36,
+    "squadCount": 35,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -1494,9 +1763,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
-      "playersInSquad": 36,
+      "playersInDenominator": 29,
+      "playersInSquad": 35,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "tottenham-hotspur-1998-99",
@@ -1517,12 +1788,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
+      "eligible": false,
+      "appearanceCoverageRate": 0.7045454545454546,
+      "playersWithPlayingTime": 31,
+      "playersInDenominator": 44,
       "playersInSquad": 44,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 13→22 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "west-ham-united-1998-99",
@@ -1546,9 +1819,39 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
       "playersInSquad": 30,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "athletic-club-2015-16",
+    "clubDisplayName": "Athletic Club",
+    "seasonLabel": "2015–16",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Athletic Bilbao season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2015-16",
+    "schochasticsIdent": "Athletic Club (Spain)",
+    "squadCount": 26,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 25,
+      "playersInDenominator": 25,
+      "playersInSquad": 26,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "atletico-madrid-2015-16",
@@ -1561,21 +1864,22 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2015-16",
     "schochasticsIdent": "Atlético Madrid (Spain)",
-    "squadCount": 23,
+    "squadCount": 26,
     "completeness": {
       "squad": "complete",
-      "playingTime": "missing",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 11,
-      "playersInSquad": 23,
+      "playersWithPlayingTime": 26,
+      "playersInDenominator": 26,
+      "playersInSquad": 26,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "statsIncomplete 0→9 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "celta-de-vigo-2015-16",
@@ -1599,10 +1903,39 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 21,
       "playersInSquad": 21,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 21→21 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "deportivo-la-coruna-2015-16",
+    "clubDisplayName": "Deportivo La Coruna",
+    "seasonLabel": "2015–16",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Deportivo de La Coruña season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2015-16",
+    "schochasticsIdent": "Deportivo La Coruna (Spain)",
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "missing",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": false,
+      "appearanceCoverageRate": 0,
+      "playersWithPlayingTime": 0,
+      "playersInDenominator": 28,
+      "playersInSquad": 28,
+      "leagueResultsJoined": true
+    },
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 28→28 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "espanyol-2015-16",
@@ -1626,10 +1959,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 33,
       "playersInSquad": 33,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 33→33 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "fc-barcelona-2015-16",
@@ -1642,20 +1976,22 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2015-16",
     "schochasticsIdent": "FC Barcelona (Spain)",
-    "squadCount": 7,
+    "squadCount": 32,
     "completeness": {
-      "squad": "partial",
-      "playingTime": "partial",
+      "squad": "complete",
+      "playingTime": "complete",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": false,
+      "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 5,
-      "playersInSquad": 7,
+      "playersWithPlayingTime": 30,
+      "playersInDenominator": 30,
+      "playersInSquad": 32,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→21 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "getafe-2015-16",
@@ -1668,7 +2004,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2015-16",
     "schochasticsIdent": "Getafe (Spain)",
-    "squadCount": 24,
+    "squadCount": 23,
     "completeness": {
       "squad": "complete",
       "playingTime": "missing",
@@ -1679,10 +2015,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
-      "playersInSquad": 24,
+      "playersInDenominator": 23,
+      "playersInSquad": 23,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 23→23 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "granada-cf-2015-16",
@@ -1706,10 +2043,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 37,
       "playersInSquad": 37,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 37→37 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "las-palmas-2015-16",
@@ -1733,10 +2071,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 35,
       "playersInSquad": 35,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 35→35 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "levante-ud-2015-16",
@@ -1760,10 +2099,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 26,
       "playersInSquad": 26,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 26→26 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "malaga-cf-2015-16",
@@ -1787,10 +2127,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 31,
       "playersInSquad": 31,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 31→31 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "rayo-vallecano-2015-16",
@@ -1814,10 +2155,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 28,
       "playersInSquad": 28,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 28→28 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-betis-2015-16",
@@ -1841,10 +2183,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
+      "playersInDenominator": 34,
       "playersInSquad": 34,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 34→34 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-madrid-2015-16",
@@ -1857,7 +2200,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2015-16",
     "schochasticsIdent": "Real Madrid (Spain)",
-    "squadCount": 29,
+    "squadCount": 27,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -1868,9 +2211,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 26,
-      "playersInSquad": 29,
+      "playersInDenominator": 26,
+      "playersInSquad": 27,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-sociedad-2015-16",
@@ -1894,9 +2239,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 29,
+      "playersInDenominator": 29,
       "playersInSquad": 34,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "sd-eibar-2015-16",
@@ -1909,7 +2256,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2015-16",
     "schochasticsIdent": "Sd Eibar (Spain)",
-    "squadCount": 40,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
       "playingTime": "missing",
@@ -1920,10 +2267,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
-      "playersInSquad": 40,
+      "playersInDenominator": 37,
+      "playersInSquad": 37,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 37→37 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "sevilla-2015-16",
@@ -1936,7 +2284,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-2015-16",
     "schochasticsIdent": "Sevilla (Spain)",
-    "squadCount": 33,
+    "squadCount": 37,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -1946,10 +2294,40 @@
     "coverage": {
       "eligible": true,
       "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInSquad": 33,
+      "playersWithPlayingTime": 35,
+      "playersInDenominator": 35,
+      "playersInSquad": 37,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→1 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "sporting-gijon-2015-16",
+    "clubDisplayName": "Sporting Gijon",
+    "seasonLabel": "2015–16",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2015–16 Sporting de Gijón season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-2015-16",
+    "schochasticsIdent": "Sporting Gijon (Spain)",
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": true,
+      "appearanceCoverageRate": 1,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 28,
+      "playersInSquad": 30,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "valencia-2015-16",
@@ -1973,9 +2351,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 34,
+      "playersInDenominator": 34,
       "playersInSquad": 40,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "villarreal-2015-16",
@@ -1996,12 +2376,42 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 27,
+      "eligible": false,
+      "appearanceCoverageRate": 0.8484848484848485,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 33,
       "playersInSquad": 33,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 5→5 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "athletic-club-1998-99",
+    "clubDisplayName": "Athletic Club",
+    "seasonLabel": "1998–99",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Athletic Bilbao season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-1998-99",
+    "schochasticsIdent": "Athletic Club (Spain)",
+    "squadCount": 25,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "missing",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": false,
+      "appearanceCoverageRate": 0,
+      "playersWithPlayingTime": 0,
+      "playersInDenominator": 25,
+      "playersInSquad": 25,
+      "leagueResultsJoined": true
+    },
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 25→25 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "atletico-madrid-1998-99",
@@ -2014,20 +2424,22 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-1998-99",
     "schochasticsIdent": "Atlético Madrid (Spain)",
-    "squadCount": 40,
+    "squadCount": 39,
     "completeness": {
       "squad": "complete",
-      "playingTime": "complete",
+      "playingTime": "partial",
       "results": "complete",
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 29,
-      "playersInSquad": 40,
+      "eligible": false,
+      "appearanceCoverageRate": 0.7777777777777778,
+      "playersWithPlayingTime": 28,
+      "playersInDenominator": 36,
+      "playersInSquad": 39,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 8→8 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "cf-extremadura-1998-99",
@@ -2040,7 +2452,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-1998-99",
     "schochasticsIdent": "CF Extremadura (Spain)",
-    "squadCount": 27,
+    "squadCount": 22,
     "completeness": {
       "squad": "complete",
       "playingTime": "missing",
@@ -2051,10 +2463,11 @@
       "eligible": false,
       "appearanceCoverageRate": 0,
       "playersWithPlayingTime": 0,
-      "playersInSquad": 27,
+      "playersInDenominator": 22,
+      "playersInSquad": 22,
       "leagueResultsJoined": true
     },
-    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows."
+    "notes": "Wikipedia season page had squad list without per-season apps/goals for many rows. statsIncomplete 22→22 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "celta-de-vigo-1998-99",
@@ -2067,7 +2480,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-1998-99",
     "schochasticsIdent": "Celta de Vigo (Spain)",
-    "squadCount": 34,
+    "squadCount": 32,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -2075,12 +2488,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 23,
-      "playersInSquad": 34,
+      "eligible": false,
+      "appearanceCoverageRate": 0.7096774193548387,
+      "playersWithPlayingTime": 22,
+      "playersInDenominator": 31,
+      "playersInSquad": 32,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 9→9 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "deportivo-alaves-1998-99",
@@ -2104,9 +2519,39 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 24,
+      "playersInDenominator": 24,
       "playersInSquad": 26,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
+  },
+  {
+    "clubSeasonId": "deportivo-la-coruna-1998-99",
+    "clubDisplayName": "Deportivo La Coruna",
+    "seasonLabel": "1998–99",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Deportivo de La Coruña season",
+    "inInitialCuratedPool": false,
+    "leagueSeasonId": "esp-la-liga-1998-99",
+    "schochasticsIdent": "Deportivo La Coruna (Spain)",
+    "squadCount": 43,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "partial",
+      "results": "complete",
+      "lineup": "missing"
+    },
+    "coverage": {
+      "eligible": false,
+      "appearanceCoverageRate": 0.5581395348837209,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 43,
+      "playersInSquad": 43,
+      "leagueResultsJoined": true
+    },
+    "notes": "statsIncomplete 19→19 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "espanyol-1998-99",
@@ -2130,9 +2575,11 @@
       "eligible": true,
       "appearanceCoverageRate": 1,
       "playersWithPlayingTime": 41,
+      "playersInDenominator": 41,
       "playersInSquad": 42,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 0→0 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "fc-barcelona-1998-99",
@@ -2153,12 +2600,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.7428571428571429,
       "playersWithPlayingTime": 26,
+      "playersInDenominator": 35,
       "playersInSquad": 38,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 9→9 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "mallorca-1998-99",
@@ -2171,7 +2620,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-1998-99",
     "schochasticsIdent": "Mallorca (Spain)",
-    "squadCount": 37,
+    "squadCount": 35,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -2179,12 +2628,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.6363636363636364,
       "playersWithPlayingTime": 21,
-      "playersInSquad": 37,
+      "playersInDenominator": 33,
+      "playersInSquad": 35,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 12→12 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-madrid-1998-99",
@@ -2205,12 +2656,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.675,
       "playersWithPlayingTime": 27,
+      "playersInDenominator": 40,
       "playersInSquad": 45,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 13→13 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "real-zaragoza-1998-99",
@@ -2223,7 +2676,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-1998-99",
     "schochasticsIdent": "Real Zaragoza (Spain)",
-    "squadCount": 34,
+    "squadCount": 33,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -2232,11 +2685,13 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 1,
-      "playersWithPlayingTime": 25,
-      "playersInSquad": 34,
+      "appearanceCoverageRate": 0.9230769230769231,
+      "playersWithPlayingTime": 24,
+      "playersInDenominator": 26,
+      "playersInSquad": 33,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 2→2 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "valencia-1998-99",
@@ -2249,7 +2704,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "esp-la-liga-1998-99",
     "schochasticsIdent": "Valencia (Spain)",
-    "squadCount": 44,
+    "squadCount": 41,
     "completeness": {
       "squad": "complete",
       "playingTime": "partial",
@@ -2257,12 +2712,14 @@
       "lineup": "missing"
     },
     "coverage": {
-      "eligible": true,
-      "appearanceCoverageRate": 1,
+      "eligible": false,
+      "appearanceCoverageRate": 0.6410256410256411,
       "playersWithPlayingTime": 25,
-      "playersInSquad": 44,
+      "playersInDenominator": 39,
+      "playersInSquad": 41,
       "leagueResultsJoined": true
-    }
+    },
+    "notes": "statsIncomplete 14→14 after caps (league Pld 38)"
   },
   {
     "clubSeasonId": "liverpool-1975-76",
@@ -2366,60 +2823,6 @@
       "results": "partial",
       "lineup": "missing"
     }
-  },
-  {
-    "clubSeasonId": "unmapped-athletic-club-spain-",
-    "clubDisplayName": "Athletic Club",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Athletic Club (Spain)"
-  },
-  {
-    "clubSeasonId": "unmapped-deportivo-la-coruna-spain-",
-    "clubDisplayName": "Deportivo La Coruna",
-    "seasonLabel": "2014–15",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2014-15",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Deportivo La Coruna (Spain)"
   },
   {
     "clubSeasonId": "unmapped-charlton-athletic-england-",
@@ -2584,33 +2987,6 @@
     "schochasticsIdent": "Tottenham Hotspur (England)"
   },
   {
-    "clubSeasonId": "unmapped-athletic-club-spain-",
-    "clubDisplayName": "Athletic Club",
-    "seasonLabel": "2008–09",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2008-09",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Athletic Club (Spain)"
-  },
-  {
     "clubSeasonId": "unmapped-cd-numancia-spain-",
     "clubDisplayName": "CD Numancia",
     "seasonLabel": "2008–09",
@@ -2636,33 +3012,6 @@
     },
     "notes": "No Wikipedia season article resolved.",
     "schochasticsIdent": "CD Numancia (Spain)"
-  },
-  {
-    "clubSeasonId": "unmapped-deportivo-la-coruna-spain-",
-    "clubDisplayName": "Deportivo La Coruna",
-    "seasonLabel": "2008–09",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2008-09",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Deportivo La Coruna (Spain)"
   },
   {
     "clubSeasonId": "fc-barcelona-2008-09",
@@ -2908,60 +3257,6 @@
     "schochasticsIdent": "Sevilla (Spain)"
   },
   {
-    "clubSeasonId": "unmapped-sporting-gijon-spain-",
-    "clubDisplayName": "Sporting Gijon",
-    "seasonLabel": "2008–09",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2008-09",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Sporting Gijon (Spain)"
-  },
-  {
-    "clubSeasonId": "unmapped-afc-wimbledon-england-",
-    "clubDisplayName": "Afc Wimbledon",
-    "seasonLabel": "1998–99",
-    "leagueId": "eng-premier-league",
-    "leagueDisplayName": "Premier League",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "eng-premier-league-1998-99",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Afc Wimbledon (England)"
-  },
-  {
     "clubSeasonId": "manchester-united-1998-99",
     "clubDisplayName": "Manchester United",
     "seasonLabel": "1998–99",
@@ -2989,114 +3284,6 @@
     "schochasticsIdent": "Manchester United (England)"
   },
   {
-    "clubSeasonId": "unmapped-athletic-club-spain-",
-    "clubDisplayName": "Athletic Club",
-    "seasonLabel": "2015–16",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2015-16",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Athletic Club (Spain)"
-  },
-  {
-    "clubSeasonId": "unmapped-deportivo-la-coruna-spain-",
-    "clubDisplayName": "Deportivo La Coruna",
-    "seasonLabel": "2015–16",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2015-16",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Deportivo La Coruna (Spain)"
-  },
-  {
-    "clubSeasonId": "unmapped-sporting-gijon-spain-",
-    "clubDisplayName": "Sporting Gijon",
-    "seasonLabel": "2015–16",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-2015-16",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Sporting Gijon (Spain)"
-  },
-  {
-    "clubSeasonId": "unmapped-athletic-club-spain-",
-    "clubDisplayName": "Athletic Club",
-    "seasonLabel": "1998–99",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-1998-99",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Athletic Club (Spain)"
-  },
-  {
     "clubSeasonId": "unmapped-cd-tenerife-spain-",
     "clubDisplayName": "CD Tenerife",
     "seasonLabel": "1998–99",
@@ -3122,33 +3309,6 @@
     },
     "notes": "No Wikipedia season article resolved.",
     "schochasticsIdent": "CD Tenerife (Spain)"
-  },
-  {
-    "clubSeasonId": "unmapped-deportivo-la-coruna-spain-",
-    "clubDisplayName": "Deportivo La Coruna",
-    "seasonLabel": "1998–99",
-    "leagueId": "esp-la-liga",
-    "leagueDisplayName": "La Liga",
-    "divisionTier": 1,
-    "wikipediaSeasonTitle": "",
-    "inInitialCuratedPool": false,
-    "leagueSeasonId": "esp-la-liga-1998-99",
-    "squadCount": 0,
-    "completeness": {
-      "squad": "missing",
-      "playingTime": "missing",
-      "results": "complete",
-      "lineup": "missing"
-    },
-    "coverage": {
-      "eligible": false,
-      "appearanceCoverageRate": 0,
-      "playersWithPlayingTime": 0,
-      "playersInSquad": 0,
-      "leagueResultsJoined": true
-    },
-    "notes": "No Wikipedia season article resolved.",
-    "schochasticsIdent": "Deportivo La Coruna (Spain)"
   },
   {
     "clubSeasonId": "unmapped-racing-santander-spain-",

@@ -15,6 +15,19 @@
       "expectedMatchCount": 380,
       "clubs": [
         {
+          "clubSeasonId": "athletic-club-2014-15",
+          "clubDisplayName": "Athletic Club",
+          "seasonLabel": "2014–15",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-2014-15",
+          "wikipediaSeasonTitle": "2014–15 Athletic Bilbao season",
+          "schochasticsIdent": "Athletic Club (Spain)",
+          "mappingSource": "list_of_seasons",
+          "articleExists": true
+        },
+        {
           "clubSeasonId": "atletico-madrid-2014-15",
           "clubDisplayName": "Atlético Madrid",
           "seasonLabel": "2014–15",
@@ -54,6 +67,19 @@
           "articleExists": true
         },
         {
+          "clubSeasonId": "deportivo-la-coruna-2014-15",
+          "clubDisplayName": "Deportivo La Coruna",
+          "seasonLabel": "2014–15",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-2014-15",
+          "wikipediaSeasonTitle": "2014–15 Deportivo de La Coruña season",
+          "schochasticsIdent": "Deportivo La Coruna (Spain)",
+          "mappingSource": "candidate_title",
+          "articleExists": true
+        },
+        {
           "clubSeasonId": "elche-cf-2014-15",
           "clubDisplayName": "Elche CF",
           "seasonLabel": "2014–15",
@@ -76,7 +102,7 @@
           "leagueSeasonId": "esp-la-liga-2014-15",
           "wikipediaSeasonTitle": "2014–15 RCD Espanyol season",
           "schochasticsIdent": "Espanyol (Spain)",
-          "mappingSource": "search",
+          "mappingSource": "list_of_seasons",
           "articleExists": true
         },
         {
@@ -529,6 +555,19 @@
       "expectedMatchCount": 380,
       "clubs": [
         {
+          "clubSeasonId": "athletic-club-2008-09",
+          "clubDisplayName": "Athletic Club",
+          "seasonLabel": "2008–09",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-2008-09",
+          "wikipediaSeasonTitle": "2008–09 Athletic Bilbao season",
+          "schochasticsIdent": "Athletic Club (Spain)",
+          "mappingSource": "list_of_seasons",
+          "articleExists": true
+        },
+        {
           "clubSeasonId": "atletico-madrid-2008-09",
           "clubDisplayName": "Atlético Madrid",
           "seasonLabel": "2008–09",
@@ -553,6 +592,19 @@
           "articleExists": true
         },
         {
+          "clubSeasonId": "deportivo-la-coruna-2008-09",
+          "clubDisplayName": "Deportivo La Coruna",
+          "seasonLabel": "2008–09",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-2008-09",
+          "wikipediaSeasonTitle": "2008–09 Deportivo de La Coruña season",
+          "schochasticsIdent": "Deportivo La Coruna (Spain)",
+          "mappingSource": "candidate_title",
+          "articleExists": true
+        },
+        {
           "clubSeasonId": "espanyol-2008-09",
           "clubDisplayName": "Espanyol",
           "seasonLabel": "2008–09",
@@ -562,7 +614,7 @@
           "leagueSeasonId": "esp-la-liga-2008-09",
           "wikipediaSeasonTitle": "2008–09 RCD Espanyol season",
           "schochasticsIdent": "Espanyol (Spain)",
-          "mappingSource": "search",
+          "mappingSource": "list_of_seasons",
           "articleExists": true
         },
         {
@@ -679,7 +731,7 @@
           "leagueSeasonId": "esp-la-liga-2008-09",
           "schochasticsIdent": "Recreativo Huelva (Spain)",
           "mappingNotes": "search hits did not validate",
-          "articleExists": false
+          "articleExists": true
         },
         {
           "clubDisplayName": "Sevilla",
@@ -690,6 +742,19 @@
           "leagueSeasonId": "esp-la-liga-2008-09",
           "schochasticsIdent": "Sevilla (Spain)",
           "mappingNotes": "search hits did not validate",
+          "articleExists": true
+        },
+        {
+          "clubSeasonId": "sporting-gijon-2008-09",
+          "clubDisplayName": "Sporting Gijon",
+          "seasonLabel": "2008–09",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-2008-09",
+          "wikipediaSeasonTitle": "2008–09 Sporting de Gijón season",
+          "schochasticsIdent": "Sporting Gijon (Spain)",
+          "mappingSource": "list_of_seasons",
           "articleExists": true
         },
         {
@@ -747,15 +812,17 @@
       "expectedMatchCount": 380,
       "clubs": [
         {
+          "clubSeasonId": "afc-wimbledon-1998-99",
           "clubDisplayName": "Afc Wimbledon",
           "seasonLabel": "1998–99",
           "leagueId": "eng-premier-league",
           "leagueDisplayName": "Premier League",
           "divisionTier": 1,
           "leagueSeasonId": "eng-premier-league-1998-99",
+          "wikipediaSeasonTitle": "1998–99 Wimbledon F.C. season",
           "schochasticsIdent": "Afc Wimbledon (England)",
-          "mappingNotes": "search hits did not validate",
-          "articleExists": false
+          "mappingSource": "list_of_seasons",
+          "articleExists": true
         },
         {
           "clubSeasonId": "arsenal-fc-1998-99",
@@ -1020,6 +1087,19 @@
       "expectedMatchCount": 380,
       "clubs": [
         {
+          "clubSeasonId": "athletic-club-2015-16",
+          "clubDisplayName": "Athletic Club",
+          "seasonLabel": "2015–16",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-2015-16",
+          "wikipediaSeasonTitle": "2015–16 Athletic Bilbao season",
+          "schochasticsIdent": "Athletic Club (Spain)",
+          "mappingSource": "candidate_title",
+          "articleExists": true
+        },
+        {
           "clubSeasonId": "atletico-madrid-2015-16",
           "clubDisplayName": "Atlético Madrid",
           "seasonLabel": "2015–16",
@@ -1046,6 +1126,19 @@
           "articleExists": true
         },
         {
+          "clubSeasonId": "deportivo-la-coruna-2015-16",
+          "clubDisplayName": "Deportivo La Coruna",
+          "seasonLabel": "2015–16",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-2015-16",
+          "wikipediaSeasonTitle": "2015–16 Deportivo de La Coruña season",
+          "schochasticsIdent": "Deportivo La Coruna (Spain)",
+          "mappingSource": "candidate_title",
+          "articleExists": true
+        },
+        {
           "clubSeasonId": "espanyol-2015-16",
           "clubDisplayName": "Espanyol",
           "seasonLabel": "2015–16",
@@ -1055,7 +1148,7 @@
           "leagueSeasonId": "esp-la-liga-2015-16",
           "wikipediaSeasonTitle": "2015–16 RCD Espanyol season",
           "schochasticsIdent": "Espanyol (Spain)",
-          "mappingSource": "candidate_title",
+          "mappingSource": "list_of_seasons",
           "articleExists": true
         },
         {
@@ -1215,6 +1308,19 @@
           "articleExists": true
         },
         {
+          "clubSeasonId": "sporting-gijon-2015-16",
+          "clubDisplayName": "Sporting Gijon",
+          "seasonLabel": "2015–16",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-2015-16",
+          "wikipediaSeasonTitle": "2015–16 Sporting de Gijón season",
+          "schochasticsIdent": "Sporting Gijon (Spain)",
+          "mappingSource": "list_of_seasons",
+          "articleExists": true
+        },
+        {
           "clubSeasonId": "valencia-2015-16",
           "clubDisplayName": "Valencia",
           "seasonLabel": "2015–16",
@@ -1255,6 +1361,19 @@
       "matchCount": 380,
       "expectedMatchCount": 380,
       "clubs": [
+        {
+          "clubSeasonId": "athletic-club-1998-99",
+          "clubDisplayName": "Athletic Club",
+          "seasonLabel": "1998–99",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-1998-99",
+          "wikipediaSeasonTitle": "1998–99 Athletic Bilbao season",
+          "schochasticsIdent": "Athletic Club (Spain)",
+          "mappingSource": "list_of_seasons",
+          "articleExists": true
+        },
         {
           "clubSeasonId": "atletico-madrid-1998-99",
           "clubDisplayName": "Atlético Madrid",
@@ -1319,6 +1438,19 @@
           "articleExists": true
         },
         {
+          "clubSeasonId": "deportivo-la-coruna-1998-99",
+          "clubDisplayName": "Deportivo La Coruna",
+          "seasonLabel": "1998–99",
+          "leagueId": "esp-la-liga",
+          "leagueDisplayName": "La Liga",
+          "divisionTier": 1,
+          "leagueSeasonId": "esp-la-liga-1998-99",
+          "wikipediaSeasonTitle": "1998–99 Deportivo de La Coruña season",
+          "schochasticsIdent": "Deportivo La Coruna (Spain)",
+          "mappingSource": "candidate_title",
+          "articleExists": true
+        },
+        {
           "clubSeasonId": "espanyol-1998-99",
           "clubDisplayName": "Espanyol",
           "seasonLabel": "1998–99",
@@ -1328,7 +1460,7 @@
           "leagueSeasonId": "esp-la-liga-1998-99",
           "wikipediaSeasonTitle": "1998–99 RCD Espanyol season",
           "schochasticsIdent": "Espanyol (Spain)",
-          "mappingSource": "search",
+          "mappingSource": "list_of_seasons",
           "articleExists": true
         },
         {

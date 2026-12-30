@@ -27,10 +27,15 @@ describe("M1 club-season Wikipedia pins", () => {
         const pinPath = path.join(pinDir, `${club.clubSeasonId}.json`);
         expect(fs.existsSync(pinPath), `missing pin ${club.clubSeasonId}`).toBe(true);
         const pin = JSON.parse(fs.readFileSync(pinPath, "utf8")) as { meta: { title: string } };
+        const wikiClubName =
+          club.wikipediaSeasonTitle
+            ?.replace(/^\d{4}[–-]\d{2,4}\s+/i, "")
+            .replace(/\s+season\s*$/i, "")
+            .trim() ?? club.clubDisplayName;
         const check = validateClubSeasonPinTitle(
           pin.meta.title,
           ls.seasonLabel,
-          club.clubDisplayName,
+          wikiClubName,
         );
         expect(check.valid, check.reasons.join("; ")).toBe(true);
       });

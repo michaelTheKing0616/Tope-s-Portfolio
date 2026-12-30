@@ -19,6 +19,7 @@ import {
 } from "../packages/pipeline/src/sources/wikipedia.js";
 import { validateClubSeasonPinTitle } from "../packages/pipeline/src/sources/club-season-pin.js";
 import { resolveClubSeasonArticle } from "../packages/pipeline/src/sources/wikipedia-club-season-resolve.js";
+import { m1ClubAliasForIdent } from "../packages/pipeline/src/sources/m1-club-aliases.js";
 import { loadLeagueResultsFixture } from "../packages/pipeline/src/sources/league-results.js";
 
 type LeagueSeasonCfg = {
@@ -85,10 +86,13 @@ async function main() {
     byLeague[ls.leagueSeasonId] = {};
 
     for (const ident of teams) {
+      const alias = m1ClubAliasForIdent(ls.leagueSeasonId, ident);
       const display = stripResultsTeamSuffix(ident);
+      const wikiClubTitle = alias?.wikipediaClubTitle ?? display;
       const report = await resolveClubSeasonArticle({
         schochasticsIdent: ident,
         seasonLabel: ls.seasonLabel,
+        leagueSeasonId: ls.leagueSeasonId,
         competitionCountry: ls.competitionCountry,
         leaguePageHtml: leagueHtml.html,
         leagueLinks: links,
@@ -101,7 +105,7 @@ async function main() {
         const pinCheck = validateClubSeasonPinTitle(
           existing?.meta.title ?? report.resolved.wikipediaSeasonTitle,
           ls.seasonLabel,
-          display,
+          wikiClubTitle,
         );
         if (existing && !pinCheck.valid) {
           fs.unlinkSync(pinPath);
@@ -115,7 +119,7 @@ async function main() {
         }
         try {
           const clubPage = await fetchWikipediaHtml(title, undefined, { pinId: clubSeasonId });
-          const pageCheck = validateClubSeasonPinTitle(clubPage.meta.title, ls.seasonLabel, display);
+          const pageCheck = validateClubSeasonPinTitle(clubPage.meta.title, ls.seasonLabel, wikiClubTitle);
           if (!pageCheck.valid) {
             mappingReport.push({
               leagueSeasonId: ls.leagueSeasonId,
@@ -142,7 +146,9 @@ async function main() {
             schochasticsIdent: ident,
             clubDisplayName: display,
             wikipediaSeasonTitle: clubPage.meta.title,
-            wikipediaClubTitle: display,
+            wikipediaClubTitle: wikiClubTitle,
+            wikipediaFinalTableLabel:
+              alias?.wikipediaFinalTableLabel ?? wikiClubTitle,
             clubSeasonId,
             mappingSource: report.resolved.source,
           };

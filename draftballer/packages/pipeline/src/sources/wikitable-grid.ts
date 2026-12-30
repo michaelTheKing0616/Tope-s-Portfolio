@@ -137,8 +137,12 @@ export function buildColumnDescriptors(
     if (metric === "other" && metricFromHeader(top) !== "other") {
       metric = metricFromHeader(top);
     }
-    if (/^total$/i.test(competition) || top === "total") {
+    if (/^(total|overall)$/i.test(competition) || top === "total") {
       competition = "Total";
+    }
+    if (/career|club total|at club|all time/i.test(parts.join(" "))) {
+      competition = "Career";
+      metric = "other";
     }
     if (!parts.some((p) => /app|goal|start|discipline|book/.test(p))) {
       descriptors.push({ competition: competition || "info", metric: "other" });
@@ -149,7 +153,73 @@ export function buildColumnDescriptors(
   return descriptors;
 }
 
-export function extractRowCellTexts($: CheerioAPI, tr: Cheerio<Element>): string[] {
+type ActiveSpan = { value: string; rowsLeft: number };
+
+/** Expand one body row to logical columns (honours rowspan/colspan from prior rows). */
+export function expandRowToLogicalCells(
+  $: CheerioAPI,
+  _table: Cheerio<Element>,
+  tr: Cheerio<Element>,
+  carry: Map<number, ActiveSpan>,
+): string[] {
+  const row: string[] = [];
+  let col = 0;
+  const place = (text: string, colspan: number, rowspan: number) => {
+    for (let c = 0; c < colspan; c++) {
+      while (carry.has(col)) {
+        const span = carry.get(col)!;
+        row[col] = span.value;
+        span.rowsLeft -= 1;
+        if (span.rowsLeft <= 0) carry.delete(col);
+        col++;
+      }
+      row[col] = text;
+      if (rowspan > 1) {
+        carry.set(col, { value: text, rowsLeft: rowspan - 1 });
+      }
+      col++;
+    }
+  };
+
+  tr.children("th,td").each((__, cell) => {
+    const $cell = $(cell);
+    const text = $cell.text().replace(/\s+/g, " ").trim();
+    const colspan = parseInt($cell.attr("colspan") ?? "1", 10) || 1;
+    const rowspan = parseInt($cell.attr("rowspan") ?? "1", 10) || 1;
+    place(text, colspan, rowspan);
+  });
+
+  while (carry.has(col)) {
+    const span = carry.get(col)!;
+    row[col] = span.value;
+    span.rowsLeft -= 1;
+    if (span.rowsLeft <= 0) carry.delete(col);
+    col++;
+  }
+  return row;
+}
+
+export function extractRowCellTexts(
+  $: CheerioAPI,
+  tr: Cheerio<Element>,
+  table?: Cheerio<Element>,
+): string[] {
+  if (table) {
+    const carry = new Map<number, ActiveSpan>();
+    let found = false;
+    table.find("tr").each((__, row) => {
+      if (row === tr.get(0)) {
+        found = true;
+        return false;
+      }
+      if ($(row).find("td").length) {
+        expandRowToLogicalCells($, table, $(row), carry);
+      }
+    });
+    if (found) {
+      return expandRowToLogicalCells($, table, tr, carry);
+    }
+  }
   const out: string[] = [];
   tr.find("td, th[scope='row']").each((__, cell) => {
     out.push($(cell).text().replace(/\s+/g, " ").trim());
@@ -303,7 +373,12 @@ export function statsFromRowByDescriptors(
 
   let total = compMap.get("Total");
   if (!total) {
-    const comps = byCompetition.filter((c) => c.competition !== "Total" && c.competition !== "Discipline");
+    const comps = byCompetition.filter(
+      (c) =>
+        c.competition !== "Total" &&
+        c.competition !== "Discipline" &&
+        c.competition !== "Career",
+    );
     if (comps.length) {
       total = {
         competition: "Total",

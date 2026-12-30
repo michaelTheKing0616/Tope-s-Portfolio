@@ -36,7 +36,7 @@ describe("layout spot-checks (Review 4)", () => {
   it("resolveWikipediaTitle normalizes dashes and follows redirects", async () => {
     const title = await resolveWikipediaTitle("1998-99 Liverpool F.C. season");
     expect(title).toBe("1998–99 Liverpool F.C. season");
-  }, 20_000);
+  }, 60_000);
 
   it("isAcceptableClubSeasonTitle requires club token and season suffix", () => {
     expect(

@@ -7,6 +7,7 @@ import {
   type LeaguePageClubSeasonLink,
 } from "./wikipedia-league-club-links.js";
 import { validateClubSeasonPinTitle } from "./club-season-pin.js";
+import { m1ClubAliasForIdent } from "./m1-club-aliases.js";
 import { resolveWikipediaTitle } from "./wikipedia.js";
 
 export type ClubSeasonResolveSource =
@@ -100,11 +101,16 @@ async function titleLikelyExists(title: string): Promise<boolean> {
 export async function resolveClubSeasonArticle(options: {
   schochasticsIdent: string;
   seasonLabel: string;
+  leagueSeasonId?: string;
   competitionCountry?: string;
   leaguePageHtml?: string;
   leagueLinks?: LeaguePageClubSeasonLink[];
 }): Promise<ClubSeasonResolveReport> {
-  const clubDisplayName = stripResultsTeamSuffix(options.schochasticsIdent);
+  const alias =
+    options.leagueSeasonId != null
+      ? m1ClubAliasForIdent(options.leagueSeasonId, options.schochasticsIdent)
+      : undefined;
+  const clubDisplayName = alias?.wikipediaClubTitle ?? stripResultsTeamSuffix(options.schochasticsIdent);
   const seasonLabel = options.seasonLabel;
   const report: ClubSeasonResolveReport = {
     schochasticsIdent: options.schochasticsIdent,
@@ -209,9 +215,17 @@ export async function resolveClubSeasonArticle(options: {
 /** Map schochastics team label to Wikipedia final-table team cell text. */
 export function wikiFinalTableLabelForIdent(
   ident: string,
-  byLeagueSeasonMap: Record<string, { wikipediaClubTitle?: string; clubDisplayName?: string }>,
+  byLeagueSeasonMap: Record<
+    string,
+    {
+      wikipediaClubTitle?: string;
+      wikipediaFinalTableLabel?: string;
+      clubDisplayName?: string;
+    }
+  >,
 ): string {
   const row = byLeagueSeasonMap[ident];
+  if (row?.wikipediaFinalTableLabel) return row.wikipediaFinalTableLabel;
   if (row?.wikipediaClubTitle) return row.wikipediaClubTitle;
   return stripResultsTeamSuffix(ident);
 }

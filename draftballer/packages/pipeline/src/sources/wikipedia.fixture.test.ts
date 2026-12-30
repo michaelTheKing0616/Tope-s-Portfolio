@@ -55,6 +55,7 @@ const GOLDEN_CLUB = [
   "golden/club-seasons/liverpool-2004-05",
   "golden/club-seasons/fc-barcelona-2008-09",
   "golden/club-seasons/manchester-united-1998-99",
+  "golden/multi-comp-rowspan",
 ];
 const HELD_OUT_CLUB = [
   "held-out/club-seasons/arsenal-2003-04",
