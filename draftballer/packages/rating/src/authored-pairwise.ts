@@ -1,0 +1,163 @@
+import fs from "node:fs";
+import path from "node:path";
+import { createHash } from "node:crypto";
+import type { ClubPlayerSeasonRating } from "./types.js";
+import type { PositionBucket8 } from "./types.js";
+import { splitMixStats } from "./pairwise-split.js";
+
+export type AuthoredPairLine = {
+  higherPlayerId: string;
+  higherClubSeasonId: string;
+  lowerPlayerId: string;
+  lowerClubSeasonId: string;
+  positionGroup: PositionBucket8;
+  confidence: "strong" | "moderate";
+  contested: false;
+  split: "tuning" | "held-out";
+  reason: string;
+};
+
+const POSITION_BUCKETS: PositionBucket8[] = ["GK", "CB", "FB", "DM", "CM", "AM", "W", "ST"];
+const LEAGUE_IDS = ["eng-premier-league", "esp-la-liga", "it-serie-a"] as const;
+const MIN_PER_BUCKET = 35;
+const MIN_PER_LEAGUE = 70;
+const MIN_HELD_OUT_RATIO = 0.28;
+const MAX_HELD_OUT_RATIO = 0.38;
+
+export type AuthoredValidation = {
+  ok: boolean;
+  errors: string[];
+  pairs: AuthoredPairLine[];
+  stats: ReturnType<typeof splitMixStats> & { total: number; leagues: Record<string, number>; seasons: Record<string, number> };
+};
+
+function stablePairId(parts: string[]): string {
+  return `pair-${createHash("sha256").update(parts.join("|")).digest("hex").slice(0, 12)}`;
+}
+
+export function loadAuthoredPairwiseDir(dir: string): AuthoredPairLine[] {
+  const files = fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".jsonl"))
+    .sort();
+  const pairs: AuthoredPairLine[] = [];
+  for (const f of files) {
+    const text = fs.readFileSync(path.join(dir, f), "utf8");
+    for (const line of text.split("\n")) {
+      const t = line.trim();
+      if (!t || t.startsWith("#")) continue;
+      const row = JSON.parse(t) as AuthoredPairLine;
+      if (row.contested !== false) throw new Error(`${f}: contested must be false`);
+      pairs.push(row);
+    }
+  }
+  return pairs;
+}
+
+export function validateAuthoredPairwise(
+  pairs: AuthoredPairLine[],
+  ratings: ClubPlayerSeasonRating[],
+): AuthoredValidation {
+  const errors: string[] = [];
+  const pool = new Set(ratings.map((r) => `${r.playerId}\0${r.clubSeasonId}`));
+  const ratingByKey = new Map(ratings.map((r) => [`${r.playerId}\0${r.clubSeasonId}`, r]));
+  const seen = new Set<string>();
+
+  if (pairs.length < 600 || pairs.length > 900) {
+    errors.push(`pair count ${pairs.length} outside 600–900`);
+  }
+
+  const bucketCounts = new Map<string, number>();
+  const leagueCounts = new Map<string, number>();
+  const seasonCounts = new Map<string, number>();
+  const splitRows: Array<{ split: "tuning" | "held-out"; positionBucket: string }> = [];
+
+  for (const p of pairs) {
+    const k = [p.higherPlayerId, p.higherClubSeasonId, p.lowerPlayerId, p.lowerClubSeasonId].join("|");
+    if (seen.has(k)) errors.push(`duplicate pair ${k}`);
+    seen.add(k);
+    if (!pool.has(`${p.higherPlayerId}\0${p.higherClubSeasonId}`)) {
+      errors.push(`higher not in pool: ${p.higherPlayerId} ${p.higherClubSeasonId}`);
+    }
+    if (!pool.has(`${p.lowerPlayerId}\0${p.lowerClubSeasonId}`)) {
+      errors.push(`lower not in pool: ${p.lowerPlayerId} ${p.lowerClubSeasonId}`);
+    }
+    if (!p.reason || p.reason.length < 24) errors.push(`reason too short: ${k}`);
+    if (/Football judgement \(clearly higher/i.test(p.reason)) {
+      errors.push(`template-like reason: ${k}`);
+    }
+    const hi = ratingByKey.get(`${p.higherPlayerId}\0${p.higherClubSeasonId}`);
+    void ratingByKey.get(`${p.lowerPlayerId}\0${p.lowerClubSeasonId}`);
+    const bucket = p.positionGroup ?? hi?.positionBucket ?? "CM";
+    if (!POSITION_BUCKETS.includes(bucket as PositionBucket8)) {
+      errors.push(`bad bucket ${bucket}`);
+    }
+    bucketCounts.set(bucket, (bucketCounts.get(bucket) ?? 0) + 1);
+    splitRows.push({ split: p.split, positionBucket: bucket });
+    if (hi) {
+      leagueCounts.set(hi.leagueId, (leagueCounts.get(hi.leagueId) ?? 0) + 1);
+      seasonCounts.set(hi.leagueSeasonId, (seasonCounts.get(hi.leagueSeasonId) ?? 0) + 1);
+    }
+  }
+
+  for (const b of POSITION_BUCKETS) {
+    if ((bucketCounts.get(b) ?? 0) < MIN_PER_BUCKET) {
+      errors.push(`position ${b} has ${bucketCounts.get(b) ?? 0} < ${MIN_PER_BUCKET}`);
+    }
+  }
+  for (const lg of LEAGUE_IDS) {
+    if ((leagueCounts.get(lg) ?? 0) < MIN_PER_LEAGUE) {
+      errors.push(`league ${lg} has ${leagueCounts.get(lg) ?? 0} < ${MIN_PER_LEAGUE}`);
+    }
+  }
+  const mix = splitMixStats(splitRows);
+  const heldRatio = mix.heldOut / Math.max(pairs.length, 1);
+  if (heldRatio < MIN_HELD_OUT_RATIO || heldRatio > MAX_HELD_OUT_RATIO) {
+    errors.push(`held-out ratio ${heldRatio.toFixed(3)} outside [${MIN_HELD_OUT_RATIO}, ${MAX_HELD_OUT_RATIO}]`);
+  }
+
+  return {
+    ok: errors.length === 0,
+    errors,
+    pairs,
+    stats: {
+      ...mix,
+      total: pairs.length,
+      leagues: Object.fromEntries(leagueCounts),
+      seasons: Object.fromEntries(seasonCounts),
+    },
+  };
+}
+
+export function authoredPairsToCsvRows(pairs: AuthoredPairLine[]): Array<{
+  pairId: string;
+  split: "tuning" | "held-out";
+  higherPlayerId: string;
+  higherClubSeasonId: string;
+  lowerPlayerId: string;
+  lowerClubSeasonId: string;
+  positionGroupA: string;
+  positionGroupB: string;
+  confidence: "strong" | "moderate";
+  contested: false;
+  reason: string;
+}> {
+  return pairs.map((p) => ({
+    pairId: stablePairId([
+      p.higherPlayerId,
+      p.higherClubSeasonId,
+      p.lowerPlayerId,
+      p.lowerClubSeasonId,
+    ]),
+    split: p.split,
+    higherPlayerId: p.higherPlayerId,
+    higherClubSeasonId: p.higherClubSeasonId,
+    lowerPlayerId: p.lowerPlayerId,
+    lowerClubSeasonId: p.lowerClubSeasonId,
+    positionGroupA: p.positionGroup,
+    positionGroupB: p.positionGroup,
+    confidence: p.confidence,
+    contested: false,
+    reason: p.reason,
+  }));
+}

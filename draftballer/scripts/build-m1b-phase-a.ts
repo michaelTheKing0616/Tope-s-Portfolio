@@ -5,17 +5,15 @@ import fs from "node:fs";
 import path from "node:path";
 import { loadSnapshotFromDir } from "../packages/data/src/load-snapshot.js";
 import {
-  authorFootballPairwiseOrderings,
+  authoredPairsToCsvRows,
   buildRatingPoolCatalogue,
   buildRatingsFromSnapshot,
+  loadAuthoredPairwiseDir,
   pairwiseMatchRate,
-  resolveReviewRowBuckets,
+  validateAuthoredPairwise,
   writeM1bArtifacts,
   type M1bRatingBundle,
-  type PositionBucket8,
 } from "../packages/rating/src/index.js";
-import { assignReviewSplit } from "../packages/rating/src/pairwise-orderings.js";
-import { reviewPositionBucket } from "../packages/rating/src/review-position-overrides.js";
 import { draftballerRoot } from "../packages/pipeline/src/config/paths.js";
 import { m1LeagueSeasonIdSet } from "../packages/pipeline/src/build/m1-coverage-2-assemble.js";
 
@@ -67,56 +65,21 @@ writeM1bArtifacts(root, catalogue, ratingBundle);
 const afterOblak = ratingBundle.ratings.find(
   (r) => r.playerId === "p-jan-oblak" && r.clubSeasonId === "atletico-madrid-2014-15",
 )?.ovr;
-const afterKane = ratingBundle.ratings.find((r) => r.playerId === "p-harry-kane")?.ovr;
+const kaneBySeason = ratingBundle.ratings
+  .filter((r) => r.playerId === "p-harry-kane")
+  .sort((a, b) => a.seasonLabel.localeCompare(b.seasonLabel));
+const afterKane = kaneBySeason[0]?.ovr;
 const after31 = ratingBundle.ratings.filter((r) => r.ovr === 31).length;
 
-const reviewPath = path.join(root, "data/curated/m1-rating-review-set.json");
-const reviewJson = JSON.parse(fs.readFileSync(reviewPath, "utf8")) as {
-  players: Array<{
-    playerId: string;
-    displayName: string;
-    clubSeasonId: string;
-    leagueId: string;
-    leagueSeasonId?: string;
-    seasonLabel: string;
-    positionBucket: string;
-  }>;
-};
-
-const reviewPlayers = resolveReviewRowBuckets(reviewJson.players, bundle);
-
-const ANCHOR_IDS = ["p-jan-oblak", "p-raheem-sterling", "p-miranda-footballer-born-1984"];
-const have = new Set(reviewPlayers.map((p) => `${p.playerId}\0${p.clubSeasonId}`));
-for (const pid of ANCHOR_IDS) {
-  const seasons = ratingBundle.ratings
-    .filter((r) => r.playerId === pid)
-    .sort((a, b) => b.ovr - a.ovr)
-    .slice(0, 2);
-  for (const r of seasons) {
-    const key = `${r.playerId}\0${r.clubSeasonId}`;
-    if (have.has(key)) continue;
-    have.add(key);
-    const m = bundle.clubSeasonMembersCcBySa.find(
-      (x) => x.playerId === r.playerId && x.clubSeasonId === r.clubSeasonId,
-    );
-    reviewPlayers.push({
-      playerId: r.playerId,
-      displayName: m?.displayName ?? r.playerId,
-      clubSeasonId: r.clubSeasonId,
-      leagueSeasonId: r.leagueSeasonId,
-      leagueId: r.leagueId,
-      seasonLabel: r.seasonLabel,
-      positionBucket: reviewPositionBucket(
-        r.playerId,
-        r.clubSeasonId,
-        r.positionBucket as PositionBucket8,
-      ),
-      split: assignReviewSplit(r.playerId),
-    });
-  }
+const authoredDir = path.join(root, "data/curated/m1b-pairwise-authored");
+const authoredLines = loadAuthoredPairwiseDir(authoredDir);
+const validation = validateAuthoredPairwise(authoredLines, ratingBundle.ratings);
+if (!validation.ok) {
+  console.error("authored pairwise validation failed:");
+  for (const e of validation.errors.slice(0, 30)) console.error(" ", e);
+  throw new Error(`authored pairwise: ${validation.errors.length} validation error(s)`);
 }
-
-const pairs = authorFootballPairwiseOrderings(reviewPlayers, bundle);
+const pairs = authoredPairsToCsvRows(authoredLines);
 const csvHeader =
   "pairId,split,higherPlayerId,higherClubSeasonId,lowerPlayerId,lowerClubSeasonId,positionGroupA,positionGroupB,confidence,contested,reason";
 const csvLines = [
@@ -146,8 +109,8 @@ fs.writeFileSync(
 
 const tuning = pairwiseMatchRate(pairs, ratingBundle.ratings, "tuning");
 const held = pairwiseMatchRate(pairs, ratingBundle.ratings, "held-out");
-const heldOutCount = reviewPlayers.filter((p) => p.split === "held-out").length;
-const tuningCount = reviewPlayers.length - heldOutCount;
+const heldOutCount = validation.stats.heldOut;
+const tuningCount = validation.stats.tuning;
 
 function topBottom(rb: M1bRatingBundle, n: number) {
   const sorted = [...rb.ratings].sort((a, b) => b.ovr - a.ovr);
@@ -197,7 +160,7 @@ const summary = `# M1B expected pairwise orderings (Phase A — untuned)
 
 - Snapshot: \`${snapId}\`
 - Rating version: \`${ratingBundle.ratingVersion}\`
-- Review players: ${reviewPlayers.length} (tuning ${tuningCount}, held-out ${heldOutCount})
+- Authored pairwise: ${pairs.length} (tuning ${tuningCount}, held-out ${heldOutCount}); split mix: \`${JSON.stringify(validation.stats.byBucket)}\`
 - Pairwise pairs: ${pairs.length} (CSV: \`data/curated/m1b-expected-pairwise-orderings.csv\`)
 - Authored from football priors + sourced season facts — **not** from engine OVR or expertPriorScore.
 - **Do not tune** until Tope review.
@@ -228,8 +191,17 @@ Generated: ${ratingBundle.generatedAt}
 | Metric | Before | After |
 |--------|--------|-------|
 | Oblak 2014–15 OVR | ${snapshotBefore.oblak ?? "n/a"} | ${afterOblak ?? "n/a"} |
-| Harry Kane (first pool row) OVR | ${snapshotBefore.kane ?? "n/a"} | ${afterKane ?? "n/a"} |
+| Harry Kane 2015–16 OVR | ${snapshotBefore.kane ?? "n/a"} | ${kaneBySeason.find((r) => r.clubSeasonId.includes("2015-16"))?.ovr ?? "n/a"} |
+| Harry Kane 2018–19 OVR | — | ${kaneBySeason.find((r) => r.clubSeasonId.includes("2018-19"))?.ovr ?? "n/a"} |
 | Count at OVR 31 | ${snapshotBefore.cluster31} | ${after31} |
+
+## OVR 31 cluster
+
+After squad de-cluster and the league-apps ≥3 filter, **${after31}** club-season rows share OVR **31**: they sit at the **backup-band floor** within sparse or weak squad cohorts (low minutes, inferred playing time, or thin league data), not a separate hard-coded constant.
+
+## Pairwise split (seed \`m1b-pair-split-v2\`, stratified by position group)
+
+Held-out share: **${((heldOutCount / pairs.length) * 100).toFixed(1)}%** (target 28–38%). Per-bucket counts: \`${JSON.stringify(validation.stats.byBucket)}\`.
 
 ## Spread
 

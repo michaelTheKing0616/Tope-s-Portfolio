@@ -163,6 +163,7 @@ export function buildRatingsFromSnapshot(
   const teamEloByLeagueTeam = new Map<string, number>();
   const gaPerGameByTeam = new Map<string, number>();
   const gfPerGameByTeam = new Map<string, number>();
+  const leagueMedianGaBySeason = new Map<string, number>();
 
   for (const lsId of opts.leagueSeasonIds) {
     const bundleResults = loadLeagueResultsFixture(opts.draftballerRoot, lsId);
@@ -182,6 +183,7 @@ export function buildRatingsFromSnapshot(
     const medGa =
       standings.reduce((s, r) => s + (r.played ? r.goalsAgainst / r.played : 0), 0) /
       Math.max(standings.length, 1);
+    leagueMedianGaBySeason.set(lsId, medGa);
     for (const r of standings) {
       const key = `${lsId}\0${r.teamIdent}`;
       teamEloByLeagueTeam.set(key, rows.find((t) => t.teamIdent === r.teamIdent)?.elo ?? 1500);
@@ -192,7 +194,6 @@ export function buildRatingsFromSnapshot(
       const key = `${lsId}\0${r.teamIdent}`;
       if (!gaPerGameByTeam.has(key)) gaPerGameByTeam.set(key, medGa);
     }
-    void medGa;
   }
 
   type RawRow = {
@@ -202,6 +203,10 @@ export function buildRatingsFromSnapshot(
     raw: number;
     teamElo: number;
     leagueMedianTeamElo: number;
+    teamGaPerGame?: number;
+    teamGfPerGame?: number;
+    leagueMedianGaPerGame?: number;
+    ageAtSeasonStart?: number;
   };
   const rawRows: RawRow[] = [];
   const teamElosByLeague = new Map<string, TeamSeasonStrength[]>();
@@ -219,6 +224,7 @@ export function buildRatingsFromSnapshot(
     const assists = "assists" in m ? (m as { assists?: number }).assists : undefined;
     const league = memberLeagueStats(m, m.playerId, m.clubSeasonId);
     if (league.appearances <= 0 && (m.appearances ?? 0) <= 0) continue;
+    if (league.appearances < 3 && (m.appearances ?? 0) < 3) continue;
     const playing = inferPlayingTime(m, { playerId: m.playerId, clubSeasonId: m.clubSeasonId });
     const bucket = positionBucket8(
       coarse,
@@ -232,19 +238,31 @@ export function buildRatingsFromSnapshot(
     const leagueTeams = teamElosByLeague.get(cat.leagueSeasonId) ?? [];
     const medElo = leagueMedianElo(leagueTeams);
     const teamElo = teamEloByLeagueTeam.get(teamKey) ?? medElo;
+    const medGaSeason = leagueMedianGaBySeason.get(cat.leagueSeasonId!) ?? 1.35;
     const { score } = rawContributionScore(bucket, {
       appearances: playing.appearances,
       starts: playing.starts,
       goals: league.goals,
       assists,
       teamGoalsAgainstPerGame: teamGa,
-      leagueMedianGaPerGame: teamGa != null ? teamGa + 0.15 : undefined,
+      leagueMedianGaPerGame: medGaSeason,
       teamGoalsForPerGame: teamGf,
     });
-    const ageF = ageFactorAtSeason(bucket, m.ageAtSeasonStart);
     const teamLift = (teamElo - medElo) / 400;
-    const raw = score * ageF + teamLift * 0.12;
-    rawRows.push({ member: m, cat, bucket, raw, teamElo, leagueMedianTeamElo: medElo });
+    // Age is explanatory only for M1B untuned — multiplying raw by peak-age Gaussian crushed young stars (e.g. Oblak 21, Kane 22).
+    const raw = score + teamLift * 0.12;
+    rawRows.push({
+      member: m,
+      cat,
+      bucket,
+      raw,
+      teamElo,
+      leagueMedianTeamElo: medElo,
+      teamGaPerGame: teamGa,
+      teamGfPerGame: teamGf,
+      leagueMedianGaPerGame: medGaSeason,
+      ageAtSeasonStart: m.ageAtSeasonStart,
+    });
   }
 
   const groupKey = (r: RawRow) => `${r.cat.leagueSeasonId}\0${r.bucket}`;
@@ -329,10 +347,13 @@ export function buildRatingsFromSnapshot(
             starts: playingRow.starts,
             goals: leagueRow.goals,
             assists: memberAssists,
+            teamGoalsAgainstPerGame: row.teamGaPerGame,
+            leagueMedianGaPerGame: row.leagueMedianGaPerGame,
+            teamGoalsForPerGame: row.teamGfPerGame,
           }).output,
           age: {
             ageAtSeasonStart: row.member.ageAtSeasonStart,
-            ageFactor: ageFactorAtSeason(row.bucket, row.member.ageAtSeasonStart),
+            ageFactor: ageFactorAtSeason(row.bucket, row.ageAtSeasonStart),
             curveRef: AGE_CURVE_REFERENCE,
           },
           withinLeagueValue,

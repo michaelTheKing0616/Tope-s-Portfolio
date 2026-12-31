@@ -1,14 +1,23 @@
 # M1B Phase A baseline report (untuned)
 
-Generated: 2026-12-31T13:37:35.680Z
+Generated: 2026-12-31T13:49:33.293Z
 
 ## Data fix — before / after (same formula, playing-time inference + squad de-cluster)
 
 | Metric | Before | After |
 |--------|--------|-------|
-| Oblak 2014–15 OVR | 39 | 39 |
-| Harry Kane (first pool row) OVR | 61 | 61 |
-| Count at OVR 31 | 25 | 25 |
+| Oblak 2014–15 OVR | 69 | 69 |
+| Harry Kane 2015–16 OVR | 77 | 77 |
+| Harry Kane 2018–19 OVR | — | 73 |
+| Count at OVR 31 | 34 | 34 |
+
+## OVR 31 cluster
+
+After squad de-cluster and the league-apps ≥3 filter, **34** club-season rows share OVR **31**: they sit at the **backup-band floor** within sparse or weak squad cohorts (low minutes, inferred playing time, or thin league data), not a separate hard-coded constant.
+
+## Pairwise split (seed `m1b-pair-split-v2`, stratified by position group)
+
+Held-out share: **36.3%** (target 28–38%). Per-bucket counts: `{"FB":{"tuning":32,"heldOut":17},"W":{"tuning":22,"heldOut":18},"GK":{"tuning":86,"heldOut":57},"CB":{"tuning":104,"heldOut":53},"DM":{"tuning":49,"heldOut":18},"CM":{"tuning":31,"heldOut":17},"ST":{"tuning":28,"heldOut":20},"AM":{"tuning":54,"heldOut":31}}`.
 
 ## Spread
 
@@ -18,84 +27,84 @@ Generated: 2026-12-31T13:37:35.680Z
 
 ## Pairwise baseline
 
-- Tuning: 59.2% (225/380)
-- Held-out: 69.1% (324/469)
+- Tuning: 81.5% (331/406)
+- Held-out: 80.5% (186/231)
 
 ## Top 25 OVR
 
+- 84 p-cristiano-ronaldo 2018–19 juventus-fc-2018-19 (ST)
+- 83 p-aymeric-laporte 2018–19 manchester-city-2018-19 (CB)
 - 83 p-dwight-yorke 1998–99 manchester-united-1998-99 (ST)
-- 83 p-lionel-messi 2014–15 fc-barcelona-2014-15 (W)
-- 81 p-jaap-stam 1998–99 manchester-united-1998-99 (CB)
-- 81 p-nemanja-vidic 2008–09 manchester-united-2008-09 (FB)
+- 83 p-nemanja-vidic 2008–09 manchester-united-2008-09 (FB)
+- 82 p-david-beckham 1998–99 manchester-united-1998-99 (CM)
+- 82 p-eliaquim-mangala 2018–19 manchester-city-2018-19 (CB)
+- 82 p-jaap-stam 1998–99 manchester-united-1998-99 (CB)
+- 81 p-bernardo-silva 2018–19 manchester-city-2018-19 (CM)
+- 81 p-edwin-van-der-sar 2008–09 manchester-united-2008-09 (GK)
+- 81 p-fernandinho-footballer-born-may-1985 2018–19 manchester-city-2018-19 (DM)
+- 81 p-gary-neville 1998–99 manchester-united-1998-99 (CB)
+- 81 p-ivan-rakitic 2014–15 fc-barcelona-2014-15 (CM)
+- 81 p-lionel-messi 2014–15 fc-barcelona-2014-15 (W)
+- 81 p-nicolas-anelka 2008–09 chelsea-2008-09 (ST)
+- 81 p-sergio-aguero 2018–19 manchester-city-2018-19 (W)
 - 80 p-andy-cole 1998–99 manchester-united-1998-99 (ST)
-- 80 p-eliaquim-mangala 2018–19 manchester-city-2018-19 (CB)
-- 80 p-ilkay-gundogan 2018–19 manchester-city-2018-19 (DM)
-- 79 p-claudio-bravo 2014–15 fc-barcelona-2014-15 (GK)
-- 79 p-ivan-rakitic 2014–15 fc-barcelona-2014-15 (CM)
-- 79 p-jamie-vardy 2015–16 leicester-city-2015-16 (ST)
-- 79 p-patrice-evra 2008–09 manchester-united-2008-09 (CB)
-- 79 p-rio-ferdinand 2008–09 manchester-united-2008-09 (CB)
-- 79 p-roy-keane 1998–99 manchester-united-1998-99 (CM)
-- 79 p-ryan-giggs 1998–99 manchester-united-1998-99 (AM)
-- 78 p-cristiano-ronaldo 2014–15 real-madrid-2014-15 (W)
-- 78 p-jesper-blomqvist 1998–99 manchester-united-1998-99 (DM)
-- 78 p-kyle-walker 2018–19 manchester-city-2018-19 (CB)
-- 78 p-nicolas-anelka 2008–09 chelsea-2008-09 (ST)
-- 78 p-riyad-mahrez 2018–19 manchester-city-2018-19 (CM)
-- 78 p-sadio-mane 2018–19 liverpool-2018-19 (ST)
-- 78 p-sergio-aguero 2015–16 manchester-city-2015-16 (W)
-- 77 p-duvan-zapata 2018–19 atalanta-2018-19 (ST)
-- 77 p-henning-berg 1998–99 manchester-united-1998-99 (CB)
-- 77 p-john-o-shea 2008–09 manchester-united-2008-09 (CB)
-- 77 p-luis-suarez-uruguayan-footballer 2014–15 fc-barcelona-2014-15 (ST)
+- 80 p-dani-alves 2014–15 fc-barcelona-2014-15 (CB)
+- 80 p-ederson-footballer-born-1993 2018–19 manchester-city-2018-19 (GK)
+- 80 p-gabriel-jesus 2018–19 manchester-city-2018-19 (W)
+- 80 p-john-stones 2018–19 manchester-city-2018-19 (FB)
+- 80 p-kyle-walker 2018–19 manchester-city-2018-19 (CB)
+- 80 p-neymar 2014–15 fc-barcelona-2014-15 (ST)
+- 80 p-patrice-evra 2008–09 manchester-united-2008-09 (CB)
+- 80 p-raheem-sterling 2018–19 manchester-city-2018-19 (AM)
+- 80 p-rio-ferdinand 2008–09 manchester-united-2008-09 (CB)
 
 ## Bottom 25 OVR
 
-- 31 p-anders-lindegaard 2018–19 burnley-fc-2018-19 (CM)
-- 31 p-andy-haworth 2008–09 blackburn-rovers-2008-09 (CM)
-- 31 p-antonio-marin-molina 2014–15 ud-almeria-2014-15 (CB)
-- 31 p-chris-doig 1998–99 nottingham-forest-1998-99 (FB)
-- 31 p-david-dunn 1998–99 blackburn-rovers-1998-99 (CM)
-- 31 p-domingos-quina 2018–19 watford-fc-2018-19 (CM)
-- 31 p-fran-serrano 2014–15 cordoba-cf-2014-15 (CB)
-- 31 p-gavin-holligan 1998–99 west-ham-united-1998-99 (CM)
-- 31 p-glyn-hodges 1998–99 nottingham-forest-1998-99 (CM)
-- 31 p-ibrahim-karamoko 2018–19 chievo-verona-2018-19 (CM)
-- 31 p-jack-grealish 2015–16 aston-villa-2015-16 (CM)
-- 31 p-joe-anderson-footballer-born-1989 2008–09 fulham-2008-09 (FB)
-- 31 p-joe-cole 1998–99 west-ham-united-1998-99 (CM)
-- 31 p-jonathan-walters 2018–19 burnley-fc-2018-19 (CM)
-- 31 p-karlan-grant 2018–19 huddersfield-town-2018-19 (ST)
-- 31 p-kevin-toner 2015–16 aston-villa-2015-16 (CM)
-- 31 p-musa-juwara 2018–19 chievo-verona-2018-19 (CM)
-- 31 p-robert-ibanez 2014–15 granada-cf-2014-15 (AM)
-- 31 p-ryan-sessegnon 2018–19 fulham-2018-19 (CM)
-- 31 p-santi-mina 2014–15 celta-de-vigo-2014-15 (ST)
-- 31 p-sergio-pellissier 2018–19 chievo-verona-2018-19 (CM)
-- 31 p-stefano-sorrentino 2018–19 chievo-verona-2018-19 (CM)
-- 31 p-theo-bongonda 2014–15 celta-de-vigo-2014-15 (CM)
-- 30 p-dean-windass 2008–09 hull-city-2008-09 (ST)
-- 30 p-peter-crouch 2018–19 burnley-fc-2018-19 (CM)
+- 31 p-nicolas-frey 2018–19 chievo-verona-2018-19 (CM)
+- 31 p-nicolo-brighenti 2018–19 frosinone-calcio-2018-19 (CB)
+- 31 p-pepin-footballer-born-1996 2018–19 parma-2018-19 (DM)
+- 31 p-ryder-matos 2014–15 cordoba-cf-2014-15 (W)
+- 31 p-scot-gemmill 1998–99 everton-1998-99 (CM)
+- 31 p-shayne-bradley 1998–99 southampton-1998-99 (W)
+- 31 p-vadis-odjidja-ofoe 2015–16 norwich-city-2015-16 (DM)
+- 30 p-andrea-seculin 2018–19 chievo-verona-2018-19 (CM)
+- 30 p-ben-gibson 2018–19 burnley-fc-2018-19 (CM)
+- 30 p-bukayo-saka 2018–19 arsenal-fc-2018-19 (W)
+- 30 p-chris-doig 1998–99 nottingham-forest-1998-99 (FB)
+- 30 p-fran-serrano 2014–15 cordoba-cf-2014-15 (CB)
+- 30 p-geoff-thomas-footballer-born-1964 1998–99 nottingham-forest-1998-99 (CM)
+- 30 p-havard-nordtveit 2018–19 fulham-2018-19 (CB)
+- 30 p-iago-bouzon 2014–15 cordoba-cf-2014-15 (CB)
+- 30 p-joao-carlos-teixeira 2015–16 liverpool-2015-16 (DM)
+- 30 p-jordan-rossiter 2015–16 liverpool-2015-16 (DM)
+- 30 p-kevin-toner 2015–16 aston-villa-2015-16 (CM)
+- 30 p-pedro-chirivella 2015–16 liverpool-2015-16 (AM)
+- 30 p-peter-fear 1998–99 afc-wimbledon-1998-99 (DM)
+- 30 p-sebastien-perez 1998–99 blackburn-rovers-1998-99 (CM)
+- 30 p-steve-sidwell 2015–16 stoke-city-2015-16 (DM)
+- 30 p-steven-davis 2018–19 southampton-2018-19 (CM)
+- 29 p-nick-pope-footballer 2018–19 burnley-fc-2018-19 (CM)
+- 29 p-peter-crouch 2018–19 burnley-fc-2018-19 (CM)
 
 ## Famous names (best club-season in pool)
 
-- p-lionel-messi: 83 (2014–15) (1 seasons)
-- p-cristiano-ronaldo: 78 (2014–15) (3 seasons)
+- p-lionel-messi: 81 (2014–15) (1 seasons)
+- p-cristiano-ronaldo: 84 (2018–19) (3 seasons)
 - p-zinedine-zidane: not in pool (0 seasons)
 - p-thierry-henry: not in pool (0 seasons)
-- p-steven-gerrard: 70 (2008–09) (2 seasons)
-- p-frank-lampard: 59 (2008–09) (2 seasons)
-- p-john-terry: 75 (2008–09) (3 seasons)
-- p-petr-cech: 72 (2008–09) (3 seasons)
-- p-sergio-aguero: 78 (2015–16) (2 seasons)
-- p-harry-kane: 70 (2018–19) (2 seasons)
-- p-kevin-de-bruyne: 71 (2018–19) (2 seasons)
-- p-virgil-van-dijk: 70 (2018–19) (2 seasons)
+- p-steven-gerrard: 69 (2008–09) (2 seasons)
+- p-frank-lampard: 72 (1998–99) (2 seasons)
+- p-john-terry: 76 (2008–09) (3 seasons)
+- p-petr-cech: 74 (2008–09) (3 seasons)
+- p-sergio-aguero: 81 (2018–19) (2 seasons)
+- p-harry-kane: 77 (2015–16) (2 seasons)
+- p-kevin-de-bruyne: 69 (2018–19) (2 seasons)
+- p-virgil-van-dijk: 73 (2018–19) (2 seasons)
 - p-ngolo-kante: not in pool (0 seasons)
-- p-mohamed-salah: 75 (2018–19) (1 seasons)
-- p-sadio-mane: 78 (2018–19) (2 seasons)
+- p-mohamed-salah: 77 (2018–19) (1 seasons)
+- p-sadio-mane: 80 (2018–19) (2 seasons)
 - p-robert-lewandowski: not in pool (0 seasons)
 - p-manuel-neuer: not in pool (0 seasons)
-- p-jan-oblak: 39 (2014–15) (1 seasons)
-- p-raheem-sterling: 73 (2018–19) (2 seasons)
-- p-miranda-footballer-born-1984: 65 (2014–15) (2 seasons)
+- p-jan-oblak: 69 (2014–15) (1 seasons)
+- p-raheem-sterling: 80 (2018–19) (2 seasons)
+- p-miranda-footballer-born-1984: 66 (2014–15) (2 seasons)
