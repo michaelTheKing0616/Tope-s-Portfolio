@@ -15,7 +15,6 @@ import { playerIdFromWikiTitle } from "../util/player-id.js";
 import { draftballerRoot } from "../config/paths.js";
 import { readPinnedWikipediaParse } from "../sources/wikipedia.js";
 import {
-  countBallonDorMenTableRows,
   extractBallonDorPlacings,
   extractClubSeasonTrophyOutcomes,
   extractLaLigaLfpTeamOfSeason,
