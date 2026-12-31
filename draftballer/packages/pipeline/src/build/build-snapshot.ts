@@ -110,6 +110,12 @@ function fixtureTitleToQidMap(titles: string[]): Map<string, string> {
   return map;
 }
 
+function allFixtureTitleToQid(): Map<string, string> {
+  const fixture = loadWikidataFixture();
+  if (!fixture?.titleToQid) return new Map();
+  return new Map(Object.entries(fixture.titleToQid));
+}
+
 function extractClubSquadRows(
   clubSeasonId: string,
   html: string,
@@ -794,10 +800,18 @@ export async function runPipeline(options?: {
   const qids = [...new Set([...titleToQid.values()])];
   const wikidataMap = await fetchIdentitiesForQids(qids);
 
+  const fixtureTitleMap = allFixtureTitleToQid();
   for (const s of internationalSquads) {
-    if (s.licence !== "CC-BY-SA-4.0" || !s.wikipediaPlayerTitle) continue;
-    const qid = titleToQid.get(s.wikipediaPlayerTitle);
-    if (qid) s.wikidataQid = qid;
+    if (s.licence !== "CC-BY-SA-4.0") continue;
+    if (s.wikipediaPlayerTitle) {
+      const qid =
+        titleToQid.get(s.wikipediaPlayerTitle) ?? fixtureTitleMap.get(s.wikipediaPlayerTitle);
+      if (qid) s.wikidataQid = qid;
+    }
+    if (!s.wikidataQid) {
+      const byName = fixtureTitleMap.get(s.displayName);
+      if (byName) s.wikidataQid = byName;
+    }
   }
 
   const clubNatNullBeforeWd = clubMembers.filter((m) => !m.nationality).length;
@@ -843,24 +857,42 @@ export async function runPipeline(options?: {
   for (const s of internationalSquads) {
     if (seenPlayers.has(s.playerId)) continue;
     seenPlayers.add(s.playerId);
-    const nationality = s.nationCode
-      ? countryLabelFromInternationalNationCode(s.nationCode)
-      : undefined;
+    const nationality =
+      countryLabelFromInternationalNationCode(s.nationCode) ??
+      (s.nationCode.length > 2
+        ? countryLabelFromInternationalNationCode(
+            s.nationCode.replace(/-/g, " ").slice(0, 24),
+          )
+        : undefined);
     if (!nationality) {
-      throw new Error(`International squad member ${s.playerId} missing nation code`);
+      throw new Error(
+        `International squad member ${s.playerId} missing nation code (${s.nationCode})`,
+      );
     }
+    const intlQid = s.licence === "CC-BY-SA-4.0" && "wikidataQid" in s ? s.wikidataQid : undefined;
     playersCc0.push({
       playerId: s.playerId,
+      wikidataQid: intlQid,
       displayName: s.displayName,
       birthDate: "birthDate" in s ? s.birthDate : undefined,
       nationalities: [nationality],
       positions: s.position ? [s.position] : [],
       licence: "CC0",
-      sourceIds:
-        s.licence === "CC0"
+      sourceIds: intlQid
+        ? [`wikidata:${intlQid}`]
+        : s.licence === "CC0"
           ? [`openfootball:${s.tournamentId}`]
           : ["wikipedia:international-squad"],
     });
+  }
+
+  const qidByPlayerId = new Map(
+    playersCc0.flatMap((p) => (p.wikidataQid ? [[p.playerId, p.wikidataQid] as const] : [])),
+  );
+  for (const s of internationalSquads) {
+    if (s.licence !== "CC-BY-SA-4.0" || s.wikidataQid) continue;
+    const q = qidByPlayerId.get(s.playerId);
+    if (q) s.wikidataQid = q;
   }
 
   if (m1Config) {

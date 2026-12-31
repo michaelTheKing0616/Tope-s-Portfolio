@@ -16,11 +16,11 @@ import { draftballerRoot } from "../config/paths.js";
 import { readPinnedWikipediaParse } from "../sources/wikipedia.js";
 import {
   extractBallonDorPlacings,
-  extractClubSeasonTrophyOutcomes,
   extractLaLigaLfpTeamOfSeason,
   extractPfaPremierLeagueTeamOfSeason,
   extractSerieATeamOfSeasonFromLeaguePage,
 } from "../sources/recognition-wikipedia.js";
+import { buildM1TrophyRecognition } from "./m1-trophies.js";
 import { loadM1Coverage2Config } from "../config/m1-coverage-2.js";
 import { loadM1CoverageConfig } from "../config/m1-coverage.js";
 
@@ -50,36 +50,13 @@ export function loadEuropeanClubFixturesFixture(root = draftballerRoot()): Europ
 }
 
 export function buildRecognitionRecords(
-  _members: ClubSeasonMemberCcBySa[],
+  members: ClubSeasonMemberCcBySa[],
   catalogue: ClubSeasonCatalogueEntry[],
   m1LeagueSeasonIds: Set<string>,
 ): RecognitionRecord[] {
   const m1c2 = loadM1Coverage2Config();
   const out: RecognitionRecord[] = [];
-  const clubSeasonIds = new Set(
-    catalogue
-      .filter((c) => c.leagueSeasonId && m1LeagueSeasonIds.has(c.leagueSeasonId))
-      .map((c) => c.clubSeasonId),
-  );
-
-  for (const clubSeasonId of clubSeasonIds) {
-    const pin = readPinnedWikipediaParse(clubSeasonId);
-    if (!pin) continue;
-    const trophies = extractClubSeasonTrophyOutcomes(pin.html);
-    const cat = catalogue.find((c) => c.clubSeasonId === clubSeasonId);
-    for (const t of trophies) {
-      out.push({
-        recordId: `trophy:${clubSeasonId}:${t.competitionLabel.replace(/\s+/g, "-").slice(0, 40)}`,
-        context: "club",
-        clubSeasonId,
-        seasonLabel: cat?.seasonLabel,
-        kind: "trophy",
-        detail: `${t.competitionLabel} (${t.outcome})`,
-        outcome: t.outcome === "unknown" ? "unknown" : "known",
-        source: sourceWikipedia(clubSeasonId, pin.meta),
-      });
-    }
-  }
+  out.push(...buildM1TrophyRecognition(catalogue, members, m1LeagueSeasonIds));
 
   if (m1c2?.awardWikipediaPages) {
     for (const award of m1c2.awardWikipediaPages) {

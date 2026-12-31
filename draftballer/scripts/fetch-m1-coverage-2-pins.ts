@@ -29,6 +29,12 @@ async function main() {
   for (const a of cfg.awardWikipediaPages ?? []) {
     await pin(a.wikipediaTitle, a.pinId);
   }
+  const wikiUcl = (
+    cfg as { uefaChampionsLeagueWikipediaPages?: Array<{ wikipediaTitle: string; pinId: string }> }
+  ).uefaChampionsLeagueWikipediaPages;
+  for (const u of wikiUcl ?? []) {
+    await pin(u.wikipediaTitle, u.pinId);
+  }
 }
 
 main().catch((e) => {

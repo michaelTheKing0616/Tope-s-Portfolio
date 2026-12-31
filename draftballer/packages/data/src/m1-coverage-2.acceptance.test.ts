@@ -93,6 +93,62 @@ describe("M1 coverage part 2 — snapshot extensions", () => {
     expect(findForbiddenTokens(payload)).toEqual([]);
   });
 
+  it("item 1 — team of season: 11 recognition rows per configured XI", () => {
+    const awards =
+      (
+        JSON.parse(
+          fs.readFileSync(path.join(root, "data/curated/m1-coverage-2.json"), "utf8"),
+        ) as { awardWikipediaPages?: Array<{ awardKind: string; leagueSeasonId?: string }> }
+      ).awardWikipediaPages?.filter((a) => a.awardKind === "team-of-season") ?? [];
+    const rec = bundle.recognitionRecords ?? [];
+    for (const a of awards) {
+      const n = rec.filter((r) => r.kind === "team-of-season" && r.seasonLabel === a.leagueSeasonId)
+        .length;
+      expect(n, a.leagueSeasonId).toBe(11);
+    }
+  });
+
+  it("item 2 — international squad rows: caps+club ≥95%, QID ≥90% per edition", () => {
+    const ids = new Set(m1c2?.wikipediaInternationalPages.map((p) => p.tournamentId));
+    for (const t of m1c2?.internationalTournaments ?? []) ids.add(t.tournamentId);
+    for (const tid of ids) {
+      const rows = bundle.internationalSquads.filter((s) => s.tournamentId === tid);
+      expect(rows.length).toBeGreaterThan(50);
+      const capsClub = rows.filter(
+        (r) => r.capsAtTournament != null && "clubAtTournament" in r && r.clubAtTournament,
+      ).length;
+      const qid = rows.filter((r) => "wikidataQid" in r && r.wikidataQid).length;
+      expect(capsClub / rows.length).toBeGreaterThanOrEqual(0.95);
+      expect(qid / rows.length).toBeGreaterThanOrEqual(0.9);
+    }
+  });
+
+  it("item 5 — league champion from final table (Leicester 2015-16)", () => {
+    const rec = bundle.recognitionRecords ?? [];
+    const champ = rec.find(
+      (r) =>
+        r.kind === "trophy" &&
+        r.clubSeasonId === "leicester-city-2015-16" &&
+        r.detail?.includes("League champion"),
+    );
+    expect(champ).toBeDefined();
+  });
+
+  it("item 6 — CL fixtures: ≥120 matches per M1 UCL edition (group-era seasons)", () => {
+    const fixtures = bundle.europeanClubFixtures ?? [];
+    const cfg = JSON.parse(
+      fs.readFileSync(path.join(root, "data/curated/m1-coverage-2.json"), "utf8"),
+    ) as {
+      uefaClubEditionByLeagueSeason: Record<string, string>;
+      leagueSeasonCompetitionEditions: Record<string, string>;
+    };
+    const editions = new Set(Object.values(cfg.uefaClubEditionByLeagueSeason));
+    for (const editionId of editions) {
+      const n = fixtures.filter((f) => f.competitionEditionId === editionId).length;
+      expect(n, editionId).toBeGreaterThanOrEqual(120);
+    }
+  });
+
   it("rating review set exists with ~300 entries", () => {
     const p = path.join(root, "data/curated/m1-rating-review-set.json");
     expect(fs.existsSync(p)).toBe(true);

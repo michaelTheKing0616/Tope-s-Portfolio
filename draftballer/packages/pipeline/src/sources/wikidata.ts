@@ -256,19 +256,22 @@ export async function fetchWikidataQidsForTitles(
   const map = new Map<string, string>();
   if (!titles.length) return map;
   const fixture = loadWikidataFixture();
+  let needLive = [...titles];
   if (fixture) {
     for (const t of titles) {
       const qid = titleToQidFromFixture(t, fixture);
       if (qid) map.set(t, qid);
     }
-    return map;
+    needLive = titles.filter((t) => !map.has(t));
+    if (!needLive.length) return map;
   }
   if (draftballerOffline()) {
+    if (fixture) return map;
     throw new Error("DRAFTBALLER_OFFLINE: Wikidata fixture bundle not loaded");
   }
   const chunkSize = 40;
-  for (let i = 0; i < titles.length; i += chunkSize) {
-    const chunk = titles.slice(i, i + chunkSize);
+  for (let i = 0; i < needLive.length; i += chunkSize) {
+    const chunk = needLive.slice(i, i + chunkSize);
     const api =
       wikiLanguage === "en"
         ? WIKIPEDIA_API
@@ -301,7 +304,7 @@ export async function fetchWikidataQidsForTitles(
       if (viaRedirect && map.get(viaRedirect)) map.set(requested, map.get(viaRedirect)!);
     }
   }
-  for (const t of titles) {
+  for (const t of needLive) {
     if (map.has(t)) continue;
     const underscored = t.replace(/ /g, "_");
     if (map.has(underscored)) map.set(t, map.get(underscored)!);

@@ -1,20 +1,9 @@
 {
   "schemaVersion": 1,
-  "internationalTournaments": [
-    {
-      "tournamentId": "world-cup-1998",
-      "displayName": "1998 FIFA World Cup",
-      "openfootballEdition": "1998",
-      "nationCodes": ["*"]
-    },
-    {
-      "tournamentId": "world-cup-2010",
-      "displayName": "2010 FIFA World Cup",
-      "openfootballEdition": "2010",
-      "nationCodes": ["*"]
-    }
-  ],
+  "internationalTournaments": [],
   "wikipediaInternationalPages": [
+    { "tournamentId": "world-cup-1998", "wikipediaTitle": "1998 FIFA World Cup squads" },
+    { "tournamentId": "world-cup-2010", "wikipediaTitle": "2010 FIFA World Cup squads" },
     { "tournamentId": "world-cup-2014", "wikipediaTitle": "2014 FIFA World Cup squads" },
     { "tournamentId": "world-cup-2018", "wikipediaTitle": "2018 FIFA World Cup squads" },
     { "tournamentId": "euro-2008", "wikipediaTitle": "UEFA Euro 2008 squads" },
@@ -136,6 +125,49 @@
       "wikipediaTitle": "2018–19 Serie A",
       "pinId": "it-serie-a-2018-19",
       "teamOfSeasonParse": { "style": "serie-a-league-page" }
+    }
+  ],
+  "uefaChampionsLeagueWikipediaPages": [
+    {
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
+      "wikipediaTitle": "1998–99 UEFA Champions League group stage",
+      "pinId": "ucl-1998-99-group"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
+      "wikipediaTitle": "1998–99 UEFA Champions League knockout stage",
+      "pinId": "ucl-1998-99-knockout"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
+      "wikipediaTitle": "2008–09 UEFA Champions League group stage",
+      "pinId": "ucl-2008-09-group"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
+      "wikipediaTitle": "2008–09 UEFA Champions League knockout stage",
+      "pinId": "ucl-2008-09-knockout"
+    }
+  ],
+  "openfootballChampionsLeagueFolders": [
+    {
+      "competitionEditionId": "uefa-champions-league-2014-15",
+      "seasonLabel": "2014–15",
+      "folder": "2014-15"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-2015-16",
+      "seasonLabel": "2015–16",
+      "folder": "2015-16"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-2018-19",
+      "seasonLabel": "2018–19",
+      "folder": "2018-19"
     }
   ]
 }

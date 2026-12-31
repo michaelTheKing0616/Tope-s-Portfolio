@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "finals": [
+    {
+      "competitionLabel": "FA Cup",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "wikipediaTitle": "1999 FA Cup final",
+      "pinId": "cup-fa-1999"
+    },
+    {
+      "competitionLabel": "Football League Cup",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "wikipediaTitle": "1999 Football League Cup final",
+      "pinId": "cup-efl-1999"
+    },
+    {
+      "competitionLabel": "UEFA Champions League",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "wikipediaTitle": "1999 UEFA Champions League final",
+      "pinId": "cup-ucl-1999"
+    },
+    {
+      "competitionLabel": "UEFA Cup",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "wikipediaTitle": "1999 UEFA Cup final",
+      "pinId": "cup-uefa-cup-1999"
+    },
+    {
+      "competitionLabel": "FA Cup",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "wikipediaTitle": "2009 FA Cup final",
+      "pinId": "cup-fa-2009"
+    },
+    {
+      "competitionLabel": "Football League Cup",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "wikipediaTitle": "2009 Football League Cup final",
+      "pinId": "cup-efl-2009"
+    },
+    {
+      "competitionLabel": "UEFA Champions League",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "wikipediaTitle": "2009 UEFA Champions League final",
+      "pinId": "cup-ucl-2009"
+    },
+    {
+      "competitionLabel": "UEFA Cup",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "wikipediaTitle": "2009 UEFA Cup final",
+      "pinId": "cup-uel-2009"
+    },
+    {
+      "competitionLabel": "FA Cup",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "wikipediaTitle": "2016 FA Cup final",
+      "pinId": "cup-fa-2016"
+    },
+    {
+      "competitionLabel": "Football League Cup",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "wikipediaTitle": "2016 Football League Cup final",
+      "pinId": "cup-efl-2016"
+    },
+    {
+      "competitionLabel": "UEFA Champions League",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "wikipediaTitle": "2016 UEFA Champions League final",
+      "pinId": "cup-ucl-2016"
+    },
+    {
+      "competitionLabel": "UEFA Europa League",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "wikipediaTitle": "2016 UEFA Europa League final",
+      "pinId": "cup-uel-2016"
+    },
+    {
+      "competitionLabel": "FA Cup",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "wikipediaTitle": "2019 FA Cup final",
+      "pinId": "cup-fa-2019"
+    },
+    {
+      "competitionLabel": "EFL Cup",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "wikipediaTitle": "2019 EFL Cup final",
+      "pinId": "cup-efl-2019"
+    },
+    {
+      "competitionLabel": "UEFA Champions League",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "wikipediaTitle": "2019 UEFA Champions League final",
+      "pinId": "cup-ucl-2019"
+    },
+    {
+      "competitionLabel": "UEFA Europa League",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "wikipediaTitle": "2019 UEFA Europa League final",
+      "pinId": "cup-uel-2019"
+    },
+    {
+      "competitionLabel": "Copa del Rey",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "wikipediaTitle": "2015 Copa del Rey final",
+      "pinId": "cup-copa-2015"
+    },
+    {
+      "competitionLabel": "UEFA Champions League",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "wikipediaTitle": "2015 UEFA Champions League final",
+      "pinId": "cup-ucl-2015"
+    },
+    {
+      "competitionLabel": "UEFA Europa League",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "wikipediaTitle": "2015 UEFA Europa League final",
+      "pinId": "cup-uel-2015"
+    },
+    {
+      "competitionLabel": "Coppa Italia",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "wikipediaTitle": "2019 Coppa Italia final",
+      "pinId": "cup-coppa-2019"
+    },
+    {
+      "competitionLabel": "UEFA Champions League",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "wikipediaTitle": "2019 UEFA Champions League final",
+      "pinId": "cup-ucl-2019-it"
+    },
+    {
+      "competitionLabel": "UEFA Europa League",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "wikipediaTitle": "2019 UEFA Europa League final",
+      "pinId": "cup-uel-2019-it"
+    }
+  ]
+}
