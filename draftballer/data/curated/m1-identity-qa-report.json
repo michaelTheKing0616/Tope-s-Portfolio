@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "v1-m1-coverage-1-2026-12-29",
+  "failuresBeforeFix": 2,
+  "fixedCount": 2,
+  "unresolvedCount": 0,
+  "fixed": [
+    {
+      "playerId": "p-alex-higgins",
+      "previousQid": "Q529328",
+      "newQid": "Q19282292",
+      "reason": "Ambiguous enwiki title Alex Higgins resolved to snooker player; corrected to Alex Higgins (footballer, born 1981).",
+      "via": "playerQidByPlayerId + titleToQid override"
+    },
+    {
+      "playerId": "p-defender-football",
+      "previousQid": "Q336286",
+      "action": "removed_spurious_squad_row",
+      "reason": "Squad stats row used Defender (football) position link as player; filtered via isPositionArticleTitle and aston-villa pin squad cache refresh."
+    }
+  ],
+  "unresolved": [],
+  "snapshotQidsPassingIdentityCheck": true,
+  "playerIdentityMetaByQidCount": 7409
+}

@@ -4506,18 +4506,18 @@
   },
   {
     "playerId": "p-alex-higgins",
-    "wikidataQid": "Q529328",
+    "wikidataQid": "Q19282292",
     "displayName": "Alex Higgins",
-    "birthDate": "1949-03-18",
+    "birthDate": "1981-07-22",
     "nationalities": [
-      "Northern Ireland"
+      "England"
     ],
     "positions": [
       "MF"
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikidata:Q529328"
+      "wikidata:Q19282292"
     ]
   },
   {
@@ -25334,21 +25334,6 @@
     "licence": "CC0",
     "sourceIds": [
       "wikidata:Q328911"
-    ]
-  },
-  {
-    "playerId": "p-defender-football",
-    "wikidataQid": "Q336286",
-    "displayName": "Defender (football)",
-    "nationalities": [
-      "Republic of Ireland"
-    ],
-    "positions": [
-      "DF"
-    ],
-    "licence": "CC0",
-    "sourceIds": [
-      "wikidata:Q336286"
     ]
   },
   {

@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { draftballerRoot } from "../config/paths.js";
+import type { PlayerIdentityMeta } from "@draftballer/domain";
 import type { WikidataIdentity } from "./wikidata.js";
 
 export type WikidataClubSpell = {
@@ -24,6 +25,8 @@ export type WikidataFixtureBundle = {
   clubSeasonQidByClubSeasonId?: Record<string, string>;
   clubSpellsByQid?: Record<string, WikidataClubSpell[]>;
   birthDateByWikipediaTitle?: Record<string, string>;
+  playerIdentityMetaByQid?: Record<string, PlayerIdentityMeta>;
+  playerQidByPlayerId?: Record<string, string>;
 };
 
 let cached: WikidataFixtureBundle | undefined;

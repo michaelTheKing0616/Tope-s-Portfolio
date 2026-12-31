@@ -131,6 +131,12 @@ function loadBirthDateByWikipediaTitle(): Map<string, string> {
   return new Map(Object.entries(fixture.birthDateByWikipediaTitle));
 }
 
+function playerQidOverrideByPlayerId(): Map<string, string> {
+  const fixture = loadWikidataFixture();
+  if (!fixture?.playerQidByPlayerId) return new Map();
+  return new Map(Object.entries(fixture.playerQidByPlayerId));
+}
+
 function extractClubSquadRows(
   clubSeasonId: string,
   html: string,
@@ -814,7 +820,10 @@ export async function runPipeline(options?: {
   const titleToQid = draftballerOffline()
     ? fixtureTitleToQidMap([...new Set(wikiTitlesForQid)])
     : await fetchWikidataQidsForTitles([...new Set(wikiTitlesForQid)]);
-  const qids = [...new Set([...titleToQid.values()])];
+  const qidByPlayerIdOverride = playerQidOverrideByPlayerId();
+  const qids = [
+    ...new Set([...titleToQid.values(), ...qidByPlayerIdOverride.values()]),
+  ];
   const wikidataMap = await fetchIdentitiesForQids(qids);
 
   const fixtureTitleMap = allFixtureTitleToQid();
@@ -872,7 +881,9 @@ export async function runPipeline(options?: {
   for (const m of clubMembers) {
     if (seenPlayers.has(m.playerId)) continue;
     seenPlayers.add(m.playerId);
-    const qid = titleToQid.get(m.wikipediaPlayerTitle ?? m.displayName);
+    const qid =
+      qidByPlayerIdOverride.get(m.playerId) ??
+      titleToQid.get(m.wikipediaPlayerTitle ?? m.displayName);
     const wd = qid ? wikidataMap.get(qid) : undefined;
     playersCc0.push({
       playerId: m.playerId,

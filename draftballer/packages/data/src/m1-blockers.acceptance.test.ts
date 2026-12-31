@@ -10,6 +10,10 @@ import {
   walkCitedFields,
 } from "@draftballer/domain";
 import { loadSnapshotFromDir } from "./index.js";
+import {
+  loadPlayerIdentityMetaByQid,
+  validateSnapshotPlayerQids,
+} from "./m1-player-qid-identity.js";
 import { getEraProfileForCompetitionEdition } from "@draftballer/era";
 
 const root = process.env.DRAFTBALLER_ROOT ?? path.resolve(import.meta.dirname, "../../..");
@@ -109,6 +113,26 @@ describe("M1 coverage blockers 1–4 (pre-ratings)", () => {
     expect(withQid / playerIds.size).toBeGreaterThanOrEqual(0.95);
     const report = path.join(root, "data/curated/m1-qid-unresolved.json");
     expect(fs.existsSync(report)).toBe(true);
+  });
+
+  it("identity QA — every linked Wikidata QID is a footballer aged 15–45 at season start", () => {
+    const bundle = loadSnapshotFromDir(path.join(root, "data/snapshots", snapId));
+    const metaByQid = loadPlayerIdentityMetaByQid(root) ?? {};
+    const fixturePath = path.join(root, "data/fixtures/wikidata/pipeline-build.json");
+    const fixture = JSON.parse(fs.readFileSync(fixturePath, "utf8")) as {
+      clubSeasonQidByClubSeasonId?: Record<string, string>;
+    };
+    const leagueIds = new Set(Object.keys(m1c2.leagueSeasonCompetitionEditions));
+    const failures = validateSnapshotPlayerQids(
+      bundle.playersCc0,
+      bundle.clubSeasonMembersCcBySa,
+      bundle.clubSeasonCatalogue,
+      leagueIds,
+      metaByQid,
+      fixture.clubSeasonQidByClubSeasonId,
+    );
+    expect(failures).toEqual([]);
+    expect(Object.keys(metaByQid).length).toBeGreaterThan(3000);
   });
 
   it("blocker 4 — UCL fixtures deduped; GPG 2.3–3.4 per edition", () => {

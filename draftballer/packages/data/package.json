@@ -15,10 +15,10 @@
     "build": "tsc -b"
   },
   "dependencies": {
+    "@draftballer/domain": "*",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@draftballer/domain": "*",
     "@draftballer/era": "*"
   }
 }

@@ -38,3 +38,17 @@ export {
   valueMatchesExcerpt,
   walkCitedFields,
 } from "./rules-citation-verify.js";
+export { booleanValueMatchesExcerpt } from "./rules-boolean-citation.js";
+export {
+  WD_ASSOCIATION_FOOTBALL_CLUB,
+  WD_ASSOCIATION_FOOTBALL_PLAYER,
+  WD_NATIONAL_ASSOCIATION_FOOTBALL_TEAM,
+  ageAtSeasonStart,
+  isFootballerFromIdentityMeta,
+  seasonStartDateIso,
+  seasonStartYearFromLabel,
+  validatePlayerQidIdentity,
+  type PlayerIdentityMeta,
+  type PlayerQidIdentityContext,
+  type PlayerQidIdentityIssueCode,
+} from "./wikidata-player-identity-qa.js";

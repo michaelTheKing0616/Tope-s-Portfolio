@@ -1,4 +1,5 @@
 import type { CitedValue } from "./cited-rules.js";
+import { booleanValueMatchesExcerpt } from "./rules-boolean-citation.js";
 
 export function normalizeRulesPlainText(htmlOrText: string): string {
   return htmlOrText
@@ -108,8 +109,7 @@ export function valueMatchesExcerpt(
   }
 
   if (typeof value === "boolean") {
-    if (value) return e.length >= 8;
-    return e.includes("no ") || e.includes("false") || e.length >= 8;
+    return booleanValueMatchesExcerpt(fieldPath, value, excerpt);
   }
 
   if (typeof value === "number") {

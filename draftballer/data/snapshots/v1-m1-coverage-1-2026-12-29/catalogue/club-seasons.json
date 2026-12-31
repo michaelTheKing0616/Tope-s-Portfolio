@@ -279,7 +279,7 @@
     "inInitialCuratedPool": false,
     "leagueSeasonId": "eng-premier-league-2008-09",
     "schochasticsIdent": "Aston Villa (England)",
-    "squadCount": 26,
+    "squadCount": 25,
     "completeness": {
       "squad": "complete",
       "playingTime": "complete",
@@ -288,10 +288,10 @@
     },
     "coverage": {
       "eligible": true,
-      "appearanceCoverageRate": 0.9545454545454546,
-      "playersWithPlayingTime": 21,
-      "playersInDenominator": 22,
-      "playersInSquad": 26,
+      "appearanceCoverageRate": 0.9523809523809523,
+      "playersWithPlayingTime": 20,
+      "playersInDenominator": 21,
+      "playersInSquad": 25,
       "leagueResultsJoined": true
     },
     "notes": "statsIncomplete 1→1 after caps (league Pld 38)"

@@ -7424,27 +7424,6 @@
     "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Aston_Villa_F.C._season"
   },
   {
-    "playerId": "p-defender-football",
-    "clubSeasonId": "aston-villa-2008-09",
-    "displayName": "Defender (football)",
-    "shirtNumber": 29,
-    "positions": [
-      "DF"
-    ],
-    "nationality": "Republic of Ireland",
-    "appearances": 1,
-    "goals": 0,
-    "allCompetitionAppearances": 1,
-    "allCompetitionGoals": 0,
-    "starts": 0,
-    "statsIncomplete": false,
-    "licence": "CC-BY-SA-4.0",
-    "wikipediaPlayerTitle": "Defender (football)",
-    "wikipediaSeasonPageTitle": "2008–09 Aston Villa F.C. season",
-    "wikipediaRevisionId": 1388244852,
-    "wikipediaPageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Aston_Villa_F.C._season"
-  },
-  {
     "playerId": "p-emile-heskey",
     "clubSeasonId": "aston-villa-2008-09",
     "displayName": "Emile Heskey",
@@ -73346,7 +73325,8 @@
     "positions": [
       "MF"
     ],
-    "nationality": "Northern Ireland",
+    "nationality": "England",
+    "ageAtSeasonStart": 17,
     "appearances": 0,
     "goals": 0,
     "statsIncomplete": false,

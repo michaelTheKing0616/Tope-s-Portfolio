@@ -448,6 +448,19 @@ const POSITION_ARTICLE_TITLES = new Set([
   "wing half",
 ]);
 
+function normalizePositionArticleTitle(title: string): string {
+  return title
+    .trim()
+    .toLowerCase()
+    .replace(/\s*\(football\)\s*$/i, "")
+    .replace(/\s*\(association football\)\s*$/i, "");
+}
+
+function isPositionArticleTitle(title: string): boolean {
+  const base = normalizePositionArticleTitle(title);
+  return POSITION_ARTICLE_TITLES.has(base);
+}
+
 const COMPETITION_ARTICLE_TITLES = new Set([
   "serie a",
   "coppa italia",
@@ -481,7 +494,9 @@ function isOrganizationSquadRow(displayName: string, wikipediaPlayerTitle?: stri
     return true;
   }
   if (COMPETITION_ARTICLE_TITLES.has(d) || (t && COMPETITION_ARTICLE_TITLES.has(t))) return true;
-  if (POSITION_ARTICLE_TITLES.has(d) || (t && POSITION_ARTICLE_TITLES.has(t))) return true;
+  if (isPositionArticleTitle(displayName) || (wikipediaPlayerTitle && isPositionArticleTitle(wikipediaPlayerTitle))) {
+    return true;
+  }
   if (/\(association football\)/i.test(displayName)) return true;
   if (wikipediaPlayerTitle && /\(association football\)/i.test(wikipediaPlayerTitle)) return true;
   if (isLikelyClubArticleTitle(displayName)) return true;

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "snapshotId": "v1-m1-coverage-1-2026-12-29",
-  "builtAt": "2026-12-31T11:59:40.012Z",
-  "pipelineGitSha": "86ea0696139eec002705d5c66656518e50ae8b24",
+  "builtAt": "2026-12-31T12:44:48.586Z",
+  "pipelineGitSha": "7d198e3a0f3a03c72676ca13b42f6ae1f479e14c",
   "curatedPoolId": "well-known-v1",
   "sources": [
     {
@@ -52,8 +52,8 @@
     "eafc26"
   ],
   "rowCounts": {
-    "playersCc0": 6797,
-    "clubSeasonMembersCcBySa": 4308,
+    "playersCc0": 6796,
+    "clubSeasonMembersCcBySa": 4307,
     "clubSeasonCatalogue": 127,
     "leagueSeasonCatalogue": 6,
     "internationalSquads": 5283,
@@ -63,7 +63,7 @@
     "clubNationalityNullAfterWikidata": 0,
     "clubMembersMissingWikidataQid": 0,
     "recognitionRecords": 11471,
-    "playerMoves": 508,
+    "playerMoves": 516,
     "europeanClubFixtures": 1439,
     "internationalTournamentResults": 2
   },
