@@ -30,6 +30,15 @@ const BANNED = [
   "engine ovr",
   "stats engine",
   "formula rating",
+  "snapshot",
+  "this card",
+  "sits at the bottom of the squad",
+  "tiny opening cameo",
+  "rating rests",
+  "without inflating",
+  "below the backup band",
+  "debut with no further senior minutes",
+  "almost no role",
 ];
 
 function readJson(file) {
