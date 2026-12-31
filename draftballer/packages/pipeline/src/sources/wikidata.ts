@@ -80,7 +80,12 @@ async function runSparql(query: string): Promise<SparqlBindings["results"]["bind
 
 function getHintsStore(row: WikidataIdentity & { _ukHints?: UkNationalityHints }): UkNationalityHints {
   if (!row._ukHints) {
-    row._ukHints = { sportCountries: [], nationalTeamLabels: [], birthCountryLabels: [] };
+    row._ukHints = {
+      sportCountries: [],
+      nationalTeamLabels: [],
+      birthCountryLabels: [],
+      birthPlaceLabels: [],
+    };
   }
   return row._ukHints;
 }
@@ -94,6 +99,7 @@ function applyUkFootballNationalityResolution(row: WikidataIdentity & { _ukHints
     sportCountries: [],
     nationalTeamLabels: [],
     birthCountryLabels: [],
+    birthPlaceLabels: [],
   };
   const resolved = resolveUkFootballNationality(hints);
   const kept = row.nationalities.filter(
@@ -118,6 +124,10 @@ function mergeBindingIntoIdentity(
   }
   if (b.birthCountryLabel?.value && !hints.birthCountryLabels.includes(b.birthCountryLabel.value)) {
     hints.birthCountryLabels.push(b.birthCountryLabel.value);
+  }
+  const birthPlaceLabel = b.birthPlaceLabel?.value;
+  if (birthPlaceLabel && !hints.birthPlaceLabels.includes(birthPlaceLabel)) {
+    hints.birthPlaceLabels.push(birthPlaceLabel);
   }
   for (const countryVal of [sportLabel, citizenLabel]) {
     if (countryVal && !row.nationalities.includes(countryVal)) {
@@ -148,7 +158,7 @@ export async function fetchIdentitiesForQidsFromLive(
     const chunk = unique.slice(i, i + chunkSize);
     const values = chunk.map((q) => `wd:${q}`).join(" ");
     const query = `
-SELECT ?player ?playerLabel ?birth ?countrySport ?countrySportLabel ?citizenship ?citizenshipLabel ?teamLabel ?birthCountryLabel WHERE {
+SELECT ?player ?playerLabel ?birth ?countrySport ?countrySportLabel ?citizenship ?citizenshipLabel ?teamLabel ?birthCountryLabel ?birthPlaceLabel WHERE {
   VALUES ?player { ${values} }
   OPTIONAL { ?player rdfs:label ?playerLabel. FILTER(LANG(?playerLabel) = "en") }
   OPTIONAL { ?player wdt:P569 ?birth. }
@@ -168,9 +178,12 @@ SELECT ?player ?playerLabel ?birth ?countrySport ?countrySportLabel ?citizenship
   }
   OPTIONAL {
     ?player wdt:P19 ?birthPlace.
-    ?birthPlace wdt:P17 ?birthCountry.
-    ?birthCountry rdfs:label ?birthCountryLabel.
-    FILTER(LANG(?birthCountryLabel) = "en")
+    OPTIONAL { ?birthPlace rdfs:label ?birthPlaceLabel. FILTER(LANG(?birthPlaceLabel) = "en") }
+    OPTIONAL {
+      ?birthPlace wdt:P17 ?birthCountry.
+      ?birthCountry rdfs:label ?birthCountryLabel.
+      FILTER(LANG(?birthCountryLabel) = "en")
+    }
   }
 }`;
     const bindings = await runSparql(query);

@@ -4,155 +4,53 @@
   "edition": "2016",
   "citedFields": {
     "teams": {
-      "value": 20,
+      "value": 24,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "teams=20"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 3,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "euro-2016",
-          "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-          "revisionId": 1383845064,
-          "excerpt": "win points=3"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "euro-2016",
-          "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-          "revisionId": 1383845064,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "euro-2016",
-          "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-          "revisionId": 1383845064,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "golden goal mention"
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "24"
       }
     },
     "bestThirdPlacedQualifiers": {
-      "value": 0,
+      "value": 4,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "best third placed"
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "[ 60 ] Group winners, runners-up, and the best four third-placed teams advanced to the Round of 16 ."
       }
     },
     "extraTimeInKnockout": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "knockout extra time assumed for cups"
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "Portugal won the tournament for the first time, following a 1–0 victory after extra time over the host team, France , in the final played at the Stade de France ."
       }
     },
     "penalties": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "penalty shoot-out for cups"
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "In that case, their ranking was determined by a penalty shoot-out ."
       }
     },
     "format": {
-      "value": "double_round_robin",
+      "value": "group_stage_plus_knockout",
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "league double round-robin"
-      }
-    },
-    "matchdays": {
-      "value": 38,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "euro-2016",
-        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
-        "revisionId": 1383845064,
-        "excerpt": "matchdays"
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "[ 6 ] Under the new format, the finalists contested a group stage consisting of six groups of four teams, followed by a knockout stage including three rounds and the final."
       }
     }
   }

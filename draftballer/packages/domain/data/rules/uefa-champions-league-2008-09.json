@@ -4,135 +4,45 @@
   "edition": "2008–09",
   "citedFields": {
     "teams": {
-      "value": 3,
+      "value": 32,
       "citation": {
         "sourceType": "wikipedia",
         "pinId": "ucl-2008-09-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
         "revisionId": 1388590266,
-        "excerpt": "3 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 8,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "groups"
+        "excerpt": "Competition proper: 32"
       }
     },
     "points": {
       "win": {
-        "value": 2,
+        "value": 3,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "ucl-2008-09-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-          "revisionId": 1388590266,
-          "excerpt": "win points=2"
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
         }
       },
       "draw": {
         "value": 1,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "ucl-2008-09-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-          "revisionId": 1388590266,
-          "excerpt": "draw points=1"
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
         }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "ucl-2008-09-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-          "revisionId": 1388590266,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "substitutions=3"
       }
     },
     "awayGoalsRule": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "best third placed"
-      }
-    },
-    "extraTimeInKnockout": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "knockout extra time assumed for cups"
-      }
-    },
-    "penalties": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
-        "revisionId": 1388590266,
-        "excerpt": "penalty shoot-out for cups"
+        "pinId": "ucl-2008-09-knockout",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_knockout_phase",
+        "revisionId": 1389434334,
+        "excerpt": "[ 19 ] Porto and Atlético Madrid played out a 0–0 draw at the Estádio do Dragão in Portugal , but Porto went through on the away goals rule, having scored twice in a 2–2 draw in Spain ."
       }
     },
     "format": {
@@ -142,7 +52,7 @@
         "pinId": "ucl-2008-09-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
         "revisionId": 1388590266,
-        "excerpt": "group stage plus knockout"
+        "excerpt": "In addition, both UEFA Cup finalists, Werder Bremen and Shakhtar Donetsk featured in the Champions League group stage."
       }
     }
   }

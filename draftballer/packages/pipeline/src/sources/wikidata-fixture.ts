@@ -23,6 +23,7 @@ export type WikidataFixtureBundle = {
   >;
   clubSeasonQidByClubSeasonId?: Record<string, string>;
   clubSpellsByQid?: Record<string, WikidataClubSpell[]>;
+  birthDateByWikipediaTitle?: Record<string, string>;
 };
 
 let cached: WikidataFixtureBundle | undefined;

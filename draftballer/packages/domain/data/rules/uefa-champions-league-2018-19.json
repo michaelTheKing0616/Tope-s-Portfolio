@@ -4,33 +4,13 @@
   "edition": "2018–19",
   "citedFields": {
     "teams": {
-      "value": 3,
+      "value": 32,
       "citation": {
         "sourceType": "wikipedia",
         "pinId": "ucl-2018-19-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
         "revisionId": 1390268721,
-        "excerpt": "3 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-        "revisionId": 1390268721,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 8,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-        "revisionId": 1390268721,
-        "excerpt": "groups"
+        "excerpt": "Competition proper: 32"
       }
     },
     "points": {
@@ -38,51 +18,31 @@
         "value": 3,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "ucl-2018-19-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-          "revisionId": 1390268721,
-          "excerpt": "win points=3"
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
         }
       },
       "draw": {
         "value": 1,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "ucl-2018-19-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-          "revisionId": 1390268721,
-          "excerpt": "draw points=1"
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
         }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "ucl-2018-19-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-          "revisionId": 1390268721,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-        "revisionId": 1390268721,
-        "excerpt": "substitutions=3"
       }
     },
     "awayGoalsRule": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "ucl-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-        "revisionId": 1390268721,
-        "excerpt": "away goals rule mentioned"
+        "pinId": "ucl-2018-19-knockout",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_knockout_phase",
+        "revisionId": 1390240600,
+        "excerpt": "If the aggregate score was level, the away goals rule was applied, i.e."
       }
     },
     "var": {
@@ -92,47 +52,7 @@
         "pinId": "ucl-2018-19-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
         "revisionId": 1390268721,
-        "excerpt": "VAR mentioned"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-        "revisionId": 1390268721,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-        "revisionId": 1390268721,
-        "excerpt": "best third placed"
-      }
-    },
-    "extraTimeInKnockout": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-        "revisionId": 1390268721,
-        "excerpt": "knockout extra time assumed for cups"
-      }
-    },
-    "penalties": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
-        "revisionId": 1390268721,
-        "excerpt": "penalty shoot-out for cups"
+        "excerpt": "For the first time, the video assistant referee (VAR) system was used in the competition from the round of 16 onward."
       }
     },
     "format": {
@@ -142,7 +62,7 @@
         "pinId": "ucl-2018-19-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
         "revisionId": 1390268721,
-        "excerpt": "group stage plus knockout"
+        "excerpt": "Since Liverpool had already qualified for the 2019–20 UEFA Champions League group stage through their league position, the reserved berth for the Champions League winners was given to Red Bull Salzburg , the champions of the 2018–19 Austrian Bundesliga , the 11th-ranked associati"
       }
     }
   }

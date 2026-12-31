@@ -57,15 +57,25 @@ if (ofCfg?.length) {
   }
 }
 
-for (const row of (
-  cfg as {
-    uefaChampionsLeagueWikipediaPages?: Array<{
-      pinId: string;
-      competitionEditionId: string;
-      seasonLabel: string;
-    }>;
+const wikiUclPages =
+  (
+    cfg as {
+      uefaChampionsLeagueWikipediaPages?: Array<{
+        pinId: string;
+        competitionEditionId: string;
+        seasonLabel: string;
+      }>;
+    }
+  ).uefaChampionsLeagueWikipediaPages ?? [];
+const uclEditionsWithGroupPin = new Set(
+  wikiUclPages.filter((p) => p.pinId.includes("-group")).map((p) => p.competitionEditionId),
+);
+
+for (const row of wikiUclPages) {
+  if (row.pinId.includes("-season") && uclEditionsWithGroupPin.has(row.competitionEditionId)) {
+    console.log("wikipedia-skip-season-group-present", row.pinId);
+    continue;
   }
-).uefaChampionsLeagueWikipediaPages ?? []) {
   if (openfootballEditionIds.has(row.competitionEditionId)) {
     console.log("wikipedia-skip-openfootball", row.pinId);
     continue;
@@ -119,7 +129,67 @@ for (const row of (
   console.log("wikipedia-uel", row.pinId, fixtures.length);
 }
 
+function normClub(ident: string | undefined): string {
+  return (ident ?? "").trim().toLowerCase().replace(/\s+/g, "-");
+}
+
+function dedupeKey(f: Record<string, unknown>): string {
+  const edition = String(f.competitionEditionId ?? "");
+  const home = normClub(f.homeClubIdent as string | undefined);
+  const away = normClub(f.awayClubIdent as string | undefined);
+  const date = String(f.date ?? "").trim();
+  if (date) return `${edition}|${date}|${home}|${away}`;
+  const hg = f.homeGoals ?? "?";
+  const ag = f.awayGoals ?? "?";
+  return `${edition}|nodate|${home}|${away}|${hg}-${ag}`;
+}
+
+/** Collapse nodate duplicates: keep one row per home/away per edition when date missing. */
+function collapseUndatedDupes(fixtures: Record<string, unknown>[]): Record<string, unknown>[] {
+  const byPair = new Map<string, Record<string, unknown>>();
+  const out: Record<string, unknown>[] = [];
+  for (const f of fixtures) {
+    const edition = String(f.competitionEditionId ?? "");
+    const home = normClub(f.homeClubIdent as string | undefined);
+    const away = normClub(f.awayClubIdent as string | undefined);
+  const date = String(f.date ?? "").trim();
+    if (date) {
+      out.push(f);
+      continue;
+    }
+    const pair = `${edition}|${home}|${away}`;
+    const prev = byPair.get(pair);
+    if (!prev || sourceRank(f) < sourceRank(prev)) byPair.set(pair, f);
+  }
+  return [...out, ...byPair.values()];
+}
+
+/** Prefer openfootball rows (have inferredFrom openfootball) over wikipedia when duplicate. */
+function sourceRank(f: Record<string, unknown>): number {
+  const src = String((f.source as { sourceId?: string } | undefined)?.sourceId ?? "");
+  if (src.includes("openfootball")) return 0;
+  if (src.includes("wikipedia")) return 1;
+  return 2;
+}
+
+const byKey = new Map<string, Record<string, unknown>>();
+for (const f of all) {
+  const key = dedupeKey(f);
+  const prev = byKey.get(key);
+  if (!prev || sourceRank(f) < sourceRank(prev)) byKey.set(key, f);
+}
+let deduped = [...byKey.values()];
+deduped = collapseUndatedDupes(deduped);
+deduped = deduped.filter((f) => {
+  const h = f.homeGoals as number | undefined;
+  const a = f.awayGoals as number | undefined;
+  if (h == null || a == null) return false;
+  if (h < 0 || a < 0 || h > 6 || a > 6) return false;
+  return true;
+});
+console.log("deduped", all.length, "→", deduped.length);
+
 const dest = path.join(root, "data/fixtures/european-club/m1-scope.json");
 fs.mkdirSync(path.dirname(dest), { recursive: true });
-fs.writeFileSync(dest, `${JSON.stringify({ schemaVersion: 1, fixtures: all }, null, 2)}\n`);
-console.log("Wrote", all.length, "fixtures to", dest);
+fs.writeFileSync(dest, `${JSON.stringify({ schemaVersion: 1, fixtures: deduped }, null, 2)}\n`);
+console.log("Wrote", deduped.length, "fixtures to", dest);

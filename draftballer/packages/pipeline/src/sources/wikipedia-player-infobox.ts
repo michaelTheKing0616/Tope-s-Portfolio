@@ -1,5 +1,24 @@
 import * as cheerio from "cheerio";
 
+/** Parse birth date from footballer infobox (Born / Date of birth row). */
+export function extractBirthDateFromPlayerInfobox(html: string): string | undefined {
+  const $ = cheerio.load(html);
+  let born = "";
+  $("table.infobox tr").each((_, tr) => {
+    const th = $(tr).find("th").first().text().replace(/\s+/g, " ").trim();
+    if (!/^(born|date of birth)$/i.test(th)) return;
+    born = $(tr).find("td").first().text().replace(/\s+/g, " ").trim();
+  });
+  if (!born) return undefined;
+  const years = born.match(/\b(19|20)\d{2}\b/g);
+  if (years?.length) {
+    const m = born.match(/(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/);
+    if (m) return `${m[3]}-${m[2]}-${m[1]}`;
+    return years[0];
+  }
+  return undefined;
+}
+
 export type SeniorInternationalFromInfobox = {
   caps?: number;
   goals?: number;

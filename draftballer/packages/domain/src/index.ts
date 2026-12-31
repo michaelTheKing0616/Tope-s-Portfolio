@@ -32,3 +32,9 @@ export {
   type CitedValue,
   type RulesFieldCitation,
 } from "./cited-rules.js";
+export {
+  excerptAppearsInHtml,
+  normalizeRulesPlainText,
+  valueMatchesExcerpt,
+  walkCitedFields,
+} from "./rules-citation-verify.js";

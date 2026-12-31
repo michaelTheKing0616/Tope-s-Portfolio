@@ -4,155 +4,43 @@
   "edition": "2014",
   "citedFields": {
     "teams": {
-      "value": 26,
+      "value": 32,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "026 Team"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 3,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-2014",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-          "revisionId": 1386692994,
-          "excerpt": "win points=3"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-2014",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-          "revisionId": 1386692994,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-2014",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-          "revisionId": 1386692994,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "best third placed"
+        "pinId": "rules-world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+        "revisionId": 1394071062,
+        "excerpt": "32 (from 5 confederations)"
       }
     },
     "extraTimeInKnockout": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "knockout extra time assumed for cups"
+        "pinId": "rules-world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+        "revisionId": 1394071062,
+        "excerpt": "[ 8 ] In the final , Germany defeated Argentina 1–0 after extra time following a half-volley goal by Mario Götze in the 113th minute of the final [ 9 ] to win the tournament and secure the country's fourth world title, the first after German reunification in 1990, when as West Ge"
       }
     },
     "penalties": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "penalty shoot-out for cups"
+        "pinId": "rules-world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+        "revisionId": 1394071062,
+        "excerpt": "If the teams were still tied, a penalty shoot-out was held to determine a winner."
       }
     },
     "format": {
-      "value": "double_round_robin",
+      "value": "group_stage_plus_knockout",
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "league double round-robin"
-      }
-    },
-    "matchdays": {
-      "value": 50,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2014",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
-        "revisionId": 1386692994,
-        "excerpt": "matchdays"
+        "pinId": "rules-world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+        "revisionId": 1394071062,
+        "excerpt": "[ 7 ] Spain , the defending champions, were eliminated at the group stage."
       }
     }
   }

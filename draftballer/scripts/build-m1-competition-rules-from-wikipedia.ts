@@ -15,10 +15,12 @@ const m1c2 = JSON.parse(
   leagueSeasonCompetitionEditions: Record<string, string>;
   uefaClubEditionByLeagueSeason: Record<string, string>;
   uefaEuropaEditionByLeagueSeason: Record<string, string>;
-  uefaChampionsLeagueWikipediaPages?: Array<{ competitionEditionId: string; pinId: string }>;
-  uefaEuropaLeagueWikipediaPages?: Array<{ competitionEditionId: string; pinId: string }>;
   wikipediaInternationalPages: Array<{ tournamentId: string }>;
 };
+
+const pinMap = JSON.parse(
+  fs.readFileSync(path.join(root, "data/curated/m1-competition-rules-pin-map.json"), "utf8"),
+) as { editionRulesPinId: Record<string, string> };
 
 type EditionRow = {
   id: string;
@@ -38,49 +40,41 @@ const m1EditionIds = new Set<string>([
   ...m1c2.wikipediaInternationalPages.map((p) => p.tournamentId),
 ]);
 
-function pinForEdition(editionId: string): { pinId: string; kind: "league" | "ucl" | "uel" | "intl" } | undefined {
-  if (fs.existsSync(path.join(root, "data/pins/wikipedia-parse", `${editionId}.json`))) {
-    return { pinId: editionId, kind: "league" };
+function kindForEdition(editionId: string): "league" | "ucl" | "uel" | "intl" {
+  if (editionId.startsWith("uefa-champions-league")) return "ucl";
+  if (editionId.startsWith("uefa-europa") || editionId.startsWith("uefa-cup")) return "uel";
+  if (
+    editionId.startsWith("world-cup-") ||
+    editionId.startsWith("euro-") ||
+    editionId.startsWith("copa-") ||
+    editionId.startsWith("afcon-") ||
+    editionId.startsWith("gold-cup-")
+  ) {
+    return "intl";
   }
-  const uclPins = m1c2.uefaChampionsLeagueWikipediaPages?.filter(
-    (p) => p.competitionEditionId === editionId,
-  );
-  const uclSeason = uclPins?.find((p) => p.pinId.includes("-season"));
-  if (uclSeason) return { pinId: uclSeason.pinId, kind: "ucl" };
-  if (uclPins?.[0]) return { pinId: uclPins[0].pinId, kind: "ucl" };
-  const uel = m1c2.uefaEuropaLeagueWikipediaPages?.find((p) => p.competitionEditionId === editionId);
-  if (uel) return { pinId: uel.pinId, kind: "uel" };
-  if (fs.existsSync(path.join(root, "data/pins/wikipedia-parse", `${editionId}.json`))) {
-    return { pinId: editionId, kind: "intl" };
-  }
-  const intlPin = path.join(root, "data/pins/wikipedia-parse", `${editionId}.json`);
-  if (fs.existsSync(intlPin)) return { pinId: editionId, kind: "intl" };
-  if (editionId.startsWith("world-cup-") || editionId.startsWith("euro-")) {
-    return { pinId: editionId, kind: "intl" };
-  }
-  return undefined;
+  return "league";
 }
 
-function competitionKeyFor(edition: EditionRow): string {
-  return edition.competitionKey;
+function pinForEdition(editionId: string): { pinId: string; kind: "league" | "ucl" | "uel" | "intl" } {
+  const mapped = pinMap.editionRulesPinId[editionId];
+  const pinId = mapped ?? editionId;
+  return { pinId, kind: kindForEdition(editionId) };
 }
 
 let written = 0;
 for (const edition of editions) {
   if (!m1EditionIds.has(edition.id)) continue;
   const pinMeta = pinForEdition(edition.id);
-  if (!pinMeta) {
-    console.warn("no pin for", edition.id);
-    continue;
-  }
   const pin = readPinnedWikipediaParse(pinMeta.pinId);
   if (!pin) {
-    console.warn("missing pin file", pinMeta.pinId);
+    console.warn("missing pin file", pinMeta.pinId, "for", edition.id);
     continue;
   }
   const seasonLabel =
     edition.seasonLabel ??
-    edition.id.replace(/^(uefa-champions-league|uefa-europa-league|uefa-cup|eng-premier-league)-/, "").replace(/-/g, "–");
+    edition.id
+      .replace(/^(uefa-champions-league|uefa-europa-league|uefa-cup|eng-premier-league)-/, "")
+      .replace(/-/g, "–");
   const extracted = extractCitedCompetitionRulesFromWikipedia(
     pin.html,
     {
@@ -89,7 +83,8 @@ for (const edition of editions) {
       revisionId: pin.meta.revisionId,
     },
     {
-      competitionKey: competitionKeyFor(edition),
+      competitionKey: edition.competitionKey,
+      editionId: edition.id,
       editionLabel: seasonLabel,
       kind: pinMeta.kind,
     },

@@ -661,6 +661,7 @@ function buildInitialMultiCompHeaderIdxs(
   posIdx: number;
   natIdx: number;
   ageIdx: number;
+  dobIdx: number;
   appsIdx: number;
   goalsIdx: number;
   legacyIconGoalsCol: boolean;
@@ -690,6 +691,7 @@ function buildInitialMultiCompHeaderIdxs(
     posIdx,
     natIdx,
     ageIdx: -1,
+    dobIdx: -1,
     appsIdx: -1,
     goalsIdx: -1,
     legacyIconGoalsCol: false,
@@ -726,6 +728,7 @@ function parseSquadTable(
     posIdx: number;
     natIdx: number;
     ageIdx: number;
+    dobIdx: number;
     appsIdx: number;
     goalsIdx: number;
     legacyIconGoalsCol: boolean;
@@ -750,6 +753,7 @@ function parseSquadTable(
         posIdx: headerIndex(headers, "pos"),
         natIdx: headerIndex(headers, "nat"),
         ageIdx: headerIndex(headers, "age"),
+        dobIdx: headerIndex(headers, "date of birth", "d.o.b", "born"),
         appsIdx: multiCompStats ? -1 : appsIdx,
         goalsIdx: multiCompStats ? -1 : goalsIdx,
         legacyIconGoalsCol:
@@ -886,6 +890,10 @@ function parseSquadTable(
   const shirtNumber =
     headerIdxs.noIdx >= 0 ? parseIntLoose($(cells[headerIdxs.noIdx]).text()) : undefined;
   const age = headerIdxs.ageIdx >= 0 ? parseIntLoose($(cells[headerIdxs.ageIdx]).text()) : undefined;
+  const birthDate =
+    headerIdxs.dobIdx >= 0
+      ? $(cells[headerIdxs.dobIdx]).text().replace(/\s+/g, " ").trim() || undefined
+      : undefined;
 
   const domesticLeagueStat = competitionStats?.find(
     (c) =>
@@ -919,6 +927,7 @@ function parseSquadTable(
     positions,
     nationality: nationality?.replace(/\[[\d]+\]/g, "").trim() || undefined,
     age,
+    birthDate,
     appearances,
     substituteAppearances,
     goals,

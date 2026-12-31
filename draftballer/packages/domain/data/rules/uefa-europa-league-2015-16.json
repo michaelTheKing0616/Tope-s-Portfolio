@@ -4,135 +4,13 @@
   "edition": "2015–16",
   "citedFields": {
     "teams": {
-      "value": 3,
+      "value": 48,
       "citation": {
         "sourceType": "wikipedia",
         "pinId": "uel-2015-16-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
         "revisionId": 1388611289,
-        "excerpt": "3 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 3,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2015-16-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-          "revisionId": 1388611289,
-          "excerpt": "win points=3"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2015-16-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-          "revisionId": 1388611289,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2015-16-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-          "revisionId": 1388611289,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "best third placed"
-      }
-    },
-    "extraTimeInKnockout": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "knockout extra time assumed for cups"
-      }
-    },
-    "penalties": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2015-16-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
-        "revisionId": 1388611289,
-        "excerpt": "penalty shoot-out for cups"
+        "excerpt": "Competition proper: 48"
       }
     },
     "format": {
@@ -142,7 +20,7 @@
         "pinId": "uel-2015-16-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
         "revisionId": 1388611289,
-        "excerpt": "group stage plus knockout"
+        "excerpt": "[ 2 ] Sevilla initially started the 2015–16 European club season in the Champions League as the Europa League title holders, but qualified for the Europa League by finishing third in the Champions League group stage , and successfully defended their title."
       }
     }
   }

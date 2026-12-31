@@ -7,152 +7,50 @@
       "value": 32,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "32 teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 3,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-1998",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-          "revisionId": 1392419586,
-          "excerpt": "win points=3"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-1998",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-          "revisionId": 1392419586,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-1998",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-          "revisionId": 1392419586,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "no VAR"
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "32 (from 5 confederations)"
       }
     },
     "goldenGoal": {
-      "value": false,
+      "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "best third placed"
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "[ 16 ] Rule changes [ edit | edit source ] This was the first World Cup since the introduction of golden goals , [ 16 ] banning of tackles from behind that endanger the safety of an opponent [ 17 ] and allowance of three substitutions per game."
       }
     },
     "extraTimeInKnockout": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "knockout extra time assumed for cups"
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "For each game in the knockout stage, any draw at 90 minutes was followed by 30 minutes of extra time ; if scores were still level, there was a penalty shoot-out to determine who progressed to the next round."
       }
     },
     "penalties": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "penalty shoot-out for cups"
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "For each game in the knockout stage, any draw at 90 minutes was followed by 30 minutes of extra time ; if scores were still level, there was a penalty shoot-out to determine who progressed to the next round."
       }
     },
     "format": {
-      "value": "double_round_robin",
+      "value": "group_stage_plus_knockout",
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "league double round-robin"
-      }
-    },
-    "matchdays": {
-      "value": 62,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-1998",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
-        "revisionId": 1392419586,
-        "excerpt": "matchdays"
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "For the first time in the competition, the group stage was expanded from 24 teams to 32, with eight groups of four."
       }
     }
   }

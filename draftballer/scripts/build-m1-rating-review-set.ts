@@ -61,9 +61,7 @@ for (const m of bundle.clubSeasonMembersCcBySa) {
     endYear = century + yy;
     if (endYear < startY) endYear += 100;
   }
-  const hasApps =
-    m.appearances !== undefined &&
-    (m.ageAtSeasonStart !== undefined || endYear < 2016);
+  const hasApps = m.appearances !== undefined && m.ageAtSeasonStart !== undefined;
   const hasGoals = m.goals !== undefined;
   const rec = (recognitionByPlayer.get(m.playerId) ?? 0) > 0;
   const intl = intlByPlayer.has(m.playerId);

@@ -1,0 +1,1286 @@
+{
+  "rows": [
+    {
+      "displayName": "Benjani Mwaruwari",
+      "wikipediaPlayerTitle": "Benjani Mwaruwari",
+      "shirtNumber": 27,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 16,
+      "substituteAppearances": 4,
+      "leagueAppearances": 9,
+      "allCompetitionAppearances": 16,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 9,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 7,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 16,
+          "substituteAppearances": 4
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ched Evans",
+      "wikipediaPlayerTitle": "Ched Evans",
+      "shirtNumber": 24,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 45,
+      "substituteAppearances": 20,
+      "leagueAppearances": 29,
+      "allCompetitionAppearances": 45,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 29,
+          "substituteAppearances": 13
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 14,
+          "substituteAppearances": 6
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 45,
+          "substituteAppearances": 20
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Craig Bellamy",
+      "wikipediaPlayerTitle": "Craig Bellamy",
+      "shirtNumber": 39,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 12,
+      "substituteAppearances": 1,
+      "leagueAppearances": 9,
+      "allCompetitionAppearances": 12,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 9,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 3,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 12,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Daniel Sturridge",
+      "wikipediaPlayerTitle": "Daniel Sturridge",
+      "shirtNumber": 28,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 42,
+      "substituteAppearances": 16,
+      "leagueAppearances": 29,
+      "allCompetitionAppearances": 42,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 29,
+          "substituteAppearances": 13
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 11,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 42,
+          "substituteAppearances": 16
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Darius Vassell",
+      "wikipediaPlayerTitle": "Darius Vassell",
+      "shirtNumber": 12,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 18,
+      "substituteAppearances": 3,
+      "leagueAppearances": 10,
+      "allCompetitionAppearances": 18,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 10,
+          "substituteAppearances": 2
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 6,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 18,
+          "substituteAppearances": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Dietmar Hamann",
+      "wikipediaPlayerTitle": "Dietmar Hamann",
+      "shirtNumber": 21,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 28,
+      "substituteAppearances": 10,
+      "leagueAppearances": 13,
+      "allCompetitionAppearances": 28,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 13,
+          "substituteAppearances": 4
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 13,
+          "substituteAppearances": 5
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "substituteAppearances": 10
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Elano",
+      "wikipediaPlayerTitle": "Elano",
+      "shirtNumber": 11,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Brazil",
+      "appearances": 53,
+      "substituteAppearances": 11,
+      "leagueAppearances": 35,
+      "allCompetitionAppearances": 53,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 35,
+          "substituteAppearances": 7
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 15,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 53,
+          "substituteAppearances": 11
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Felipe Caicedo",
+      "wikipediaPlayerTitle": "Felipe Caicedo",
+      "shirtNumber": 20,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 36,
+      "substituteAppearances": 11,
+      "leagueAppearances": 24,
+      "allCompetitionAppearances": 36,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 24,
+          "substituteAppearances": 7
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 9,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 36,
+          "substituteAppearances": 11
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gelson Fernandes",
+      "wikipediaPlayerTitle": "Gelson Fernandes",
+      "shirtNumber": 19,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 45,
+      "substituteAppearances": 18,
+      "leagueAppearances": 31,
+      "allCompetitionAppearances": 45,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 31,
+          "substituteAppearances": 14
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 12,
+          "substituteAppearances": 4
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 45,
+          "substituteAppearances": 18
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gláuber Berti",
+      "wikipediaPlayerTitle": "Gláuber Berti",
+      "shirtNumber": 36,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "leagueAppearances": 2,
+      "allCompetitionAppearances": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Javier Garrido",
+      "wikipediaPlayerTitle": "Javier Garrido",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 25,
+      "substituteAppearances": 4,
+      "leagueAppearances": 15,
+      "allCompetitionAppearances": 25,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 15,
+          "substituteAppearances": 2
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 10,
+          "substituteAppearances": 2
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "substituteAppearances": 4
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jô",
+      "wikipediaPlayerTitle": "Jô",
+      "shirtNumber": 14,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 23,
+      "substituteAppearances": 5,
+      "leagueAppearances": 12,
+      "allCompetitionAppearances": 23,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 12,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 8,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 23,
+          "substituteAppearances": 5
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joe Hart",
+      "wikipediaPlayerTitle": "Joe Hart",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 33,
+      "substituteAppearances": 0,
+      "leagueAppearances": 23,
+      "allCompetitionAppearances": 33,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 23,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 9,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kasper Schmeichel",
+      "wikipediaPlayerTitle": "Kasper Schmeichel",
+      "shirtNumber": 16,
+      "positions": [
+        "GK"
+      ],
+      "appearances": 4,
+      "substituteAppearances": 1,
+      "leagueAppearances": 2,
+      "allCompetitionAppearances": 4,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kelvin Etuhu",
+      "wikipediaPlayerTitle": "Kelvin Etuhu",
+      "shirtNumber": 29,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 12,
+      "substituteAppearances": 5,
+      "leagueAppearances": 6,
+      "allCompetitionAppearances": 12,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 6,
+          "substituteAppearances": 2
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 6,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 12,
+          "substituteAppearances": 5
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Martin Petrov",
+      "wikipediaPlayerTitle": "Martin Petrov",
+      "shirtNumber": 17,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 20,
+      "substituteAppearances": 6,
+      "leagueAppearances": 14,
+      "allCompetitionAppearances": 20,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 14,
+          "substituteAppearances": 5
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 6,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 20,
+          "substituteAppearances": 6
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Micah Richards",
+      "wikipediaPlayerTitle": "Micah Richards",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 51,
+      "substituteAppearances": 1,
+      "leagueAppearances": 35,
+      "allCompetitionAppearances": 51,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 35,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 15,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 51,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michael Ball (footballer)",
+      "wikipediaPlayerTitle": "Michael Ball (footballer)",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 15,
+      "substituteAppearances": 1,
+      "leagueAppearances": 8,
+      "allCompetitionAppearances": 15,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 8,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 5,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 15,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michael Johnson (footballer, born 1988)",
+      "wikipediaPlayerTitle": "Michael Johnson (footballer, born 1988)",
+      "shirtNumber": 6,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 8,
+      "substituteAppearances": 0,
+      "leagueAppearances": 3,
+      "allCompetitionAppearances": 8,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 3,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 4,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 8,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nedum Onuoha",
+      "wikipediaPlayerTitle": "Nedum Onuoha",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 33,
+      "substituteAppearances": 3,
+      "leagueAppearances": 26,
+      "allCompetitionAppearances": 33,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 26,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 7,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "substituteAppearances": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nigel de Jong",
+      "wikipediaPlayerTitle": "Nigel de Jong",
+      "shirtNumber": 34,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 16,
+      "substituteAppearances": 0,
+      "leagueAppearances": 16,
+      "allCompetitionAppearances": 16,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 16,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 16,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Pablo Zabaleta",
+      "wikipediaPlayerTitle": "Pablo Zabaleta",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 45,
+      "substituteAppearances": 3,
+      "leagueAppearances": 32,
+      "allCompetitionAppearances": 45,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 32,
+          "substituteAppearances": 3
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 11,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 45,
+          "substituteAppearances": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Richard Dunne",
+      "wikipediaPlayerTitle": "Richard Dunne",
+      "shirtNumber": 22,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Republic of Ireland",
+      "appearances": 47,
+      "substituteAppearances": 0,
+      "leagueAppearances": 31,
+      "allCompetitionAppearances": 47,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 31,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 14,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 47,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Robinho",
+      "wikipediaPlayerTitle": "Robinho",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Brazil",
+      "appearances": 42,
+      "substituteAppearances": 1,
+      "leagueAppearances": 32,
+      "allCompetitionAppearances": 42,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 32,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 10,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 42,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Shaleum Logan",
+      "wikipediaPlayerTitle": "Shaleum Logan",
+      "shirtNumber": 30,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 1,
+      "substituteAppearances": 0,
+      "leagueAppearances": 1,
+      "allCompetitionAppearances": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Shaun Wright-Phillips",
+      "wikipediaPlayerTitle": "Shaun Wright-Phillips",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 37,
+      "substituteAppearances": 0,
+      "leagueAppearances": 27,
+      "allCompetitionAppearances": 37,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 27,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 9,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Shay Given",
+      "wikipediaPlayerTitle": "Shay Given",
+      "shirtNumber": 37,
+      "positions": [
+        "GK"
+      ],
+      "appearances": 21,
+      "substituteAppearances": 0,
+      "leagueAppearances": 15,
+      "allCompetitionAppearances": 21,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 15,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 6,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 21,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Stephen Ireland",
+      "wikipediaPlayerTitle": "Stephen Ireland",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Republic of Ireland",
+      "appearances": 52,
+      "substituteAppearances": 2,
+      "leagueAppearances": 36,
+      "allCompetitionAppearances": 52,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 36,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 15,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 52,
+          "substituteAppearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tal Ben Haim",
+      "wikipediaPlayerTitle": "Tal Ben Haim",
+      "shirtNumber": 26,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 16,
+      "substituteAppearances": 1,
+      "leagueAppearances": 10,
+      "allCompetitionAppearances": 16,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 10,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 5,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 16,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Valeri Bojinov",
+      "wikipediaPlayerTitle": "Valeri Bojinov",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "appearances": 16,
+      "substituteAppearances": 7,
+      "leagueAppearances": 14,
+      "allCompetitionAppearances": 16,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 14,
+          "substituteAppearances": 6
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 16,
+          "substituteAppearances": 7
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vedran Ćorluka",
+      "wikipediaPlayerTitle": "Vedran Ćorluka",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 6,
+      "substituteAppearances": 0,
+      "leagueAppearances": 3,
+      "allCompetitionAppearances": 6,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 3,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 3,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vincent Kompany",
+      "wikipediaPlayerTitle": "Vincent Kompany",
+      "shirtNumber": 33,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Belgium",
+      "appearances": 46,
+      "substituteAppearances": 1,
+      "leagueAppearances": 34,
+      "allCompetitionAppearances": 46,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 34,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 10,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 46,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vladimír Weiss (footballer, born 1989)",
+      "wikipediaPlayerTitle": "Vladimír Weiss (footballer, born 1989)",
+      "shirtNumber": 40,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "leagueAppearances": 2,
+      "allCompetitionAppearances": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 2,
+          "substituteAppearances": 1
+        },
+        {
+          "competition": "uefa cup"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "substituteAppearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Wayne Bridge",
+      "wikipediaPlayerTitle": "Wayne Bridge",
+      "shirtNumber": 25,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 22,
+      "substituteAppearances": 0,
+      "leagueAppearances": 16,
+      "allCompetitionAppearances": 22,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 16,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "uefa cup",
+          "appearances": 6,
+          "substituteAppearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "appearances": 22,
+          "substituteAppearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

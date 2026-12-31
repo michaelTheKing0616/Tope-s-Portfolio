@@ -4,85 +4,13 @@
   "edition": "2018–19",
   "citedFields": {
     "teams": {
-      "value": 3,
+      "value": 48,
       "citation": {
         "sourceType": "wikipedia",
         "pinId": "uel-2018-19-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
         "revisionId": 1390523262,
-        "excerpt": "3 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-        "revisionId": 1390523262,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-        "revisionId": 1390523262,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 3,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2018-19-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-          "revisionId": 1390523262,
-          "excerpt": "win points=3"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2018-19-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-          "revisionId": 1390523262,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2018-19-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-          "revisionId": 1390523262,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-        "revisionId": 1390523262,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-        "revisionId": 1390523262,
-        "excerpt": "no away goals rule"
+        "excerpt": "Competition proper: 48"
       }
     },
     "var": {
@@ -92,47 +20,7 @@
         "pinId": "uel-2018-19-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
         "revisionId": 1390523262,
-        "excerpt": "VAR mentioned"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-        "revisionId": 1390523262,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-        "revisionId": 1390523262,
-        "excerpt": "best third placed"
-      }
-    },
-    "extraTimeInKnockout": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-        "revisionId": 1390523262,
-        "excerpt": "knockout extra time assumed for cups"
-      }
-    },
-    "penalties": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2018-19-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
-        "revisionId": 1390523262,
-        "excerpt": "penalty shoot-out for cups"
+        "excerpt": "[ 3 ] For the first time, the video assistant referee (VAR) system was used in the competition, where it was implemented in the final."
       }
     },
     "format": {
@@ -142,7 +30,7 @@
         "pinId": "uel-2018-19-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
         "revisionId": 1390523262,
-        "excerpt": "group stage plus knockout"
+        "excerpt": "As winners, Chelsea would also have been qualified for the 2019–20 UEFA Champions League group stage; however, since they had already qualified after finishing third in the Premier League , the berth reserved was given to the third-placed team of the 2018–19 Ligue 1 ( Lyon ) – th"
       }
     }
   }

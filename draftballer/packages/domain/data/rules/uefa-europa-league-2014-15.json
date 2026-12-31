@@ -4,135 +4,13 @@
   "edition": "2014–15",
   "citedFields": {
     "teams": {
-      "value": 3,
+      "value": 48,
       "citation": {
         "sourceType": "wikipedia",
         "pinId": "uel-2014-15-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
         "revisionId": 1389015622,
-        "excerpt": "3 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 2,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2014-15-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-          "revisionId": 1389015622,
-          "excerpt": "win points=2"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2014-15-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-          "revisionId": 1389015622,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2014-15-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-          "revisionId": 1389015622,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "best third placed"
-      }
-    },
-    "extraTimeInKnockout": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "knockout extra time assumed for cups"
-      }
-    },
-    "penalties": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2014-15-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
-        "revisionId": 1389015622,
-        "excerpt": "penalty shoot-out for cups"
+        "excerpt": "Competition proper: 48"
       }
     },
     "format": {
@@ -142,7 +20,7 @@
         "pinId": "uel-2014-15-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
         "revisionId": 1389015622,
-        "excerpt": "group stage plus knockout"
+        "excerpt": "They are guaranteed to enter at least the play-off round, and since the group stage berth reserved for the Champions League title holders will not be used (the winners of the 2014–15 UEFA Champions League are guaranteed to qualify for the group stage through domestic performance)"
       }
     }
   }

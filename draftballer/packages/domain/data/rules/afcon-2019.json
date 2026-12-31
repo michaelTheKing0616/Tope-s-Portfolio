@@ -4,155 +4,33 @@
   "edition": "2019",
   "citedFields": {
     "teams": {
-      "value": 20,
+      "value": 24,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "teams=20"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 3,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "afcon-2019",
-          "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-          "revisionId": 1393154516,
-          "excerpt": "win points=3"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "afcon-2019",
-          "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-          "revisionId": 1393154516,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "afcon-2019",
-          "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-          "revisionId": 1393154516,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "best third placed"
+        "pinId": "rules-afcon-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations",
+        "revisionId": 1388610990,
+        "excerpt": "24"
       }
     },
     "extraTimeInKnockout": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "knockout extra time assumed for cups"
+        "pinId": "rules-afcon-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations",
+        "revisionId": 1388610990,
+        "excerpt": "Knockout stage [ edit | edit source ] Main article: 2019 Africa Cup of Nations knockout stage In the knockout stage, extra time and a penalty shoot-out were used to decide the winner if necessary, except for the third place match, where a direct penalty shoot-out, without any ext"
       }
     },
     "penalties": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "penalty shoot-out for cups"
-      }
-    },
-    "format": {
-      "value": "double_round_robin",
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "league double round-robin"
-      }
-    },
-    "matchdays": {
-      "value": 38,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "afcon-2019",
-        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
-        "revisionId": 1393154516,
-        "excerpt": "matchdays"
+        "pinId": "rules-afcon-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations",
+        "revisionId": 1388610990,
+        "excerpt": "Knockout stage [ edit | edit source ] Main article: 2019 Africa Cup of Nations knockout stage In the knockout stage, extra time and a penalty shoot-out were used to decide the winner if necessary, except for the third place match, where a direct penalty shoot-out, without any ext"
       }
     }
   }

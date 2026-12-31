@@ -4,95 +4,35 @@
   "edition": "1998–99",
   "citedFields": {
     "teams": {
-      "value": 3,
+      "value": 24,
       "citation": {
         "sourceType": "wikipedia",
         "pinId": "ucl-1998-99-season",
         "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
         "revisionId": 1388583108,
-        "excerpt": "3 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-        "revisionId": 1388583108,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 8,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-        "revisionId": 1388583108,
-        "excerpt": "groups"
+        "excerpt": "Competition proper: 24"
       }
     },
     "points": {
       "win": {
-        "value": 2,
+        "value": 3,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "ucl-1998-99-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-          "revisionId": 1388583108,
-          "excerpt": "win points=2"
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
         }
       },
       "draw": {
         "value": 1,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "ucl-1998-99-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-          "revisionId": 1388583108,
-          "excerpt": "draw points=1"
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
         }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "ucl-1998-99-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-          "revisionId": 1388583108,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-        "revisionId": 1388583108,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-        "revisionId": 1388583108,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-        "revisionId": 1388583108,
-        "excerpt": "no VAR"
       }
     },
     "goldenGoal": {
@@ -102,17 +42,7 @@
         "pinId": "ucl-1998-99-season",
         "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
         "revisionId": 1388583108,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-        "revisionId": 1388583108,
-        "excerpt": "best third placed"
+        "excerpt": "In the final, if the scores were level after 90 minutes, two 15-minute periods of golden goal extra time would be played; i.e."
       }
     },
     "extraTimeInKnockout": {
@@ -122,7 +52,7 @@
         "pinId": "ucl-1998-99-season",
         "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
         "revisionId": 1388583108,
-        "excerpt": "knockout extra time assumed for cups"
+        "excerpt": "If both sides scored the same number of goals away from home, two 15-minute periods of extra time would be played."
       }
     },
     "penalties": {
@@ -132,17 +62,7 @@
         "pinId": "ucl-1998-99-season",
         "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
         "revisionId": 1388583108,
-        "excerpt": "penalty shoot-out for cups"
-      }
-    },
-    "format": {
-      "value": "group_stage_plus_knockout",
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "ucl-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
-        "revisionId": 1388583108,
-        "excerpt": "group stage plus knockout"
+        "excerpt": "If neither side scored during extra time, the match would be decided by a penalty shoot-out ."
       }
     }
   }

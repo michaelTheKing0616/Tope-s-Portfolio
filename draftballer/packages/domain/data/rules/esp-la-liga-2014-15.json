@@ -3,156 +3,36 @@
   "id": "esp-la-liga",
   "edition": "2014–15",
   "citedFields": {
-    "teams": {
-      "value": 1,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "1 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "groups"
-      }
-    },
     "points": {
       "win": {
         "value": 3,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "esp-la-liga-2014-15",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-          "revisionId": 1393190381,
-          "excerpt": "win points=3"
+          "pinId": "rules-la-liga",
+          "pageUrl": "https://en.wikipedia.org/wiki/La_Liga",
+          "revisionId": 1394055641,
+          "excerpt": "Teams receive three points for a win, one point for a draw, and no points for a loss."
         }
       },
       "draw": {
         "value": 1,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "esp-la-liga-2014-15",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-          "revisionId": 1393190381,
-          "excerpt": "draw points=1"
+          "pinId": "rules-la-liga",
+          "pageUrl": "https://en.wikipedia.org/wiki/La_Liga",
+          "revisionId": 1394055641,
+          "excerpt": "Teams receive three points for a win, one point for a draw, and no points for a loss."
         }
       },
       "loss": {
         "value": 0,
         "citation": {
           "sourceType": "wikipedia",
-          "pinId": "esp-la-liga-2014-15",
-          "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-          "revisionId": 1393190381,
-          "excerpt": "loss points=0"
+          "pinId": "rules-la-liga",
+          "pageUrl": "https://en.wikipedia.org/wiki/La_Liga",
+          "revisionId": 1394055641,
+          "excerpt": "Teams receive three points for a win, one point for a draw, and no points for a loss."
         }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "best third placed"
-      }
-    },
-    "extraTimeInKnockout": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "knockout extra time assumed for cups"
-      }
-    },
-    "penalties": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "penalty shoot-out for cups"
-      }
-    },
-    "format": {
-      "value": "double_round_robin",
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "league double round-robin"
-      }
-    },
-    "matchdays": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "esp-la-liga-2014-15",
-        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
-        "revisionId": 1393190381,
-        "excerpt": "matchdays"
       }
     }
   }

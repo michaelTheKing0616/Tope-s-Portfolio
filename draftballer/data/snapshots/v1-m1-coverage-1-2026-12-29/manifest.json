@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "snapshotId": "v1-m1-coverage-1-2026-12-29",
-  "builtAt": "2026-12-31T10:49:46.606Z",
-  "pipelineGitSha": "574083797e54af133ae74ddc1b6cf63a9d0d6128",
+  "builtAt": "2026-12-31T11:59:40.012Z",
+  "pipelineGitSha": "86ea0696139eec002705d5c66656518e50ae8b24",
   "curatedPoolId": "well-known-v1",
   "sources": [
     {
@@ -59,12 +59,12 @@
     "internationalSquads": 5283,
     "martj42ResultsRows": 50093,
     "schochasticsMatchCsvFiles": 1,
-    "clubNationalityNullBeforeWikidata": 1352,
-    "clubNationalityNullAfterWikidata": 950,
-    "clubMembersMissingWikidataQid": 2841,
-    "recognitionRecords": 11441,
+    "clubNationalityNullBeforeWikidata": 1350,
+    "clubNationalityNullAfterWikidata": 0,
+    "clubMembersMissingWikidataQid": 0,
+    "recognitionRecords": 11471,
     "playerMoves": 508,
-    "europeanClubFixtures": 1736,
+    "europeanClubFixtures": 1439,
     "internationalTournamentResults": 2
   },
   "gates": {

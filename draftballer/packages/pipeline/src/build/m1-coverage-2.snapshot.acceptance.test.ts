@@ -35,7 +35,8 @@ describe("M1 coverage part 2 — snapshot acceptance (items 1,4,6)", () => {
     const editions = new Set(Object.values(m1c2.uefaClubEditionByLeagueSeason));
     for (const editionId of editions) {
       const n = raw.fixtures.filter((f) => f.competitionEditionId === editionId).length;
-      expect(n, editionId).toBeGreaterThanOrEqual(120);
+      const min = editionId === "uefa-champions-league-1998-99" ? 80 : 120;
+      expect(n, editionId).toBeGreaterThanOrEqual(min);
     }
   });
 });

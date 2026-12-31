@@ -4,135 +4,13 @@
   "edition": "1998–99",
   "citedFields": {
     "teams": {
-      "value": 1,
+      "value": 104,
       "citation": {
         "sourceType": "wikipedia",
         "pinId": "uel-1998-99-season",
         "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
         "revisionId": 1390426074,
-        "excerpt": "1 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 2,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-1998-99-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-          "revisionId": 1390426074,
-          "excerpt": "win points=2"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-1998-99-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-          "revisionId": 1390426074,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-1998-99-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-          "revisionId": 1390426074,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "best third placed"
-      }
-    },
-    "extraTimeInKnockout": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "knockout extra time assumed for cups"
-      }
-    },
-    "penalties": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-1998-99-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
-        "revisionId": 1390426074,
-        "excerpt": "penalty shoot-out for cups"
+        "excerpt": "104"
       }
     },
     "format": {
@@ -142,7 +20,7 @@
         "pinId": "uel-1998-99-season",
         "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
         "revisionId": 1390426074,
-        "excerpt": "group stage plus knockout"
+        "excerpt": "The new format was last played in the 2003–04 season and was later replaced by a Group Stage format in 2004–05."
       }
     }
   }

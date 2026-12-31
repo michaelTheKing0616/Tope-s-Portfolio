@@ -4,115 +4,13 @@
   "edition": "2008–09",
   "citedFields": {
     "teams": {
-      "value": 4,
+      "value": 80,
       "citation": {
         "sourceType": "wikipedia",
         "pinId": "uel-2008-09-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
         "revisionId": 1388592014,
-        "excerpt": "4 Teams"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 2,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2008-09-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-          "revisionId": 1388592014,
-          "excerpt": "win points=2"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2008-09-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-          "revisionId": 1388592014,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "uel-2008-09-season",
-          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-          "revisionId": 1388592014,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "best third placed"
+        "excerpt": "80 (competition proper)157 (qualifying)"
       }
     },
     "extraTimeInKnockout": {
@@ -122,27 +20,7 @@
         "pinId": "uel-2008-09-season",
         "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
         "revisionId": 1388592014,
-        "excerpt": "knockout extra time assumed for cups"
-      }
-    },
-    "penalties": {
-      "value": true,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "penalty shoot-out for cups"
-      }
-    },
-    "format": {
-      "value": "group_stage_plus_knockout",
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "uel-2008-09-season",
-        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
-        "revisionId": 1388592014,
-        "excerpt": "group stage plus knockout"
+        "excerpt": "Ukraine's Shakhtar Donetsk defeated Werder Bremen 2–1 after extra time to win their first European title."
       }
     }
   }

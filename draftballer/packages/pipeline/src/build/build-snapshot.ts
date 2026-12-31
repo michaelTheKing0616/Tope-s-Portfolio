@@ -38,6 +38,7 @@ import {
   fetchWikidataQidsForTitles,
   humanCheckForQid,
 } from "../sources/wikidata.js";
+import { ageAtSeasonStartFromBirthDate } from "./season-age.js";
 import {
   ensureWorldCupRepo,
   loadWorldCupFinalResult,
@@ -122,6 +123,12 @@ function allFixtureTitleToQid(): Map<string, string> {
   const fixture = loadWikidataFixture();
   if (!fixture?.titleToQid) return new Map();
   return new Map(Object.entries(fixture.titleToQid));
+}
+
+function loadBirthDateByWikipediaTitle(): Map<string, string> {
+  const fixture = loadWikidataFixture();
+  if (!fixture?.birthDateByWikipediaTitle) return new Map();
+  return new Map(Object.entries(fixture.birthDateByWikipediaTitle));
 }
 
 function extractClubSquadRows(
@@ -214,6 +221,7 @@ export async function runPipeline(options?: {
   const schochMatchFiles = countSchochasticsResultArtifacts(schochDir);
 
   const clubMembers: ClubSeasonMemberCcBySa[] = [];
+  const squadBirthByPlayerId = new Map<string, string>();
   const catalogue: ClubSeasonCatalogueEntry[] = [];
   const leagueSeasonCatalogue: LeagueSeasonCatalogueEntry[] = [];
   const snapshotId =
@@ -572,6 +580,7 @@ export async function runPipeline(options?: {
       const playerId = playerIdFromWikiTitle(row.wikipediaPlayerTitle, row.displayName);
       const wikiTitle = row.wikipediaPlayerTitle ?? row.displayName;
       wikiTitlesForQid.push(wikiTitle);
+      if (row.birthDate) squadBirthByPlayerId.set(playerId, row.birthDate);
       clubMembers.push({
         playerId,
         clubSeasonId: cs.clubSeasonId,
@@ -837,6 +846,26 @@ export async function runPipeline(options?: {
   const clubMembersMissingWikidataQid = clubMembers.filter(
     (m) => m.wikipediaPlayerTitle && !titleToQid.get(m.wikipediaPlayerTitle),
   ).length;
+
+  const catalogueByClubSeasonId = new Map(catalogue.map((c) => [c.clubSeasonId, c]));
+  const birthDateByTitle = loadBirthDateByWikipediaTitle();
+  for (const m of clubMembers) {
+    const cat = catalogueByClubSeasonId.get(m.clubSeasonId);
+    const qid = m.wikipediaPlayerTitle ? titleToQid.get(m.wikipediaPlayerTitle) : undefined;
+    const squadBirth = squadBirthByPlayerId.get(m.playerId);
+    const titleBirth =
+      m.wikipediaPlayerTitle && birthDateByTitle.get(m.wikipediaPlayerTitle);
+    const fixtureIdentity = qid ? loadWikidataFixture()?.identitiesByQid[qid] : undefined;
+    const bd =
+      (qid ? wikidataMap.get(qid)?.birthDate ?? fixtureIdentity?.birthDate : undefined) ??
+      titleBirth ??
+      squadBirth;
+    const computed =
+      cat && bd
+        ? ageAtSeasonStartFromBirthDate(bd, cat.seasonLabel, cat.leagueId)
+        : undefined;
+    if (computed !== undefined) m.ageAtSeasonStart = computed;
+  }
 
   const playersCc0: PlayerIdentityCc0[] = [];
   const seenPlayers = new Set<string>();

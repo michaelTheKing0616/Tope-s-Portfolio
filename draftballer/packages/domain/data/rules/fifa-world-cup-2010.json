@@ -4,155 +4,43 @@
   "edition": "2010",
   "citedFields": {
     "teams": {
-      "value": 11,
+      "value": 32,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "11 Team"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 3,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-2010",
-          "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-          "revisionId": 1387606012,
-          "excerpt": "win points=3"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-2010",
-          "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-          "revisionId": 1387606012,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "world-cup-2010",
-          "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-          "revisionId": 1387606012,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "best third placed"
+        "pinId": "rules-world-cup-2010",
+        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+        "revisionId": 1391028658,
+        "excerpt": "32 (from 6 confederations)"
       }
     },
     "extraTimeInKnockout": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "knockout extra time assumed for cups"
+        "pinId": "rules-world-cup-2010",
+        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+        "revisionId": 1391028658,
+        "excerpt": "In the final, Spain , the European champions , beat third-time losing finalists the Netherlands 1–0 after extra time to win their first world title."
       }
     },
     "penalties": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "penalty shoot-out for cups"
+        "pinId": "rules-world-cup-2010",
+        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+        "revisionId": 1391028658,
+        "excerpt": "For each game in the knockout stage, any draw at 90 minutes was followed by thirty minutes of extra time ; if scores were still level, there was a penalty shoot-out to determine who progressed to the next round."
       }
     },
     "format": {
-      "value": "double_round_robin",
+      "value": "group_stage_plus_knockout",
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "league double round-robin"
-      }
-    },
-    "matchdays": {
-      "value": 20,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "world-cup-2010",
-        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
-        "revisionId": 1387606012,
-        "excerpt": "matchdays"
+        "pinId": "rules-world-cup-2010",
+        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+        "revisionId": 1391028658,
+        "excerpt": "Spain became the first national team to win the tournament after losing the first match at the finals and the first team since 1978 to win the World Cup after losing a game in the group stage."
       }
     }
   }

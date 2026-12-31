@@ -5,7 +5,7 @@ import { draftballerRoot } from "../config/paths.js";
 import type { WikiFallbackLang } from "./wikipedia-locale.js";
 
 /** Bump when squad HTML parsing logic changes (invalidates committed parse caches). */
-export const SQUAD_PARSE_VERSION = 1;
+export const SQUAD_PARSE_VERSION = 2;
 
 export type CachedSquadRow = {
   displayName: string;
@@ -14,6 +14,7 @@ export type CachedSquadRow = {
   positions: string[];
   nationality?: string;
   age?: number;
+  birthDate?: string;
   appearances?: number;
   substituteAppearances?: number;
   goals?: number;

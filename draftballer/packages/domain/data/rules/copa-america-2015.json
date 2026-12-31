@@ -4,155 +4,33 @@
   "edition": "2015",
   "citedFields": {
     "teams": {
-      "value": 20,
+      "value": 12,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "teams=20"
-      }
-    },
-    "groupSize": {
-      "value": 4,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "groupSize=4"
-      }
-    },
-    "groups": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "groups"
-      }
-    },
-    "points": {
-      "win": {
-        "value": 3,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "copa-america-2015",
-          "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-          "revisionId": 1378720228,
-          "excerpt": "win points=3"
-        }
-      },
-      "draw": {
-        "value": 1,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "copa-america-2015",
-          "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-          "revisionId": 1378720228,
-          "excerpt": "draw points=1"
-        }
-      },
-      "loss": {
-        "value": 0,
-        "citation": {
-          "sourceType": "wikipedia",
-          "pinId": "copa-america-2015",
-          "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-          "revisionId": 1378720228,
-          "excerpt": "loss points=0"
-        }
-      }
-    },
-    "substitutions": {
-      "value": 3,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "substitutions=3"
-      }
-    },
-    "awayGoalsRule": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "no away goals rule"
-      }
-    },
-    "var": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "no VAR"
-      }
-    },
-    "goldenGoal": {
-      "value": false,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "golden goal mention"
-      }
-    },
-    "bestThirdPlacedQualifiers": {
-      "value": 0,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "best third placed"
+        "pinId": "rules-copa-america-2015",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica",
+        "revisionId": 1388603038,
+        "excerpt": "12 (from 2 confederations)"
       }
     },
     "extraTimeInKnockout": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "knockout extra time assumed for cups"
+        "pinId": "rules-copa-america-2015",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica",
+        "revisionId": 1388603038,
+        "excerpt": "In the quarter-finals, semi-finals, and third place play-off, if tied after 90 minutes, a penalty shoot-out was used to determine the winner (no extra time was played)."
       }
     },
     "penalties": {
       "value": true,
       "citation": {
         "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "penalty shoot-out for cups"
-      }
-    },
-    "format": {
-      "value": "double_round_robin",
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "league double round-robin"
-      }
-    },
-    "matchdays": {
-      "value": 38,
-      "citation": {
-        "sourceType": "wikipedia",
-        "pinId": "copa-america-2015",
-        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
-        "revisionId": 1378720228,
-        "excerpt": "matchdays"
+        "pinId": "rules-copa-america-2015",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica",
+        "revisionId": 1388603038,
+        "excerpt": "In that case, their ranking is decided by a penalty shoot-out ."
       }
     }
   }

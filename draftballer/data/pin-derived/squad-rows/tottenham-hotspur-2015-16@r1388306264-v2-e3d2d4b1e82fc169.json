@@ -1,0 +1,1260 @@
+{
+  "rows": [
+    {
+      "displayName": "Alex Pritchard",
+      "wikipediaPlayerTitle": "Alex Pritchard",
+      "shirtNumber": 24,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 2,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andros Townsend",
+      "wikipediaPlayerTitle": "Andros Townsend",
+      "shirtNumber": 17,
+      "positions": [
+        "MF"
+      ],
+      "appearances": 11,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "leagueAppearances": 6,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 6,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 11,
+          "substituteAppearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ben Davies (footballer, born 1993)",
+      "wikipediaPlayerTitle": "Ben Davies (footballer, born 1993)",
+      "shirtNumber": 33,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Wales",
+      "age": 1993,
+      "birthDate": "(1993-04-24)24 April 1993 (aged 23)",
+      "appearances": 30,
+      "substituteAppearances": 3,
+      "goals": 0,
+      "leagueAppearances": 20,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 30,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 20,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 30,
+          "substituteAppearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Christian Eriksen",
+      "wikipediaPlayerTitle": "Christian Eriksen",
+      "shirtNumber": 23,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Denmark",
+      "age": 1992,
+      "birthDate": "(1992-02-14)14 February 1992 (aged 24)",
+      "appearances": 50,
+      "substituteAppearances": 3,
+      "goals": 8,
+      "leagueAppearances": 37,
+      "leagueGoals": 6,
+      "allCompetitionAppearances": 50,
+      "allCompetitionGoals": 8,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 37,
+          "substituteAppearances": 2,
+          "goals": 6
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 7,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 50,
+          "substituteAppearances": 3,
+          "goals": 8
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Clinton N'Jie",
+      "wikipediaPlayerTitle": "Clinton N'Jie",
+      "shirtNumber": 14,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Cameroon",
+      "age": 1993,
+      "birthDate": "(1993-08-15)15 August 1993 (aged 22)",
+      "appearances": 26,
+      "substituteAppearances": 12,
+      "goals": 0,
+      "leagueAppearances": 16,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 16,
+          "substituteAppearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 8,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 26,
+          "substituteAppearances": 12,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Danny Rose (footballer, born 1990)",
+      "wikipediaPlayerTitle": "Danny Rose (footballer, born 1990)",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1990,
+      "birthDate": "(1990-07-02)2 July 1990 (aged 25)",
+      "appearances": 31,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "leagueAppearances": 24,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 31,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 24,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 31,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Dele Alli",
+      "wikipediaPlayerTitle": "Dele Alli",
+      "shirtNumber": 20,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1996,
+      "birthDate": "(1996-04-11)11 April 1996 (aged 20)",
+      "appearances": 56,
+      "substituteAppearances": 10,
+      "goals": 10,
+      "leagueAppearances": 38,
+      "leagueGoals": 10,
+      "allCompetitionAppearances": 56,
+      "allCompetitionGoals": 10,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 38,
+          "substituteAppearances": 5,
+          "goals": 10
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 11,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 56,
+          "substituteAppearances": 10,
+          "goals": 10
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Eric Dier",
+      "wikipediaPlayerTitle": "Eric Dier",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1994,
+      "birthDate": "(1994-01-15)15 January 1994 (aged 22)",
+      "appearances": 52,
+      "substituteAppearances": 1,
+      "goals": 4,
+      "leagueAppearances": 37,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 52,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 37,
+          "goals": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 10,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 52,
+          "substituteAppearances": 1,
+          "goals": 4
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Erik Lamela",
+      "wikipediaPlayerTitle": "Erik Lamela",
+      "shirtNumber": 11,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Argentina",
+      "age": 1992,
+      "birthDate": "(1992-03-04)4 March 1992 (aged 24)",
+      "appearances": 51,
+      "substituteAppearances": 7,
+      "goals": 11,
+      "leagueAppearances": 40,
+      "leagueGoals": 5,
+      "allCompetitionAppearances": 51,
+      "allCompetitionGoals": 11,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 40,
+          "substituteAppearances": 6,
+          "goals": 5
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 9,
+          "substituteAppearances": 1,
+          "goals": 6
+        },
+        {
+          "competition": "Total",
+          "appearances": 51,
+          "substituteAppearances": 7,
+          "goals": 11
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Federico Fazio",
+      "wikipediaPlayerTitle": "Federico Fazio",
+      "shirtNumber": 21,
+      "positions": [
+        "DF"
+      ],
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Harry Kane",
+      "wikipediaPlayerTitle": "Harry Kane",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "age": 1993,
+      "birthDate": "(1993-07-28)28 July 1993 (aged 22)",
+      "appearances": 56,
+      "substituteAppearances": 6,
+      "goals": 28,
+      "leagueAppearances": 38,
+      "leagueGoals": 25,
+      "allCompetitionAppearances": 56,
+      "allCompetitionGoals": 28,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 38,
+          "goals": 25
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 6,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 11,
+          "substituteAppearances": 4,
+          "goals": 2
+        },
+        {
+          "competition": "Total",
+          "appearances": 56,
+          "substituteAppearances": 6,
+          "goals": 28
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Harry Winks",
+      "wikipediaPlayerTitle": "Harry Winks",
+      "shirtNumber": 29,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1996,
+      "birthDate": "(1996-02-02)2 February 1996 (aged 20)",
+      "appearances": 4,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Hugo Lloris",
+      "wikipediaPlayerTitle": "Hugo Lloris",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "France",
+      "age": 1986,
+      "birthDate": "(1986-12-26)26 December 1986 (aged 29)",
+      "appearances": 46,
+      "goals": 0,
+      "leagueAppearances": 37,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 46,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 37,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 46,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jan Vertonghen",
+      "wikipediaPlayerTitle": "Jan Vertonghen",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Belgium",
+      "age": 1987,
+      "birthDate": "(1987-04-24)24 April 1987 (aged 29)",
+      "appearances": 33,
+      "goals": 0,
+      "leagueAppearances": 29,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 29,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Josh Onomah",
+      "wikipediaPlayerTitle": "Josh Onomah",
+      "shirtNumber": 25,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "birthDate": "(1997-04-27)27 April 1997 (aged 19)",
+      "appearances": 34,
+      "substituteAppearances": 15,
+      "goals": 0,
+      "leagueAppearances": 16,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 16,
+          "substituteAppearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 6,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 12,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "substituteAppearances": 15,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kevin Wimmer",
+      "wikipediaPlayerTitle": "Kevin Wimmer",
+      "shirtNumber": 27,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Austria",
+      "age": 1992,
+      "birthDate": "(1992-11-15)15 November 1992 (aged 23)",
+      "appearances": 22,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueAppearances": 11,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 22,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 11,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 22,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kieran Trippier",
+      "wikipediaPlayerTitle": "Kieran Trippier",
+      "shirtNumber": 16,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1990,
+      "birthDate": "(1990-09-19)19 September 1990 (aged 25)",
+      "appearances": 20,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "leagueAppearances": 7,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 20,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 10,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 20,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kyle Walker",
+      "wikipediaPlayerTitle": "Kyle Walker",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1990,
+      "birthDate": "(1990-05-28)28 May 1990 (aged 25)",
+      "appearances": 35,
+      "goals": 1,
+      "leagueAppearances": 33,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 35,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 33,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 35,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Luke McGee",
+      "wikipediaPlayerTitle": "Luke McGee",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "birthDate": "(1995-09-02)2 September 1995 (aged 20)",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michel Vorm",
+      "wikipediaPlayerTitle": "Michel Vorm",
+      "shirtNumber": 13,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Netherlands",
+      "age": 1983,
+      "birthDate": "(1983-10-20)20 October 1983 (aged 32)",
+      "appearances": 7,
+      "goals": 0,
+      "leagueAppearances": 1,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mousa Dembélé (Belgian footballer)",
+      "wikipediaPlayerTitle": "Mousa Dembélé (Belgian footballer)",
+      "shirtNumber": 19,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Belgium",
+      "age": 1987,
+      "birthDate": "(1987-07-16)16 July 1987 (aged 28)",
+      "appearances": 41,
+      "substituteAppearances": 6,
+      "goals": 4,
+      "leagueAppearances": 31,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 41,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 31,
+          "substituteAppearances": 2,
+          "goals": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 7,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 41,
+          "substituteAppearances": 6,
+          "goals": 4
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nabil Bentaleb",
+      "wikipediaPlayerTitle": "Nabil Bentaleb",
+      "shirtNumber": 6,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Algeria",
+      "age": 1994,
+      "birthDate": "(1994-11-24)24 November 1994 (aged 21)",
+      "appearances": 17,
+      "substituteAppearances": 6,
+      "goals": 0,
+      "leagueAppearances": 8,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 8,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "substituteAppearances": 6,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nacer Chadli",
+      "wikipediaPlayerTitle": "Nacer Chadli",
+      "shirtNumber": 22,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Belgium",
+      "age": 1989,
+      "birthDate": "(1989-08-02)2 August 1989 (aged 26)",
+      "appearances": 61,
+      "substituteAppearances": 21,
+      "goals": 7,
+      "leagueAppearances": 48,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 61,
+      "allCompetitionGoals": 7,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 48,
+          "substituteAppearances": 19,
+          "goals": 3
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 3
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 61,
+          "substituteAppearances": 21,
+          "goals": 7
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ryan Mason",
+      "wikipediaPlayerTitle": "Ryan Mason",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1991,
+      "birthDate": "(1991-06-13)13 June 1991 (aged 24)",
+      "appearances": 44,
+      "substituteAppearances": 15,
+      "goals": 2,
+      "leagueAppearances": 36,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 44,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 36,
+          "substituteAppearances": 14,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 6,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 44,
+          "substituteAppearances": 15,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Son Heung-min",
+      "wikipediaPlayerTitle": "Son Heung-min",
+      "shirtNumber": 7,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "South Korea",
+      "age": 1992,
+      "birthDate": "(1992-07-08)8 July 1992 (aged 23)",
+      "appearances": 58,
+      "substituteAppearances": 18,
+      "goals": 8,
+      "leagueAppearances": 43,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 58,
+      "allCompetitionGoals": 8,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 43,
+          "substituteAppearances": 15,
+          "goals": 4
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 8,
+          "substituteAppearances": 1,
+          "goals": 3
+        },
+        {
+          "competition": "Total",
+          "appearances": 58,
+          "substituteAppearances": 18,
+          "goals": 8
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Toby Alderweireld",
+      "wikipediaPlayerTitle": "Toby Alderweireld",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Belgium",
+      "age": 1989,
+      "birthDate": "(1989-03-02)2 March 1989 (aged 27)",
+      "appearances": 49,
+      "goals": 4,
+      "leagueAppearances": 38,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 49,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 38,
+          "goals": 4
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 10,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 49,
+          "goals": 4
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tom Carroll (English footballer)",
+      "wikipediaPlayerTitle": "Tom Carroll (English footballer)",
+      "shirtNumber": 28,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1992,
+      "birthDate": "(1992-05-28)28 May 1992 (aged 23)",
+      "appearances": 48,
+      "substituteAppearances": 18,
+      "goals": 3,
+      "leagueAppearances": 34,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "appearances": 34,
+          "substituteAppearances": 15,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europa league",
+          "appearances": 10,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "substituteAppearances": 18,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

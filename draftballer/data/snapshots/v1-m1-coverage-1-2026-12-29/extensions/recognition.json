@@ -4987,6 +4987,22 @@
     }
   },
   {
+    "recordId": "career-intl-caps:aston-villa-2015-16:p-carlos-sanchez-footballer-born-1986",
+    "playerId": "p-carlos-sanchez-footballer-born-1986",
+    "clubSeasonId": "aston-villa-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2015–16)",
+    "numericValue": 88,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q116602:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-caps:aston-villa-2015-16:p-ciaran-clark",
     "playerId": "p-ciaran-clark",
     "clubSeasonId": "aston-villa-2015-16",
@@ -5527,6 +5543,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q1925465:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-caps:atletico-madrid-2014-15:p-saul-niguez",
+    "playerId": "p-saul-niguez",
+    "clubSeasonId": "atletico-madrid-2014-15",
+    "context": "international",
+    "seasonLabel": "2014–15",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2014–15)",
+    "numericValue": 79,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q912172:national-P54",
       "licence": "CC0"
     }
   },
@@ -6635,6 +6667,22 @@
     }
   },
   {
+    "recordId": "career-intl-caps:celta-de-vigo-2014-15:p-pedro-pablo-hernandez",
+    "playerId": "p-pedro-pablo-hernandez",
+    "clubSeasonId": "celta-de-vigo-2014-15",
+    "context": "international",
+    "seasonLabel": "2014–15",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2014–15)",
+    "numericValue": 0,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q3898700:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-caps:chelsea-1998-99:p-albert-ferrer",
     "playerId": "p-albert-ferrer",
     "clubSeasonId": "chelsea-1998-99",
@@ -6951,6 +6999,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q41533:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-caps:chelsea-2008-09:p-hilario-footballer-born-1975",
+    "playerId": "p-hilario-footballer-born-1975",
+    "clubSeasonId": "chelsea-2008-09",
+    "context": "international",
+    "seasonLabel": "2008–09",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2008–09)",
+    "numericValue": 8,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q214751:national-P54",
       "licence": "CC0"
     }
   },
@@ -10091,6 +10155,22 @@
     }
   },
   {
+    "recordId": "career-intl-caps:fulham-2008-09:p-john-pantsil",
+    "playerId": "p-john-pantsil",
+    "clubSeasonId": "fulham-2008-09",
+    "context": "international",
+    "seasonLabel": "2008–09",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2008–09)",
+    "numericValue": 89,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q213129:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-caps:fulham-2008-09:p-mark-schwarzer",
     "playerId": "p-mark-schwarzer",
     "clubSeasonId": "fulham-2008-09",
@@ -10151,6 +10231,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q218943:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-caps:fulham-2018-19:p-aleksandar-mitrovic-footballer",
+    "playerId": "p-aleksandar-mitrovic-footballer",
+    "clubSeasonId": "fulham-2018-19",
+    "context": "international",
+    "seasonLabel": "2018–19",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2018–19)",
+    "numericValue": 123,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q84086:national-P54",
       "licence": "CC0"
     }
   },
@@ -12807,6 +12903,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q191136:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-caps:liverpool-2015-16:p-joe-allen-footballer-born-1990",
+    "playerId": "p-joe-allen-footballer-born-1990",
+    "clubSeasonId": "liverpool-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2015–16)",
+    "numericValue": 109,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q313250:national-P54",
       "licence": "CC0"
     }
   },
@@ -16891,6 +17003,22 @@
     }
   },
   {
+    "recordId": "career-intl-caps:newcastle-united-2008-09:p-james-milner-footballer",
+    "playerId": "p-james-milner-footballer",
+    "clubSeasonId": "newcastle-united-2008-09",
+    "context": "international",
+    "seasonLabel": "2008–09",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2008–09)",
+    "numericValue": 131,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q191136:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-caps:newcastle-united-2008-09:p-jonas-gutierrez",
     "playerId": "p-jonas-gutierrez",
     "clubSeasonId": "newcastle-united-2008-09",
@@ -17047,6 +17175,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q296979:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-caps:newcastle-united-2015-16:p-aleksandar-mitrovic-footballer",
+    "playerId": "p-aleksandar-mitrovic-footballer",
+    "clubSeasonId": "newcastle-united-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2015–16)",
+    "numericValue": 123,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q84086:national-P54",
       "licence": "CC0"
     }
   },
@@ -17851,6 +17995,22 @@
     }
   },
   {
+    "recordId": "career-intl-caps:rayo-vallecano-2014-15:p-saul-niguez",
+    "playerId": "p-saul-niguez",
+    "clubSeasonId": "rayo-vallecano-2014-15",
+    "context": "international",
+    "seasonLabel": "2014–15",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2014–15)",
+    "numericValue": 79,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q912172:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-caps:real-madrid-2014-15:p-alvaro-arbeloa",
     "playerId": "p-alvaro-arbeloa",
     "clubSeasonId": "real-madrid-2014-15",
@@ -18253,6 +18413,22 @@
   {
     "recordId": "career-intl-caps:real-sociedad-2014-15:p-liassine-cadamuro",
     "playerId": "p-liassine-cadamuro",
+    "clubSeasonId": "real-sociedad-2014-15",
+    "context": "international",
+    "seasonLabel": "2014–15",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2014–15)",
+    "numericValue": 10,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q2526070:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-caps:real-sociedad-2014-15:p-liassine-cadamuro-bentaiba",
+    "playerId": "p-liassine-cadamuro-bentaiba",
     "clubSeasonId": "real-sociedad-2014-15",
     "context": "international",
     "seasonLabel": "2014–15",
@@ -18907,6 +19083,22 @@
     }
   },
   {
+    "recordId": "career-intl-caps:southampton-2015-16:p-dusan-tadic-footballer",
+    "playerId": "p-dusan-tadic-footballer",
+    "clubSeasonId": "southampton-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2015–16)",
+    "numericValue": 129,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q713895:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-caps:southampton-2015-16:p-fraser-forster",
     "playerId": "p-fraser-forster",
     "clubSeasonId": "southampton-2015-16",
@@ -19143,6 +19335,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q348813:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-caps:southampton-2018-19:p-jan-bednarek-footballer",
+    "playerId": "p-jan-bednarek-footballer",
+    "clubSeasonId": "southampton-2018-19",
+    "context": "international",
+    "seasonLabel": "2018–19",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2018–19)",
+    "numericValue": 96,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q16212492:national-P54",
       "licence": "CC0"
     }
   },
@@ -19927,6 +20135,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q11966:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-caps:swansea-city-2015-16:p-eder-portuguese-footballer",
+    "playerId": "p-eder-portuguese-footballer",
+    "clubSeasonId": "swansea-city-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2015–16)",
+    "numericValue": 35,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q273776:national-P54",
       "licence": "CC0"
     }
   },
@@ -23051,6 +23275,22 @@
     }
   },
   {
+    "recordId": "career-intl-caps:west-ham-united-2018-19:p-carlos-sanchez-moreno",
+    "playerId": "p-carlos-sanchez-moreno",
+    "clubSeasonId": "west-ham-united-2018-19",
+    "context": "international",
+    "seasonLabel": "2018–19",
+    "kind": "international-caps",
+    "detail": "Career senior international caps (Wikidata, at 2018–19)",
+    "numericValue": 88,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q116602:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-caps:west-ham-united-2018-19:p-declan-rice",
     "playerId": "p-declan-rice",
     "clubSeasonId": "west-ham-united-2018-19",
@@ -25243,6 +25483,22 @@
     }
   },
   {
+    "recordId": "career-intl-goals:aston-villa-2015-16:p-carlos-sanchez-footballer-born-1986",
+    "playerId": "p-carlos-sanchez-footballer-born-1986",
+    "clubSeasonId": "aston-villa-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2015–16)",
+    "numericValue": 0,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q116602:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-goals:aston-villa-2015-16:p-ciaran-clark",
     "playerId": "p-ciaran-clark",
     "clubSeasonId": "aston-villa-2015-16",
@@ -25783,6 +26039,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q1925465:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:atletico-madrid-2014-15:p-saul-niguez",
+    "playerId": "p-saul-niguez",
+    "clubSeasonId": "atletico-madrid-2014-15",
+    "context": "international",
+    "seasonLabel": "2014–15",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2014–15)",
+    "numericValue": 15,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q912172:national-P54",
       "licence": "CC0"
     }
   },
@@ -26891,6 +27163,22 @@
     }
   },
   {
+    "recordId": "career-intl-goals:celta-de-vigo-2014-15:p-pedro-pablo-hernandez",
+    "playerId": "p-pedro-pablo-hernandez",
+    "clubSeasonId": "celta-de-vigo-2014-15",
+    "context": "international",
+    "seasonLabel": "2014–15",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2014–15)",
+    "numericValue": 0,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q3898700:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-goals:chelsea-1998-99:p-albert-ferrer",
     "playerId": "p-albert-ferrer",
     "clubSeasonId": "chelsea-1998-99",
@@ -27207,6 +27495,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q41533:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:chelsea-2008-09:p-hilario-footballer-born-1975",
+    "playerId": "p-hilario-footballer-born-1975",
+    "clubSeasonId": "chelsea-2008-09",
+    "context": "international",
+    "seasonLabel": "2008–09",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2008–09)",
+    "numericValue": 0,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q214751:national-P54",
       "licence": "CC0"
     }
   },
@@ -30347,6 +30651,22 @@
     }
   },
   {
+    "recordId": "career-intl-goals:fulham-2008-09:p-john-pantsil",
+    "playerId": "p-john-pantsil",
+    "clubSeasonId": "fulham-2008-09",
+    "context": "international",
+    "seasonLabel": "2008–09",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2008–09)",
+    "numericValue": 0,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q213129:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-goals:fulham-2008-09:p-mark-schwarzer",
     "playerId": "p-mark-schwarzer",
     "clubSeasonId": "fulham-2008-09",
@@ -30407,6 +30727,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q218943:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:fulham-2018-19:p-aleksandar-mitrovic-footballer",
+    "playerId": "p-aleksandar-mitrovic-footballer",
+    "clubSeasonId": "fulham-2018-19",
+    "context": "international",
+    "seasonLabel": "2018–19",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2018–19)",
+    "numericValue": 73,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q84086:national-P54",
       "licence": "CC0"
     }
   },
@@ -33063,6 +33399,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q191136:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:liverpool-2015-16:p-joe-allen-footballer-born-1990",
+    "playerId": "p-joe-allen-footballer-born-1990",
+    "clubSeasonId": "liverpool-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2015–16)",
+    "numericValue": 5,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q313250:national-P54",
       "licence": "CC0"
     }
   },
@@ -37147,6 +37499,22 @@
     }
   },
   {
+    "recordId": "career-intl-goals:newcastle-united-2008-09:p-james-milner-footballer",
+    "playerId": "p-james-milner-footballer",
+    "clubSeasonId": "newcastle-united-2008-09",
+    "context": "international",
+    "seasonLabel": "2008–09",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2008–09)",
+    "numericValue": 27,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q191136:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-goals:newcastle-united-2008-09:p-jonas-gutierrez",
     "playerId": "p-jonas-gutierrez",
     "clubSeasonId": "newcastle-united-2008-09",
@@ -37303,6 +37671,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q296979:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:newcastle-united-2015-16:p-aleksandar-mitrovic-footballer",
+    "playerId": "p-aleksandar-mitrovic-footballer",
+    "clubSeasonId": "newcastle-united-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2015–16)",
+    "numericValue": 73,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q84086:national-P54",
       "licence": "CC0"
     }
   },
@@ -38107,6 +38491,22 @@
     }
   },
   {
+    "recordId": "career-intl-goals:rayo-vallecano-2014-15:p-saul-niguez",
+    "playerId": "p-saul-niguez",
+    "clubSeasonId": "rayo-vallecano-2014-15",
+    "context": "international",
+    "seasonLabel": "2014–15",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2014–15)",
+    "numericValue": 15,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q912172:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-goals:real-madrid-2014-15:p-alvaro-arbeloa",
     "playerId": "p-alvaro-arbeloa",
     "clubSeasonId": "real-madrid-2014-15",
@@ -38509,6 +38909,22 @@
   {
     "recordId": "career-intl-goals:real-sociedad-2014-15:p-liassine-cadamuro",
     "playerId": "p-liassine-cadamuro",
+    "clubSeasonId": "real-sociedad-2014-15",
+    "context": "international",
+    "seasonLabel": "2014–15",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2014–15)",
+    "numericValue": 1,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q2526070:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:real-sociedad-2014-15:p-liassine-cadamuro-bentaiba",
+    "playerId": "p-liassine-cadamuro-bentaiba",
     "clubSeasonId": "real-sociedad-2014-15",
     "context": "international",
     "seasonLabel": "2014–15",
@@ -39163,6 +39579,22 @@
     }
   },
   {
+    "recordId": "career-intl-goals:southampton-2015-16:p-dusan-tadic-footballer",
+    "playerId": "p-dusan-tadic-footballer",
+    "clubSeasonId": "southampton-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2015–16)",
+    "numericValue": 23,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q713895:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
     "recordId": "career-intl-goals:southampton-2015-16:p-fraser-forster",
     "playerId": "p-fraser-forster",
     "clubSeasonId": "southampton-2015-16",
@@ -39399,6 +39831,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q348813:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:southampton-2018-19:p-jan-bednarek-footballer",
+    "playerId": "p-jan-bednarek-footballer",
+    "clubSeasonId": "southampton-2018-19",
+    "context": "international",
+    "seasonLabel": "2018–19",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2018–19)",
+    "numericValue": 1,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q16212492:national-P54",
       "licence": "CC0"
     }
   },
@@ -40183,6 +40631,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q11966:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:swansea-city-2015-16:p-eder-portuguese-footballer",
+    "playerId": "p-eder-portuguese-footballer",
+    "clubSeasonId": "swansea-city-2015-16",
+    "context": "international",
+    "seasonLabel": "2015–16",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2015–16)",
+    "numericValue": 5,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q273776:national-P54",
       "licence": "CC0"
     }
   },
@@ -43303,6 +43767,22 @@
     "source": {
       "sourceType": "wikidata",
       "sourceId": "wikidata:Q16010783:national-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "recordId": "career-intl-goals:west-ham-united-2018-19:p-carlos-sanchez-moreno",
+    "playerId": "p-carlos-sanchez-moreno",
+    "clubSeasonId": "west-ham-united-2018-19",
+    "context": "international",
+    "seasonLabel": "2018–19",
+    "kind": "international-goals",
+    "detail": "Career senior international goals (Wikidata, at 2018–19)",
+    "numericValue": 0,
+    "outcome": "known",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q116602:national-P54",
       "licence": "CC0"
     }
   },
