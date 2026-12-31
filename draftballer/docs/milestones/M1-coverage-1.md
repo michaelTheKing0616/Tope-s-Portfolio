@@ -187,6 +187,8 @@ Eligible = post-cap 90% gate on pinned Wikipedia HTML (`leagueResultsJoined` = S
 
 Full live fetch of all ten Step 5 league seasons was stopped after two La Liga seasons finished; the remaining seasons are deferred (see below). The fetch was dominated by Wikipedia + Wikidata HTTP: each club runs EN (configured title, then search with multiple season-token queries and up to six hits per query, each hit fetching a full parse), then `es` / `de` / `it` / `fr` with Wikidata sitelinks and more search — all behind a ~1.2s inter-request throttle and 429/timeout backoff up to 60s. Clubs without a usable EN squad page often burned tens of calls before the next language, which is why only ~7 new pins landed in two hours.
 
+**Languages used** counts only languages on **pinned** pages (existing EN pins or new fetches), not every fallback attempt. Clubs marked `skipped: existing-pin` were not re-run through `es` even when EN failed the 90% gate. For `NO_USABLE_WIKIPEDIA_PAGE` clubs, `resolveClubSeasonPageWithFallback` did continue into `es`, but the survey does not log per-language outcomes (known gap in this partial run). Spot checks on failing 2008–09 clubs: `fc-barcelona-2008-09` — EN pin 54% stat rate (not usable), `es` search `2008–09 FC Barcelona` returned no hits; `real-madrid-2008-09` — EN pin 73% (not usable), `es` search surfaced `Primera División de España 2008-09` (league table, not a club season — rejected / not pinned); `getafe-2008-09` — EN league-link title missing/parse failed, same resolver path would search `es` next but no `es` pin was written before fetch stopped.
+
 | League season | Eligible | Table match | Languages used |
 | --- | ---: | :---: | --- |
 | `esp-la-liga-2008-09` | 7/20 | no | en |
