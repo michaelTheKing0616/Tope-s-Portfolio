@@ -83,7 +83,7 @@ const reviewJson = JSON.parse(fs.readFileSync(reviewPath, "utf8")) as {
   }>;
 };
 
-let reviewPlayers = resolveReviewRowBuckets(reviewJson.players, bundle);
+const reviewPlayers = resolveReviewRowBuckets(reviewJson.players, bundle);
 
 const ANCHOR_IDS = ["p-jan-oblak", "p-raheem-sterling", "p-miranda-footballer-born-1984"];
 const have = new Set(reviewPlayers.map((p) => `${p.playerId}\0${p.clubSeasonId}`));
