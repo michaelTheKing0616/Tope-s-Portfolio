@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": 1,
+  "byLeagueSeason": {
+    "esp-la-liga-2014-15": {
+      "Athletic Club (Spain)": {
+        "schochasticsIdent": "Athletic Club (Spain)",
+        "clubDisplayName": "Athletic Club",
+        "wikipediaSeasonTitle": "2014–15 Athletic Bilbao season",
+        "wikipediaClubTitle": "Athletic Bilbao",
+        "wikipediaFinalTableLabel": "Athletic Bilbao",
+        "clubSeasonId": "athletic-club-2014-15",
+        "mappingSource": "list_of_seasons"
+      },
+      "Atlético Madrid (Spain)": {
+        "schochasticsIdent": "Atlético Madrid (Spain)",
+        "clubDisplayName": "Atlético Madrid",
+        "wikipediaSeasonTitle": "2014–15 Atlético Madrid season",
+        "wikipediaClubTitle": "Atlético Madrid",
+        "wikipediaFinalTableLabel": "Atlético Madrid",
+        "clubSeasonId": "atletico-madrid-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Celta de Vigo (Spain)": {
+        "schochasticsIdent": "Celta de Vigo (Spain)",
+        "clubDisplayName": "Celta de Vigo",
+        "wikipediaSeasonTitle": "2014–15 Celta de Vigo season",
+        "wikipediaClubTitle": "Celta de Vigo",
+        "wikipediaFinalTableLabel": "Celta Vigo",
+        "clubSeasonId": "celta-de-vigo-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Cordoba CF (Spain)": {
+        "schochasticsIdent": "Cordoba CF (Spain)",
+        "clubDisplayName": "Cordoba CF",
+        "wikipediaSeasonTitle": "2014–15 Córdoba CF season",
+        "wikipediaClubTitle": "Cordoba CF",
+        "wikipediaFinalTableLabel": "Cordoba CF",
+        "clubSeasonId": "cordoba-cf-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Deportivo La Coruna (Spain)": {
+        "schochasticsIdent": "Deportivo La Coruna (Spain)",
+        "clubDisplayName": "Deportivo La Coruna",
+        "wikipediaSeasonTitle": "2014–15 Deportivo de La Coruña season",
+        "wikipediaClubTitle": "Deportivo de La Coruña",
+        "wikipediaFinalTableLabel": "Deportivo La Coruña",
+        "clubSeasonId": "deportivo-la-coruna-2014-15",
+        "mappingSource": "candidate_title"
+      },
+      "Elche CF (Spain)": {
+        "schochasticsIdent": "Elche CF (Spain)",
+        "clubDisplayName": "Elche CF",
+        "wikipediaSeasonTitle": "2014–15 Elche CF season",
+        "wikipediaClubTitle": "Elche CF",
+        "wikipediaFinalTableLabel": "Elche CF",
+        "clubSeasonId": "elche-cf-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Espanyol (Spain)": {
+        "schochasticsIdent": "Espanyol (Spain)",
+        "clubDisplayName": "Espanyol",
+        "wikipediaSeasonTitle": "2014–15 RCD Espanyol season",
+        "wikipediaClubTitle": "RCD Espanyol",
+        "wikipediaFinalTableLabel": "Espanyol",
+        "clubSeasonId": "espanyol-2014-15",
+        "mappingSource": "list_of_seasons"
+      },
+      "FC Barcelona (Spain)": {
+        "schochasticsIdent": "FC Barcelona (Spain)",
+        "clubDisplayName": "FC Barcelona",
+        "wikipediaSeasonTitle": "2014–15 FC Barcelona season",
+        "wikipediaClubTitle": "FC Barcelona",
+        "wikipediaFinalTableLabel": "FC Barcelona",
+        "clubSeasonId": "fc-barcelona-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Getafe (Spain)": {
+        "schochasticsIdent": "Getafe (Spain)",
+        "clubDisplayName": "Getafe",
+        "wikipediaSeasonTitle": "2014–15 Getafe CF season",
+        "wikipediaClubTitle": "Getafe CF",
+        "wikipediaFinalTableLabel": "Getafe",
+        "clubSeasonId": "getafe-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Granada CF (Spain)": {
+        "schochasticsIdent": "Granada CF (Spain)",
+        "clubDisplayName": "Granada CF",
+        "wikipediaSeasonTitle": "2014–15 Granada CF season",
+        "wikipediaClubTitle": "Granada CF",
+        "wikipediaFinalTableLabel": "Granada",
+        "clubSeasonId": "granada-cf-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Levante Ud (Spain)": {
+        "schochasticsIdent": "Levante Ud (Spain)",
+        "clubDisplayName": "Levante Ud",
+        "wikipediaSeasonTitle": "2014–15 Levante UD season",
+        "wikipediaClubTitle": "Levante UD",
+        "wikipediaFinalTableLabel": "Levante",
+        "clubSeasonId": "levante-ud-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Malaga CF (Spain)": {
+        "schochasticsIdent": "Malaga CF (Spain)",
+        "clubDisplayName": "Malaga CF",
+        "wikipediaSeasonTitle": "2014–15 Málaga CF season",
+        "wikipediaClubTitle": "Málaga CF",
+        "wikipediaFinalTableLabel": "Málaga",
+        "clubSeasonId": "malaga-cf-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Rayo Vallecano (Spain)": {
+        "schochasticsIdent": "Rayo Vallecano (Spain)",
+        "clubDisplayName": "Rayo Vallecano",
+        "wikipediaSeasonTitle": "2014–15 Rayo Vallecano season",
+        "wikipediaClubTitle": "Rayo Vallecano",
+        "wikipediaFinalTableLabel": "Rayo Vallecano",
+        "clubSeasonId": "rayo-vallecano-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Real Madrid (Spain)": {
+        "schochasticsIdent": "Real Madrid (Spain)",
+        "clubDisplayName": "Real Madrid",
+        "wikipediaSeasonTitle": "2014–15 Real Madrid CF season",
+        "wikipediaClubTitle": "Real Madrid",
+        "wikipediaFinalTableLabel": "Real Madrid",
+        "clubSeasonId": "real-madrid-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Real Sociedad (Spain)": {
+        "schochasticsIdent": "Real Sociedad (Spain)",
+        "clubDisplayName": "Real Sociedad",
+        "wikipediaSeasonTitle": "2014–15 Real Sociedad season",
+        "wikipediaClubTitle": "Real Sociedad",
+        "wikipediaFinalTableLabel": "Real Sociedad",
+        "clubSeasonId": "real-sociedad-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Sd Eibar (Spain)": {
+        "schochasticsIdent": "Sd Eibar (Spain)",
+        "clubDisplayName": "Sd Eibar",
+        "wikipediaSeasonTitle": "2014–15 SD Eibar season",
+        "wikipediaClubTitle": "SD Eibar",
+        "wikipediaFinalTableLabel": "Eibar",
+        "clubSeasonId": "sd-eibar-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Sevilla (Spain)": {
+        "schochasticsIdent": "Sevilla (Spain)",
+        "clubDisplayName": "Sevilla",
+        "wikipediaSeasonTitle": "2014–15 Sevilla FC season",
+        "wikipediaClubTitle": "Sevilla",
+        "wikipediaFinalTableLabel": "Sevilla",
+        "clubSeasonId": "sevilla-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Ud Almeria (Spain)": {
+        "schochasticsIdent": "Ud Almeria (Spain)",
+        "clubDisplayName": "Ud Almeria",
+        "wikipediaSeasonTitle": "2014–15 UD Almería season",
+        "wikipediaClubTitle": "UD Almería",
+        "wikipediaFinalTableLabel": "Almería",
+        "clubSeasonId": "ud-almeria-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Valencia (Spain)": {
+        "schochasticsIdent": "Valencia (Spain)",
+        "clubDisplayName": "Valencia",
+        "wikipediaSeasonTitle": "2014–15 Valencia CF season",
+        "wikipediaClubTitle": "Valencia",
+        "wikipediaFinalTableLabel": "Valencia",
+        "clubSeasonId": "valencia-2014-15",
+        "mappingSource": "league_page_link"
+      },
+      "Villarreal (Spain)": {
+        "schochasticsIdent": "Villarreal (Spain)",
+        "clubDisplayName": "Villarreal",
+        "wikipediaSeasonTitle": "2014–15 Villarreal CF season",
+        "wikipediaClubTitle": "Villarreal CF",
+        "wikipediaFinalTableLabel": "Villarreal",
+        "clubSeasonId": "villarreal-2014-15",
+        "mappingSource": "league_page_link"
+      }
+    },
+    "eng-premier-league-2015-16": {
+      "AFC Bournemouth (England)": {
+        "schochasticsIdent": "AFC Bournemouth (England)",
+        "clubDisplayName": "AFC Bournemouth",
+        "wikipediaSeasonTitle": "2015–16 AFC Bournemouth season",
+        "wikipediaClubTitle": "AFC Bournemouth",
+        "wikipediaFinalTableLabel": "Bournemouth",
+        "clubSeasonId": "afc-bournemouth-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Arsenal FC (England)": {
+        "schochasticsIdent": "Arsenal FC (England)",
+        "clubDisplayName": "Arsenal FC",
+        "wikipediaSeasonTitle": "2015–16 Arsenal F.C. season",
+        "wikipediaClubTitle": "Arsenal F.C.",
+        "wikipediaFinalTableLabel": "Arsenal",
+        "clubSeasonId": "arsenal-fc-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Aston Villa (England)": {
+        "schochasticsIdent": "Aston Villa (England)",
+        "clubDisplayName": "Aston Villa",
+        "wikipediaSeasonTitle": "2015–16 Aston Villa F.C. season",
+        "wikipediaClubTitle": "Aston Villa",
+        "wikipediaFinalTableLabel": "Aston Villa",
+        "clubSeasonId": "aston-villa-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Chelsea (England)": {
+        "schochasticsIdent": "Chelsea (England)",
+        "clubDisplayName": "Chelsea",
+        "wikipediaSeasonTitle": "2015–16 Chelsea F.C. season",
+        "wikipediaClubTitle": "Chelsea",
+        "wikipediaFinalTableLabel": "Chelsea",
+        "clubSeasonId": "chelsea-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Crystal Palace (England)": {
+        "schochasticsIdent": "Crystal Palace (England)",
+        "clubDisplayName": "Crystal Palace",
+        "wikipediaSeasonTitle": "2015–16 Crystal Palace F.C. season",
+        "wikipediaClubTitle": "Crystal Palace",
+        "wikipediaFinalTableLabel": "Crystal Palace",
+        "clubSeasonId": "crystal-palace-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Everton (England)": {
+        "schochasticsIdent": "Everton (England)",
+        "clubDisplayName": "Everton",
+        "wikipediaSeasonTitle": "2015–16 Everton F.C. season",
+        "wikipediaClubTitle": "Everton",
+        "wikipediaFinalTableLabel": "Everton",
+        "clubSeasonId": "everton-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Leicester City (England)": {
+        "schochasticsIdent": "Leicester City (England)",
+        "clubDisplayName": "Leicester City",
+        "wikipediaSeasonTitle": "2015–16 Leicester City F.C. season",
+        "wikipediaClubTitle": "Leicester City",
+        "wikipediaFinalTableLabel": "Leicester City",
+        "clubSeasonId": "leicester-city-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Liverpool (England)": {
+        "schochasticsIdent": "Liverpool (England)",
+        "clubDisplayName": "Liverpool",
+        "wikipediaSeasonTitle": "2015–16 Liverpool F.C. season",
+        "wikipediaClubTitle": "Liverpool",
+        "wikipediaFinalTableLabel": "Liverpool",
+        "clubSeasonId": "liverpool-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Manchester City (England)": {
+        "schochasticsIdent": "Manchester City (England)",
+        "clubDisplayName": "Manchester City",
+        "wikipediaSeasonTitle": "2015–16 Manchester City F.C. season",
+        "wikipediaClubTitle": "Manchester City",
+        "wikipediaFinalTableLabel": "Manchester City",
+        "clubSeasonId": "manchester-city-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Manchester United (England)": {
+        "schochasticsIdent": "Manchester United (England)",
+        "clubDisplayName": "Manchester United",
+        "wikipediaSeasonTitle": "2015–16 Manchester United F.C. season",
+        "wikipediaClubTitle": "Manchester United",
+        "wikipediaFinalTableLabel": "Manchester United",
+        "clubSeasonId": "manchester-united-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Newcastle United (England)": {
+        "schochasticsIdent": "Newcastle United (England)",
+        "clubDisplayName": "Newcastle United",
+        "wikipediaSeasonTitle": "2015–16 Newcastle United F.C. season",
+        "wikipediaClubTitle": "Newcastle United",
+        "wikipediaFinalTableLabel": "Newcastle United",
+        "clubSeasonId": "newcastle-united-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Norwich City (England)": {
+        "schochasticsIdent": "Norwich City (England)",
+        "clubDisplayName": "Norwich City",
+        "wikipediaSeasonTitle": "2015–16 Norwich City F.C. season",
+        "wikipediaClubTitle": "Norwich City",
+        "wikipediaFinalTableLabel": "Norwich City",
+        "clubSeasonId": "norwich-city-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Southampton (England)": {
+        "schochasticsIdent": "Southampton (England)",
+        "clubDisplayName": "Southampton",
+        "wikipediaSeasonTitle": "2015–16 Southampton F.C. season",
+        "wikipediaClubTitle": "Southampton",
+        "wikipediaFinalTableLabel": "Southampton",
+        "clubSeasonId": "southampton-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Stoke City (England)": {
+        "schochasticsIdent": "Stoke City (England)",
+        "clubDisplayName": "Stoke City",
+        "wikipediaSeasonTitle": "2015–16 Stoke City F.C. season",
+        "wikipediaClubTitle": "Stoke City",
+        "wikipediaFinalTableLabel": "Stoke City",
+        "clubSeasonId": "stoke-city-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Sunderland Afc (England)": {
+        "schochasticsIdent": "Sunderland Afc (England)",
+        "clubDisplayName": "Sunderland Afc",
+        "wikipediaSeasonTitle": "2015–16 Sunderland A.F.C. season",
+        "wikipediaClubTitle": "Sunderland A.F.C.",
+        "wikipediaFinalTableLabel": "Sunderland",
+        "clubSeasonId": "sunderland-afc-2015-16",
+        "mappingSource": "list_of_seasons"
+      },
+      "Swansea City (Wales)": {
+        "schochasticsIdent": "Swansea City (Wales)",
+        "clubDisplayName": "Swansea City",
+        "wikipediaSeasonTitle": "2015–16 Swansea City A.F.C. season",
+        "wikipediaClubTitle": "Swansea City",
+        "wikipediaFinalTableLabel": "Swansea City",
+        "clubSeasonId": "swansea-city-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Tottenham Hotspur (England)": {
+        "schochasticsIdent": "Tottenham Hotspur (England)",
+        "clubDisplayName": "Tottenham Hotspur",
+        "wikipediaSeasonTitle": "2015–16 Tottenham Hotspur F.C. season",
+        "wikipediaClubTitle": "Tottenham Hotspur F.C.",
+        "wikipediaFinalTableLabel": "Tottenham Hotspur",
+        "clubSeasonId": "tottenham-hotspur-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "Watford FC (England)": {
+        "schochasticsIdent": "Watford FC (England)",
+        "clubDisplayName": "Watford FC",
+        "wikipediaSeasonTitle": "2015–16 Watford F.C. season",
+        "wikipediaClubTitle": "Watford FC",
+        "wikipediaFinalTableLabel": "Watford FC",
+        "clubSeasonId": "watford-fc-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "West Bromwich Albion (England)": {
+        "schochasticsIdent": "West Bromwich Albion (England)",
+        "clubDisplayName": "West Bromwich Albion",
+        "wikipediaSeasonTitle": "2015–16 West Bromwich Albion F.C. season",
+        "wikipediaClubTitle": "West Bromwich Albion",
+        "wikipediaFinalTableLabel": "West Bromwich Albion",
+        "clubSeasonId": "west-bromwich-albion-2015-16",
+        "mappingSource": "league_page_link"
+      },
+      "West Ham United (England)": {
+        "schochasticsIdent": "West Ham United (England)",
+        "clubDisplayName": "West Ham United",
+        "wikipediaSeasonTitle": "2015–16 West Ham United F.C. season",
+        "wikipediaClubTitle": "West Ham United F.C.",
+        "wikipediaFinalTableLabel": "West Ham United",
+        "clubSeasonId": "west-ham-united-2015-16",
+        "mappingSource": "league_page_link"
+      }
+    },
+    "eng-premier-league-1998-99": {
+      "Afc Wimbledon (England)": {
+        "schochasticsIdent": "Afc Wimbledon (England)",
+        "clubDisplayName": "Afc Wimbledon",
+        "wikipediaSeasonTitle": "1998–99 Wimbledon F.C. season",
+        "wikipediaClubTitle": "Wimbledon F.C.",
+        "wikipediaFinalTableLabel": "Wimbledon",
+        "clubSeasonId": "afc-wimbledon-1998-99",
+        "mappingSource": "list_of_seasons"
+      },
+      "Arsenal FC (England)": {
+        "schochasticsIdent": "Arsenal FC (England)",
+        "clubDisplayName": "Arsenal FC",
+        "wikipediaSeasonTitle": "1998–99 Arsenal F.C. season",
+        "wikipediaClubTitle": "Arsenal F.C.",
+        "wikipediaFinalTableLabel": "Arsenal",
+        "clubSeasonId": "arsenal-fc-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Aston Villa (England)": {
+        "schochasticsIdent": "Aston Villa (England)",
+        "clubDisplayName": "Aston Villa",
+        "wikipediaSeasonTitle": "1998–99 Aston Villa F.C. season",
+        "wikipediaClubTitle": "Aston Villa",
+        "wikipediaFinalTableLabel": "Aston Villa",
+        "clubSeasonId": "aston-villa-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Blackburn Rovers (England)": {
+        "schochasticsIdent": "Blackburn Rovers (England)",
+        "clubDisplayName": "Blackburn Rovers",
+        "wikipediaSeasonTitle": "1998–99 Blackburn Rovers F.C. season",
+        "wikipediaClubTitle": "Blackburn Rovers",
+        "wikipediaFinalTableLabel": "Blackburn Rovers",
+        "clubSeasonId": "blackburn-rovers-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Charlton Athletic (England)": {
+        "schochasticsIdent": "Charlton Athletic (England)",
+        "clubDisplayName": "Charlton Athletic",
+        "wikipediaSeasonTitle": "1998–99 Charlton Athletic F.C. season",
+        "wikipediaClubTitle": "Charlton Athletic F.C.",
+        "wikipediaFinalTableLabel": "Charlton Athletic",
+        "clubSeasonId": "charlton-athletic-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Chelsea (England)": {
+        "schochasticsIdent": "Chelsea (England)",
+        "clubDisplayName": "Chelsea",
+        "wikipediaSeasonTitle": "1998–99 Chelsea F.C. season",
+        "wikipediaClubTitle": "Chelsea",
+        "wikipediaFinalTableLabel": "Chelsea",
+        "clubSeasonId": "chelsea-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Coventry City (England)": {
+        "schochasticsIdent": "Coventry City (England)",
+        "clubDisplayName": "Coventry City",
+        "wikipediaSeasonTitle": "1998–99 Coventry City F.C. season",
+        "wikipediaClubTitle": "Coventry City F.C.",
+        "wikipediaFinalTableLabel": "Coventry City",
+        "clubSeasonId": "coventry-city-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Derby County (England)": {
+        "schochasticsIdent": "Derby County (England)",
+        "clubDisplayName": "Derby County",
+        "wikipediaSeasonTitle": "1998–99 Derby County F.C. season",
+        "wikipediaClubTitle": "Derby County F.C.",
+        "wikipediaFinalTableLabel": "Derby County",
+        "clubSeasonId": "derby-county-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Everton (England)": {
+        "schochasticsIdent": "Everton (England)",
+        "clubDisplayName": "Everton",
+        "wikipediaSeasonTitle": "1998–99 Everton F.C. season",
+        "wikipediaClubTitle": "Everton",
+        "wikipediaFinalTableLabel": "Everton",
+        "clubSeasonId": "everton-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Leeds United (England)": {
+        "schochasticsIdent": "Leeds United (England)",
+        "clubDisplayName": "Leeds United",
+        "wikipediaSeasonTitle": "1998–99 Leeds United A.F.C. season",
+        "wikipediaClubTitle": "Leeds United",
+        "wikipediaFinalTableLabel": "Leeds United",
+        "clubSeasonId": "leeds-united-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Leicester City (England)": {
+        "schochasticsIdent": "Leicester City (England)",
+        "clubDisplayName": "Leicester City",
+        "wikipediaSeasonTitle": "1998–99 Leicester City F.C. season",
+        "wikipediaClubTitle": "Leicester City",
+        "wikipediaFinalTableLabel": "Leicester City",
+        "clubSeasonId": "leicester-city-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Liverpool (England)": {
+        "schochasticsIdent": "Liverpool (England)",
+        "clubDisplayName": "Liverpool",
+        "wikipediaSeasonTitle": "1998–99 Liverpool F.C. season",
+        "wikipediaClubTitle": "Liverpool",
+        "wikipediaFinalTableLabel": "Liverpool",
+        "clubSeasonId": "liverpool-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Manchester United (England)": {
+        "schochasticsIdent": "Manchester United (England)",
+        "clubDisplayName": "Manchester United",
+        "wikipediaSeasonTitle": "1998–99 Manchester United F.C. season",
+        "wikipediaClubTitle": "Manchester United",
+        "wikipediaFinalTableLabel": "Manchester United",
+        "clubSeasonId": "manchester-united-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Middlesbrough FC (England)": {
+        "schochasticsIdent": "Middlesbrough FC (England)",
+        "clubDisplayName": "Middlesbrough FC",
+        "wikipediaSeasonTitle": "1998–99 Middlesbrough F.C. season",
+        "wikipediaClubTitle": "Middlesbrough FC",
+        "wikipediaFinalTableLabel": "Middlesbrough FC",
+        "clubSeasonId": "middlesbrough-fc-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Newcastle United (England)": {
+        "schochasticsIdent": "Newcastle United (England)",
+        "clubDisplayName": "Newcastle United",
+        "wikipediaSeasonTitle": "1998–99 Newcastle United F.C. season",
+        "wikipediaClubTitle": "Newcastle United",
+        "wikipediaFinalTableLabel": "Newcastle United",
+        "clubSeasonId": "newcastle-united-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Nottingham Forest (England)": {
+        "schochasticsIdent": "Nottingham Forest (England)",
+        "clubDisplayName": "Nottingham Forest",
+        "wikipediaSeasonTitle": "1998–99 Nottingham Forest F.C. season",
+        "wikipediaClubTitle": "Nottingham Forest F.C.",
+        "wikipediaFinalTableLabel": "Nottingham Forest",
+        "clubSeasonId": "nottingham-forest-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Sheffield Wednesday (England)": {
+        "schochasticsIdent": "Sheffield Wednesday (England)",
+        "clubDisplayName": "Sheffield Wednesday",
+        "wikipediaSeasonTitle": "1998–99 Sheffield Wednesday F.C. season",
+        "wikipediaClubTitle": "Sheffield Wednesday F.C.",
+        "wikipediaFinalTableLabel": "Sheffield Wednesday",
+        "clubSeasonId": "sheffield-wednesday-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Southampton (England)": {
+        "schochasticsIdent": "Southampton (England)",
+        "clubDisplayName": "Southampton",
+        "wikipediaSeasonTitle": "1998–99 Southampton F.C. season",
+        "wikipediaClubTitle": "Southampton",
+        "wikipediaFinalTableLabel": "Southampton",
+        "clubSeasonId": "southampton-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "Tottenham Hotspur (England)": {
+        "schochasticsIdent": "Tottenham Hotspur (England)",
+        "clubDisplayName": "Tottenham Hotspur",
+        "wikipediaSeasonTitle": "1998–99 Tottenham Hotspur F.C. season",
+        "wikipediaClubTitle": "Tottenham Hotspur F.C.",
+        "wikipediaFinalTableLabel": "Tottenham Hotspur",
+        "clubSeasonId": "tottenham-hotspur-1998-99",
+        "mappingSource": "league_page_link"
+      },
+      "West Ham United (England)": {
+        "schochasticsIdent": "West Ham United (England)",
+        "clubDisplayName": "West Ham United",
+        "wikipediaSeasonTitle": "1998–99 West Ham United F.C. season",
+        "wikipediaClubTitle": "West Ham United F.C.",
+        "wikipediaFinalTableLabel": "West Ham United",
+        "clubSeasonId": "west-ham-united-1998-99",
+        "mappingSource": "league_page_link"
+      }
+    },
+    "eng-premier-league-2008-09": {
+      "Arsenal FC (England)": {
+        "schochasticsIdent": "Arsenal FC (England)",
+        "clubDisplayName": "Arsenal FC",
+        "wikipediaSeasonTitle": "2008–09 Arsenal F.C. season",
+        "wikipediaClubTitle": "Arsenal F.C.",
+        "wikipediaFinalTableLabel": "Arsenal",
+        "clubSeasonId": "arsenal-fc-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Aston Villa (England)": {
+        "schochasticsIdent": "Aston Villa (England)",
+        "clubDisplayName": "Aston Villa",
+        "wikipediaSeasonTitle": "2008–09 Aston Villa F.C. season",
+        "wikipediaClubTitle": "Aston Villa",
+        "wikipediaFinalTableLabel": "Aston Villa",
+        "clubSeasonId": "aston-villa-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Blackburn Rovers (England)": {
+        "schochasticsIdent": "Blackburn Rovers (England)",
+        "clubDisplayName": "Blackburn Rovers",
+        "wikipediaSeasonTitle": "2008–09 Blackburn Rovers F.C. season",
+        "wikipediaClubTitle": "Blackburn Rovers",
+        "wikipediaFinalTableLabel": "Blackburn Rovers",
+        "clubSeasonId": "blackburn-rovers-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Bolton Wanderers (England)": {
+        "schochasticsIdent": "Bolton Wanderers (England)",
+        "clubDisplayName": "Bolton Wanderers",
+        "wikipediaSeasonTitle": "2008–09 Bolton Wanderers F.C. season",
+        "wikipediaClubTitle": "Bolton Wanderers",
+        "wikipediaFinalTableLabel": "Bolton Wanderers",
+        "clubSeasonId": "bolton-wanderers-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Chelsea (England)": {
+        "schochasticsIdent": "Chelsea (England)",
+        "clubDisplayName": "Chelsea",
+        "wikipediaSeasonTitle": "2008–09 Chelsea F.C. season",
+        "wikipediaClubTitle": "Chelsea",
+        "wikipediaFinalTableLabel": "Chelsea",
+        "clubSeasonId": "chelsea-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Everton (England)": {
+        "schochasticsIdent": "Everton (England)",
+        "clubDisplayName": "Everton",
+        "wikipediaSeasonTitle": "2008–09 Everton F.C. season",
+        "wikipediaClubTitle": "Everton",
+        "wikipediaFinalTableLabel": "Everton",
+        "clubSeasonId": "everton-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Fulham (England)": {
+        "schochasticsIdent": "Fulham (England)",
+        "clubDisplayName": "Fulham",
+        "wikipediaSeasonTitle": "2008–09 Fulham F.C. season",
+        "wikipediaClubTitle": "Fulham",
+        "wikipediaFinalTableLabel": "Fulham",
+        "clubSeasonId": "fulham-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Hull City (England)": {
+        "schochasticsIdent": "Hull City (England)",
+        "clubDisplayName": "Hull City",
+        "wikipediaSeasonTitle": "2008–09 Hull City A.F.C. season",
+        "wikipediaClubTitle": "Hull City",
+        "wikipediaFinalTableLabel": "Hull City",
+        "clubSeasonId": "hull-city-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Liverpool (England)": {
+        "schochasticsIdent": "Liverpool (England)",
+        "clubDisplayName": "Liverpool",
+        "wikipediaSeasonTitle": "2008–09 Liverpool F.C. season",
+        "wikipediaClubTitle": "Liverpool",
+        "wikipediaFinalTableLabel": "Liverpool",
+        "clubSeasonId": "liverpool-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Manchester City (England)": {
+        "schochasticsIdent": "Manchester City (England)",
+        "clubDisplayName": "Manchester City",
+        "wikipediaSeasonTitle": "2008–09 Manchester City F.C. season",
+        "wikipediaClubTitle": "Manchester City",
+        "wikipediaFinalTableLabel": "Manchester City",
+        "clubSeasonId": "manchester-city-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Manchester United (England)": {
+        "schochasticsIdent": "Manchester United (England)",
+        "clubDisplayName": "Manchester United",
+        "wikipediaSeasonTitle": "2008–09 Manchester United F.C. season",
+        "wikipediaClubTitle": "Manchester United",
+        "wikipediaFinalTableLabel": "Manchester United",
+        "clubSeasonId": "manchester-united-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Middlesbrough FC (England)": {
+        "schochasticsIdent": "Middlesbrough FC (England)",
+        "clubDisplayName": "Middlesbrough FC",
+        "wikipediaSeasonTitle": "2008–09 Middlesbrough F.C. season",
+        "wikipediaClubTitle": "Middlesbrough FC",
+        "wikipediaFinalTableLabel": "Middlesbrough FC",
+        "clubSeasonId": "middlesbrough-fc-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Newcastle United (England)": {
+        "schochasticsIdent": "Newcastle United (England)",
+        "clubDisplayName": "Newcastle United",
+        "wikipediaSeasonTitle": "2008–09 Newcastle United F.C. season",
+        "wikipediaClubTitle": "Newcastle United",
+        "wikipediaFinalTableLabel": "Newcastle United",
+        "clubSeasonId": "newcastle-united-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Portsmouth FC (England)": {
+        "schochasticsIdent": "Portsmouth FC (England)",
+        "clubDisplayName": "Portsmouth FC",
+        "wikipediaSeasonTitle": "2008–09 Portsmouth F.C. season",
+        "wikipediaClubTitle": "Portsmouth FC",
+        "wikipediaFinalTableLabel": "Portsmouth FC",
+        "clubSeasonId": "portsmouth-fc-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Stoke City (England)": {
+        "schochasticsIdent": "Stoke City (England)",
+        "clubDisplayName": "Stoke City",
+        "wikipediaSeasonTitle": "2008–09 Stoke City F.C. season",
+        "wikipediaClubTitle": "Stoke City",
+        "wikipediaFinalTableLabel": "Stoke City",
+        "clubSeasonId": "stoke-city-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Sunderland Afc (England)": {
+        "schochasticsIdent": "Sunderland Afc (England)",
+        "clubDisplayName": "Sunderland Afc",
+        "wikipediaSeasonTitle": "2008–09 Sunderland A.F.C. season",
+        "wikipediaClubTitle": "Sunderland A.F.C.",
+        "wikipediaFinalTableLabel": "Sunderland",
+        "clubSeasonId": "sunderland-afc-2008-09",
+        "mappingSource": "list_of_seasons"
+      },
+      "Tottenham Hotspur (England)": {
+        "schochasticsIdent": "Tottenham Hotspur (England)",
+        "clubDisplayName": "Tottenham Hotspur",
+        "wikipediaSeasonTitle": "2008–09 Tottenham Hotspur F.C. season",
+        "wikipediaClubTitle": "Tottenham Hotspur F.C.",
+        "wikipediaFinalTableLabel": "Tottenham Hotspur",
+        "clubSeasonId": "tottenham-hotspur-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "West Bromwich Albion (England)": {
+        "schochasticsIdent": "West Bromwich Albion (England)",
+        "clubDisplayName": "West Bromwich Albion",
+        "wikipediaSeasonTitle": "2008–09 West Bromwich Albion F.C. season",
+        "wikipediaClubTitle": "West Bromwich Albion",
+        "wikipediaFinalTableLabel": "West Bromwich Albion",
+        "clubSeasonId": "west-bromwich-albion-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "West Ham United (England)": {
+        "schochasticsIdent": "West Ham United (England)",
+        "clubDisplayName": "West Ham United",
+        "wikipediaSeasonTitle": "2008–09 West Ham United F.C. season",
+        "wikipediaClubTitle": "West Ham United F.C.",
+        "wikipediaFinalTableLabel": "West Ham United",
+        "clubSeasonId": "west-ham-united-2008-09",
+        "mappingSource": "league_page_link"
+      },
+      "Wigan Athletic (England)": {
+        "schochasticsIdent": "Wigan Athletic (England)",
+        "clubDisplayName": "Wigan Athletic",
+        "wikipediaSeasonTitle": "2008–09 Wigan Athletic F.C. season",
+        "wikipediaClubTitle": "Wigan Athletic",
+        "wikipediaFinalTableLabel": "Wigan Athletic",
+        "clubSeasonId": "wigan-athletic-2008-09",
+        "mappingSource": "league_page_link"
+      }
+    },
+    "it-serie-a-2018-19": {
+      "Acf Fiorentina (Italy)": {
+        "schochasticsIdent": "Acf Fiorentina (Italy)",
+        "clubDisplayName": "Acf Fiorentina",
+        "wikipediaSeasonTitle": "2018–19 ACF Fiorentina season",
+        "wikipediaClubTitle": "Acf Fiorentina",
+        "wikipediaFinalTableLabel": "Acf Fiorentina",
+        "clubSeasonId": "acf-fiorentina-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Atalanta (Italy)": {
+        "schochasticsIdent": "Atalanta (Italy)",
+        "clubDisplayName": "Atalanta",
+        "wikipediaSeasonTitle": "2018–19 Atalanta BC season",
+        "wikipediaClubTitle": "Atalanta",
+        "wikipediaFinalTableLabel": "Atalanta",
+        "clubSeasonId": "atalanta-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Bologna (Italy)": {
+        "schochasticsIdent": "Bologna (Italy)",
+        "clubDisplayName": "Bologna",
+        "wikipediaSeasonTitle": "2018–19 Bologna FC 1909 season",
+        "wikipediaClubTitle": "Bologna",
+        "wikipediaFinalTableLabel": "Bologna",
+        "clubSeasonId": "bologna-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Cagliari (Italy)": {
+        "schochasticsIdent": "Cagliari (Italy)",
+        "clubDisplayName": "Cagliari",
+        "wikipediaSeasonTitle": "2018–19 Cagliari Calcio season",
+        "wikipediaClubTitle": "Cagliari",
+        "wikipediaFinalTableLabel": "Cagliari",
+        "clubSeasonId": "cagliari-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Chievo Verona (Italy)": {
+        "schochasticsIdent": "Chievo Verona (Italy)",
+        "clubDisplayName": "Chievo Verona",
+        "clubSeasonId": "chievo-verona-2018-19",
+        "wikipediaClubTitle": "Chievo Verona",
+        "wikipediaFinalTableLabel": "Chievo Verona",
+        "noEnglishSeasonArticle": true,
+        "searchHits": [],
+        "candidateTitlesTried": [
+          "2018–19 Chievo Verona season",
+          "2018–19 FC Chievo Verona season"
+        ],
+        "mappingNotes": "No English Wikipedia club-season article. search: no hits candidates tried: 2018–19 Chievo Verona season; 2018–19 FC Chievo Verona season…"
+      },
+      "Empoli (Italy)": {
+        "schochasticsIdent": "Empoli (Italy)",
+        "clubDisplayName": "Empoli",
+        "wikipediaSeasonTitle": "2018–19 Empoli FC season",
+        "wikipediaClubTitle": "Empoli",
+        "wikipediaFinalTableLabel": "Empoli",
+        "clubSeasonId": "empoli-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Frosinone Calcio (Italy)": {
+        "schochasticsIdent": "Frosinone Calcio (Italy)",
+        "clubDisplayName": "Frosinone Calcio",
+        "wikipediaSeasonTitle": "2018–19 Frosinone Calcio season",
+        "wikipediaClubTitle": "Frosinone Calcio",
+        "wikipediaFinalTableLabel": "Frosinone Calcio",
+        "clubSeasonId": "frosinone-calcio-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Genoa (Italy)": {
+        "schochasticsIdent": "Genoa (Italy)",
+        "clubDisplayName": "Genoa",
+        "wikipediaSeasonTitle": "2018–19 Genoa CFC season",
+        "wikipediaClubTitle": "Genoa",
+        "wikipediaFinalTableLabel": "Genoa",
+        "clubSeasonId": "genoa-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Inter (Italy)": {
+        "schochasticsIdent": "Inter (Italy)",
+        "clubDisplayName": "Inter",
+        "wikipediaSeasonTitle": "2018–19 Inter Milan season",
+        "wikipediaClubTitle": "Inter",
+        "wikipediaFinalTableLabel": "Inter",
+        "clubSeasonId": "inter-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Juventus FC (Italy)": {
+        "schochasticsIdent": "Juventus FC (Italy)",
+        "clubDisplayName": "Juventus FC",
+        "wikipediaSeasonTitle": "2018–19 Juventus FC season",
+        "wikipediaClubTitle": "Juventus FC",
+        "wikipediaFinalTableLabel": "Juventus FC",
+        "clubSeasonId": "juventus-fc-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Lazio (Italy)": {
+        "schochasticsIdent": "Lazio (Italy)",
+        "clubDisplayName": "Lazio",
+        "wikipediaSeasonTitle": "2018–19 SS Lazio season",
+        "wikipediaClubTitle": "Lazio",
+        "wikipediaFinalTableLabel": "Lazio",
+        "clubSeasonId": "lazio-2018-19",
+        "mappingSource": "candidate_title"
+      },
+      "Milan (Italy)": {
+        "schochasticsIdent": "Milan (Italy)",
+        "clubDisplayName": "Milan",
+        "wikipediaSeasonTitle": "2018–19 AC Milan season",
+        "wikipediaClubTitle": "Milan",
+        "wikipediaFinalTableLabel": "Milan",
+        "clubSeasonId": "milan-2018-19",
+        "mappingSource": "candidate_title"
+      },
+      "Napoli (Italy)": {
+        "schochasticsIdent": "Napoli (Italy)",
+        "clubDisplayName": "Napoli",
+        "wikipediaSeasonTitle": "2018–19 SSC Napoli season",
+        "wikipediaClubTitle": "Napoli",
+        "wikipediaFinalTableLabel": "Napoli",
+        "clubSeasonId": "napoli-2018-19",
+        "mappingSource": "candidate_title"
+      },
+      "Parma (Italy)": {
+        "schochasticsIdent": "Parma (Italy)",
+        "clubDisplayName": "Parma",
+        "wikipediaSeasonTitle": "2018–19 Parma Calcio 1913 season",
+        "wikipediaClubTitle": "Parma",
+        "wikipediaFinalTableLabel": "Parma",
+        "clubSeasonId": "parma-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Roma (Italy)": {
+        "schochasticsIdent": "Roma (Italy)",
+        "clubDisplayName": "Roma",
+        "wikipediaSeasonTitle": "2018–19 AS Roma season",
+        "wikipediaClubTitle": "Roma",
+        "wikipediaFinalTableLabel": "Roma",
+        "clubSeasonId": "roma-2018-19",
+        "mappingSource": "candidate_title"
+      },
+      "SPAL Ferrara (Italy)": {
+        "schochasticsIdent": "SPAL Ferrara (Italy)",
+        "clubDisplayName": "SPAL Ferrara",
+        "wikipediaSeasonTitle": "2018–19 SPAL season",
+        "wikipediaClubTitle": "SPAL Ferrara",
+        "wikipediaFinalTableLabel": "SPAL Ferrara",
+        "clubSeasonId": "spal-ferrara-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Sampdoria (Italy)": {
+        "schochasticsIdent": "Sampdoria (Italy)",
+        "clubDisplayName": "Sampdoria",
+        "wikipediaSeasonTitle": "2018–19 UC Sampdoria season",
+        "wikipediaClubTitle": "Sampdoria",
+        "wikipediaFinalTableLabel": "Sampdoria",
+        "clubSeasonId": "sampdoria-2018-19",
+        "mappingSource": "candidate_title"
+      },
+      "Sassuolo Calcio (Italy)": {
+        "schochasticsIdent": "Sassuolo Calcio (Italy)",
+        "clubDisplayName": "Sassuolo Calcio",
+        "wikipediaSeasonTitle": "2018–19 US Sassuolo Calcio season",
+        "wikipediaClubTitle": "Sassuolo Calcio",
+        "wikipediaFinalTableLabel": "Sassuolo Calcio",
+        "clubSeasonId": "sassuolo-calcio-2018-19",
+        "mappingSource": "candidate_title"
+      },
+      "Torino (Italy)": {
+        "schochasticsIdent": "Torino (Italy)",
+        "clubDisplayName": "Torino",
+        "wikipediaSeasonTitle": "2018–19 Torino FC season",
+        "wikipediaClubTitle": "Torino",
+        "wikipediaFinalTableLabel": "Torino",
+        "clubSeasonId": "torino-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Udinese (Italy)": {
+        "schochasticsIdent": "Udinese (Italy)",
+        "clubDisplayName": "Udinese",
+        "wikipediaSeasonTitle": "2018–19 Udinese Calcio season",
+        "wikipediaClubTitle": "Udinese",
+        "wikipediaFinalTableLabel": "Udinese",
+        "clubSeasonId": "udinese-2018-19",
+        "mappingSource": "league_page_link"
+      }
+    },
+    "eng-premier-league-2018-19": {
+      "AFC Bournemouth (England)": {
+        "schochasticsIdent": "AFC Bournemouth (England)",
+        "clubDisplayName": "AFC Bournemouth",
+        "wikipediaSeasonTitle": "2018–19 AFC Bournemouth season",
+        "wikipediaClubTitle": "AFC Bournemouth",
+        "wikipediaFinalTableLabel": "Bournemouth",
+        "clubSeasonId": "afc-bournemouth-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Arsenal FC (England)": {
+        "schochasticsIdent": "Arsenal FC (England)",
+        "clubDisplayName": "Arsenal FC",
+        "wikipediaSeasonTitle": "2018–19 Arsenal F.C. season",
+        "wikipediaClubTitle": "Arsenal F.C.",
+        "wikipediaFinalTableLabel": "Arsenal",
+        "clubSeasonId": "arsenal-fc-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Brighton & Hove Albion (England)": {
+        "schochasticsIdent": "Brighton & Hove Albion (England)",
+        "clubDisplayName": "Brighton & Hove Albion",
+        "wikipediaSeasonTitle": "2018–19 Brighton & Hove Albion F.C. season",
+        "wikipediaClubTitle": "Brighton & Hove Albion",
+        "wikipediaFinalTableLabel": "Brighton & Hove Albion",
+        "clubSeasonId": "brighton-hove-albion-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Burnley FC (England)": {
+        "schochasticsIdent": "Burnley FC (England)",
+        "clubDisplayName": "Burnley FC",
+        "wikipediaSeasonTitle": "2018–19 Burnley F.C. season",
+        "wikipediaClubTitle": "Burnley FC",
+        "wikipediaFinalTableLabel": "Burnley FC",
+        "clubSeasonId": "burnley-fc-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Cardiff City (Wales)": {
+        "schochasticsIdent": "Cardiff City (Wales)",
+        "clubDisplayName": "Cardiff City",
+        "wikipediaSeasonTitle": "2018–19 Cardiff City F.C. season",
+        "wikipediaClubTitle": "Cardiff City",
+        "wikipediaFinalTableLabel": "Cardiff City",
+        "clubSeasonId": "cardiff-city-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Chelsea (England)": {
+        "schochasticsIdent": "Chelsea (England)",
+        "clubDisplayName": "Chelsea",
+        "wikipediaSeasonTitle": "2018–19 Chelsea F.C. season",
+        "wikipediaClubTitle": "Chelsea",
+        "wikipediaFinalTableLabel": "Chelsea",
+        "clubSeasonId": "chelsea-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Crystal Palace (England)": {
+        "schochasticsIdent": "Crystal Palace (England)",
+        "clubDisplayName": "Crystal Palace",
+        "wikipediaSeasonTitle": "2018–19 Crystal Palace F.C. season",
+        "wikipediaClubTitle": "Crystal Palace",
+        "wikipediaFinalTableLabel": "Crystal Palace",
+        "clubSeasonId": "crystal-palace-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Everton (England)": {
+        "schochasticsIdent": "Everton (England)",
+        "clubDisplayName": "Everton",
+        "wikipediaSeasonTitle": "2018–19 Everton F.C. season",
+        "wikipediaClubTitle": "Everton",
+        "wikipediaFinalTableLabel": "Everton",
+        "clubSeasonId": "everton-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Fulham (England)": {
+        "schochasticsIdent": "Fulham (England)",
+        "clubDisplayName": "Fulham",
+        "wikipediaSeasonTitle": "2018–19 Fulham F.C. season",
+        "wikipediaClubTitle": "Fulham",
+        "wikipediaFinalTableLabel": "Fulham",
+        "clubSeasonId": "fulham-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Huddersfield Town (England)": {
+        "schochasticsIdent": "Huddersfield Town (England)",
+        "clubDisplayName": "Huddersfield Town",
+        "wikipediaSeasonTitle": "2018–19 Huddersfield Town A.F.C. season",
+        "wikipediaClubTitle": "Huddersfield Town",
+        "wikipediaFinalTableLabel": "Huddersfield Town",
+        "clubSeasonId": "huddersfield-town-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Leicester City (England)": {
+        "schochasticsIdent": "Leicester City (England)",
+        "clubDisplayName": "Leicester City",
+        "wikipediaSeasonTitle": "2018–19 Leicester City F.C. season",
+        "wikipediaClubTitle": "Leicester City",
+        "wikipediaFinalTableLabel": "Leicester City",
+        "clubSeasonId": "leicester-city-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Liverpool (England)": {
+        "schochasticsIdent": "Liverpool (England)",
+        "clubDisplayName": "Liverpool",
+        "wikipediaSeasonTitle": "2018–19 Liverpool F.C. season",
+        "wikipediaClubTitle": "Liverpool",
+        "wikipediaFinalTableLabel": "Liverpool",
+        "clubSeasonId": "liverpool-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Manchester City (England)": {
+        "schochasticsIdent": "Manchester City (England)",
+        "clubDisplayName": "Manchester City",
+        "wikipediaSeasonTitle": "2018–19 Manchester City F.C. season",
+        "wikipediaClubTitle": "Manchester City",
+        "wikipediaFinalTableLabel": "Manchester City",
+        "clubSeasonId": "manchester-city-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Manchester United (England)": {
+        "schochasticsIdent": "Manchester United (England)",
+        "clubDisplayName": "Manchester United",
+        "wikipediaSeasonTitle": "2018–19 Manchester United F.C. season",
+        "wikipediaClubTitle": "Manchester United",
+        "wikipediaFinalTableLabel": "Manchester United",
+        "clubSeasonId": "manchester-united-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Newcastle United (England)": {
+        "schochasticsIdent": "Newcastle United (England)",
+        "clubDisplayName": "Newcastle United",
+        "wikipediaSeasonTitle": "2018–19 Newcastle United F.C. season",
+        "wikipediaClubTitle": "Newcastle United",
+        "wikipediaFinalTableLabel": "Newcastle United",
+        "clubSeasonId": "newcastle-united-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Southampton (England)": {
+        "schochasticsIdent": "Southampton (England)",
+        "clubDisplayName": "Southampton",
+        "wikipediaSeasonTitle": "2018–19 Southampton F.C. season",
+        "wikipediaClubTitle": "Southampton",
+        "wikipediaFinalTableLabel": "Southampton",
+        "clubSeasonId": "southampton-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Tottenham Hotspur (England)": {
+        "schochasticsIdent": "Tottenham Hotspur (England)",
+        "clubDisplayName": "Tottenham Hotspur",
+        "wikipediaSeasonTitle": "2018–19 Tottenham Hotspur F.C. season",
+        "wikipediaClubTitle": "Tottenham Hotspur F.C.",
+        "wikipediaFinalTableLabel": "Tottenham Hotspur",
+        "clubSeasonId": "tottenham-hotspur-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Watford FC (England)": {
+        "schochasticsIdent": "Watford FC (England)",
+        "clubDisplayName": "Watford FC",
+        "wikipediaSeasonTitle": "2018–19 Watford F.C. season",
+        "wikipediaClubTitle": "Watford FC",
+        "wikipediaFinalTableLabel": "Watford FC",
+        "clubSeasonId": "watford-fc-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "West Ham United (England)": {
+        "schochasticsIdent": "West Ham United (England)",
+        "clubDisplayName": "West Ham United",
+        "wikipediaSeasonTitle": "2018–19 West Ham United F.C. season",
+        "wikipediaClubTitle": "West Ham United F.C.",
+        "wikipediaFinalTableLabel": "West Ham United",
+        "clubSeasonId": "west-ham-united-2018-19",
+        "mappingSource": "league_page_link"
+      },
+      "Wolverhampton Wanderers (England)": {
+        "schochasticsIdent": "Wolverhampton Wanderers (England)",
+        "clubDisplayName": "Wolverhampton Wanderers",
+        "wikipediaSeasonTitle": "2018–19 Wolverhampton Wanderers F.C. season",
+        "wikipediaClubTitle": "Wolverhampton Wanderers",
+        "wikipediaFinalTableLabel": "Wolverhampton Wanderers",
+        "clubSeasonId": "wolverhampton-wanderers-2018-19",
+        "mappingSource": "league_page_link"
+      }
+    }
+  }
+}

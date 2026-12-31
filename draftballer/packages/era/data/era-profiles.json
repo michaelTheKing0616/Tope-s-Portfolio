@@ -1,0 +1,256 @@
+[
+  {
+    "id": "modern-2020s",
+    "label": "2020s club football environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.75
+    },
+    "pace": "high",
+    "physicality": "high",
+    "notes": "Editorial profile for played-era axis until measured from free results."
+  },
+  {
+    "id": "classic-1990s",
+    "label": "1990s club football environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "pace": "medium",
+    "physicality": "high"
+  },
+  {
+    "id": "world-cup-2022",
+    "label": "World Cup 2022 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.64
+    },
+    "competitionEditionId": "fifa-world-cup-2022"
+  },
+  {
+    "id": "league-env-esp-la-liga-2014-15",
+    "label": "La Liga 2014–15 scoring environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.655
+    },
+    "leagueSeasonId": "esp-la-liga-2014-15"
+  },
+  {
+    "id": "uefa-env-uefa-champions-league-2014-15",
+    "label": "UCL 2014–15 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.808
+    }
+  },
+  {
+    "id": "league-env-eng-premier-league-2015-16",
+    "label": "Premier League 2015–16 scoring environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.7
+    },
+    "leagueSeasonId": "eng-premier-league-2015-16"
+  },
+  {
+    "id": "uefa-env-uefa-champions-league-2015-16",
+    "label": "UCL 2015–16 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.805
+    }
+  },
+  {
+    "id": "league-env-eng-premier-league-1998-99",
+    "label": "Premier League 1998–99 scoring environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.524
+    },
+    "leagueSeasonId": "eng-premier-league-1998-99"
+  },
+  {
+    "id": "uefa-env-uefa-champions-league-1998-99",
+    "label": "UCL 1998–99 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.798
+    }
+  },
+  {
+    "id": "league-env-eng-premier-league-2008-09",
+    "label": "Premier League 2008–09 scoring environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.479
+    },
+    "leagueSeasonId": "eng-premier-league-2008-09"
+  },
+  {
+    "id": "uefa-env-uefa-champions-league-2008-09",
+    "label": "UCL 2008–09 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.564
+    }
+  },
+  {
+    "id": "league-env-it-serie-a-2018-19",
+    "label": "Serie A 2018–19 scoring environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.682
+    },
+    "leagueSeasonId": "it-serie-a-2018-19"
+  },
+  {
+    "id": "uefa-env-uefa-champions-league-2018-19",
+    "label": "UCL 2018–19 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.895
+    }
+  },
+  {
+    "id": "league-env-eng-premier-league-2018-19",
+    "label": "Premier League 2018–19 scoring environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.821
+    },
+    "leagueSeasonId": "eng-premier-league-2018-19"
+  },
+  {
+    "id": "intl-env-world-cup-1998",
+    "label": "world-cup-1998 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "world-cup-1998"
+  },
+  {
+    "id": "intl-env-world-cup-2010",
+    "label": "world-cup-2010 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "world-cup-2010"
+  },
+  {
+    "id": "intl-env-world-cup-2014",
+    "label": "world-cup-2014 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "world-cup-2014"
+  },
+  {
+    "id": "intl-env-world-cup-2018",
+    "label": "world-cup-2018 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "world-cup-2018"
+  },
+  {
+    "id": "intl-env-euro-2008",
+    "label": "euro-2008 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "euro-2008"
+  },
+  {
+    "id": "intl-env-euro-2016",
+    "label": "euro-2016 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "euro-2016"
+  },
+  {
+    "id": "intl-env-copa-america-2015",
+    "label": "copa-america-2015 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "copa-america-2015"
+  },
+  {
+    "id": "intl-env-copa-america-2019",
+    "label": "copa-america-2019 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "copa-america-2019"
+  },
+  {
+    "id": "intl-env-afcon-2019",
+    "label": "afcon-2019 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "afcon-2019"
+  },
+  {
+    "id": "intl-env-gold-cup-2019",
+    "label": "gold-cup-2019 tournament environment",
+    "editorial": true,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.55
+    },
+    "competitionEditionId": "gold-cup-2019"
+  },
+  {
+    "id": "uel-env-uefa-europa-league-2014-15",
+    "label": "UEL 2014–15 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 4.743
+    }
+  },
+  {
+    "id": "uel-env-uefa-europa-league-2015-16",
+    "label": "UEL 2015–16 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 4.618
+    }
+  },
+  {
+    "id": "uel-env-uefa-cup-1998-99",
+    "label": "UEL 1998–99 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 2.962
+    }
+  },
+  {
+    "id": "uel-env-uefa-cup-2008-09",
+    "label": "UEL 2008–09 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 4.881
+    }
+  },
+  {
+    "id": "uel-env-uefa-europa-league-2018-19",
+    "label": "UEL 2018–19 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 4.686
+    }
+  }
+]

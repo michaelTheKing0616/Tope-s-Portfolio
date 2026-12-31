@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-champions-league",
+  "edition": "2008–09",
+  "citedFields": {
+    "teams": {
+      "value": 32,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "Competition proper: 32"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
+        }
+      }
+    },
+    "awayGoalsRule": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-knockout",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_knockout_phase",
+        "revisionId": 1389434334,
+        "excerpt": "[ 19 ] Porto and Atlético Madrid played out a 0–0 draw at the Estádio do Dragão in Portugal , but Porto went through on the away goals rule, having scored twice in a 2–2 draw in Spain ."
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "In addition, both UEFA Cup finalists, Werder Bremen and Shakhtar Donetsk featured in the Champions League group stage."
+      }
+    }
+  }
+}

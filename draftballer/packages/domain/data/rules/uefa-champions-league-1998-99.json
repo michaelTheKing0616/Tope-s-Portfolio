@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-champions-league",
+  "edition": "1998–99",
+  "citedFields": {
+    "teams": {
+      "value": 24,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-1998-99-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
+        "revisionId": 1388583108,
+        "excerpt": "Competition proper: 24"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
+        }
+      }
+    },
+    "goldenGoal": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-1998-99-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
+        "revisionId": 1388583108,
+        "excerpt": "In the final, if the scores were level after 90 minutes, two 15-minute periods of golden goal extra time would be played; i.e."
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-1998-99-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
+        "revisionId": 1388583108,
+        "excerpt": "If both sides scored the same number of goals away from home, two 15-minute periods of extra time would be played."
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-1998-99-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
+        "revisionId": 1388583108,
+        "excerpt": "If neither side scored during extra time, the match would be decided by a penalty shoot-out ."
+      }
+    }
+  }
+}

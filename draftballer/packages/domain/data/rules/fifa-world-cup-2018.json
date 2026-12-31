@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "id": "fifa-world-cup",
+  "edition": "2018",
+  "citedFields": {
+    "teams": {
+      "value": 32,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2018",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+        "revisionId": 1390556416,
+        "excerpt": "32 (from 5 confederations)"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2018",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+        "revisionId": 1390556416,
+        "excerpt": "extra time was played (two periods of 15 minutes each) and followed, if necessary, by a penalty shoot-out to determine the winners."
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2018",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+        "revisionId": 1390556416,
+        "excerpt": "extra time was played (two periods of 15 minutes each) and followed, if necessary, by a penalty shoot-out to determine the winners."
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2018",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+        "revisionId": 1390556416,
+        "excerpt": "Germany , the defending champions, were eliminated in the group stage for the first time since 1938 ."
+      }
+    }
+  }
+}

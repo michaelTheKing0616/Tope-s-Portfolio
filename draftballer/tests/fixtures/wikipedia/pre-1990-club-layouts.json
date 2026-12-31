@@ -1,0 +1,23 @@
+{
+  "comment": "Pre-1990 club-season pages: parser must return squad rows or expectNoSquad with reason (read from HTML).",
+  "fixtures": [
+    { "path": "held-out/club-seasons/tottenham-hotspur-1960-61", "minRows": 15 },
+    { "path": "held-out/club-seasons/hamburger-sv-1982-83", "minRows": 17 },
+    { "path": "held-out/club-seasons/leeds-united-1973-74", "minRows": 10 },
+    { "path": "held-out/club-seasons/liverpool-1975-76", "minRows": 10 },
+    { "path": "held-out/club-seasons/real-madrid-1959-60", "minRows": 10 },
+    { "path": "held-out/club-seasons/ac-milan-1988-89", "minRows": 10 },
+    { "path": "held-out/club-seasons/ajax-1971-72", "minRows": 10 },
+    { "path": "held-out/club-seasons/juventus-1984-85", "minRows": 10 },
+    { "path": "held-out/club-seasons/nottingham-forest-1979-80", "minRows": 10 },
+    { "path": "held-out/club-seasons/benfica-1960-61", "minRows": 10 },
+    { "path": "held-out/club-seasons/celtic-1966-67", "minRows": 10 },
+    { "path": "held-out/club-seasons/santos-1962", "minRows": 10 },
+    { "path": "held-out/club-seasons/aston-villa-1981-82", "minRows": 10 },
+    {
+      "path": "held-out/club-seasons/chelsea-1965-66",
+      "expectNoSquad": true,
+      "note": "Locked page lists match results only; no squad table"
+    }
+  ]
+}

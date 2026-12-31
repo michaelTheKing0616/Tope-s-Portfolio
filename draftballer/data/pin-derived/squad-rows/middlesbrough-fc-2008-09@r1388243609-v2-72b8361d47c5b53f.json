@@ -1,0 +1,1379 @@
+{
+  "rows": [
+    {
+      "displayName": "Adam Johnson (footballer)",
+      "wikipediaPlayerTitle": "Adam Johnson (footballer)",
+      "shirtNumber": 28,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 42,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Afonso Alves",
+      "wikipediaPlayerTitle": "Afonso Alves",
+      "shirtNumber": 12,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Brazil",
+      "appearances": 35,
+      "goals": 7,
+      "leagueAppearances": 38,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 35,
+      "allCompetitionGoals": 7,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 35,
+          "goals": 7
+        },
+        {
+          "competition": "premier league",
+          "appearances": 38,
+          "substituteAppearances": 7,
+          "goals": 4
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 3
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andrew Taylor (footballer born 1986)",
+      "wikipediaPlayerTitle": "Andrew Taylor (footballer born 1986)",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 28,
+      "goals": 0,
+      "leagueAppearances": 32,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 32,
+          "substituteAppearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Brad Jones (footballer)",
+      "wikipediaPlayerTitle": "Brad Jones (footballer)",
+      "shirtNumber": 22,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Australia",
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 16,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Chris Riggott",
+      "wikipediaPlayerTitle": "Chris Riggott",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 17,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "David Knight (English footballer)",
+      "wikipediaPlayerTitle": "David Knight (English footballer)",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 3,
+      "goals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "David Wheater",
+      "wikipediaPlayerTitle": "David Wheater",
+      "shirtNumber": 31,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 38,
+      "goals": 2,
+      "leagueAppearances": 33,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 2
+        },
+        {
+          "competition": "premier league",
+          "appearances": 33,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Didier Digard",
+      "wikipediaPlayerTitle": "Didier Digard",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "France",
+      "appearances": 27,
+      "goals": 1,
+      "leagueAppearances": 31,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 27,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 31,
+          "substituteAppearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Emanuel Pogatetz",
+      "wikipediaPlayerTitle": "Emanuel Pogatetz",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Austria",
+      "appearances": 33,
+      "goals": 1,
+      "leagueAppearances": 27,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 27,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gary Martin (footballer)",
+      "wikipediaPlayerTitle": "Gary Martin (footballer)",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 6,
+      "goals": 1,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "goals": 1
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gary O'Neil",
+      "wikipediaPlayerTitle": "Gary O'Neil",
+      "shirtNumber": 4,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 35,
+      "goals": 4,
+      "leagueAppearances": 30,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 35,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 35,
+          "goals": 4
+        },
+        {
+          "competition": "premier league",
+          "appearances": 30,
+          "substituteAppearances": 1,
+          "goals": 4
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Graeme Owens",
+      "wikipediaPlayerTitle": "Graeme Owens",
+      "shirtNumber": 35,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 4,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jason Steele (footballer)",
+      "wikipediaPlayerTitle": "Jason Steele (footballer)",
+      "shirtNumber": 32,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 5,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jérémie Aliadière",
+      "wikipediaPlayerTitle": "Jérémie Aliadière",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "France",
+      "appearances": 34,
+      "goals": 3,
+      "leagueAppearances": 31,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "goals": 3
+        },
+        {
+          "competition": "premier league",
+          "appearances": 31,
+          "substituteAppearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joe Bennett (footballer)",
+      "wikipediaPlayerTitle": "Joe Bennett (footballer)",
+      "shirtNumber": 34,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 7,
+      "goals": 1,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "goals": 1
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John Johnson (footballer)",
+      "wikipediaPlayerTitle": "John Johnson (footballer)",
+      "shirtNumber": 36,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 7,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jonathan Franks",
+      "wikipediaPlayerTitle": "Jonathan Franks",
+      "shirtNumber": 37,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 7,
+      "goals": 2,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "goals": 2
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jonathan Grounds",
+      "wikipediaPlayerTitle": "Jonathan Grounds",
+      "shirtNumber": 40,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 4,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Josh Walker (footballer, born 1989)",
+      "wikipediaPlayerTitle": "Josh Walker (footballer, born 1989)",
+      "shirtNumber": 41,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 10,
+      "goals": 0,
+      "leagueAppearances": 10,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 10,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 10,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Julio Arca",
+      "wikipediaPlayerTitle": "Julio Arca",
+      "shirtNumber": 20,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 22,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Justin Hoyte",
+      "wikipediaPlayerTitle": "Justin Hoyte",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 28,
+      "goals": 0,
+      "leagueAppearances": 27,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 27,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marlon King",
+      "wikipediaPlayerTitle": "Marlon King",
+      "shirtNumber": 16,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Jamaica",
+      "appearances": 13,
+      "goals": 2,
+      "leagueAppearances": 17,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 13,
+          "goals": 2
+        },
+        {
+          "competition": "premier league",
+          "appearances": 17,
+          "substituteAppearances": 4,
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marvin Emnes",
+      "wikipediaPlayerTitle": "Marvin Emnes",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 4,
+      "goals": 1,
+      "leagueAppearances": 27,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Matthew Bates",
+      "wikipediaPlayerTitle": "Matthew Bates",
+      "shirtNumber": 26,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 5,
+      "goals": 0,
+      "leagueAppearances": 19,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mido (footballer)",
+      "wikipediaPlayerTitle": "Mido (footballer)",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Egypt",
+      "appearances": 15,
+      "goals": 5,
+      "leagueAppearances": 21,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 15,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 15,
+          "goals": 5
+        },
+        {
+          "competition": "premier league",
+          "appearances": 21,
+          "substituteAppearances": 8,
+          "goals": 4
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mohamed Shawky",
+      "wikipediaPlayerTitle": "Mohamed Shawky",
+      "shirtNumber": 15,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Egypt",
+      "appearances": 16,
+      "goals": 0,
+      "leagueAppearances": 15,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 16,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 16,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 15,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nathan Porritt",
+      "wikipediaPlayerTitle": "Nathan Porritt",
+      "shirtNumber": 33,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 9,
+      "goals": 1,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 9,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 9,
+          "goals": 1
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 8,
+          "goals": 1
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Patrick Otte",
+      "wikipediaPlayerTitle": "Patrick Otte",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rhys Williams (soccer, born 1988)",
+      "wikipediaPlayerTitle": "Rhys Williams (soccer, born 1988)",
+      "shirtNumber": 39,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Australia",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Robert Huth",
+      "wikipediaPlayerTitle": "Robert Huth",
+      "shirtNumber": 14,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Germany",
+      "appearances": 28,
+      "goals": 0,
+      "leagueAppearances": 25,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 25,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ross Turnbull",
+      "wikipediaPlayerTitle": "Ross Turnbull",
+      "shirtNumber": 21,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "appearances": 23,
+      "goals": 0,
+      "leagueAppearances": 22,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 23,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 22,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Seb Hines",
+      "wikipediaPlayerTitle": "Seb Hines",
+      "shirtNumber": 38,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 7,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Stewart Downing",
+      "wikipediaPlayerTitle": "Stewart Downing",
+      "shirtNumber": 19,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "appearances": 43,
+      "goals": 2,
+      "leagueAppearances": 37,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 43,
+          "goals": 2
+        },
+        {
+          "competition": "premier league",
+          "appearances": 37,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "goals": 2
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tom Craddock",
+      "wikipediaPlayerTitle": "Tom Craddock",
+      "shirtNumber": 42,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "appearances": 4,
+      "goals": 7,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 7,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 7
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 4,
+          "goals": 7
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tony McMahon",
+      "wikipediaPlayerTitle": "Tony McMahon",
+      "shirtNumber": 29,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 13,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "premier reserve league",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "central league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "north riding senior cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tuncay Şanlı",
+      "wikipediaPlayerTitle": "Tuncay Şanlı",
+      "shirtNumber": 17,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Turkey",
+      "appearances": 37,
+      "goals": 8,
+      "leagueAppearances": 36,
+      "leagueGoals": 7,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 8,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "goals": 8
+        },
+        {
+          "competition": "premier league",
+          "appearances": 36,
+          "substituteAppearances": 3,
+          "goals": 7
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

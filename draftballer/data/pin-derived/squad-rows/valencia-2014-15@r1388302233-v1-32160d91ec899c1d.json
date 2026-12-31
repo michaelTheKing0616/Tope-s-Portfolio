@@ -1,0 +1,900 @@
+{
+  "rows": [
+    {
+      "displayName": "Álvaro Negredo",
+      "wikipediaPlayerTitle": "Álvaro Negredo",
+      "shirtNumber": 7,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 34,
+      "goals": 6,
+      "leagueAppearances": 46,
+      "leagueGoals": 5,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "goals": 6
+        },
+        {
+          "competition": "la liga",
+          "appearances": 46,
+          "substituteAppearances": 16,
+          "goals": 5
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 7,
+          "substituteAppearances": 3,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "André Gomes",
+      "wikipediaPlayerTitle": "André Gomes",
+      "shirtNumber": 21,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Portugal",
+      "appearances": 37,
+      "goals": 4,
+      "leagueAppearances": 35,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "goals": 4
+        },
+        {
+          "competition": "la liga",
+          "appearances": 35,
+          "substituteAppearances": 2,
+          "goals": 4
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 6,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andrés Guardado",
+      "wikipediaPlayerTitle": "Andrés Guardado",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Antonio Barragán",
+      "wikipediaPlayerTitle": "Antonio Barragán",
+      "shirtNumber": 19,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 36,
+      "goals": 1,
+      "leagueAppearances": 36,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 36,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 36,
+          "goals": 1
+        },
+        {
+          "competition": "la liga",
+          "appearances": 36,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Bruno Zuculini",
+      "wikipediaPlayerTitle": "Bruno Zuculini",
+      "shirtNumber": 16,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Carles Gil",
+      "wikipediaPlayerTitle": "Carles Gil",
+      "shirtNumber": 22,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 11,
+      "goals": 1,
+      "leagueAppearances": 14,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 11,
+          "goals": 1
+        },
+        {
+          "competition": "la liga",
+          "appearances": 14,
+          "substituteAppearances": 6,
+          "goals": 1
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Dani Parejo",
+      "wikipediaPlayerTitle": "Dani Parejo",
+      "shirtNumber": 10,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 37,
+      "goals": 11,
+      "leagueAppearances": 35,
+      "leagueGoals": 11,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 11,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "goals": 11
+        },
+        {
+          "competition": "la liga",
+          "appearances": 35,
+          "substituteAppearances": 1,
+          "goals": 11
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Diego Alves",
+      "wikipediaPlayerTitle": "Diego Alves",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Brazil",
+      "appearances": 37,
+      "goals": 0,
+      "leagueAppearances": 37,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 37,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Enzo Pérez",
+      "wikipediaPlayerTitle": "Enzo Pérez",
+      "shirtNumber": 15,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 15,
+      "goals": 0,
+      "leagueAppearances": 16,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 15,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 15,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 16,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Federico Cartabia",
+      "wikipediaPlayerTitle": "Federico Cartabia",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Filipe Augusto",
+      "wikipediaPlayerTitle": "Filipe Augusto",
+      "shirtNumber": 4,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Brazil",
+      "appearances": 8,
+      "goals": 0,
+      "leagueAppearances": 11,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 8,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 11,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Javi Fuego",
+      "wikipediaPlayerTitle": "Javi Fuego",
+      "shirtNumber": 18,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 38,
+      "goals": 3,
+      "leagueAppearances": 36,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 3
+        },
+        {
+          "competition": "la liga",
+          "appearances": 36,
+          "substituteAppearances": 1,
+          "goals": 3
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "João Cancelo",
+      "wikipediaPlayerTitle": "João Cancelo",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Portugal",
+      "appearances": 13,
+      "goals": 0,
+      "leagueAppearances": 15,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 13,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 15,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "João Pereira (footballer, born 1984)",
+      "wikipediaPlayerTitle": "João Pereira (footballer, born 1984)",
+      "shirtNumber": 12,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Portugal",
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "José Luis Gayà",
+      "wikipediaPlayerTitle": "José Luis Gayà",
+      "shirtNumber": 31,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 37,
+      "goals": 2,
+      "leagueAppearances": 38,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "goals": 2
+        },
+        {
+          "competition": "la liga",
+          "appearances": 38,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 2,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lucas Orbán",
+      "wikipediaPlayerTitle": "Lucas Orbán",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 26,
+      "goals": 1,
+      "leagueAppearances": 36,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 26,
+          "goals": 1
+        },
+        {
+          "competition": "la liga",
+          "appearances": 36,
+          "substituteAppearances": 14,
+          "goals": 1
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nicolás Otamendi",
+      "wikipediaPlayerTitle": "Nicolás Otamendi",
+      "shirtNumber": 23,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 38,
+      "goals": 6,
+      "leagueAppearances": 35,
+      "leagueGoals": 6,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 6
+        },
+        {
+          "competition": "la liga",
+          "appearances": 35,
+          "goals": 6
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Pablo Piatti",
+      "wikipediaPlayerTitle": "Pablo Piatti",
+      "shirtNumber": 11,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 30,
+      "goals": 7,
+      "leagueAppearances": 30,
+      "leagueGoals": 7,
+      "allCompetitionAppearances": 30,
+      "allCompetitionGoals": 7,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 30,
+          "goals": 7
+        },
+        {
+          "competition": "la liga",
+          "appearances": 30,
+          "substituteAppearances": 2,
+          "goals": 7
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Paco Alcácer",
+      "wikipediaPlayerTitle": "Paco Alcácer",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 36,
+      "goals": 14,
+      "leagueAppearances": 38,
+      "leagueGoals": 11,
+      "allCompetitionAppearances": 36,
+      "allCompetitionGoals": 14,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 36,
+          "goals": 14
+        },
+        {
+          "competition": "la liga",
+          "appearances": 38,
+          "substituteAppearances": 6,
+          "goals": 11
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Robert Ibáñez",
+      "wikipediaPlayerTitle": "Robert Ibáñez",
+      "shirtNumber": 27,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 5,
+      "goals": 0,
+      "leagueAppearances": 8,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 8,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rodrigo (footballer, born 1991)",
+      "wikipediaPlayerTitle": "Rodrigo (footballer, born 1991)",
+      "shirtNumber": 17,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 32,
+      "goals": 4,
+      "leagueAppearances": 38,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 32,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 32,
+          "goals": 4
+        },
+        {
+          "competition": "la liga",
+          "appearances": 38,
+          "substituteAppearances": 7,
+          "goals": 3
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rodrigo De Paul",
+      "wikipediaPlayerTitle": "Rodrigo De Paul",
+      "shirtNumber": 20,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Argentina",
+      "appearances": 29,
+      "goals": 2,
+      "leagueAppearances": 44,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 29,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 29,
+          "goals": 2
+        },
+        {
+          "competition": "la liga",
+          "appearances": 44,
+          "substituteAppearances": 19,
+          "goals": 1
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rúben Vezo",
+      "wikipediaPlayerTitle": "Rúben Vezo",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Portugal",
+      "appearances": 10,
+      "goals": 0,
+      "leagueAppearances": 8,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 10,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 10,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 8,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Shkodran Mustafi",
+      "wikipediaPlayerTitle": "Shkodran Mustafi",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Germany",
+      "appearances": 36,
+      "goals": 4,
+      "leagueAppearances": 33,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 36,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 36,
+          "goals": 4
+        },
+        {
+          "competition": "la liga",
+          "appearances": 33,
+          "goals": 4
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sofiane Feghouli",
+      "wikipediaPlayerTitle": "Sofiane Feghouli",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Algeria",
+      "appearances": 33,
+      "goals": 6,
+      "leagueAppearances": 46,
+      "leagueGoals": 6,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "goals": 6
+        },
+        {
+          "competition": "la liga",
+          "appearances": 46,
+          "substituteAppearances": 13,
+          "goals": 6
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tropi (footballer)",
+      "wikipediaPlayerTitle": "Tropi (footballer)",
+      "shirtNumber": 28,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Víctor Ruiz (Spanish footballer)",
+      "wikipediaPlayerTitle": "Víctor Ruiz (Spanish footballer)",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vinícius Araújo",
+      "wikipediaPlayerTitle": "Vinícius Araújo",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Brazil",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Yoel Rodríguez Oterino",
+      "wikipediaPlayerTitle": "Yoel Rodríguez Oterino",
+      "shirtNumber": 13,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Spain",
+      "appearances": 6,
+      "goals": 0,
+      "leagueAppearances": 3,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "la liga",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "copa del rey",
+          "appearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-europa-league",
+  "edition": "2014–15",
+  "citedFields": {
+    "teams": {
+      "value": 48,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2014-15-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
+        "revisionId": 1389015622,
+        "excerpt": "Competition proper: 48"
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2014-15-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
+        "revisionId": 1389015622,
+        "excerpt": "They are guaranteed to enter at least the play-off round, and since the group stage berth reserved for the Champions League title holders will not be used (the winners of the 2014–15 UEFA Champions League are guaranteed to qualify for the group stage through domestic performance)"
+      }
+    }
+  }
+}

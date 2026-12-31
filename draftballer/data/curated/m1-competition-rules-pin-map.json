@@ -1,0 +1,25 @@
+{
+  "description": "Edition id → pin id for rules extraction (main tournament or season article, never squads-only pages).",
+  "editionRulesPinId": {
+    "world-cup-1998": "rules-world-cup-1998",
+    "world-cup-2010": "rules-world-cup-2010",
+    "world-cup-2014": "rules-world-cup-2014",
+    "world-cup-2018": "rules-world-cup-2018",
+    "euro-2008": "rules-euro-2008",
+    "euro-2016": "rules-euro-2016",
+    "copa-america-2015": "rules-copa-america-2015",
+    "copa-america-2019": "rules-copa-america-2019",
+    "afcon-2019": "rules-afcon-2019",
+    "gold-cup-2019": "rules-gold-cup-2019",
+    "uefa-champions-league-1998-99": "ucl-1998-99-season",
+    "uefa-champions-league-2008-09": "ucl-2008-09-season",
+    "uefa-champions-league-2014-15": "ucl-2014-15-season",
+    "uefa-champions-league-2015-16": "ucl-2015-16-season",
+    "uefa-champions-league-2018-19": "ucl-2018-19-season",
+    "uefa-cup-1998-99": "uel-1998-99-season",
+    "uefa-cup-2008-09": "uel-2008-09-season",
+    "uefa-europa-league-2014-15": "uel-2014-15-season",
+    "uefa-europa-league-2015-16": "uel-2015-16-season",
+    "uefa-europa-league-2018-19": "uel-2018-19-season"
+  }
+}

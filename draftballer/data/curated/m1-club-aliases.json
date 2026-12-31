@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "comment": "Schochastics results idents -> canonical English Wikipedia club title + final-table label.",
+  "global": {
+    "Athletic Club (Spain)": {
+      "wikipediaClubTitle": "Athletic Bilbao",
+      "wikipediaFinalTableLabel": "Athletic Bilbao"
+    },
+    "Deportivo La Coruna (Spain)": {
+      "wikipediaClubTitle": "Deportivo de La Coruña",
+      "wikipediaFinalTableLabel": "Deportivo La Coruña"
+    },
+    "Malaga CF (Spain)": {
+      "wikipediaClubTitle": "Málaga CF",
+      "wikipediaFinalTableLabel": "Málaga"
+    },
+    "Sd Eibar (Spain)": {
+      "wikipediaClubTitle": "SD Eibar",
+      "wikipediaFinalTableLabel": "Eibar"
+    },
+    "Ud Almeria (Spain)": {
+      "wikipediaClubTitle": "UD Almería",
+      "wikipediaFinalTableLabel": "Almería"
+    },
+    "Levante Ud (Spain)": {
+      "wikipediaClubTitle": "Levante UD",
+      "wikipediaFinalTableLabel": "Levante"
+    },
+    "Celta de Vigo (Spain)": {
+      "wikipediaClubTitle": "Celta de Vigo",
+      "wikipediaFinalTableLabel": "Celta Vigo"
+    },
+    "Espanyol (Spain)": {
+      "wikipediaClubTitle": "RCD Espanyol",
+      "wikipediaFinalTableLabel": "Espanyol"
+    },
+    "Getafe (Spain)": {
+      "wikipediaClubTitle": "Getafe CF",
+      "wikipediaFinalTableLabel": "Getafe"
+    },
+    "Granada CF (Spain)": {
+      "wikipediaClubTitle": "Granada CF",
+      "wikipediaFinalTableLabel": "Granada"
+    },
+    "Real Valladolid (Spain)": {
+      "wikipediaClubTitle": "Real Valladolid",
+      "wikipediaFinalTableLabel": "Valladolid"
+    },
+    "Real Zaragoza (Spain)": {
+      "wikipediaClubTitle": "Real Zaragoza",
+      "wikipediaFinalTableLabel": "Zaragoza"
+    },
+    "Real Oviedo (Spain)": {
+      "wikipediaClubTitle": "Real Oviedo",
+      "wikipediaFinalTableLabel": "Oviedo"
+    },
+    "Deportivo Alavés (Spain)": {
+      "wikipediaClubTitle": "Deportivo Alavés",
+      "wikipediaFinalTableLabel": "Alavés"
+    },
+    "CF Extremadura (Spain)": {
+      "wikipediaClubTitle": "CF Extremadura",
+      "wikipediaFinalTableLabel": "Extremadura"
+    },
+    "CD Tenerife (Spain)": {
+      "wikipediaClubTitle": "CD Tenerife",
+      "wikipediaFinalTableLabel": "Tenerife"
+    },
+    "CD Numancia (Spain)": {
+      "wikipediaClubTitle": "CD Numancia",
+      "wikipediaFinalTableLabel": "Numancia"
+    },
+    "Racing Santander (Spain)": {
+      "wikipediaClubTitle": "Racing de Santander",
+      "wikipediaFinalTableLabel": "Racing Santander"
+    },
+    "Real Sociedad (Spain)": {
+      "wikipediaClubTitle": "Real Sociedad",
+      "wikipediaFinalTableLabel": "Real Sociedad"
+    },
+    "Real Betis (Spain)": {
+      "wikipediaClubTitle": "Real Betis",
+      "wikipediaFinalTableLabel": "Real Betis"
+    },
+    "Villarreal (Spain)": {
+      "wikipediaClubTitle": "Villarreal CF",
+      "wikipediaFinalTableLabel": "Villarreal"
+    },
+    "Mallorca (Spain)": {
+      "wikipediaClubTitle": "RCD Mallorca",
+      "wikipediaFinalTableLabel": "Mallorca"
+    },
+    "Osasuna (Spain)": {
+      "wikipediaClubTitle": "CA Osasuna",
+      "wikipediaFinalTableLabel": "Osasuna"
+    },
+    "Recreativo Huelva (Spain)": {
+      "wikipediaClubTitle": "Recreativo de Huelva",
+      "wikipediaFinalTableLabel": "Recreativo de Huelva"
+    },
+    "Sporting Gijon (Spain)": {
+      "wikipediaClubTitle": "Sporting de Gijón",
+      "wikipediaFinalTableLabel": "Sporting Gijón"
+    },
+    "UD Salamanca (Spain)": {
+      "wikipediaClubTitle": "UD Salamanca",
+      "wikipediaFinalTableLabel": "Salamanca"
+    },
+    "Arsenal FC (England)": {
+      "wikipediaClubTitle": "Arsenal F.C.",
+      "wikipediaFinalTableLabel": "Arsenal"
+    },
+    "AFC Bournemouth (England)": {
+      "wikipediaClubTitle": "AFC Bournemouth",
+      "wikipediaFinalTableLabel": "Bournemouth"
+    },
+    "Sunderland Afc (England)": {
+      "wikipediaClubTitle": "Sunderland A.F.C.",
+      "wikipediaFinalTableLabel": "Sunderland"
+    },
+    "Queens Park Rangers (England)": {
+      "wikipediaClubTitle": "Queens Park Rangers F.C.",
+      "wikipediaFinalTableLabel": "Queens Park Rangers"
+    },
+    "Nottingham Forest (England)": {
+      "wikipediaClubTitle": "Nottingham Forest F.C.",
+      "wikipediaFinalTableLabel": "Nottingham Forest"
+    },
+    "West Ham United (England)": {
+      "wikipediaClubTitle": "West Ham United F.C.",
+      "wikipediaFinalTableLabel": "West Ham United"
+    },
+    "Tottenham Hotspur (England)": {
+      "wikipediaClubTitle": "Tottenham Hotspur F.C.",
+      "wikipediaFinalTableLabel": "Tottenham Hotspur"
+    },
+    "Sheffield Wednesday (England)": {
+      "wikipediaClubTitle": "Sheffield Wednesday F.C.",
+      "wikipediaFinalTableLabel": "Sheffield Wednesday"
+    },
+    "Oxford United (England)": {
+      "wikipediaClubTitle": "Oxford United F.C.",
+      "wikipediaFinalTableLabel": "Oxford United"
+    },
+    "Derby County (England)": {
+      "wikipediaClubTitle": "Derby County F.C.",
+      "wikipediaFinalTableLabel": "Derby County"
+    },
+    "Coventry City (England)": {
+      "wikipediaClubTitle": "Coventry City F.C.",
+      "wikipediaFinalTableLabel": "Coventry City"
+    },
+    "Charlton Athletic (England)": {
+      "wikipediaClubTitle": "Charlton Athletic F.C.",
+      "wikipediaFinalTableLabel": "Charlton Athletic"
+    },
+    "Wimbledon (England)": {
+      "wikipediaClubTitle": "Wimbledon F.C.",
+      "wikipediaFinalTableLabel": "Wimbledon"
+    },
+    "Inter (Italy)": {
+      "wikipediaClubTitle": "Inter Milan",
+      "wikipediaFinalTableLabel": "Inter Milan"
+    },
+    "Acf Fiorentina (Italy)": {
+      "wikipediaClubTitle": "ACF Fiorentina",
+      "wikipediaFinalTableLabel": "Fiorentina"
+    },
+    "Sassuolo Calcio (Italy)": {
+      "wikipediaClubTitle": "U.S. Sassuolo Calcio",
+      "wikipediaFinalTableLabel": "Sassuolo"
+    },
+    "SPAL Ferrara (Italy)": {
+      "wikipediaClubTitle": "S.P.A.L.",
+      "wikipediaFinalTableLabel": "SPAL"
+    },
+    "Frosinone Calcio (Italy)": {
+      "wikipediaClubTitle": "Frosinone Calcio",
+      "wikipediaFinalTableLabel": "Frosinone"
+    },
+    "Chievo Verona (Italy)": {
+      "wikipediaClubTitle": "A.C. ChievoVerona",
+      "wikipediaFinalTableLabel": "Chievo"
+    }
+  },
+  "byLeagueSeason": {
+    "eng-premier-league-1998-99": {
+      "Afc Wimbledon (England)": {
+        "wikipediaClubTitle": "Wimbledon F.C.",
+        "wikipediaFinalTableLabel": "Wimbledon"
+      }
+    }
+  }
+}

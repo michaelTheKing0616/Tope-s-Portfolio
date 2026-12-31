@@ -133,6 +133,14 @@ export interface RatedPlayerCard {
     historicalSource?: string;
   };
   gkAttributes?: GKAttributes;
+  /** Hand expert rating for this player-season, when the M1B card is in the pool. */
+  expertReason?: string;
+  expertConfidence?: "high" | "medium" | "low";
+  expertClubSeasonId?: string;
+  /** Internal expert metadata: short spell or early exit. Not shown in the game UI and not used in pool filters. */
+  cameo?: boolean;
+  /** Engine output kept for the card's stats-check section after an expert overlay. */
+  statsCheckOvr?: number;
 }
 
 export interface DraftPick {

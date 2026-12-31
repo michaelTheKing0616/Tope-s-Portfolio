@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "v1-m1-coverage-1-2026-12-29",
+  "builtAt": "2026-12-31T12:44:48.586Z",
+  "pipelineGitSha": "7d198e3a0f3a03c72676ca13b42f6ae1f479e14c",
+  "curatedPoolId": "well-known-v1",
+  "sources": [
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "licence": "CC0",
+      "url": "https://www.wikidata.org/",
+      "retrievalMethod": "SPARQL over HTTPS"
+    },
+    {
+      "id": "wikipedia-en",
+      "name": "English Wikipedia",
+      "licence": "CC-BY-SA-4.0",
+      "url": "https://en.wikipedia.org/",
+      "retrievalMethod": "MediaWiki API action=parse"
+    },
+    {
+      "id": "openfootball-worldcup",
+      "name": "openfootball worldcup",
+      "licence": "CC0",
+      "url": "https://github.com/openfootball/worldcup",
+      "retrievalMethod": "shallow git clone"
+    },
+    {
+      "id": "martj42-international",
+      "name": "martj42 international_results",
+      "licence": "CC0",
+      "url": "https://github.com/martj42/international_results",
+      "retrievalMethod": "shallow git clone"
+    },
+    {
+      "id": "schochastics-football-data",
+      "name": "schochastics football-data",
+      "licence": "ODC-BY",
+      "url": "https://github.com/schochastics/football-data",
+      "retrievalMethod": "shallow git clone"
+    }
+  ],
+  "forbiddenSourcePatterns": [
+    "transfermarkt",
+    "sofifa",
+    "statsbomb",
+    "ea_fc",
+    "ea-fc",
+    "fbref",
+    "player-scores",
+    "eafc26"
+  ],
+  "rowCounts": {
+    "playersCc0": 6796,
+    "clubSeasonMembersCcBySa": 4307,
+    "clubSeasonCatalogue": 127,
+    "leagueSeasonCatalogue": 6,
+    "internationalSquads": 5283,
+    "martj42ResultsRows": 50093,
+    "schochasticsMatchCsvFiles": 1,
+    "clubNationalityNullBeforeWikidata": 1350,
+    "clubNationalityNullAfterWikidata": 0,
+    "clubMembersMissingWikidataQid": 0,
+    "recognitionRecords": 11471,
+    "playerMoves": 516,
+    "europeanClubFixtures": 1439,
+    "internationalTournamentResults": 2
+  },
+  "gates": {
+    "maxBlankNameRate": 0,
+    "maxMissingCountryRate": 0,
+    "blankNameRate": 0,
+    "missingCountryRate": 0,
+    "passed": true
+  }
+}

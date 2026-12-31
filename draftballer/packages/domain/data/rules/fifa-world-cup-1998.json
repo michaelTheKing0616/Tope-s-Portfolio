@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "id": "fifa-world-cup",
+  "edition": "1998",
+  "citedFields": {
+    "teams": {
+      "value": 32,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "32 (from 5 confederations)"
+      }
+    },
+    "goldenGoal": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "[ 16 ] Rule changes [ edit | edit source ] This was the first World Cup since the introduction of golden goals , [ 16 ] banning of tackles from behind that endanger the safety of an opponent [ 17 ] and allowance of three substitutions per game."
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "For each game in the knockout stage, any draw at 90 minutes was followed by 30 minutes of extra time ; if scores were still level, there was a penalty shoot-out to determine who progressed to the next round."
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "For each game in the knockout stage, any draw at 90 minutes was followed by 30 minutes of extra time ; if scores were still level, there was a penalty shoot-out to determine who progressed to the next round."
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+        "revisionId": 1393322889,
+        "excerpt": "For the first time in the competition, the group stage was expanded from 24 teams to 32, with eight groups of four."
+      }
+    }
+  }
+}

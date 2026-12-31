@@ -1,0 +1,1289 @@
+{
+  "rows": [
+    {
+      "displayName": "Alessandro Iacobucci",
+      "wikipediaPlayerTitle": "Alessandro Iacobucci",
+      "shirtNumber": 91,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Italy",
+      "age": 1991,
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andrea Beghetto",
+      "wikipediaPlayerTitle": "Andrea Beghetto",
+      "shirtNumber": 33,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1994,
+      "appearances": 20,
+      "goals": 0,
+      "leagueAppearances": 22,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 20,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 20,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 22,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andrea Pinamonti",
+      "wikipediaPlayerTitle": "Andrea Pinamonti",
+      "shirtNumber": 89,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1999,
+      "appearances": 22,
+      "goals": 5,
+      "leagueAppearances": 31,
+      "leagueGoals": 5,
+      "allCompetitionAppearances": 22,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 22,
+          "goals": 5
+        },
+        {
+          "competition": "serie a",
+          "appearances": 31,
+          "substituteAppearances": 9,
+          "goals": 5
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Bartosz Salamon",
+      "wikipediaPlayerTitle": "Bartosz Salamon",
+      "shirtNumber": 27,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Poland",
+      "age": 1991,
+      "appearances": 21,
+      "goals": 0,
+      "leagueAppearances": 21,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 21,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 21,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Camillo Ciano",
+      "wikipediaPlayerTitle": "Camillo Ciano",
+      "shirtNumber": 28,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1990,
+      "appearances": 28,
+      "goals": 7,
+      "leagueAppearances": 31,
+      "leagueGoals": 7,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 7,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "goals": 7
+        },
+        {
+          "competition": "serie a",
+          "appearances": 31,
+          "substituteAppearances": 4,
+          "goals": 7
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Cristian Molinaro",
+      "wikipediaPlayerTitle": "Cristian Molinaro",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1983,
+      "appearances": 15,
+      "goals": 0,
+      "leagueAppearances": 15,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 15,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 15,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 15,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Daniel Ciofani",
+      "wikipediaPlayerTitle": "Daniel Ciofani",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1985,
+      "appearances": 25,
+      "goals": 5,
+      "leagueAppearances": 36,
+      "leagueGoals": 5,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "goals": 5
+        },
+        {
+          "competition": "serie a",
+          "appearances": 36,
+          "substituteAppearances": 11,
+          "goals": 5
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Danilo Soddimo",
+      "wikipediaPlayerTitle": "Danilo Soddimo",
+      "shirtNumber": 10,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1987,
+      "appearances": 10,
+      "goals": 0,
+      "leagueAppearances": 19,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 10,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 10,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 19,
+          "substituteAppearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Edoardo Goldaniga",
+      "wikipediaPlayerTitle": "Edoardo Goldaniga",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1993,
+      "appearances": 25,
+      "goals": 1,
+      "leagueAppearances": 24,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 24,
+          "goals": 1
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Emanuele Terranova",
+      "wikipediaPlayerTitle": "Emanuele Terranova",
+      "shirtNumber": 26,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1987,
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Emil Hallfreðsson",
+      "wikipediaPlayerTitle": "Emil Hallfreðsson",
+      "shirtNumber": 20,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Iceland",
+      "age": 1984,
+      "appearances": 7,
+      "goals": 0,
+      "leagueAppearances": 7,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Emmanuel Besea",
+      "wikipediaPlayerTitle": "Emmanuel Besea",
+      "shirtNumber": 31,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Ghana",
+      "age": 1997,
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Federico Dionisi",
+      "wikipediaPlayerTitle": "Federico Dionisi",
+      "shirtNumber": 18,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1987,
+      "appearances": 3,
+      "goals": 0,
+      "leagueAppearances": 4,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Federico Viviani (footballer, born 1992)",
+      "wikipediaPlayerTitle": "Federico Viviani (footballer, born 1992)",
+      "shirtNumber": 92,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1992,
+      "appearances": 5,
+      "goals": 0,
+      "leagueAppearances": 5,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Francesco Bardi",
+      "wikipediaPlayerTitle": "Francesco Bardi",
+      "shirtNumber": 22,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Italy",
+      "age": 1992,
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Francesco Cassata",
+      "wikipediaPlayerTitle": "Francesco Cassata",
+      "shirtNumber": 24,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1997,
+      "appearances": 17,
+      "goals": 1,
+      "leagueAppearances": 22,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 22,
+          "substituteAppearances": 5,
+          "goals": 1
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Francesco Zampano",
+      "wikipediaPlayerTitle": "Francesco Zampano",
+      "shirtNumber": 17,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1993,
+      "appearances": 23,
+      "goals": 0,
+      "leagueAppearances": 25,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 23,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 25,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joaquín Ardaiz",
+      "wikipediaPlayerTitle": "Joaquín Ardaiz",
+      "shirtNumber": 99,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Uruguay",
+      "age": 1999,
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joel Campbell",
+      "wikipediaPlayerTitle": "Joel Campbell",
+      "shirtNumber": 29,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Costa Rica",
+      "age": 1992,
+      "appearances": 17,
+      "goals": 0,
+      "leagueAppearances": 23,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 23,
+          "substituteAppearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lorenzo Ariaudo",
+      "wikipediaPlayerTitle": "Lorenzo Ariaudo",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1989,
+      "appearances": 12,
+      "goals": 0,
+      "leagueAppearances": 12,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lorenzo Crisetig",
+      "wikipediaPlayerTitle": "Lorenzo Crisetig",
+      "shirtNumber": 88,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1993,
+      "appearances": 8,
+      "goals": 0,
+      "leagueAppearances": 11,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 8,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 11,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Luca Matarese",
+      "wikipediaPlayerTitle": "Luca Matarese",
+      "shirtNumber": 19,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1998,
+      "appearances": 3,
+      "goals": 0,
+      "leagueAppearances": 4,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Luca Paganini",
+      "wikipediaPlayerTitle": "Luca Paganini",
+      "shirtNumber": 7,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "appearances": 7,
+      "goals": 1,
+      "leagueAppearances": 8,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 8,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Luca Valzania",
+      "wikipediaPlayerTitle": "Luca Valzania",
+      "shirtNumber": 16,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1996,
+      "appearances": 6,
+      "goals": 2,
+      "leagueAppearances": 7,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "goals": 2
+        },
+        {
+          "competition": "serie a",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Luka Krajnc",
+      "wikipediaPlayerTitle": "Luka Krajnc",
+      "shirtNumber": 32,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Slovenia",
+      "age": 1994,
+      "appearances": 9,
+      "goals": 0,
+      "leagueAppearances": 9,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 9,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marcello Trotta",
+      "wikipediaPlayerTitle": "Marcello Trotta",
+      "shirtNumber": 20,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1992,
+      "appearances": 8,
+      "goals": 0,
+      "leagueAppearances": 14,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 8,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 14,
+          "substituteAppearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marco Capuano",
+      "wikipediaPlayerTitle": "Marco Capuano",
+      "shirtNumber": 25,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1991,
+      "appearances": 23,
+      "goals": 0,
+      "leagueAppearances": 23,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 23,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 23,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marco Sportiello",
+      "wikipediaPlayerTitle": "Marco Sportiello",
+      "shirtNumber": 57,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Italy",
+      "age": 1992,
+      "appearances": 32,
+      "goals": 0,
+      "leagueAppearances": 31,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 32,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 32,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 31,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mirko Gori",
+      "wikipediaPlayerTitle": "Mirko Gori",
+      "shirtNumber": 5,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1993,
+      "appearances": 9,
+      "goals": 0,
+      "leagueAppearances": 17,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 9,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 17,
+          "substituteAppearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nicolò Brighenti",
+      "wikipediaPlayerTitle": "Nicolò Brighenti",
+      "shirtNumber": 23,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1989,
+      "appearances": 6,
+      "goals": 0,
+      "leagueAppearances": 6,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Paolo Ghiglione",
+      "wikipediaPlayerTitle": "Paolo Ghiglione",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1997,
+      "appearances": 9,
+      "goals": 1,
+      "leagueAppearances": 11,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 9,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 9,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 11,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Paolo Sammarco",
+      "wikipediaPlayerTitle": "Paolo Sammarco",
+      "shirtNumber": 21,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1983,
+      "appearances": 5,
+      "goals": 0,
+      "leagueAppearances": 6,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 6,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Raffaele Maiello",
+      "wikipediaPlayerTitle": "Raffaele Maiello",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1991,
+      "appearances": 24,
+      "goals": 0,
+      "leagueAppearances": 27,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 24,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 24,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 27,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rai Vloet",
+      "wikipediaPlayerTitle": "Rai Vloet",
+      "shirtNumber": 4,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Netherlands",
+      "age": 1995,
+      "appearances": 5,
+      "goals": 0,
+      "leagueAppearances": 9,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 9,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Raman Chibsah",
+      "wikipediaPlayerTitle": "Raman Chibsah",
+      "shirtNumber": 66,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Ghana",
+      "age": 1993,
+      "appearances": 31,
+      "goals": 1,
+      "leagueAppearances": 31,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 31,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 31,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 31,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Stefan Simić",
+      "wikipediaPlayerTitle": "Stefan Simić",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Czech Republic",
+      "age": 1995,
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Stipe Perica",
+      "wikipediaPlayerTitle": "Stipe Perica",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Croatia",
+      "age": 1995,
+      "appearances": 8,
+      "goals": 0,
+      "leagueAppearances": 8,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 8,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 8,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

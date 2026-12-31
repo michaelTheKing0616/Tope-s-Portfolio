@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-champions-league",
+  "edition": "2015–16",
+  "citedFields": {
+    "teams": {
+      "value": 32,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2015-16-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Champions_League",
+        "revisionId": 1388611276,
+        "excerpt": "Competition proper: 32"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
+        }
+      }
+    },
+    "awayGoalsRule": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2015-16-knockout",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Champions_League_knockout_phase",
+        "revisionId": 1390239237,
+        "excerpt": "If the aggregate score was level, the away goals rule would be applied, i.e."
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2015-16-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Champions_League",
+        "revisionId": 1388611276,
+        "excerpt": "The final was played between Real Madrid and Atlético Madrid at the Stadio San Siro in Milan , Italy, [ 1 ] with Real defeating Atlético 5–3 on penalties (1–1 after extra time) to win a record-extending eleventh European Cup/Champions League title."
+      }
+    }
+  }
+}

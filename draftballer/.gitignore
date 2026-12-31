@@ -1,0 +1,7 @@
+node_modules/
+packages/*/dist/
+**/*.tsbuildinfo
+data/cache/
+data/fixtures/wikidata/wbgetentities-pin-m1.json
+data/snapshots/building/
+*.log

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-europa-league",
+  "edition": "2018–19",
+  "citedFields": {
+    "teams": {
+      "value": 48,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
+        "revisionId": 1390523262,
+        "excerpt": "Competition proper: 48"
+      }
+    },
+    "var": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
+        "revisionId": 1390523262,
+        "excerpt": "[ 3 ] For the first time, the video assistant referee (VAR) system was used in the competition, where it was implemented in the final."
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
+        "revisionId": 1390523262,
+        "excerpt": "As winners, Chelsea would also have been qualified for the 2019–20 UEFA Champions League group stage; however, since they had already qualified after finishing third in the Premier League , the berth reserved was given to the third-placed team of the 2018–19 Ligue 1 ( Lyon ) – th"
+      }
+    }
+  }
+}

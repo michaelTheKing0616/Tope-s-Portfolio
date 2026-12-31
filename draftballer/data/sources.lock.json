@@ -1,0 +1,2660 @@
+{
+  "schemaVersion": 1,
+  "wikipedia": {
+    "fc-barcelona-2008-09": {
+      "title": "2008–09 FC Barcelona season",
+      "revisionId": 1392811212,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Barcelona_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "liverpool-1975-76": {
+      "title": "1975–76 Liverpool F.C. season",
+      "revisionId": 1391182097,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1975%E2%80%9376_Liverpool_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "liverpool-2004-05": {
+      "title": "2004–05 Liverpool F.C. season",
+      "revisionId": 1388246584,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Liverpool_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "manchester-united-1998-99": {
+      "title": "1998–99 Manchester United F.C. season",
+      "revisionId": 1388239828,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "bayern-munich-1999-00": {
+      "title": "1999–2000 FC Bayern Munich season",
+      "revisionId": 1388286972,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_FC_Bayern_Munich_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "porto-2003-04": {
+      "title": "2003–04 FC Porto season",
+      "revisionId": 1388264595,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_FC_Porto_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ajax-1994-95": {
+      "title": "1994–95 AFC Ajax season",
+      "revisionId": 1388276224,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1994%E2%80%9395_AFC_Ajax_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "chelsea-2006-07": {
+      "title": "2006–07 Chelsea F.C. season",
+      "revisionId": 1388240825,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Chelsea_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "euro-2004": {
+      "title": "UEFA Euro 2004 squads",
+      "revisionId": 1386715165,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "world-cup-2022": {
+      "title": "2022 FIFA World Cup squads",
+      "revisionId": 1384209849,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "esp-la-liga-2014-15": {
+      "title": "2014–15 La Liga",
+      "revisionId": 1393190381,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "athletic-club-2014-15": {
+      "title": "2014–15 Athletic Bilbao season",
+      "revisionId": 1388302275,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Athletic_Bilbao_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "atletico-madrid-2014-15": {
+      "title": "2014–15 Atlético Madrid season",
+      "revisionId": 1388300586,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Atl%C3%A9tico_Madrid_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "celta-de-vigo-2014-15": {
+      "title": "2014–15 Celta de Vigo season",
+      "revisionId": 1388302114,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Celta_de_Vigo_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cordoba-cf-2014-15": {
+      "title": "2014–15 Córdoba CF season",
+      "revisionId": 1388302178,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_C%C3%B3rdoba_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "deportivo-la-coruna-2014-15": {
+      "title": "2014–15 Deportivo de La Coruña season",
+      "revisionId": 1388302198,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Deportivo_de_La_Coru%C3%B1a_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "elche-cf-2014-15": {
+      "title": "2014–15 Elche CF season",
+      "revisionId": 1388302117,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Elche_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "espanyol-2014-15": {
+      "title": "2014–15 RCD Espanyol season",
+      "revisionId": 1388764834,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_RCD_Espanyol_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "fc-barcelona-2014-15": {
+      "title": "2014–15 FC Barcelona season",
+      "revisionId": 1393340020,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Barcelona_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "getafe-2014-15": {
+      "title": "2014–15 Getafe CF season",
+      "revisionId": 1388302221,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Getafe_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "granada-cf-2014-15": {
+      "title": "2014–15 Granada CF season",
+      "revisionId": 1388302228,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Granada_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "levante-ud-2014-15": {
+      "title": "2014–15 Levante UD season",
+      "revisionId": 1388302349,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Levante_UD_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "malaga-cf-2014-15": {
+      "title": "2014–15 Málaga CF season",
+      "revisionId": 1388302174,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_M%C3%A1laga_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "rayo-vallecano-2014-15": {
+      "title": "2014–15 Rayo Vallecano season",
+      "revisionId": 1388302100,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Rayo_Vallecano_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "real-madrid-2014-15": {
+      "title": "2014–15 Real Madrid CF season",
+      "revisionId": 1389065910,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Real_Madrid_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "real-sociedad-2014-15": {
+      "title": "2014–15 Real Sociedad season",
+      "revisionId": 1388301983,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Real_Sociedad_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "sd-eibar-2014-15": {
+      "title": "2014–15 SD Eibar season",
+      "revisionId": 1388302108,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_SD_Eibar_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "sevilla-2014-15": {
+      "title": "2014–15 Sevilla FC season",
+      "revisionId": 1388302279,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Sevilla_FC_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ud-almeria-2014-15": {
+      "title": "2014–15 UD Almería season",
+      "revisionId": 1388300272,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UD_Almer%C3%ADa_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "valencia-2014-15": {
+      "title": "2014–15 Valencia CF season",
+      "revisionId": 1388302233,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Valencia_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "villarreal-2014-15": {
+      "title": "2014–15 Villarreal CF season",
+      "revisionId": 1388302267,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Villarreal_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "eng-premier-league-2015-16": {
+      "title": "2015–16 Premier League",
+      "revisionId": 1391275729,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "afc-bournemouth-2015-16": {
+      "title": "2015–16 AFC Bournemouth season",
+      "revisionId": 1388306946,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_AFC_Bournemouth_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "arsenal-fc-2015-16": {
+      "title": "2015–16 Arsenal F.C. season",
+      "revisionId": 1388306208,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Arsenal_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "aston-villa-2015-16": {
+      "title": "2015–16 Aston Villa F.C. season",
+      "revisionId": 1388841288,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Aston_Villa_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "chelsea-2015-16": {
+      "title": "2015–16 Chelsea F.C. season",
+      "revisionId": 1388306222,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Chelsea_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "crystal-palace-2015-16": {
+      "title": "2015–16 Crystal Palace F.C. season",
+      "revisionId": 1388307193,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Crystal_Palace_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "everton-2015-16": {
+      "title": "2015–16 Everton F.C. season",
+      "revisionId": 1388307170,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Everton_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "leicester-city-2015-16": {
+      "title": "2015–16 Leicester City F.C. season",
+      "revisionId": 1391696513,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "liverpool-2015-16": {
+      "title": "2015–16 Liverpool F.C. season",
+      "revisionId": 1390258087,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "manchester-city-2015-16": {
+      "title": "2015–16 Manchester City F.C. season",
+      "revisionId": 1388306244,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "manchester-united-2015-16": {
+      "title": "2015–16 Manchester United F.C. season",
+      "revisionId": 1388306250,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "newcastle-united-2015-16": {
+      "title": "2015–16 Newcastle United F.C. season",
+      "revisionId": 1388307661,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Newcastle_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "norwich-city-2015-16": {
+      "title": "2015–16 Norwich City F.C. season",
+      "revisionId": 1388307691,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Norwich_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "southampton-2015-16": {
+      "title": "2015–16 Southampton F.C. season",
+      "revisionId": 1388306258,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Southampton_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "stoke-city-2015-16": {
+      "title": "2015–16 Stoke City F.C. season",
+      "revisionId": 1388306741,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Stoke_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "sunderland-afc-2015-16": {
+      "title": "2015–16 Sunderland A.F.C. season",
+      "revisionId": 1392871639,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Sunderland_A.F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "swansea-city-2015-16": {
+      "title": "2015–16 Swansea City A.F.C. season",
+      "revisionId": 1388306379,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Swansea_City_A.F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "tottenham-hotspur-2015-16": {
+      "title": "2015–16 Tottenham Hotspur F.C. season",
+      "revisionId": 1388306264,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Tottenham_Hotspur_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "watford-fc-2015-16": {
+      "title": "2015–16 Watford F.C. season",
+      "revisionId": 1388306752,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Watford_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "west-bromwich-albion-2015-16": {
+      "title": "2015–16 West Bromwich Albion F.C. season",
+      "revisionId": 1388307201,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_West_Bromwich_Albion_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "west-ham-united-2015-16": {
+      "title": "2015–16 West Ham United F.C. season",
+      "revisionId": 1388306857,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_West_Ham_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "eng-premier-league-1998-99": {
+      "title": "1998–99 FA Premier League",
+      "revisionId": 1391231156,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "afc-wimbledon-1998-99": {
+      "title": "1998–99 Wimbledon F.C. season",
+      "revisionId": 1388260686,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Wimbledon_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "arsenal-fc-1998-99": {
+      "title": "1998–99 Arsenal F.C. season",
+      "revisionId": 1388259299,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Arsenal_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "aston-villa-1998-99": {
+      "title": "1998–99 Aston Villa F.C. season",
+      "revisionId": 1390632081,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Aston_Villa_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "blackburn-rovers-1998-99": {
+      "title": "1998–99 Blackburn Rovers F.C. season",
+      "revisionId": 1393185756,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Blackburn_Rovers_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "charlton-athletic-1998-99": {
+      "title": "1998–99 Charlton Athletic F.C. season",
+      "revisionId": 1388261569,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Charlton_Athletic_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "chelsea-1998-99": {
+      "title": "1998–99 Chelsea F.C. season",
+      "revisionId": 1388243333,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Chelsea_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "coventry-city-1998-99": {
+      "title": "1998–99 Coventry City F.C. season",
+      "revisionId": 1388260031,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Coventry_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "derby-county-1998-99": {
+      "title": "1998–99 Derby County F.C. season",
+      "revisionId": 1388261516,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Derby_County_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "everton-1998-99": {
+      "title": "1998–99 Everton F.C. season",
+      "revisionId": 1388259920,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Everton_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "leeds-united-1998-99": {
+      "title": "1998–99 Leeds United A.F.C. season",
+      "revisionId": 1391330155,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Leeds_United_A.F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "leicester-city-1998-99": {
+      "title": "1998–99 Leicester City F.C. season",
+      "revisionId": 1388260430,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Leicester_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "liverpool-1998-99": {
+      "title": "1998–99 Liverpool F.C. season",
+      "revisionId": 1390982573,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Liverpool_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "middlesbrough-fc-1998-99": {
+      "title": "1998–99 Middlesbrough F.C. season",
+      "revisionId": 1388267175,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Middlesbrough_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "newcastle-united-1998-99": {
+      "title": "1998–99 Newcastle United F.C. season",
+      "revisionId": 1388258589,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Newcastle_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "nottingham-forest-1998-99": {
+      "title": "1998–99 Nottingham Forest F.C. season",
+      "revisionId": 1388260387,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Nottingham_Forest_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "sheffield-wednesday-1998-99": {
+      "title": "1998–99 Sheffield Wednesday F.C. season",
+      "revisionId": 1388245475,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Sheffield_Wednesday_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "southampton-1998-99": {
+      "title": "1998–99 Southampton F.C. season",
+      "revisionId": 1391930334,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Southampton_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "tottenham-hotspur-1998-99": {
+      "title": "1998–99 Tottenham Hotspur F.C. season",
+      "revisionId": 1388259962,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Tottenham_Hotspur_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "west-ham-united-1998-99": {
+      "title": "1998–99 West Ham United F.C. season",
+      "revisionId": 1388239838,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_West_Ham_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "eng-premier-league-2008-09": {
+      "title": "2008–09 Premier League",
+      "revisionId": 1391236085,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Premier_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "arsenal-fc-2008-09": {
+      "title": "2008–09 Arsenal F.C. season",
+      "revisionId": 1388243737,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Arsenal_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "aston-villa-2008-09": {
+      "title": "2008–09 Aston Villa F.C. season",
+      "revisionId": 1388244852,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Aston_Villa_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "blackburn-rovers-2008-09": {
+      "title": "2008–09 Blackburn Rovers F.C. season",
+      "revisionId": 1392826501,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Blackburn_Rovers_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "bolton-wanderers-2008-09": {
+      "title": "2008–09 Bolton Wanderers F.C. season",
+      "revisionId": 1388245195,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Bolton_Wanderers_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "chelsea-2008-09": {
+      "title": "2008–09 Chelsea F.C. season",
+      "revisionId": 1388244071,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Chelsea_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "everton-2008-09": {
+      "title": "2008–09 Everton F.C. season",
+      "revisionId": 1393529510,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Everton_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "fulham-2008-09": {
+      "title": "2008–09 Fulham F.C. season",
+      "revisionId": 1388243814,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Fulham_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "hull-city-2008-09": {
+      "title": "2008–09 Hull City A.F.C. season",
+      "revisionId": 1388244485,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Hull_City_A.F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "liverpool-2008-09": {
+      "title": "2008–09 Liverpool F.C. season",
+      "revisionId": 1388244188,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Liverpool_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "manchester-city-2008-09": {
+      "title": "2008–09 Manchester City F.C. season",
+      "revisionId": 1388243797,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "manchester-united-2008-09": {
+      "title": "2008–09 Manchester United F.C. season",
+      "revisionId": 1388244203,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "middlesbrough-fc-2008-09": {
+      "title": "2008–09 Middlesbrough F.C. season",
+      "revisionId": 1388243609,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Middlesbrough_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "newcastle-united-2008-09": {
+      "title": "2008–09 Newcastle United F.C. season",
+      "revisionId": 1388244050,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Newcastle_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "portsmouth-fc-2008-09": {
+      "title": "2008–09 Portsmouth F.C. season",
+      "revisionId": 1388244639,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Portsmouth_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "stoke-city-2008-09": {
+      "title": "2008–09 Stoke City F.C. season",
+      "revisionId": 1388246030,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Stoke_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "sunderland-afc-2008-09": {
+      "title": "2008–09 Sunderland A.F.C. season",
+      "revisionId": 1388243850,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Sunderland_A.F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "tottenham-hotspur-2008-09": {
+      "title": "2008–09 Tottenham Hotspur F.C. season",
+      "revisionId": 1388243482,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Tottenham_Hotspur_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "west-bromwich-albion-2008-09": {
+      "title": "2008–09 West Bromwich Albion F.C. season",
+      "revisionId": 1388258645,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_West_Bromwich_Albion_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "west-ham-united-2008-09": {
+      "title": "2008–09 West Ham United F.C. season",
+      "revisionId": 1388245244,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_West_Ham_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "wigan-athletic-2008-09": {
+      "title": "2008–09 Wigan Athletic F.C. season",
+      "revisionId": 1393894422,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Wigan_Athletic_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "it-serie-a-2018-19": {
+      "title": "2018–19 Serie A",
+      "revisionId": 1391285796,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "acf-fiorentina-2018-19": {
+      "title": "2018–19 ACF Fiorentina season",
+      "revisionId": 1388461495,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_ACF_Fiorentina_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "atalanta-2018-19": {
+      "title": "2018–19 Atalanta BC season",
+      "revisionId": 1388462050,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Atalanta_BC_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "bologna-2018-19": {
+      "title": "2018–19 Bologna FC 1909 season",
+      "revisionId": 1388462116,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Bologna_FC_1909_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cagliari-2018-19": {
+      "title": "2018–19 Cagliari Calcio season",
+      "revisionId": 1388462507,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Cagliari_Calcio_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "chievo-verona-2018-19": {
+      "title": "Associazione Calcio ChievoVerona 2018-2019",
+      "revisionId": 152003610,
+      "wikiLanguage": "it",
+      "pageUrl": "https://it.wikipedia.org/wiki/Associazione_Calcio_ChievoVerona_2018-2019",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "empoli-2018-19": {
+      "title": "2018–19 Empoli FC season",
+      "revisionId": 1388462917,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Empoli_FC_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "frosinone-calcio-2018-19": {
+      "title": "2018–19 Frosinone Calcio season",
+      "revisionId": 1388462898,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Frosinone_Calcio_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "genoa-2018-19": {
+      "title": "2018–19 Genoa CFC season",
+      "revisionId": 1388462543,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Genoa_CFC_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "inter-2018-19": {
+      "title": "2018–19 Inter Milan season",
+      "revisionId": 1388460729,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Inter_Milan_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "juventus-fc-2018-19": {
+      "title": "2018–19 Juventus FC season",
+      "revisionId": 1388460284,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Juventus_FC_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "lazio-2018-19": {
+      "title": "2018–19 SS Lazio season",
+      "revisionId": 1388461647,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SS_Lazio_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "milan-2018-19": {
+      "title": "2018–19 AC Milan season",
+      "revisionId": 1390639919,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AC_Milan_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "napoli-2018-19": {
+      "title": "2018–19 SSC Napoli season",
+      "revisionId": 1388461450,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SSC_Napoli_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "parma-2018-19": {
+      "title": "2018–19 Parma Calcio 1913 season",
+      "revisionId": 1388460475,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Parma_Calcio_1913_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "roma-2018-19": {
+      "title": "2018–19 AS Roma season",
+      "revisionId": 1388461130,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AS_Roma_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "spal-ferrara-2018-19": {
+      "title": "2018–19 SPAL season",
+      "revisionId": 1388462455,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_SPAL_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "sampdoria-2018-19": {
+      "title": "2018–19 UC Sampdoria season",
+      "revisionId": 1388461546,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UC_Sampdoria_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "sassuolo-calcio-2018-19": {
+      "title": "2018–19 US Sassuolo Calcio season",
+      "revisionId": 1388462461,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_US_Sassuolo_Calcio_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "torino-2018-19": {
+      "title": "2018–19 Torino FC season",
+      "revisionId": 1388462302,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Torino_FC_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "udinese-2018-19": {
+      "title": "2018–19 Udinese Calcio season",
+      "revisionId": 1388461979,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Udinese_Calcio_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "eng-premier-league-2018-19": {
+      "title": "2018–19 Premier League",
+      "revisionId": 1392932948,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Premier_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "afc-bournemouth-2018-19": {
+      "title": "2018–19 AFC Bournemouth season",
+      "revisionId": 1392932811,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AFC_Bournemouth_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "arsenal-fc-2018-19": {
+      "title": "2018–19 Arsenal F.C. season",
+      "revisionId": 1392932824,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Arsenal_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "brighton-hove-albion-2018-19": {
+      "title": "2018–19 Brighton & Hove Albion F.C. season",
+      "revisionId": 1392932834,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Brighton_%26_Hove_Albion_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "burnley-fc-2018-19": {
+      "title": "2018–19 Burnley F.C. season",
+      "revisionId": 1392932837,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Burnley_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cardiff-city-2018-19": {
+      "title": "2018–19 Cardiff City F.C. season",
+      "revisionId": 1392932846,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Cardiff_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "chelsea-2018-19": {
+      "title": "2018–19 Chelsea F.C. season",
+      "revisionId": 1392932856,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Chelsea_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "crystal-palace-2018-19": {
+      "title": "2018–19 Crystal Palace F.C. season",
+      "revisionId": 1392932863,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Crystal_Palace_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "everton-2018-19": {
+      "title": "2018–19 Everton F.C. season",
+      "revisionId": 1393410708,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Everton_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "fulham-2018-19": {
+      "title": "2018–19 Fulham F.C. season",
+      "revisionId": 1392932898,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Fulham_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "huddersfield-town-2018-19": {
+      "title": "2018–19 Huddersfield Town A.F.C. season",
+      "revisionId": 1392932907,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Huddersfield_Town_A.F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "leicester-city-2018-19": {
+      "title": "2018–19 Leicester City F.C. season",
+      "revisionId": 1392932924,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Leicester_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "liverpool-2018-19": {
+      "title": "2018–19 Liverpool F.C. season",
+      "revisionId": 1392932934,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Liverpool_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "manchester-city-2018-19": {
+      "title": "2018–19 Manchester City F.C. season",
+      "revisionId": 1392932935,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_City_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "manchester-united-2018-19": {
+      "title": "2018–19 Manchester United F.C. season",
+      "revisionId": 1388457163,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "newcastle-united-2018-19": {
+      "title": "2018–19 Newcastle United F.C. season",
+      "revisionId": 1392932944,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Newcastle_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "southampton-2018-19": {
+      "title": "2018–19 Southampton F.C. season",
+      "revisionId": 1392932952,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Southampton_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "tottenham-hotspur-2018-19": {
+      "title": "2018–19 Tottenham Hotspur F.C. season",
+      "revisionId": 1392933033,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Tottenham_Hotspur_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "watford-fc-2018-19": {
+      "title": "2018–19 Watford F.C. season",
+      "revisionId": 1392932959,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Watford_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "west-ham-united-2018-19": {
+      "title": "2018–19 West Ham United F.C. season",
+      "revisionId": 1392932979,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_West_Ham_United_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "wolverhampton-wanderers-2018-19": {
+      "title": "2018–19 Wolverhampton Wanderers F.C. season",
+      "revisionId": 1392932987,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Wolverhampton_Wanderers_F.C._season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "athletic-club-2008-09": {
+      "title": "2008–09 Athletic Bilbao season",
+      "revisionId": 1388482018,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Athletic_Bilbao_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "atletico-madrid-2008-09": {
+      "title": "2008–09 Atlético Madrid season",
+      "revisionId": 1388264926,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Atl%C3%A9tico_Madrid_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "atletico-madrid-2010-11": {
+      "title": "2010–11 Atlético Madrid season",
+      "revisionId": 1388305387,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Atl%C3%A9tico_Madrid_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "deportivo-la-coruna-2008-09": {
+      "title": "2008–09 Deportivo de La Coruña season",
+      "revisionId": 1388484258,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Deportivo_de_La_Coru%C3%B1a_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "esp-la-liga-2008-09": {
+      "title": "2008–09 La Liga",
+      "revisionId": 1391241270,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_La_Liga",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "esp-la-liga-2010-11": {
+      "title": "2010–11 La Liga",
+      "revisionId": 1391256791,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2010%E2%80%9311_La_Liga",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "espanyol-2008-09": {
+      "title": "2008–09 RCD Espanyol season",
+      "revisionId": 1388761088,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_RCD_Espanyol_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "espanyol-2010-11": {
+      "title": "2010–11 RCD Espanyol season",
+      "revisionId": 1388762490,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2010%E2%80%9311_RCD_Espanyol_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "real-betis-2008-09": {
+      "title": "2008–09 Real Betis season",
+      "revisionId": 1388491016,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Real_Betis_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "real-madrid-2008-09": {
+      "title": "2008–09 Real Madrid CF season",
+      "revisionId": 1388244004,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Real_Madrid_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "real-madrid-2010-11": {
+      "title": "2010–11 Real Madrid CF season",
+      "revisionId": 1388251843,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Real_Madrid_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "sporting-gijon-2008-09": {
+      "title": "2008–09 Sporting de Gijón season",
+      "revisionId": 1388315625,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Sporting_de_Gij%C3%B3n_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ud-almeria-2008-09": {
+      "title": "2008–09 UD Almería season",
+      "revisionId": 1388482652,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UD_Almer%C3%ADa_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ud-almeria-2010-11": {
+      "title": "2010–11 UD Almería season",
+      "revisionId": 1388482293,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2010%E2%80%9311_UD_Almer%C3%ADa_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "valencia-2008-09": {
+      "title": "2008–09 Valencia CF season",
+      "revisionId": 1388247821,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Valencia_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "villarreal-2008-09": {
+      "title": "2008–09 Villarreal CF season",
+      "revisionId": 1388482776,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Villarreal_CF_season",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "world-cup-1998": {
+      "title": "1998 FIFA World Cup squads",
+      "revisionId": 1392419586,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "world-cup-2010": {
+      "title": "2010 FIFA World Cup squads",
+      "revisionId": 1387606012,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "world-cup-2014": {
+      "title": "2014 FIFA World Cup squads",
+      "revisionId": 1386692994,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "world-cup-2018": {
+      "title": "2018 FIFA World Cup squads",
+      "revisionId": 1378874460,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "euro-2008": {
+      "title": "UEFA Euro 2008 squads",
+      "revisionId": 1367792502,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "euro-2016": {
+      "title": "UEFA Euro 2016 squads",
+      "revisionId": 1383845064,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "copa-america-2015": {
+      "title": "2015 Copa América squads",
+      "revisionId": 1378720228,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "copa-america-2019": {
+      "title": "2019 Copa América squads",
+      "revisionId": 1394152337,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Copa_Am%C3%A9rica_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "afcon-2019": {
+      "title": "2019 Africa Cup of Nations squads",
+      "revisionId": 1393154516,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "gold-cup-2019": {
+      "title": "2019 CONCACAF Gold Cup squads",
+      "revisionId": 1393602231,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-ballon-dor-1998": {
+      "title": "1998 Ballon d'Or",
+      "revisionId": 1379270002,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-ballon-dor-2008": {
+      "title": "2008 Ballon d'Or",
+      "revisionId": 1392453891,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-ballon-dor-2009": {
+      "title": "2009 Ballon d'Or",
+      "revisionId": 1386199900,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-ballon-dor-2014": {
+      "title": "2014 FIFA Ballon d'Or",
+      "revisionId": 1386215256,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-ballon-dor-2015": {
+      "title": "2015 FIFA Ballon d'Or",
+      "revisionId": 1386216678,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_FIFA_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-ballon-dor-2016": {
+      "title": "2016 Ballon d'Or",
+      "revisionId": 1382214414,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-ballon-dor-2018": {
+      "title": "2018 Ballon d'Or",
+      "revisionId": 1386423813,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-ballon-dor-2019": {
+      "title": "2019 Ballon d'Or",
+      "revisionId": 1354998057,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-pfa-team-1990s": {
+      "title": "PFA Team of the Year (1990s)",
+      "revisionId": 1381415899,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(1990s)",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-pfa-team-2000s": {
+      "title": "PFA Team of the Year (2000s)",
+      "revisionId": 1381902702,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(2000s)",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "award-pfa-team-2010s": {
+      "title": "PFA Team of the Year (2010s)",
+      "revisionId": 1389989068,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(2010s)",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-1998-99-season": {
+      "title": "1998–99 UEFA Champions League",
+      "revisionId": 1388583108,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-1998-99-group": {
+      "title": "1998–99 UEFA Champions League group stage",
+      "revisionId": 1372870686,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-1998-99-knockout": {
+      "title": "1998–99 UEFA Champions League knockout stage",
+      "revisionId": 1333522146,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_knockout_stage",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2008-09-season": {
+      "title": "2008–09 UEFA Champions League",
+      "revisionId": 1388590266,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2008-09-group": {
+      "title": "2008–09 UEFA Champions League group stage",
+      "revisionId": 1372860311,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_group_stage",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2008-09-knockout": {
+      "title": "2008–09 UEFA Champions League knockout phase",
+      "revisionId": 1389434334,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_knockout_phase",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2014-15-season": {
+      "title": "2014–15 UEFA Champions League",
+      "revisionId": 1389000971,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2015-16-season": {
+      "title": "2015–16 UEFA Champions League",
+      "revisionId": 1388611276,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2018-19-season": {
+      "title": "2018–19 UEFA Champions League",
+      "revisionId": 1390268721,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-fa-1999": {
+      "title": "1999 FA Cup final",
+      "revisionId": 1388204458,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-efl-1999": {
+      "title": "1999 Football League Cup final",
+      "revisionId": 1382282924,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-ucl-1999": {
+      "title": "1999 UEFA Champions League final",
+      "revisionId": 1390236757,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-uefa-cup-1999": {
+      "title": "1999 UEFA Cup final",
+      "revisionId": 1373890515,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_UEFA_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-fa-2009": {
+      "title": "2009 FA Cup final",
+      "revisionId": 1379208093,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-efl-2009": {
+      "title": "2009 Football League Cup final",
+      "revisionId": 1382274768,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-ucl-2009": {
+      "title": "2009 UEFA Champions League final",
+      "revisionId": 1390238080,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-uel-2009": {
+      "title": "2009 UEFA Cup final",
+      "revisionId": 1390306622,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-fa-2016": {
+      "title": "2016 FA Cup final",
+      "revisionId": 1387141450,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-efl-2016": {
+      "title": "2016 Football League Cup final",
+      "revisionId": 1382274189,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-ucl-2016": {
+      "title": "2016 UEFA Champions League final",
+      "revisionId": 1390239348,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-uel-2016": {
+      "title": "2016 UEFA Europa League final",
+      "revisionId": 1386418526,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-fa-2019": {
+      "title": "2019 FA Cup final",
+      "revisionId": 1383425458,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-efl-2019": {
+      "title": "2019 EFL Cup final",
+      "revisionId": 1382274102,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_EFL_Cup_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-ucl-2019": {
+      "title": "2019 UEFA Champions League final",
+      "revisionId": 1392276101,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-uel-2019": {
+      "title": "2019 UEFA Europa League final",
+      "revisionId": 1359977417,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-copa-2015": {
+      "title": "2015 Copa del Rey final",
+      "revisionId": 1390048013,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_del_Rey_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-ucl-2015": {
+      "title": "2015 UEFA Champions League final",
+      "revisionId": 1386694115,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-uel-2015": {
+      "title": "2015 UEFA Europa League final",
+      "revisionId": 1390308534,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-coppa-2019": {
+      "title": "2019 Coppa Italia final",
+      "revisionId": 1367972324,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Coppa_Italia_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-ucl-2019-it": {
+      "title": "2019 UEFA Champions League final",
+      "revisionId": 1392276101,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "cup-uel-2019-it": {
+      "title": "2019 UEFA Europa League final",
+      "revisionId": 1359977417,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-1998-99-season": {
+      "title": "1998–99 UEFA Cup",
+      "revisionId": 1390426074,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-2008-09-season": {
+      "title": "2008–09 UEFA Cup",
+      "revisionId": 1388592014,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-2014-15-season": {
+      "title": "2014–15 UEFA Europa League",
+      "revisionId": 1389015622,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-2015-16-season": {
+      "title": "2015–16 UEFA Europa League",
+      "revisionId": 1388611289,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-2018-19-season": {
+      "title": "2018–19 UEFA Europa League",
+      "revisionId": 1390523262,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
+      "licence": "CC-BY-SA-4.0"
+    }
+  },
+  "git": {
+    "openfootball-worldcup": {
+      "url": "https://github.com/openfootball/worldcup.git",
+      "commitSha": "9f8030519648f00184f888d634263cf13035c07a"
+    },
+    "martj42-international_results": {
+      "url": "https://github.com/martj42/international_results.git",
+      "commitSha": "ca84241bb3eed854a1956a2fab442fe4daad40dd"
+    },
+    "schochastics-football-data": {
+      "url": "https://github.com/schochastics/football-data.git",
+      "commitSha": "6ba5e7e8f8657b6ccdeb0e89778765423f8d5aaf"
+    },
+    "openfootball-champions-league": {
+      "url": "https://github.com/openfootball/champions-league.git",
+      "commitSha": "abfaeddc2ee3d14f99ecc163c9ddb46cb4d67cef"
+    }
+  },
+  "wikipediaDropped": {
+    "eng-first-division-1987-88": {
+      "title": "1987–88 Football League",
+      "revisionId": 1392071402,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "chelsea-1987-88": {
+      "title": "1987–88 Chelsea F.C. season",
+      "revisionId": 1388489790,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "derby-county-1987-88": {
+      "title": "List of Derby County F.C. seasons",
+      "revisionId": 1379052051,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "everton-1987-88": {
+      "title": "1987–88 Everton F.C. season",
+      "revisionId": 1388305777,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "liverpool-1987-88": {
+      "title": "1987–88 Liverpool F.C. season",
+      "revisionId": 1388258426,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "luton-town-1987-88": {
+      "title": "1987–88 Luton Town F.C. season",
+      "revisionId": 1388249695,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "manchester-united-1987-88": {
+      "title": "1987–88 Manchester United F.C. season",
+      "revisionId": 1389801776,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "newcastle-united-1987-88": {
+      "title": "1987–88 Newcastle United F.C. season",
+      "revisionId": 1388259384,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "norwich-city-1987-88": {
+      "title": "1987–88 Norwich City F.C. season",
+      "revisionId": 1388491524,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "nottingham-forest-1987-88": {
+      "title": "1987–88 Nottingham Forest F.C. season",
+      "revisionId": 1388502876,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "queens-park-rangers-1987-88": {
+      "title": "1987–88 Queens Park Rangers F.C. season",
+      "revisionId": 1388465013,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "southampton-1987-88": {
+      "title": "1987–88 Southampton F.C. season",
+      "revisionId": 1388510556,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "west-ham-united-1987-88": {
+      "title": "1987–88 West Ham United F.C. season",
+      "revisionId": 1388239869,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "wimbledon-1987-88": {
+      "title": "1987–88 Wimbledon F.C. season",
+      "revisionId": 1388273832,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "esp-la-liga-1998-99": {
+      "title": "1998–99 La Liga",
+      "revisionId": 1391233766,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "arsenal-fc-1987-88": {
+      "title": "1987–88 Arsenal F.C. season",
+      "revisionId": 1388297823,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "portsmouth-fc-1987-88": {
+      "title": "1987–88 Portsmouth F.C. season",
+      "revisionId": 1388276724,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "watford-fc-1987-88": {
+      "title": "1987–88 Watford F.C. season",
+      "revisionId": 1388512727,
+      "droppedFromM1": true,
+      "droppedReason": "Step-5 / survey candidate only — not in six-season M1 ingest"
+    },
+    "eng-premier-league-2014-15": {
+      "title": "2014–15 Premier League",
+      "revisionId": 1391273328,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Premier_League",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "esp-la-liga-2015-16": {
+      "title": "2015–16 La Liga",
+      "revisionId": 1393190289,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_La_Liga",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "de-bundesliga-1998-99": {
+      "title": "1998–99 Bundesliga",
+      "revisionId": 1391231219,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Bundesliga",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "fra-ligue-1-1999-2000": {
+      "title": "1999–2000 French Division 1",
+      "revisionId": 1391234263,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999%E2%80%932000_French_Division_1",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "eng-premier-league-2003-04": {
+      "title": "2003–04 FA Premier League",
+      "revisionId": 1391230995,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_FA_Premier_League",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "aston-villa-2003-04": {
+      "title": "2003–04 Aston Villa F.C. season",
+      "revisionId": 1388256625,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Aston_Villa_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "birmingham-city-2003-04": {
+      "title": "2003–04 Birmingham City F.C. season",
+      "revisionId": 1388244291,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Birmingham_City_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "blackburn-rovers-2003-04": {
+      "title": "2003–04 Blackburn Rovers F.C. season",
+      "revisionId": 1389980198,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Blackburn_Rovers_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "bolton-wanderers-2003-04": {
+      "title": "2003–04 Bolton Wanderers F.C. season",
+      "revisionId": 1388251899,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Bolton_Wanderers_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "charlton-athletic-2003-04": {
+      "title": "2003–04 Charlton Athletic F.C. season",
+      "revisionId": 1388259848,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Charlton_Athletic_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "chelsea-2003-04": {
+      "title": "2003–04 Chelsea F.C. season",
+      "revisionId": 1388240942,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Chelsea_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "everton-2003-04": {
+      "title": "2003–04 Everton F.C. season",
+      "revisionId": 1388261825,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Everton_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "fulham-2003-04": {
+      "title": "2003–04 Fulham F.C. season",
+      "revisionId": 1388243263,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Fulham_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "leeds-united-2003-04": {
+      "title": "2003–04 Leeds United A.F.C. season",
+      "revisionId": 1391327330,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Leeds_United_A.F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "leicester-city-2003-04": {
+      "title": "2003–04 Leicester City F.C. season",
+      "revisionId": 1388258292,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Leicester_City_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "liverpool-2003-04": {
+      "title": "2003–04 Liverpool F.C. season",
+      "revisionId": 1388254195,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Liverpool_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "manchester-city-2003-04": {
+      "title": "2003–04 Manchester City F.C. season",
+      "revisionId": 1388254961,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Manchester_City_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "manchester-united-2003-04": {
+      "title": "2003–04 Manchester United F.C. season",
+      "revisionId": 1388241233,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Manchester_United_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "newcastle-united-2003-04": {
+      "title": "2003–04 Newcastle United F.C. season",
+      "revisionId": 1388258439,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Newcastle_United_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "southampton-2003-04": {
+      "title": "2003–04 Southampton F.C. season",
+      "revisionId": 1388259556,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Southampton_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "tottenham-hotspur-2003-04": {
+      "title": "2003–04 Tottenham Hotspur F.C. season",
+      "revisionId": 1388259737,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Tottenham_Hotspur_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "wolverhampton-wanderers-2003-04": {
+      "title": "2003–04 Wolverhampton Wanderers F.C. season",
+      "revisionId": 1388256486,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Wolverhampton_Wanderers_F.C._season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "atletico-madrid-2015-16": {
+      "title": "2015–16 Atlético Madrid season",
+      "revisionId": 1390047957,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Atl%C3%A9tico_Madrid_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "celta-de-vigo-2015-16": {
+      "title": "2015–16 Celta de Vigo season",
+      "revisionId": 1388308563,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Celta_de_Vigo_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "espanyol-2015-16": {
+      "title": "2015–16 RCD Espanyol season",
+      "revisionId": 1388764911,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_RCD_Espanyol_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "fc-barcelona-2015-16": {
+      "title": "2015–16 FC Barcelona season",
+      "revisionId": 1393341704,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_FC_Barcelona_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "getafe-2015-16": {
+      "title": "2015–16 Getafe CF season",
+      "revisionId": 1388309319,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Getafe_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "granada-cf-2015-16": {
+      "title": "2015–16 Granada CF season",
+      "revisionId": 1388308571,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Granada_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "las-palmas-2015-16": {
+      "title": "2015–16 UD Las Palmas season",
+      "revisionId": 1388308549,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UD_Las_Palmas_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "levante-ud-2015-16": {
+      "title": "2015–16 Levante UD season",
+      "revisionId": 1388741165,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Levante_UD_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "malaga-cf-2015-16": {
+      "title": "2015–16 Málaga CF season",
+      "revisionId": 1388309302,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_M%C3%A1laga_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "rayo-vallecano-2015-16": {
+      "title": "2015–16 Rayo Vallecano season",
+      "revisionId": 1388309742,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Rayo_Vallecano_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "real-betis-2015-16": {
+      "title": "2015–16 Real Betis season",
+      "revisionId": 1388309310,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Real_Betis_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "real-madrid-2015-16": {
+      "title": "2015–16 Real Madrid CF season",
+      "revisionId": 1388305916,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Real_Madrid_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "real-sociedad-2015-16": {
+      "title": "2015–16 Real Sociedad season",
+      "revisionId": 1388308240,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Real_Sociedad_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "sd-eibar-2015-16": {
+      "title": "2015–16 SD Eibar season",
+      "revisionId": 1388308578,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_SD_Eibar_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "sevilla-2015-16": {
+      "title": "2015–16 Sevilla FC season",
+      "revisionId": 1392932323,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Sevilla_FC_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "valencia-2015-16": {
+      "title": "2015–16 Valencia CF season",
+      "revisionId": 1388741148,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Valencia_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "villarreal-2015-16": {
+      "title": "2015–16 Villarreal CF season",
+      "revisionId": 1388309160,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Villarreal_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "it-serie-a-2003-04": {
+      "title": "2003–04 Serie A",
+      "revisionId": 1391231840,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Serie_A",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ac-perugia-calcio-2003-04": {
+      "title": "2003–04 AC Perugia season",
+      "revisionId": 1388257835,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_AC_Perugia_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ancona-calcio-2003-04": {
+      "title": "2003–04 Ancona Calcio season",
+      "revisionId": 1388296367,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Ancona_Calcio_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "brescia-calcio-2003-04": {
+      "title": "2003–04 Brescia Calcio season",
+      "revisionId": 1388286756,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Brescia_Calcio_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "inter-2003-04": {
+      "title": "2003–04 Inter Milan season",
+      "revisionId": 1388257868,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Inter_Milan_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "juventus-fc-2003-04": {
+      "title": "2003–04 Juventus FC season",
+      "revisionId": 1388257793,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Juventus_FC_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "lazio-2003-04": {
+      "title": "2003–04 SS Lazio season",
+      "revisionId": 1388255731,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_SS_Lazio_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "lecce-2003-04": {
+      "title": "2003–04 US Lecce season",
+      "revisionId": 1388296469,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_US_Lecce_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "milan-2003-04": {
+      "title": "2003–04 AC Milan season",
+      "revisionId": 1388257814,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_AC_Milan_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "parma-2003-04": {
+      "title": "2003–04 Parma AC season",
+      "revisionId": 1388257942,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Parma_AC_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "reggina-calcio-2003-04": {
+      "title": "2003–04 Reggina Calcio season",
+      "revisionId": 1388259778,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Reggina_Calcio_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "roma-2003-04": {
+      "title": "2003–04 AS Roma season",
+      "revisionId": 1388257823,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_AS_Roma_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "sampdoria-2003-04": {
+      "title": "2003–04 UC Sampdoria season",
+      "revisionId": 1388259483,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_UC_Sampdoria_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "udinese-2003-04": {
+      "title": "2003–04 Udinese Calcio season",
+      "revisionId": 1388286650,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Udinese_Calcio_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "esp-la-liga-2008-09": {
+      "title": "2008–09 La Liga",
+      "revisionId": 1391241270,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_La_Liga",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "atletico-madrid-2008-09": {
+      "title": "2008–09 Atlético Madrid season",
+      "revisionId": 1388264926,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Atl%C3%A9tico_Madrid_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "espanyol-2008-09": {
+      "title": "2008–09 RCD Espanyol season",
+      "revisionId": 1388761088,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_RCD_Espanyol_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "real-betis-2008-09": {
+      "title": "2008–09 Real Betis season",
+      "revisionId": 1388491016,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Real_Betis_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "real-madrid-2008-09": {
+      "title": "2008–09 Real Madrid CF season",
+      "revisionId": 1388244004,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Real_Madrid_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ud-almeria-2008-09": {
+      "title": "2008–09 UD Almería season",
+      "revisionId": 1388482652,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UD_Almer%C3%ADa_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "valencia-2008-09": {
+      "title": "2008–09 Valencia CF season",
+      "revisionId": 1388247821,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Valencia_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "villarreal-2008-09": {
+      "title": "2008–09 Villarreal CF season",
+      "revisionId": 1388482776,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Villarreal_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "atletico-madrid-1998-99": {
+      "title": "1998–99 Atlético Madrid season",
+      "revisionId": 1388448123,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Atl%C3%A9tico_Madrid_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cf-extremadura-1998-99": {
+      "title": "1998–99 CF Extremadura season",
+      "revisionId": 1388291583,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_CF_Extremadura_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "celta-de-vigo-1998-99": {
+      "title": "1998–99 Celta de Vigo season",
+      "revisionId": 1388551562,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Celta_de_Vigo_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "deportivo-alaves-1998-99": {
+      "title": "1998–99 Deportivo Alavés season",
+      "revisionId": 1388485623,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Deportivo_Alav%C3%A9s_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "espanyol-1998-99": {
+      "title": "1998–99 RCD Espanyol season",
+      "revisionId": 1388504851,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_RCD_Espanyol_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "fc-barcelona-1998-99": {
+      "title": "1998–99 FC Barcelona season",
+      "revisionId": 1390590682,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FC_Barcelona_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "mallorca-1998-99": {
+      "title": "1998–99 RCD Mallorca season",
+      "revisionId": 1388288269,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_RCD_Mallorca_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "real-madrid-1998-99": {
+      "title": "1998–99 Real Madrid CF season",
+      "revisionId": 1389370662,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Real_Madrid_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "real-zaragoza-1998-99": {
+      "title": "1998–99 Real Zaragoza season",
+      "revisionId": 1388494702,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Real_Zaragoza_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "valencia-1998-99": {
+      "title": "1998–99 Valencia CF season",
+      "revisionId": 1388264950,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Valencia_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "world-cup-1998": {
+      "title": "1998 FIFA World Cup squads",
+      "revisionId": 1392419586,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "world-cup-2010": {
+      "title": "2010 FIFA World Cup squads",
+      "revisionId": 1387606012,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "world-cup-2014": {
+      "title": "2014 FIFA World Cup squads",
+      "revisionId": 1386692994,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "world-cup-2018": {
+      "title": "2018 FIFA World Cup squads",
+      "revisionId": 1378874460,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "euro-2008": {
+      "title": "UEFA Euro 2008 squads",
+      "revisionId": 1367792502,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "euro-2016": {
+      "title": "UEFA Euro 2016 squads",
+      "revisionId": 1383845064,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "copa-america-2015": {
+      "title": "2015 Copa América squads",
+      "revisionId": 1378720228,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "copa-america-2019": {
+      "title": "2019 Copa América squads",
+      "revisionId": 1394152337,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Copa_Am%C3%A9rica_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "afcon-2019": {
+      "title": "2019 Africa Cup of Nations squads",
+      "revisionId": 1393154516,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "gold-cup-2019": {
+      "title": "2019 CONCACAF Gold Cup squads",
+      "revisionId": 1393602231,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-1998": {
+      "title": "1998 Ballon d'Or",
+      "revisionId": 1379270002,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2008": {
+      "title": "2008 Ballon d'Or",
+      "revisionId": 1392453891,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2009": {
+      "title": "2009 Ballon d'Or",
+      "revisionId": 1386199900,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2014": {
+      "title": "2014 FIFA Ballon d'Or",
+      "revisionId": 1386215256,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2015": {
+      "title": "2015 FIFA Ballon d'Or",
+      "revisionId": 1386216678,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_FIFA_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2016": {
+      "title": "2016 Ballon d'Or",
+      "revisionId": 1382214414,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2018": {
+      "title": "2018 Ballon d'Or",
+      "revisionId": 1386423813,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2019": {
+      "title": "2019 Ballon d'Or",
+      "revisionId": 1354998057,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-pfa-team-1990s": {
+      "title": "PFA Team of the Year (1990s)",
+      "revisionId": 1381415899,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(1990s)",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-pfa-team-2000s": {
+      "title": "PFA Team of the Year (2000s)",
+      "revisionId": 1381902702,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(2000s)",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-pfa-team-2010s": {
+      "title": "PFA Team of the Year (2010s)",
+      "revisionId": 1389989068,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(2010s)",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-fa-1999": {
+      "title": "1999 FA Cup final",
+      "revisionId": 1388204458,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-efl-1999": {
+      "title": "1999 Football League Cup final",
+      "revisionId": 1382282924,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-1999": {
+      "title": "1999 UEFA Champions League final",
+      "revisionId": 1390236757,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uefa-cup-1999": {
+      "title": "1999 UEFA Cup final",
+      "revisionId": 1373890515,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_UEFA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-fa-2009": {
+      "title": "2009 FA Cup final",
+      "revisionId": 1379208093,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-efl-2009": {
+      "title": "2009 Football League Cup final",
+      "revisionId": 1382274768,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2009": {
+      "title": "2009 UEFA Champions League final",
+      "revisionId": 1390238080,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2009": {
+      "title": "2009 UEFA Cup final",
+      "revisionId": 1390306622,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-fa-2016": {
+      "title": "2016 FA Cup final",
+      "revisionId": 1387141450,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-efl-2016": {
+      "title": "2016 Football League Cup final",
+      "revisionId": 1382274189,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2016": {
+      "title": "2016 UEFA Champions League final",
+      "revisionId": 1390239348,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2016": {
+      "title": "2016 UEFA Europa League final",
+      "revisionId": 1386418526,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-fa-2019": {
+      "title": "2019 FA Cup final",
+      "revisionId": 1383425458,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-efl-2019": {
+      "title": "2019 EFL Cup final",
+      "revisionId": 1382274102,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_EFL_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2019": {
+      "title": "2019 UEFA Champions League final",
+      "revisionId": 1392276101,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2019": {
+      "title": "2019 UEFA Europa League final",
+      "revisionId": 1359977417,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-copa-2015": {
+      "title": "2015 Copa del Rey final",
+      "revisionId": 1390048013,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_del_Rey_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2015": {
+      "title": "2015 UEFA Champions League final",
+      "revisionId": 1386694115,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2015": {
+      "title": "2015 UEFA Europa League final",
+      "revisionId": 1390308534,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-coppa-2019": {
+      "title": "2019 Coppa Italia final",
+      "revisionId": 1367972324,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Coppa_Italia_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2019-it": {
+      "title": "2019 UEFA Champions League final",
+      "revisionId": 1392276101,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2019-serie": {
+      "title": "2019 UEFA Europa League final",
+      "revisionId": 1359977417,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ucl-1998-99-group": {
+      "title": "1998–99 UEFA Champions League group stage",
+      "revisionId": 1372870686,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ucl-1998-99-knockout": {
+      "title": "1998–99 UEFA Champions League knockout stage",
+      "revisionId": 1333522146,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_knockout_stage",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ucl-2008-09-group": {
+      "title": "2008–09 UEFA Champions League group stage",
+      "revisionId": 1372860311,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_group_stage",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ucl-2008-09-knockout": {
+      "title": "2008–09 UEFA Champions League knockout phase",
+      "revisionId": 1389434334,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_knockout_phase",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2019-it": {
+      "title": "2019 UEFA Europa League final",
+      "revisionId": 1359977417,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    }
+  }
+}

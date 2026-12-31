@@ -1,0 +1,1040 @@
+{
+  "rows": [
+    {
+      "displayName": "Ager Aketxe",
+      "wikipediaPlayerTitle": "Ager Aketxe",
+      "shirtNumber": 23,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 12,
+      "substituteAppearances": 8,
+      "goals": 1,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 8,
+          "substituteAppearances": 5,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 3,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 12,
+          "substituteAppearances": 8,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ander Iturraspe",
+      "wikipediaPlayerTitle": "Ander Iturraspe",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 38,
+      "substituteAppearances": 8,
+      "goals": 2,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 25,
+          "substituteAppearances": 5,
+          "goals": 2
+        },
+        {
+          "competition": "cup",
+          "appearances": 6,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "substituteAppearances": 8,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andoni Iraola",
+      "wikipediaPlayerTitle": "Andoni Iraola",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 34,
+      "substituteAppearances": 9,
+      "goals": 2,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 22,
+          "substituteAppearances": 6,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "substituteAppearances": 9,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Aritz Aduriz",
+      "wikipediaPlayerTitle": "Aritz Aduriz",
+      "shirtNumber": 20,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 48,
+      "substituteAppearances": 7,
+      "goals": 26,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 26,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 31,
+          "substituteAppearances": 1,
+          "goals": 18
+        },
+        {
+          "competition": "cup",
+          "appearances": 9,
+          "substituteAppearances": 4,
+          "goals": 5
+        },
+        {
+          "competition": "europe",
+          "appearances": 8,
+          "substituteAppearances": 2,
+          "goals": 3
+        },
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "substituteAppearances": 7,
+          "goals": 26
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Aymeric Laporte",
+      "wikipediaPlayerTitle": "Aymeric Laporte",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "France",
+      "appearances": 49,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 49,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 33,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 49,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Beñat Etxebarria",
+      "wikipediaPlayerTitle": "Beñat Etxebarria",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 44,
+      "substituteAppearances": 11,
+      "goals": 2,
+      "allCompetitionAppearances": 44,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 28,
+          "substituteAppearances": 8,
+          "goals": 2
+        },
+        {
+          "competition": "cup",
+          "appearances": 7,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 9,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 44,
+          "substituteAppearances": 11,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Borja Viguera",
+      "wikipediaPlayerTitle": "Borja Viguera",
+      "shirtNumber": 21,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 28,
+      "substituteAppearances": 14,
+      "goals": 3,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 20,
+          "substituteAppearances": 10,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "europe",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "substituteAppearances": 14,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Carlos Gurpegui",
+      "wikipediaPlayerTitle": "Carlos Gurpegui",
+      "shirtNumber": 18,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 37,
+      "substituteAppearances": 12,
+      "goals": 2,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 23,
+          "substituteAppearances": 8,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 6,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 8,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "substituteAppearances": 12,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Enrique Sola",
+      "wikipediaPlayerTitle": "Enrique Sola",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 6,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 5,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "substituteAppearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Erik Morán",
+      "wikipediaPlayerTitle": "Erik Morán",
+      "shirtNumber": 5,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 4,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gaizka Toquero",
+      "wikipediaPlayerTitle": "Gaizka Toquero",
+      "shirtNumber": 2,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 5,
+      "substituteAppearances": 5,
+      "goals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 4,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "substituteAppearances": 5,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gorka Iraizoz",
+      "wikipediaPlayerTitle": "Gorka Iraizoz",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Spain",
+      "appearances": 43,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 34,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 43,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Guillermo Fernández Hierro",
+      "wikipediaPlayerTitle": "Guillermo Fernández Hierro",
+      "shirtNumber": 22,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 19,
+      "substituteAppearances": 10,
+      "goals": 1,
+      "allCompetitionAppearances": 19,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 14,
+          "substituteAppearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 19,
+          "substituteAppearances": 10,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Iago Herrerín",
+      "wikipediaPlayerTitle": "Iago Herrerín",
+      "shirtNumber": 13,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Spain",
+      "appearances": 15,
+      "goals": 0,
+      "allCompetitionAppearances": 15,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 9,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 15,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ibai Gómez",
+      "wikipediaPlayerTitle": "Ibai Gómez",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 34,
+      "substituteAppearances": 17,
+      "goals": 2,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 21,
+          "substituteAppearances": 12,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 7,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 6,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "substituteAppearances": 17,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Iker Muniain",
+      "wikipediaPlayerTitle": "Iker Muniain",
+      "shirtNumber": 19,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 41,
+      "substituteAppearances": 3,
+      "goals": 2,
+      "allCompetitionAppearances": 41,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 25,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 9,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 41,
+          "substituteAppearances": 3,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Iñaki Williams",
+      "wikipediaPlayerTitle": "Iñaki Williams",
+      "shirtNumber": 30,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "appearances": 25,
+      "substituteAppearances": 5,
+      "goals": 2,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 19,
+          "substituteAppearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "substituteAppearances": 5,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jon Aurtenetxe",
+      "wikipediaPlayerTitle": "Jon Aurtenetxe",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 7,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Markel Susaeta",
+      "wikipediaPlayerTitle": "Markel Susaeta",
+      "shirtNumber": 14,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 48,
+      "substituteAppearances": 17,
+      "goals": 3,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 31,
+          "substituteAppearances": 11,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 8,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "europe",
+          "appearances": 9,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "substituteAppearances": 17,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mikel Balenziaga",
+      "wikipediaPlayerTitle": "Mikel Balenziaga",
+      "shirtNumber": 24,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 48,
+      "goals": 0,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 33,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 8,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mikel Rico",
+      "wikipediaPlayerTitle": "Mikel Rico",
+      "shirtNumber": 17,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 54,
+      "substituteAppearances": 6,
+      "goals": 3,
+      "allCompetitionAppearances": 54,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 36,
+          "substituteAppearances": 4,
+          "goals": 3
+        },
+        {
+          "competition": "cup",
+          "appearances": 8,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 10,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 54,
+          "substituteAppearances": 6,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mikel San José",
+      "wikipediaPlayerTitle": "Mikel San José",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 43,
+      "substituteAppearances": 7,
+      "goals": 8,
+      "allCompetitionAppearances": 43,
+      "allCompetitionGoals": 8,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 28,
+          "substituteAppearances": 5,
+          "goals": 5
+        },
+        {
+          "competition": "cup",
+          "appearances": 6,
+          "goals": 1
+        },
+        {
+          "competition": "europe",
+          "appearances": 9,
+          "substituteAppearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "Total",
+          "appearances": 43,
+          "substituteAppearances": 7,
+          "goals": 8
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Óscar de Marcos",
+      "wikipediaPlayerTitle": "Óscar de Marcos",
+      "shirtNumber": 10,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 52,
+      "substituteAppearances": 4,
+      "goals": 2,
+      "allCompetitionAppearances": 52,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 35,
+          "substituteAppearances": 3,
+          "goals": 1
+        },
+        {
+          "competition": "cup",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 10,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "Total",
+          "appearances": 52,
+          "substituteAppearances": 4,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Unai Bustinza",
+      "wikipediaPlayerTitle": "Unai Bustinza",
+      "shirtNumber": 12,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 4,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Unai López",
+      "wikipediaPlayerTitle": "Unai López",
+      "shirtNumber": 29,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "appearances": 24,
+      "substituteAppearances": 8,
+      "goals": 0,
+      "allCompetitionAppearances": 24,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 19,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "europe",
+          "appearances": 4,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 24,
+          "substituteAppearances": 8,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Xabier Etxeita",
+      "wikipediaPlayerTitle": "Xabier Etxeita",
+      "shirtNumber": 16,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "appearances": 34,
+      "substituteAppearances": 2,
+      "goals": 3,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "league",
+          "appearances": 24,
+          "substituteAppearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "cup",
+          "appearances": 6,
+          "goals": 1
+        },
+        {
+          "competition": "europe",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "substituteAppearances": 2,
+          "goals": 3
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

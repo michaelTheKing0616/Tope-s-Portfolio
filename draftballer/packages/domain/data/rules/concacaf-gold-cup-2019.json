@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "concacaf-gold-cup",
+  "edition": "2019",
+  "citedFields": {
+    "teams": {
+      "value": 16,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup",
+        "revisionId": 1388616206,
+        "excerpt": "16"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup",
+        "revisionId": 1388616206,
+        "excerpt": "If still tied after extra time, the match was decided by a penalty shoot-out."
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup",
+        "revisionId": 1388616206,
+        "excerpt": "If still tied after extra time, the match was decided by a penalty shoot-out ."
+      }
+    }
+  }
+}

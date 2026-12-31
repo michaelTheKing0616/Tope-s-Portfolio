@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "storageKey": "draftballer-rating-flags-v1",
+  "description": "Local persistence for Flag this rating until server collection exists.",
+  "recordShape": {
+    "flagId": "string",
+    "createdAt": "ISO-8601 datetime",
+    "playerId": "string",
+    "seasonLabel": "string",
+    "clubSeasonId": "string | optional for international",
+    "context": "club | international",
+    "ovr": "integer 1-99",
+    "ratingVersion": "string",
+    "reason": "free-text from player"
+  },
+  "storeShape": {
+    "schemaVersion": 1,
+    "storageKey": "draftballer-rating-flags-v1",
+    "records": "RatingFlagRecord[]"
+  }
+}

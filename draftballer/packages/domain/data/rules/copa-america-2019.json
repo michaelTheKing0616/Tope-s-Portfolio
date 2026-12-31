@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "copa-america",
+  "edition": "2019",
+  "citedFields": {
+    "teams": {
+      "value": 12,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-copa-america-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Copa_Am%C3%A9rica",
+        "revisionId": 1388609025,
+        "excerpt": "12 (from 2 confederations)"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-copa-america-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Copa_Am%C3%A9rica",
+        "revisionId": 1388609025,
+        "excerpt": "Knockout stage [ edit | edit source ] Main article: 2019 Copa América knockout stage In the knockout stage, if a match was tied after 90 minutes: In the quarter-finals, extra time was not played, and the match was decided by a penalty shoot-out ."
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-copa-america-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Copa_Am%C3%A9rica",
+        "revisionId": 1388609025,
+        "excerpt": "Knockout stage [ edit | edit source ] Main article: 2019 Copa América knockout stage In the knockout stage, if a match was tied after 90 minutes: In the quarter-finals, extra time was not played, and the match was decided by a penalty shoot-out ."
+      }
+    }
+  }
+}

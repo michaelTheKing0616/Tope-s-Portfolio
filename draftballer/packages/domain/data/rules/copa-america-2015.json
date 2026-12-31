@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "copa-america",
+  "edition": "2015",
+  "citedFields": {
+    "teams": {
+      "value": 12,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-copa-america-2015",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica",
+        "revisionId": 1388603038,
+        "excerpt": "12 (from 2 confederations)"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-copa-america-2015",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica",
+        "revisionId": 1388603038,
+        "excerpt": "In the quarter-finals, semi-finals, and third place play-off, if tied after 90 minutes, a penalty shoot-out was used to determine the winner (no extra time was played)."
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-copa-america-2015",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica",
+        "revisionId": 1388603038,
+        "excerpt": "In that case, their ranking is decided by a penalty shoot-out ."
+      }
+    }
+  }
+}

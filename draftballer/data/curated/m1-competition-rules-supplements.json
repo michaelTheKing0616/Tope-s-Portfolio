@@ -1,0 +1,63 @@
+{
+  "eng-premier-league-1998-99": {
+    "teams": "rules-premier-league",
+    "points.win": "rules-premier-league",
+    "points.draw": "rules-premier-league",
+    "points.loss": "rules-premier-league"
+  },
+  "eng-premier-league-2008-09": {
+    "teams": "rules-premier-league",
+    "points.win": "rules-premier-league",
+    "points.draw": "rules-premier-league",
+    "points.loss": "rules-premier-league"
+  },
+  "eng-premier-league-2015-16": {
+    "teams": "rules-premier-league",
+    "points.win": "rules-premier-league",
+    "points.draw": "rules-premier-league",
+    "points.loss": "rules-premier-league"
+  },
+  "eng-premier-league-2018-19": {
+    "teams": "rules-premier-league",
+    "points.win": "rules-premier-league",
+    "points.draw": "rules-premier-league",
+    "points.loss": "rules-premier-league"
+  },
+  "esp-la-liga-2014-15": {
+    "teams": "rules-la-liga",
+    "points.win": "rules-la-liga",
+    "points.draw": "rules-la-liga",
+    "points.loss": "rules-la-liga"
+  },
+  "it-serie-a-2018-19": {
+    "teams": "rules-serie-a",
+    "points.win": "rules-serie-a",
+    "points.draw": "rules-serie-a",
+    "points.loss": "rules-serie-a"
+  },
+  "uefa-champions-league-1998-99": {
+    "points.win": "ucl-1998-99-group",
+    "points.draw": "ucl-1998-99-group",
+    "awayGoalsRule": "ucl-1998-99-knockout"
+  },
+  "uefa-champions-league-2008-09": {
+    "points.win": "ucl-1998-99-group",
+    "points.draw": "ucl-1998-99-group",
+    "awayGoalsRule": "ucl-2008-09-knockout"
+  },
+  "uefa-champions-league-2014-15": {
+    "points.win": "ucl-1998-99-group",
+    "points.draw": "ucl-1998-99-group",
+    "awayGoalsRule": "ucl-2014-15-knockout"
+  },
+  "uefa-champions-league-2015-16": {
+    "points.win": "ucl-1998-99-group",
+    "points.draw": "ucl-1998-99-group",
+    "awayGoalsRule": "ucl-2015-16-knockout"
+  },
+  "uefa-champions-league-2018-19": {
+    "points.win": "ucl-1998-99-group",
+    "points.draw": "ucl-1998-99-group",
+    "awayGoalsRule": "ucl-2018-19-knockout"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "id": "it-serie-a",
+  "edition": "2018–19",
+  "citedFields": {
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "rules-serie-a",
+          "pageUrl": "https://en.wikipedia.org/wiki/Serie_A",
+          "revisionId": 1393905123,
+          "excerpt": "[ 35 ] Since the 1994–95 season , teams are awarded three points for a win, one point for a draw, and no points for a loss."
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "rules-serie-a",
+          "pageUrl": "https://en.wikipedia.org/wiki/Serie_A",
+          "revisionId": 1393905123,
+          "excerpt": "[ 35 ] Since the 1994–95 season , teams are awarded three points for a win, one point for a draw, and no points for a loss."
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "rules-serie-a",
+          "pageUrl": "https://en.wikipedia.org/wiki/Serie_A",
+          "revisionId": 1393905123,
+          "excerpt": "[ 35 ] Since the 1994–95 season , teams are awarded three points for a win, one point for a draw, and no points for a loss."
+        }
+      }
+    }
+  }
+}

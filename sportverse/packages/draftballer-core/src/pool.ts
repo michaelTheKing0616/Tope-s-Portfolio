@@ -4,6 +4,7 @@ import { getPlayer, getSeasonStats } from "@sportverse/sports-db";
 import { buildFilteredPoolInputs, type EligibilityFilter } from "./mode-filters.js";
 import { createRng } from "./rng.js";
 import { getLegendRating } from "./legend-ratings.js";
+import { applyExpertRating } from "./expert-ratings.js";
 
 export type { LegendRatingEntry } from "./legend-ratings.js";
 export { setLegendRatings } from "./legend-ratings.js";
@@ -31,7 +32,7 @@ export function ratePlayerById(playerId: string, mode: DraftModeConfig): RatedPl
     seasonStats: getSeasonStats(p.id),
     seasonLabel: mode.ratingBasis === "season" && mode.year != null ? String(mode.year) : undefined,
   });
-  return computePlayerRating(input, mode);
+  return applyExpertRating(computePlayerRating(input, mode), mode);
 }
 
 /**
@@ -60,7 +61,7 @@ export function ratePlayerByIdForSeason(
   if (seasonal.ovr < 45 && (input.seasonStats?.length ?? 0) > 0) {
     return ratePlayerById(playerId, mode) ?? seasonal;
   }
-  return seasonal;
+  return applyExpertRating(seasonal, seasonMode);
 }
 
 export function buildDraftPool(
@@ -68,7 +69,7 @@ export function buildDraftPool(
   eligibility: EligibilityFilter = {},
 ): RatedPlayerCard[] {
   const inputs = buildFilteredPoolInputs(mode, eligibility).map(enrichInput);
-  return computePoolCached(inputs, mode);
+  return computePoolCached(inputs, mode).map((card) => applyExpertRating(card, mode));
 }
 
 export function poolSummary(cards: RatedPlayerCard[]) {

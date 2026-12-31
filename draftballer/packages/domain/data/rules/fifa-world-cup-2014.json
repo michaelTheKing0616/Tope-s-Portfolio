@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "id": "fifa-world-cup",
+  "edition": "2014",
+  "citedFields": {
+    "teams": {
+      "value": 32,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+        "revisionId": 1394071062,
+        "excerpt": "32 (from 5 confederations)"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+        "revisionId": 1394071062,
+        "excerpt": "[ 8 ] In the final , Germany defeated Argentina 1–0 after extra time following a half-volley goal by Mario Götze in the 113th minute of the final [ 9 ] to win the tournament and secure the country's fourth world title, the first after German reunification in 1990, when as West Ge"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+        "revisionId": 1394071062,
+        "excerpt": "If the teams were still tied, a penalty shoot-out was held to determine a winner."
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+        "revisionId": 1394071062,
+        "excerpt": "[ 7 ] Spain , the defending champions, were eliminated at the group stage."
+      }
+    }
+  }
+}

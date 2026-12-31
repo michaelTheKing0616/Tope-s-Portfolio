@@ -1,0 +1,3376 @@
+{
+  "sections": [
+    {
+      "nationHeading": "Brazil",
+      "rows": [
+        {
+          "displayName": "Alex Sandro",
+          "wikipediaPlayerTitle": "Alex Sandro",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 12,
+          "appearances": 15,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Alisson Becker",
+          "wikipediaPlayerTitle": "Alisson Becker",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 38,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Allan (footballer, born 1991)",
+          "wikipediaPlayerTitle": "Allan (footballer, born 1991)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Arthur Melo",
+          "wikipediaPlayerTitle": "Arthur Melo",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 10,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Casemiro",
+          "wikipediaPlayerTitle": "Casemiro",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 36,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Cássio (footballer, born 1987)",
+          "wikipediaPlayerTitle": "Cássio (footballer, born 1987)",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 16,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dani Alves",
+          "wikipediaPlayerTitle": "Dani Alves",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 109,
+          "goals": 7,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "David Neres",
+          "wikipediaPlayerTitle": "David Neres",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 7,
+          "appearances": 3,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Éder Militão",
+          "wikipediaPlayerTitle": "Éder Militão",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ederson (footballer, born 1993)",
+          "wikipediaPlayerTitle": "Ederson (footballer, born 1993)",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 23,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Everton Soares",
+          "wikipediaPlayerTitle": "Everton Soares",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 19,
+          "appearances": 6,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Fagner (footballer, born 1989)",
+          "wikipediaPlayerTitle": "Fagner (footballer, born 1989)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 22,
+          "appearances": 9,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Fernandinho (footballer, born May 1985)",
+          "wikipediaPlayerTitle": "Fernandinho (footballer, born May 1985)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 51,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Filipe Luís",
+          "wikipediaPlayerTitle": "Filipe Luís",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 40,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gabriel Jesus",
+          "wikipediaPlayerTitle": "Gabriel Jesus",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 27,
+          "goals": 16,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Lucas Paquetá",
+          "wikipediaPlayerTitle": "Lucas Paquetá",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 5,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Marquinhos",
+          "wikipediaPlayerTitle": "Marquinhos",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 36,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Miranda (footballer, born 1984)",
+          "wikipediaPlayerTitle": "Miranda (footballer, born 1984)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 57,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Philippe Coutinho",
+          "wikipediaPlayerTitle": "Philippe Coutinho",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 49,
+          "goals": 16,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Richarlison",
+          "wikipediaPlayerTitle": "Richarlison",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 21,
+          "appearances": 10,
+          "goals": 5,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Roberto Firmino",
+          "wikipediaPlayerTitle": "Roberto Firmino",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 20,
+          "appearances": 32,
+          "goals": 10,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Thiago Silva",
+          "wikipediaPlayerTitle": "Thiago Silva",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 79,
+          "goals": 7,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Willian (footballer, born 1988)",
+          "wikipediaPlayerTitle": "Willian (footballer, born 1988)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 65,
+          "goals": 8,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Bolivia",
+      "rows": [
+        {
+          "displayName": "Adrián Jusino",
+          "wikipediaPlayerTitle": "Adrián Jusino",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 22,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Alejandro Chumacero",
+          "wikipediaPlayerTitle": "Alejandro Chumacero",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 40,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Carlos Lampe",
+          "wikipediaPlayerTitle": "Carlos Lampe",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 25,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Diego Bejarano",
+          "wikipediaPlayerTitle": "Diego Bejarano",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 25,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Diego Wayar",
+          "wikipediaPlayerTitle": "Diego Wayar",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Erwin Saavedra",
+          "wikipediaPlayerTitle": "Erwin Saavedra",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 17,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Fernando Saucedo",
+          "wikipediaPlayerTitle": "Fernando Saucedo",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gilbert Álvarez",
+          "wikipediaPlayerTitle": "Gilbert Álvarez",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 18,
+          "appearances": 19,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Javier Rojas (footballer)",
+          "wikipediaPlayerTitle": "Javier Rojas (footballer)",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 23,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "José María Carrasco",
+          "wikipediaPlayerTitle": "José María Carrasco",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Leonardo Vaca",
+          "wikipediaPlayerTitle": "Leonardo Vaca",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 11,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Leonel Justiniano",
+          "wikipediaPlayerTitle": "Leonel Justiniano",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 16,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Haquin",
+          "wikipediaPlayerTitle": "Luis Haquin",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 12,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Marcelo Martins Moreno",
+          "wikipediaPlayerTitle": "Marcelo Martins Moreno",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 72,
+          "goals": 18,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Mario Cuéllar",
+          "wikipediaPlayerTitle": "Mario Cuéllar",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Marvin Bejarano",
+          "wikipediaPlayerTitle": "Marvin Bejarano",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 37,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Paul Arano",
+          "wikipediaPlayerTitle": "Paul Arano",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ramiro Vaca",
+          "wikipediaPlayerTitle": "Ramiro Vaca",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 3,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Raúl Castro (footballer)",
+          "wikipediaPlayerTitle": "Raúl Castro (footballer)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 18,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Roberto Fernández (Bolivian footballer)",
+          "wikipediaPlayerTitle": "Roberto Fernández (Bolivian footballer)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 21,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rubén Cordano",
+          "wikipediaPlayerTitle": "Rubén Cordano",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Samuel Galindo",
+          "wikipediaPlayerTitle": "Samuel Galindo",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 7,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Saúl Torres",
+          "wikipediaPlayerTitle": "Saúl Torres",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Venezuela",
+      "rows": [
+        {
+          "displayName": "Arquímedes Figuera",
+          "wikipediaPlayerTitle": "Arquímedes Figuera",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 22,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Darwin Machís",
+          "wikipediaPlayerTitle": "Darwin Machís",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 14,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Fernando Aristeguieta",
+          "wikipediaPlayerTitle": "Fernando Aristeguieta",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 16,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jefferson Savarino",
+          "wikipediaPlayerTitle": "Jefferson Savarino",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 7,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jhon Chancellor",
+          "wikipediaPlayerTitle": "Jhon Chancellor",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 10,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jhon Murillo",
+          "wikipediaPlayerTitle": "Jhon Murillo",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 20,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Joel Graterol",
+          "wikipediaPlayerTitle": "Joel Graterol",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Josef Martínez",
+          "wikipediaPlayerTitle": "Josef Martínez",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 17,
+          "appearances": 47,
+          "goals": 10,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Juanpi",
+          "wikipediaPlayerTitle": "Juanpi",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 13,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Júnior Moreno",
+          "wikipediaPlayerTitle": "Júnior Moreno",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 12,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Mago",
+          "wikipediaPlayerTitle": "Luis Mago",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 4,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Manuel Seijas",
+          "wikipediaPlayerTitle": "Luis Manuel Seijas",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 67,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Mikel Villanueva",
+          "wikipediaPlayerTitle": "Mikel Villanueva",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 18,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rafael Romo",
+          "wikipediaPlayerTitle": "Rafael Romo",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 22,
+          "appearances": 11,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Roberto Rosales",
+          "wikipediaPlayerTitle": "Roberto Rosales",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 73,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rolf Feltscher",
+          "wikipediaPlayerTitle": "Rolf Feltscher",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 21,
+          "appearances": 18,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ronald Hernández",
+          "wikipediaPlayerTitle": "Ronald Hernández",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Salomón Rondón",
+          "wikipediaPlayerTitle": "Salomón Rondón",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 23,
+          "appearances": 71,
+          "goals": 22,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tomás Rincón",
+          "wikipediaPlayerTitle": "Tomás Rincón",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 93,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Wuilker Faríñez",
+          "wikipediaPlayerTitle": "Wuilker Faríñez",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 12,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yangel Herrera",
+          "wikipediaPlayerTitle": "Yangel Herrera",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 10,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yeferson Soteldo",
+          "wikipediaPlayerTitle": "Yeferson Soteldo",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 8,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yordan Osorio",
+          "wikipediaPlayerTitle": "Yordan Osorio",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 8,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Peru",
+      "rows": [
+        {
+          "displayName": "Aldo Corzo",
+          "wikipediaPlayerTitle": "Aldo Corzo",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 29,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Alexander Callens",
+          "wikipediaPlayerTitle": "Alexander Callens",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 22,
+          "appearances": 14,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Anderson Santamaría",
+          "wikipediaPlayerTitle": "Anderson Santamaría",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 12,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "André Carrillo",
+          "wikipediaPlayerTitle": "André Carrillo",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 18,
+          "appearances": 60,
+          "goals": 6,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andy Polo",
+          "wikipediaPlayerTitle": "Andy Polo",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 14,
+          "appearances": 26,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Carlos Cáceda",
+          "wikipediaPlayerTitle": "Carlos Cáceda",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 6,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Carlos Zambrano (footballer)",
+          "wikipediaPlayerTitle": "Carlos Zambrano (footballer)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 42,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Christian Cueva",
+          "wikipediaPlayerTitle": "Christian Cueva",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 56,
+          "goals": 10,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Christofer Gonzáles",
+          "wikipediaPlayerTitle": "Christofer Gonzáles",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 23,
+          "appearances": 12,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Edison Flores",
+          "wikipediaPlayerTitle": "Edison Flores",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 43,
+          "goals": 11,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jefferson Farfán",
+          "wikipediaPlayerTitle": "Jefferson Farfán",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 10,
+          "appearances": 92,
+          "goals": 26,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jesús Pretell",
+          "wikipediaPlayerTitle": "Jesús Pretell",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Josepmir Ballón",
+          "wikipediaPlayerTitle": "Josepmir Ballón",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 48,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Abram",
+          "wikipediaPlayerTitle": "Luis Abram",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 9,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Advíncula",
+          "wikipediaPlayerTitle": "Luis Advíncula",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 79,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Miguel Araujo",
+          "wikipediaPlayerTitle": "Miguel Araujo",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 15,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Miguel Trauco",
+          "wikipediaPlayerTitle": "Miguel Trauco",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 39,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Paolo Guerrero",
+          "wikipediaPlayerTitle": "Paolo Guerrero",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 91,
+          "goals": 35,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Patricio Álvarez",
+          "wikipediaPlayerTitle": "Patricio Álvarez",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 21,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Pedro Gallese",
+          "wikipediaPlayerTitle": "Pedro Gallese",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 51,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Raúl Ruidíaz",
+          "wikipediaPlayerTitle": "Raúl Ruidíaz",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 39,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Renato Tapia",
+          "wikipediaPlayerTitle": "Renato Tapia",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 42,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yoshimar Yotún",
+          "wikipediaPlayerTitle": "Yoshimar Yotún",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 86,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Argentina",
+      "rows": [
+        {
+          "displayName": "Agustín Marchesín",
+          "wikipediaPlayerTitle": "Agustín Marchesín",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ángel Di María",
+          "wikipediaPlayerTitle": "Ángel Di María",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 97,
+          "goals": 20,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Franco Armani",
+          "wikipediaPlayerTitle": "Franco Armani",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Germán Pezzella",
+          "wikipediaPlayerTitle": "Germán Pezzella",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 7,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Giovani Lo Celso",
+          "wikipediaPlayerTitle": "Giovani Lo Celso",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 13,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Guido Pizarro",
+          "wikipediaPlayerTitle": "Guido Pizarro",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Guido Rodríguez",
+          "wikipediaPlayerTitle": "Guido Rodríguez",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Juan Foyth",
+          "wikipediaPlayerTitle": "Juan Foyth",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Juan Musso",
+          "wikipediaPlayerTitle": "Juan Musso",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 23,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Lautaro Martínez",
+          "wikipediaPlayerTitle": "Lautaro Martínez",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 22,
+          "appearances": 7,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Leandro Paredes",
+          "wikipediaPlayerTitle": "Leandro Paredes",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 12,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Lionel Messi",
+          "wikipediaPlayerTitle": "Lionel Messi",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 10,
+          "appearances": 130,
+          "goals": 67,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Marcos Acuña",
+          "wikipediaPlayerTitle": "Marcos Acuña",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 18,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Matías Suárez",
+          "wikipediaPlayerTitle": "Matías Suárez",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 19,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Milton Casco",
+          "wikipediaPlayerTitle": "Milton Casco",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Nicolás Otamendi",
+          "wikipediaPlayerTitle": "Nicolás Otamendi",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 60,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Nicolás Tagliafico",
+          "wikipediaPlayerTitle": "Nicolás Tagliafico",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 14,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Paulo Dybala",
+          "wikipediaPlayerTitle": "Paulo Dybala",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 21,
+          "appearances": 20,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ramiro Funes Mori",
+          "wikipediaPlayerTitle": "Ramiro Funes Mori",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 25,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Renzo Saravia",
+          "wikipediaPlayerTitle": "Renzo Saravia",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Roberto Pereyra",
+          "wikipediaPlayerTitle": "Roberto Pereyra",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 16,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rodrigo De Paul",
+          "wikipediaPlayerTitle": "Rodrigo De Paul",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Sergio Agüero",
+          "wikipediaPlayerTitle": "Sergio Agüero",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 90,
+          "goals": 38,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Colombia",
+      "rows": [
+        {
+          "displayName": "Álvaro Montero (Colombian footballer)",
+          "wikipediaPlayerTitle": "Álvaro Montero (Colombian footballer)",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 22,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Camilo Vargas",
+          "wikipediaPlayerTitle": "Camilo Vargas",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 6,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Cristian Borja (footballer, born 1993)",
+          "wikipediaPlayerTitle": "Cristian Borja (footballer, born 1993)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Cristián Zapata",
+          "wikipediaPlayerTitle": "Cristián Zapata",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 56,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "David Ospina",
+          "wikipediaPlayerTitle": "David Ospina",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 94,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Davinson Sánchez",
+          "wikipediaPlayerTitle": "Davinson Sánchez",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 23,
+          "appearances": 19,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Duván Zapata",
+          "wikipediaPlayerTitle": "Duván Zapata",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 7,
+          "appearances": 7,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Edwin Cardona",
+          "wikipediaPlayerTitle": "Edwin Cardona",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 33,
+          "goals": 5,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gustavo Cuéllar",
+          "wikipediaPlayerTitle": "Gustavo Cuéllar",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "James Rodríguez",
+          "wikipediaPlayerTitle": "James Rodríguez",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 70,
+          "goals": 22,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jefferson Lerma",
+          "wikipediaPlayerTitle": "Jefferson Lerma",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 10,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jhon Lucumí",
+          "wikipediaPlayerTitle": "Jhon Lucumí",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 21,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Juan Cuadrado",
+          "wikipediaPlayerTitle": "Juan Cuadrado",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 78,
+          "goals": 8,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Díaz (footballer, born 1997)",
+          "wikipediaPlayerTitle": "Luis Díaz (footballer, born 1997)",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 14,
+          "appearances": 3,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Muriel",
+          "wikipediaPlayerTitle": "Luis Muriel",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 19,
+          "appearances": 24,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Mateus Uribe",
+          "wikipediaPlayerTitle": "Mateus Uribe",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 17,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Radamel Falcao",
+          "wikipediaPlayerTitle": "Radamel Falcao",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 83,
+          "goals": 33,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Roger Martínez",
+          "wikipediaPlayerTitle": "Roger Martínez",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 20,
+          "appearances": 7,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Santiago Arias",
+          "wikipediaPlayerTitle": "Santiago Arias",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 48,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stefan Medina",
+          "wikipediaPlayerTitle": "Stefan Medina",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 10,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "William Tesillo",
+          "wikipediaPlayerTitle": "William Tesillo",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Wilmar Barrios",
+          "wikipediaPlayerTitle": "Wilmar Barrios",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 19,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yerry Mina",
+          "wikipediaPlayerTitle": "Yerry Mina",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 17,
+          "goals": 6,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Paraguay",
+      "rows": [
+        {
+          "displayName": "Alfredo Aguilar",
+          "wikipediaPlayerTitle": "Alfredo Aguilar",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 22,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Antony Silva",
+          "wikipediaPlayerTitle": "Antony Silva",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 27,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Bruno Valdez (footballer, born 1992)",
+          "wikipediaPlayerTitle": "Bruno Valdez (footballer, born 1992)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 24,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Cecilio Domínguez",
+          "wikipediaPlayerTitle": "Cecilio Domínguez",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 19,
+          "appearances": 13,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Celso Ortiz",
+          "wikipediaPlayerTitle": "Celso Ortiz",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 16,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Derlis González",
+          "wikipediaPlayerTitle": "Derlis González",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 10,
+          "appearances": 32,
+          "goals": 5,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Fabián Balbuena",
+          "wikipediaPlayerTitle": "Fabián Balbuena",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 9,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Federico Santander",
+          "wikipediaPlayerTitle": "Federico Santander",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 17,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gatito Fernández",
+          "wikipediaPlayerTitle": "Gatito Fernández",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 7,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gustavo Gómez",
+          "wikipediaPlayerTitle": "Gustavo Gómez",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 31,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Hernán Pérez (footballer, born 1989)",
+          "wikipediaPlayerTitle": "Hernán Pérez (footballer, born 1989)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 33,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Iván Piris",
+          "wikipediaPlayerTitle": "Iván Piris",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 25,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Iván Torres",
+          "wikipediaPlayerTitle": "Iván Torres",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Juan Escobar (Paraguayan footballer)",
+          "wikipediaPlayerTitle": "Juan Escobar (Paraguayan footballer)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Juan Iturbe",
+          "wikipediaPlayerTitle": "Juan Iturbe",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 9,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Júnior Alonso",
+          "wikipediaPlayerTitle": "Júnior Alonso",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 20,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Matías Rojas (footballer, born 1995)",
+          "wikipediaPlayerTitle": "Matías Rojas (footballer, born 1995)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Miguel Almirón",
+          "wikipediaPlayerTitle": "Miguel Almirón",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 23,
+          "appearances": 16,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Óscar Cardozo",
+          "wikipediaPlayerTitle": "Óscar Cardozo",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 7,
+          "appearances": 50,
+          "goals": 10,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Óscar Romero (footballer)",
+          "wikipediaPlayerTitle": "Óscar Romero (footballer)",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 21,
+          "appearances": 38,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Richard Sánchez (Paraguayan footballer)",
+          "wikipediaPlayerTitle": "Richard Sánchez (Paraguayan footballer)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rodrigo Rojas (footballer)",
+          "wikipediaPlayerTitle": "Rodrigo Rojas (footballer)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 19,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Santiago Arzamendia",
+          "wikipediaPlayerTitle": "Santiago Arzamendia",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Qatar",
+      "rows": [
+        {
+          "displayName": "Abdelkarim Hassan",
+          "wikipediaPlayerTitle": "Abdelkarim Hassan",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 83,
+          "goals": 10,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Abdulaziz Hatem",
+          "wikipediaPlayerTitle": "Abdulaziz Hatem",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 56,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Abdullah Al-Ahrak",
+          "wikipediaPlayerTitle": "Abdullah Al-Ahrak",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 9,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ahmed Alaaeldin",
+          "wikipediaPlayerTitle": "Ahmed Alaaeldin",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 7,
+          "appearances": 23,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ahmed Fatehi",
+          "wikipediaPlayerTitle": "Ahmed Fatehi",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 10,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ahmed Moein",
+          "wikipediaPlayerTitle": "Ahmed Moein",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Akram Afif",
+          "wikipediaPlayerTitle": "Akram Afif",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 46,
+          "goals": 12,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Al-Mahdi Ali Mukhtar",
+          "wikipediaPlayerTitle": "Al-Mahdi Ali Mukhtar",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 35,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ali Afif",
+          "wikipediaPlayerTitle": "Ali Afif",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 54,
+          "goals": 10,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Almoez Ali",
+          "wikipediaPlayerTitle": "Almoez Ali",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 19,
+          "appearances": 39,
+          "goals": 19,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Assim Madibo",
+          "wikipediaPlayerTitle": "Assim Madibo",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 23,
+          "appearances": 21,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Bassam Al-Rawi",
+          "wikipediaPlayerTitle": "Bassam Al-Rawi",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 19,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Boualem Khoukhi",
+          "wikipediaPlayerTitle": "Boualem Khoukhi",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 60,
+          "goals": 16,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Hamid Ismail",
+          "wikipediaPlayerTitle": "Hamid Ismail",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 62,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Hassan Al-Haydos",
+          "wikipediaPlayerTitle": "Hassan Al-Haydos",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 10,
+          "appearances": 120,
+          "goals": 26,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Karim Boudiaf",
+          "wikipediaPlayerTitle": "Karim Boudiaf",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 12,
+          "appearances": 68,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Mohammed Al-Bakri",
+          "wikipediaPlayerTitle": "Mohammed Al-Bakri",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 22,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ró-Ró",
+          "wikipediaPlayerTitle": "Ró-Ró",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 44,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Saad Al-Sheeb",
+          "wikipediaPlayerTitle": "Saad Al-Sheeb",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 52,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Salem Al-Hajri",
+          "wikipediaPlayerTitle": "Salem Al-Hajri",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 9,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tameem Al-Muhaza",
+          "wikipediaPlayerTitle": "Tameem Al-Muhaza",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tarek Salman",
+          "wikipediaPlayerTitle": "Tarek Salman",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 19,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yousef Hassan",
+          "wikipediaPlayerTitle": "Yousef Hassan",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 21,
+          "appearances": 6,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Uruguay",
+      "rows": [
+        {
+          "displayName": "Cristhian Stuani",
+          "wikipediaPlayerTitle": "Cristhian Stuani",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 48,
+          "goals": 8,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Diego Godín",
+          "wikipediaPlayerTitle": "Diego Godín",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 126,
+          "goals": 8,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Diego Laxalt",
+          "wikipediaPlayerTitle": "Diego Laxalt",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 16,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Edinson Cavani",
+          "wikipediaPlayerTitle": "Edinson Cavani",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 21,
+          "appearances": 109,
+          "goals": 46,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Federico Valverde",
+          "wikipediaPlayerTitle": "Federico Valverde",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 9,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Fernando Muslera",
+          "wikipediaPlayerTitle": "Fernando Muslera",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 107,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gastón Pereiro",
+          "wikipediaPlayerTitle": "Gastón Pereiro",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 7,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Giorgian de Arrascaeta",
+          "wikipediaPlayerTitle": "Giorgian de Arrascaeta",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 19,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Giovanni González",
+          "wikipediaPlayerTitle": "Giovanni González",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jonathan Rodríguez (footballer, born 1993)",
+          "wikipediaPlayerTitle": "Jonathan Rodríguez (footballer, born 1993)",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 20,
+          "appearances": 14,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "José María Giménez",
+          "wikipediaPlayerTitle": "José María Giménez",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 49,
+          "goals": 7,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Lucas Torreira",
+          "wikipediaPlayerTitle": "Lucas Torreira",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 15,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Suárez (Uruguayan footballer)",
+          "wikipediaPlayerTitle": "Luis Suárez (Uruguayan footballer)",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 106,
+          "goals": 55,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Marcelo Saracchi",
+          "wikipediaPlayerTitle": "Marcelo Saracchi",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Martín Cáceres",
+          "wikipediaPlayerTitle": "Martín Cáceres",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 22,
+          "appearances": 88,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Martín Campaña",
+          "wikipediaPlayerTitle": "Martín Campaña",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Martín Silva",
+          "wikipediaPlayerTitle": "Martín Silva",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 23,
+          "appearances": 11,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Matías Vecino",
+          "wikipediaPlayerTitle": "Matías Vecino",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 33,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Maxi Gómez",
+          "wikipediaPlayerTitle": "Maxi Gómez",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 18,
+          "appearances": 11,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Nahitan Nández",
+          "wikipediaPlayerTitle": "Nahitan Nández",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 22,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Nicolás Lodeiro",
+          "wikipediaPlayerTitle": "Nicolás Lodeiro",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 56,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rodrigo Bentancur",
+          "wikipediaPlayerTitle": "Rodrigo Bentancur",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 18,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Sebastián Coates",
+          "wikipediaPlayerTitle": "Sebastián Coates",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 34,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Ecuador",
+      "rows": [
+        {
+          "displayName": "Alexander Domínguez",
+          "wikipediaPlayerTitle": "Alexander Domínguez",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 22,
+          "appearances": 48,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andrés Chicaiza",
+          "wikipediaPlayerTitle": "Andrés Chicaiza",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ángel Mena",
+          "wikipediaPlayerTitle": "Ángel Mena",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 10,
+          "appearances": 13,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Antonio Valencia",
+          "wikipediaPlayerTitle": "Antonio Valencia",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 93,
+          "goals": 11,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Arturo Mina",
+          "wikipediaPlayerTitle": "Arturo Mina",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 19,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ayrton Preciado",
+          "wikipediaPlayerTitle": "Ayrton Preciado",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 11,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Beder Caicedo",
+          "wikipediaPlayerTitle": "Beder Caicedo",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Carlos Garcés (Ecuadorian footballer)",
+          "wikipediaPlayerTitle": "Carlos Garcés (Ecuadorian footballer)",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Carlos Gruezo (footballer, born 1995)",
+          "wikipediaPlayerTitle": "Carlos Gruezo (footballer, born 1995)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 23,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Cristian Ramírez (Ecuadorian footballer)",
+          "wikipediaPlayerTitle": "Cristian Ramírez (Ecuadorian footballer)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 18,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Enner Valencia",
+          "wikipediaPlayerTitle": "Enner Valencia",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 13,
+          "appearances": 46,
+          "goals": 27,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gabriel Achilier",
+          "wikipediaPlayerTitle": "Gabriel Achilier",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 21,
+          "appearances": 51,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jefferson Intriago",
+          "wikipediaPlayerTitle": "Jefferson Intriago",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jefferson Orejuela",
+          "wikipediaPlayerTitle": "Jefferson Orejuela",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 15,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "José Quintero (footballer, born 1990)",
+          "wikipediaPlayerTitle": "José Quintero (footballer, born 1990)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Máximo Banguera",
+          "wikipediaPlayerTitle": "Máximo Banguera",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 35,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Pedro Ortíz (footballer, born 1990)",
+          "wikipediaPlayerTitle": "Pedro Ortíz (footballer, born 1990)",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Pedro Velasco (footballer)",
+          "wikipediaPlayerTitle": "Pedro Velasco (footballer)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 6,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Renato Ibarra",
+          "wikipediaPlayerTitle": "Renato Ibarra",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 42,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Robert Arboleda",
+          "wikipediaPlayerTitle": "Robert Arboleda",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 13,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Romario Ibarra",
+          "wikipediaPlayerTitle": "Romario Ibarra",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 7,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Sebas Méndez",
+          "wikipediaPlayerTitle": "Sebas Méndez",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 23,
+          "appearances": 7,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Xavier Arreaga",
+          "wikipediaPlayerTitle": "Xavier Arreaga",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Japan",
+      "rows": [
+        {
+          "displayName": "Ayase Ueda",
+          "wikipediaPlayerTitle": "Ayase Ueda",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 13,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Daiki Suga",
+          "wikipediaPlayerTitle": "Daiki Suga",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Daiki Sugioka",
+          "wikipediaPlayerTitle": "Daiki Sugioka",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Daizen Maeda",
+          "wikipediaPlayerTitle": "Daizen Maeda",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Eiji Kawashima",
+          "wikipediaPlayerTitle": "Eiji Kawashima",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 88,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gaku Shibasaki",
+          "wikipediaPlayerTitle": "Gaku Shibasaki",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 34,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Hiroki Abe",
+          "wikipediaPlayerTitle": "Hiroki Abe",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Keisuke Osako",
+          "wikipediaPlayerTitle": "Keisuke Osako",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 23,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ko Itakura",
+          "wikipediaPlayerTitle": "Ko Itakura",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Koji Miyoshi",
+          "wikipediaPlayerTitle": "Koji Miyoshi",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Kōta Watanabe (footballer)",
+          "wikipediaPlayerTitle": "Kōta Watanabe (footballer)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Naomichi Ueda",
+          "wikipediaPlayerTitle": "Naomichi Ueda",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 6,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ryosuke Kojima",
+          "wikipediaPlayerTitle": "Ryosuke Kojima",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Shinji Okazaki",
+          "wikipediaPlayerTitle": "Shinji Okazaki",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 18,
+          "appearances": 116,
+          "goals": 50,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Shoya Nakajima",
+          "wikipediaPlayerTitle": "Shoya Nakajima",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 8,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Taishi Matsumoto",
+          "wikipediaPlayerTitle": "Taishi Matsumoto",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Takefusa Kubo",
+          "wikipediaPlayerTitle": "Takefusa Kubo",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 21,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Takehiro Tomiyasu",
+          "wikipediaPlayerTitle": "Takehiro Tomiyasu",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 10,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tatsuya Ito (footballer)",
+          "wikipediaPlayerTitle": "Tatsuya Ito (footballer)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Teruki Hara",
+          "wikipediaPlayerTitle": "Teruki Hara",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tomoki Iwata",
+          "wikipediaPlayerTitle": "Tomoki Iwata",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yugo Tatsuta",
+          "wikipediaPlayerTitle": "Yugo Tatsuta",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 22,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yuta Nakayama",
+          "wikipediaPlayerTitle": "Yuta Nakayama",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Chile",
+      "rows": [
+        {
+          "displayName": "Alexis Sánchez",
+          "wikipediaPlayerTitle": "Alexis Sánchez",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 7,
+          "appearances": 124,
+          "goals": 41,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ángelo Sagal",
+          "wikipediaPlayerTitle": "Ángelo Sagal",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 22,
+          "appearances": 16,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Arturo Vidal",
+          "wikipediaPlayerTitle": "Arturo Vidal",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 107,
+          "goals": 26,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Brayan Cortés",
+          "wikipediaPlayerTitle": "Brayan Cortés",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Charles Aránguiz",
+          "wikipediaPlayerTitle": "Charles Aránguiz",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 69,
+          "goals": 7,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Diego Valdés (Chilean footballer)",
+          "wikipediaPlayerTitle": "Diego Valdés (Chilean footballer)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 10,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Eduardo Vargas",
+          "wikipediaPlayerTitle": "Eduardo Vargas",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 82,
+          "goals": 36,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Erick Pulgar",
+          "wikipediaPlayerTitle": "Erick Pulgar",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 15,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Esteban Pavez",
+          "wikipediaPlayerTitle": "Esteban Pavez",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gabriel Arias (footballer)",
+          "wikipediaPlayerTitle": "Gabriel Arias (footballer)",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gary Medel",
+          "wikipediaPlayerTitle": "Gary Medel",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 118,
+          "goals": 7,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gonzalo Jara (footballer, born 1985)",
+          "wikipediaPlayerTitle": "Gonzalo Jara (footballer, born 1985)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 112,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Guillermo Maripán",
+          "wikipediaPlayerTitle": "Guillermo Maripán",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 15,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Igor Lichnovsky",
+          "wikipediaPlayerTitle": "Igor Lichnovsky",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jean Beausejour",
+          "wikipediaPlayerTitle": "Jean Beausejour",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 101,
+          "goals": 6,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "José Pedro Fuenzalida",
+          "wikipediaPlayerTitle": "José Pedro Fuenzalida",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 47,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Junior Fernandes",
+          "wikipediaPlayerTitle": "Junior Fernandes",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 19,
+          "appearances": 16,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Mauricio Isla",
+          "wikipediaPlayerTitle": "Mauricio Isla",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 107,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Nicolás Castillo",
+          "wikipediaPlayerTitle": "Nicolás Castillo",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 20,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Óscar Opazo",
+          "wikipediaPlayerTitle": "Óscar Opazo",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 21,
+          "appearances": 6,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Pablo Hernández (footballer, born 1986)",
+          "wikipediaPlayerTitle": "Pablo Hernández (footballer, born 1986)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 25,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Paulo Díaz",
+          "wikipediaPlayerTitle": "Paulo Díaz",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 16,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Yerko Urra",
+          "wikipediaPlayerTitle": "Yerko Urra",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 23,
+          "appearances": 0,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    }
+  ]
+}

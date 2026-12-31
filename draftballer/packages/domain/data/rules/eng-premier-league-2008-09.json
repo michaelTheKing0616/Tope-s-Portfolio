@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "id": "eng-premier-league",
+  "edition": "2008–09",
+  "citedFields": {
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "rules-premier-league",
+          "pageUrl": "https://en.wikipedia.org/wiki/Premier_League",
+          "revisionId": 1394118515,
+          "excerpt": "Teams receive three points for a win and one point for a draw."
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "rules-premier-league",
+          "pageUrl": "https://en.wikipedia.org/wiki/Premier_League",
+          "revisionId": 1394118515,
+          "excerpt": "Teams receive three points for a win and one point for a draw."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1245 @@
+{
+  "rows": [
+    {
+      "displayName": "Achraf Lazaar",
+      "wikipediaPlayerTitle": "Achraf Lazaar",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Morocco",
+      "age": 1992,
+      "birthDate": "(1992-01-22)22 January 1992 (aged 27)",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Antonio Barreca",
+      "wikipediaPlayerTitle": "Antonio Barreca",
+      "shirtNumber": 23,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1995,
+      "birthDate": "(1995-03-18)18 March 1995 (aged 24)",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ayoze Pérez",
+      "wikipediaPlayerTitle": "Ayoze Pérez",
+      "shirtNumber": 17,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "age": 1993,
+      "birthDate": "(1993-07-29)29 July 1993 (aged 25)",
+      "appearances": 40,
+      "goals": 13,
+      "leagueAppearances": 39,
+      "leagueGoals": 12,
+      "allCompetitionAppearances": 40,
+      "allCompetitionGoals": 13,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 40,
+          "goals": 13
+        },
+        {
+          "competition": "premier league",
+          "appearances": 39,
+          "substituteAppearances": 3,
+          "goals": 12
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 6,
+          "substituteAppearances": 3,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Callum Roberts (footballer)",
+      "wikipediaPlayerTitle": "Callum Roberts (footballer)",
+      "shirtNumber": 37,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "birthDate": "(1997-04-14)14 April 1997 (aged 22)",
+      "appearances": 1,
+      "goals": 1,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Christian Atsu",
+      "wikipediaPlayerTitle": "Christian Atsu",
+      "shirtNumber": 30,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Ghana",
+      "age": 1992,
+      "birthDate": "(1992-01-10)10 January 1992 (aged 27)",
+      "appearances": 31,
+      "goals": 1,
+      "leagueAppearances": 40,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 31,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 31,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 40,
+          "substituteAppearances": 13,
+          "goals": 1
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ciaran Clark",
+      "wikipediaPlayerTitle": "Ciaran Clark",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Republic of Ireland",
+      "age": 1989,
+      "birthDate": "(1989-09-26)26 September 1989 (aged 29)",
+      "appearances": 14,
+      "goals": 3,
+      "leagueAppearances": 13,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 14,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 14,
+          "goals": 3
+        },
+        {
+          "competition": "premier league",
+          "appearances": 13,
+          "substituteAppearances": 2,
+          "goals": 3
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Daniel Barlaser",
+      "wikipediaPlayerTitle": "Daniel Barlaser",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "birthDate": "(1997-01-18)18 January 1997 (aged 22)",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "DeAndre Yedlin",
+      "wikipediaPlayerTitle": "DeAndre Yedlin",
+      "shirtNumber": 22,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "United States",
+      "age": 1993,
+      "birthDate": "(1993-07-09)9 July 1993 (aged 25)",
+      "appearances": 28,
+      "goals": 1,
+      "leagueAppearances": 29,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 29,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Dwight Gayle",
+      "wikipediaPlayerTitle": "Dwight Gayle",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "age": 1989,
+      "birthDate": "(1989-10-17)17 October 1989 (aged 29)",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Fabian Schär",
+      "wikipediaPlayerTitle": "Fabian Schär",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Switzerland",
+      "age": 1991,
+      "birthDate": "(1991-12-20)20 December 1991 (aged 27)",
+      "appearances": 28,
+      "goals": 4,
+      "leagueAppearances": 26,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "goals": 4
+        },
+        {
+          "competition": "premier league",
+          "appearances": 26,
+          "substituteAppearances": 2,
+          "goals": 4
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Federico Fernández (footballer)",
+      "wikipediaPlayerTitle": "Federico Fernández (footballer)",
+      "shirtNumber": 18,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Argentina",
+      "age": 1989,
+      "birthDate": "(1989-02-21)21 February 1989 (aged 30)",
+      "appearances": 22,
+      "goals": 0,
+      "leagueAppearances": 21,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 22,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 22,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 21,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Florian Lejeune",
+      "wikipediaPlayerTitle": "Florian Lejeune",
+      "shirtNumber": 20,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "France",
+      "age": 1991,
+      "birthDate": "(1991-05-20)20 May 1991 (aged 28)",
+      "appearances": 12,
+      "goals": 0,
+      "leagueAppearances": 11,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 12,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 11,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Freddie Woodman",
+      "wikipediaPlayerTitle": "Freddie Woodman",
+      "shirtNumber": 41,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "birthDate": "(1997-03-04)4 March 1997 (aged 22)",
+      "appearances": 3,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Henri Saivet",
+      "wikipediaPlayerTitle": "Henri Saivet",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Senegal",
+      "age": 1990,
+      "birthDate": "(1990-10-26)26 October 1990 (aged 28)",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Isaac Hayden",
+      "wikipediaPlayerTitle": "Isaac Hayden",
+      "shirtNumber": 14,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "birthDate": "(1995-03-22)22 March 1995 (aged 24)",
+      "appearances": 27,
+      "goals": 1,
+      "leagueAppearances": 28,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 27,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 28,
+          "substituteAppearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jack Colback",
+      "wikipediaPlayerTitle": "Jack Colback",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1989,
+      "birthDate": "(1989-10-24)24 October 1989 (aged 29)",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jacob Murphy",
+      "wikipediaPlayerTitle": "Jacob Murphy",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "birthDate": "(1995-02-24)24 February 1995 (aged 24)",
+      "appearances": 13,
+      "goals": 0,
+      "leagueAppearances": 14,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 13,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 14,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jamaal Lascelles",
+      "wikipediaPlayerTitle": "Jamaal Lascelles",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1993,
+      "birthDate": "(1993-11-11)11 November 1993 (aged 25)",
+      "appearances": 33,
+      "goals": 0,
+      "leagueAppearances": 32,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 33,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 33,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 32,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jamie Sterry",
+      "wikipediaPlayerTitle": "Jamie Sterry",
+      "shirtNumber": 25,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "birthDate": "(1995-11-21)21 November 1995 (aged 23)",
+      "appearances": 3,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Javier Manquillo",
+      "wikipediaPlayerTitle": "Javier Manquillo",
+      "shirtNumber": 19,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "age": 1994,
+      "birthDate": "(1994-05-05)5 May 1994 (aged 25)",
+      "appearances": 21,
+      "goals": 0,
+      "leagueAppearances": 24,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 21,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 24,
+          "substituteAppearances": 6,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jonjo Shelvey",
+      "wikipediaPlayerTitle": "Jonjo Shelvey",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1992,
+      "birthDate": "(1992-02-27)27 February 1992 (aged 27)",
+      "appearances": 17,
+      "goals": 1,
+      "leagueAppearances": 22,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 22,
+          "substituteAppearances": 6,
+          "goals": 1
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joselu",
+      "wikipediaPlayerTitle": "Joselu",
+      "shirtNumber": 21,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "age": 1990,
+      "birthDate": "(1990-03-27)27 March 1990 (aged 29)",
+      "appearances": 20,
+      "goals": 3,
+      "leagueAppearances": 27,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 20,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 20,
+          "goals": 3
+        },
+        {
+          "competition": "premier league",
+          "appearances": 27,
+          "substituteAppearances": 11,
+          "goals": 2
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Karl Darlow",
+      "wikipediaPlayerTitle": "Karl Darlow",
+      "shirtNumber": 26,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "age": 1990,
+      "birthDate": "(1990-10-08)8 October 1990 (aged 28)",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kenedy (footballer)",
+      "wikipediaPlayerTitle": "Kenedy (footballer)",
+      "shirtNumber": 15,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Brazil",
+      "age": 1996,
+      "birthDate": "(1996-02-08)8 February 1996 (aged 23)",
+      "appearances": 27,
+      "goals": 1,
+      "leagueAppearances": 34,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 27,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 34,
+          "substituteAppearances": 10,
+          "goals": 1
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ki Sung-yueng",
+      "wikipediaPlayerTitle": "Ki Sung-yueng",
+      "shirtNumber": 4,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "South Korea",
+      "age": 1989,
+      "birthDate": "(1989-01-24)24 January 1989 (aged 30)",
+      "appearances": 18,
+      "goals": 0,
+      "leagueAppearances": 20,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 18,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 18,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 20,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Martin Dúbravka",
+      "wikipediaPlayerTitle": "Martin Dúbravka",
+      "shirtNumber": 12,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Slovakia",
+      "age": 1989,
+      "birthDate": "(1989-01-15)15 January 1989 (aged 30)",
+      "appearances": 38,
+      "goals": 0,
+      "leagueAppearances": 38,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 38,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Matt Ritchie",
+      "wikipediaPlayerTitle": "Matt Ritchie",
+      "shirtNumber": 11,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Scotland",
+      "age": 1989,
+      "birthDate": "(1989-09-10)10 September 1989 (aged 29)",
+      "appearances": 38,
+      "goals": 3,
+      "leagueAppearances": 36,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 3,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 3
+        },
+        {
+          "competition": "premier league",
+          "appearances": 36,
+          "substituteAppearances": 1,
+          "goals": 2
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Miguel Almirón",
+      "wikipediaPlayerTitle": "Miguel Almirón",
+      "shirtNumber": 24,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Paraguay",
+      "age": 1994,
+      "birthDate": "(1994-02-10)10 February 1994 (aged 25)",
+      "appearances": 10,
+      "goals": 0,
+      "leagueAppearances": 11,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 10,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 10,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 11,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mohamed Diamé",
+      "wikipediaPlayerTitle": "Mohamed Diamé",
+      "shirtNumber": 10,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Senegal",
+      "age": 1987,
+      "birthDate": "(1987-06-14)14 June 1987 (aged 32)",
+      "appearances": 28,
+      "goals": 0,
+      "leagueAppearances": 33,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 33,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Paul Dummett",
+      "wikipediaPlayerTitle": "Paul Dummett",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Wales",
+      "age": 1991,
+      "birthDate": "(1991-09-26)26 September 1991 (aged 27)",
+      "appearances": 25,
+      "goals": 0,
+      "leagueAppearances": 30,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "goals": 0
+        },
+        {
+          "competition": "premier league",
+          "appearances": 30,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rob Elliot",
+      "wikipediaPlayerTitle": "Rob Elliot",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Republic of Ireland",
+      "age": 1986,
+      "birthDate": "(1986-04-30)30 April 1986 (aged 33)",
+      "appearances": 0,
+      "goals": 0,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rolando Aarons",
+      "wikipediaPlayerTitle": "Rolando Aarons",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "birthDate": "(1995-11-16)16 November 1995 (aged 23)",
+      "appearances": 0,
+      "goals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Salomón Rondón",
+      "wikipediaPlayerTitle": "Salomón Rondón",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Venezuela",
+      "age": 1989,
+      "birthDate": "(1989-09-16)16 September 1989 (aged 29)",
+      "appearances": 32,
+      "goals": 12,
+      "leagueAppearances": 33,
+      "leagueGoals": 11,
+      "allCompetitionAppearances": 32,
+      "allCompetitionGoals": 12,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 32,
+          "goals": 12
+        },
+        {
+          "competition": "premier league",
+          "appearances": 33,
+          "substituteAppearances": 2,
+          "goals": 11
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sean Longstaff",
+      "wikipediaPlayerTitle": "Sean Longstaff",
+      "shirtNumber": 36,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1997,
+      "birthDate": "(1997-09-30)30 September 1997 (aged 21)",
+      "appearances": 13,
+      "goals": 2,
+      "leagueAppearances": 10,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 13,
+          "goals": 2
+        },
+        {
+          "competition": "premier league",
+          "appearances": 10,
+          "substituteAppearances": 1,
+          "goals": 1
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Yoshinori Mutō",
+      "wikipediaPlayerTitle": "Yoshinori Mutō",
+      "shirtNumber": 13,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Japan",
+      "age": 1992,
+      "birthDate": "(1992-07-15)15 July 1992 (aged 26)",
+      "appearances": 17,
+      "goals": 1,
+      "leagueAppearances": 27,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 17,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 17,
+          "goals": 1
+        },
+        {
+          "competition": "premier league",
+          "appearances": 27,
+          "substituteAppearances": 11,
+          "goals": 1
+        },
+        {
+          "competition": "efl cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

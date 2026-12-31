@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "v1-m1-coverage-1-2026-12-29",
+  "reviewedAt": "2026-12-31",
+  "leagueSeasonIds": [
+    "eng-premier-league-1998-99",
+    "eng-premier-league-2008-09",
+    "eng-premier-league-2015-16",
+    "eng-premier-league-2018-19",
+    "esp-la-liga-2014-15",
+    "it-serie-a-2018-19"
+  ],
+  "clubSeasons": [
+    {
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "afc-wimbledon-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "arsenal-fc-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "arsenal-fc-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "aston-villa-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 0.9666666666666667,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "aston-villa-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 0.9523809523809523,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "aston-villa-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "atalanta-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "athletic-club-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "atletico-madrid-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "bologna-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "bolton-wanderers-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "brighton-hove-albion-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "burnley-fc-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "cagliari-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "cardiff-city-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "celta-de-vigo-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "charlton-athletic-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 0.90625,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "chelsea-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "chelsea-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "chievo-verona-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "coventry-city-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "crystal-palace-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "crystal-palace-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "derby-county-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "elche-cf-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "empoli-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "espanyol-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "everton-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "everton-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "everton-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "everton-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "fc-barcelona-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "frosinone-calcio-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "fulham-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "fulham-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "genoa-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "getafe-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "granada-cf-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "huddersfield-town-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "hull-city-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "inter-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "juventus-fc-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "lazio-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "leeds-united-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "leicester-city-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "leicester-city-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "leicester-city-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 0.9666666666666667,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "levante-ud-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "liverpool-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "liverpool-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "liverpool-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 0.975,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "liverpool-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1.0384615384615385,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "malaga-cf-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "manchester-city-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "manchester-city-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "manchester-city-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "manchester-united-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "manchester-united-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "manchester-united-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "manchester-united-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "middlesbrough-fc-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "middlesbrough-fc-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "milan-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "napoli-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "newcastle-united-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "newcastle-united-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "newcastle-united-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "newcastle-united-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "norwich-city-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 0.9666666666666667,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "parma-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "real-madrid-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "real-sociedad-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "roma-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "sampdoria-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "sd-eibar-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "sevilla-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "sheffield-wednesday-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "southampton-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "southampton-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "southampton-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "stoke-city-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "stoke-city-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "sunderland-afc-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "swansea-city-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "torino-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "tottenham-hotspur-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "tottenham-hotspur-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "ud-almeria-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "udinese-2018-19",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "valencia-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "villarreal-2014-15",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "watford-fc-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "west-bromwich-albion-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "west-bromwich-albion-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "west-ham-united-1998-99",
+      "leagueSeasonId": "eng-premier-league-1998-99",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "west-ham-united-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "west-ham-united-2015-16",
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "appearanceCoverageRate": 0.9696969696969697,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "west-ham-united-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "wigan-athletic-2008-09",
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    },
+    {
+      "clubSeasonId": "wolverhampton-wanderers-2018-19",
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "appearanceCoverageRate": 1,
+      "inM1bRatingPool": true
+    }
+  ]
+}

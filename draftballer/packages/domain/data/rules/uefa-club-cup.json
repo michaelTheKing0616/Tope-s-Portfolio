@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "uefa-club-cup",
+  "edition": "2023-24",
+  "format": "group_then_knockout",
+  "leaguePhase": false,
+  "knockout": {
+    "twoLeggedUntil": "semi_final",
+    "extraTime": true,
+    "penalties": true,
+    "awayGoals": false
+  }
+}

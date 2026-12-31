@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "v1-curated-2026-12-29-m1review",
+  "builtAt": "2026-12-31T12:12:08.476Z",
+  "pipelineGitSha": "78f5afa6a1336129748b1fd82967869f141c26c1",
+  "curatedPoolId": "well-known-v1",
+  "sources": [
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "licence": "CC0",
+      "url": "https://www.wikidata.org/",
+      "retrievalMethod": "SPARQL over HTTPS"
+    },
+    {
+      "id": "wikipedia-en",
+      "name": "English Wikipedia",
+      "licence": "CC-BY-SA-4.0",
+      "url": "https://en.wikipedia.org/",
+      "retrievalMethod": "MediaWiki API action=parse"
+    },
+    {
+      "id": "openfootball-worldcup",
+      "name": "openfootball worldcup",
+      "licence": "CC0",
+      "url": "https://github.com/openfootball/worldcup",
+      "retrievalMethod": "shallow git clone"
+    },
+    {
+      "id": "martj42-international",
+      "name": "martj42 international_results",
+      "licence": "CC0",
+      "url": "https://github.com/martj42/international_results",
+      "retrievalMethod": "shallow git clone"
+    },
+    {
+      "id": "schochastics-football-data",
+      "name": "schochastics football-data",
+      "licence": "ODC-BY",
+      "url": "https://github.com/schochastics/football-data",
+      "retrievalMethod": "shallow git clone"
+    }
+  ],
+  "forbiddenSourcePatterns": [
+    "transfermarkt",
+    "sofifa",
+    "statsbomb",
+    "ea_fc",
+    "ea-fc",
+    "fbref",
+    "player-scores",
+    "eafc26"
+  ],
+  "rowCounts": {
+    "playersCc0": 1658,
+    "clubSeasonMembersCcBySa": 223,
+    "clubSeasonCatalogue": 8,
+    "leagueSeasonCatalogue": 0,
+    "internationalSquads": 1515,
+    "martj42ResultsRows": 50093,
+    "schochasticsMatchCsvFiles": 1,
+    "clubNationalityNullBeforeWikidata": 67,
+    "clubNationalityNullAfterWikidata": 0,
+    "clubMembersMissingWikidataQid": 0
+  },
+  "gates": {
+    "maxBlankNameRate": 0,
+    "maxMissingCountryRate": 0,
+    "blankNameRate": 0,
+    "missingCountryRate": 0,
+    "passed": true
+  }
+}

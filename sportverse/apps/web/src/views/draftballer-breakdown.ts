@@ -25,6 +25,14 @@ function instantBlendOvr(card: RatedPlayerCard, blend: number): number {
   return lensBlend(card.breakdown.clubOvrRaw, card.breakdown.intlOvrRaw, card.breakdown.lens, blend);
 }
 
+function escapeHtml(s: string): string {
+  return s
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
 function confidenceLabel(c: number): string {
   if (c >= 0.9) return "High — verified stats";
   if (c >= 0.75) return "Good — multiple seasons";
@@ -276,9 +284,16 @@ export function showRatingBreakdown(card: RatedPlayerCard, onClose?: () => void,
   overlayEl.innerHTML = `
     <div class="db-modal panel" role="dialog" aria-labelledby="breakdown-title">
       <button class="db-modal-close btn btn--ghost" type="button" aria-label="Close">×</button>
-      <p class="db-hero__label" id="breakdown-title">Rating breakdown</p>
+      <p class="db-hero__label" id="breakdown-title">${card.expertReason ? "Expert rating" : "Rating breakdown"}</p>
       <h2 class="db-modal-name">${card.name}</h2>
-      <p class="db-modal-meta">${card.position} · OVR <strong style="color:var(--db-gold)" data-live-ovr>${card.ovr}</strong> · ${confidenceLabel(card.confidence)}</p>
+      <p class="db-modal-meta">${card.position} · OVR <strong style="color:var(--db-gold)" data-live-ovr>${card.ovr}</strong> · ${
+        card.expertConfidence ? `Confidence ${card.expertConfidence}` : confidenceLabel(card.confidence)
+      }</p>
+      ${
+        card.expertReason
+          ? `<p class="db-modal-section">${escapeHtml(card.expertReason)}</p>`
+          : ""
+      }
       ${fameTierChip(card)}
 
       ${playerCardDetailHtml(card)}
@@ -312,6 +327,12 @@ export function showRatingBreakdown(card: RatedPlayerCard, onClose?: () => void,
         </div>
       </div>
 
+      <p class="db-hero__label">Stats check</p>
+      ${
+        card.statsCheckOvr != null
+          ? `<p class="db-modal-meta">Engine OVR ${card.statsCheckOvr} · expert OVR ${card.ovr}</p>`
+          : ""
+      }
       <div class="db-breakdown-grid">
         <div><span class="db-stat-label">Club raw</span><strong>${bd.clubOvrRaw}</strong></div>
         <div><span class="db-stat-label">Intl raw</span><strong>${bd.intlOvrRaw}</strong></div>

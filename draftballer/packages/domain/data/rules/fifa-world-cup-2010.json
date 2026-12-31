@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "id": "fifa-world-cup",
+  "edition": "2010",
+  "citedFields": {
+    "teams": {
+      "value": 32,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2010",
+        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+        "revisionId": 1391028658,
+        "excerpt": "32 (from 6 confederations)"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2010",
+        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+        "revisionId": 1391028658,
+        "excerpt": "In the final, Spain , the European champions , beat third-time losing finalists the Netherlands 1–0 after extra time to win their first world title."
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2010",
+        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+        "revisionId": 1391028658,
+        "excerpt": "For each game in the knockout stage, any draw at 90 minutes was followed by thirty minutes of extra time ; if scores were still level, there was a penalty shoot-out to determine who progressed to the next round."
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-world-cup-2010",
+        "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+        "revisionId": 1391028658,
+        "excerpt": "Spain became the first national team to win the tournament after losing the first match at the finals and the first team since 1978 to win the World Cup after losing a game in the group stage."
+      }
+    }
+  }
+}

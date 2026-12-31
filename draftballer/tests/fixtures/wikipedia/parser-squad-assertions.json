@@ -1,0 +1,442 @@
+{
+  "comment": "Parser output expectations (not hand-copied from HTML cells).",
+  "cases": [
+    {
+      "fixture": "golden/club-seasons/liverpool-2004-05",
+      "expectedSquadSize": 32,
+      "rows": [
+        {
+          "name": "Steven Gerrard",
+          "position": "MF",
+          "appearances": 43,
+          "goals": 13,
+          "nationality": "England",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Jamie Carragher",
+          "position": "DF",
+          "appearances": 56,
+          "goals": 0,
+          "nationality": "England",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Xabi Alonso",
+          "position": "MF",
+          "appearances": 32,
+          "goals": 3,
+          "nationality": "Spain",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Luis García (footballer, born 1978)",
+          "position": "MF",
+          "appearances": 44,
+          "goals": 13,
+          "nationality": "Spain",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Djibril Cissé",
+          "position": "FW",
+          "appearances": 25,
+          "goals": 5,
+          "nationality": "France",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "golden/club-seasons/fc-barcelona-2008-09",
+      "expectedSquadSize": 32,
+      "rows": [
+        {
+          "name": "Samuel Eto'o",
+          "position": "FW",
+          "appearances": 30,
+          "goals": 30,
+          "nationality": "Cameroon",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Lionel Messi",
+          "position": "FW",
+          "appearances": null,
+          "goals": null,
+          "nationality": "Argentina",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Sergio Busquets",
+          "position": "MF",
+          "appearances": 0,
+          "goals": 0,
+          "nationality": "Spain",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Rafael Márquez",
+          "position": "DF",
+          "appearances": null,
+          "goals": 8,
+          "nationality": "Mexico",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Victor Valdés",
+          "position": "GK",
+          "appearances": null,
+          "goals": 0,
+          "nationality": "Spain",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/club-seasons/bayern-munich-1999-00",
+      "expectedSquadSize": 26,
+      "rows": [
+        {
+          "name": "Michael Wiesinger",
+          "position": "MF",
+          "appearances": 19,
+          "goals": 1,
+          "nationality": "Germany",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Roque Santa Cruz",
+          "position": "FW",
+          "appearances": 48,
+          "goals": 9,
+          "nationality": "Paraguay",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Sławomir Wojciechowski",
+          "position": "MF",
+          "appearances": 5,
+          "goals": 1,
+          "nationality": "Poland",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Oliver Kahn",
+          "position": "GK",
+          "appearances": 45,
+          "goals": 0,
+          "nationality": "Germany",
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "golden/tournaments/euro-2004",
+      "expectedNationCount": 16,
+      "rows": [
+        {
+          "name": "Luís Figo",
+          "position": "MF",
+          "appearances": 103,
+          "goals": null,
+          "nationality": "Portugal",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "Portugal"
+          }
+        },
+        {
+          "name": "Zinedine Zidane",
+          "position": "MF",
+          "appearances": 88,
+          "goals": null,
+          "nationality": "France",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "France"
+          }
+        },
+        {
+          "name": "Ricardo (footballer, born 1976)",
+          "position": "GK",
+          "appearances": 26,
+          "goals": null,
+          "nationality": "Portugal",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "Portugal"
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/tournaments/copa-america-2019",
+      "expectedNationCount": 12,
+      "rows": [
+        {
+          "name": "Lionel Messi",
+          "position": "FW",
+          "appearances": 130,
+          "goals": 67,
+          "nationality": "Argentina",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "Argentina"
+          }
+        },
+        {
+          "name": "Alexis Sánchez",
+          "position": "FW",
+          "appearances": 124,
+          "goals": 41,
+          "nationality": "Chile",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "Chile"
+          }
+        },
+        {
+          "name": "Willian (footballer, born 1988)",
+          "position": "MF",
+          "appearances": 65,
+          "goals": 8,
+          "nationality": "Brazil",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "Brazil"
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "golden/tournaments/world-cup-2022",
+      "expectedNationCount": 32,
+      "rows": [
+        {
+          "name": "Lionel Messi",
+          "position": "FW",
+          "appearances": 165,
+          "goals": 91,
+          "nationality": "Argentina",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "Argentina"
+          }
+        },
+        {
+          "name": "Kylian Mbappé",
+          "position": "FW",
+          "appearances": 59,
+          "goals": 28,
+          "nationality": "France",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "France"
+          }
+        },
+        {
+          "name": "Luka Modrić",
+          "position": "MF",
+          "appearances": 155,
+          "goals": 23,
+          "nationality": "Croatia",
+          "provenance": {
+            "table": "international squad wikitable",
+            "columns": "Caps (career at tournament), Goals (career)",
+            "nationSection": "Croatia"
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/club-seasons/leeds-united-1973-74",
+      "expectedSquadSize": 22,
+      "rows": [
+        {
+          "name": "Peter Lorimer",
+          "position": "FW",
+          "appearances": null,
+          "goals": null,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Billy Bremner",
+          "position": "MF",
+          "appearances": null,
+          "goals": null,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Norman Hunter (footballer)",
+          "position": "DF",
+          "appearances": null,
+          "goals": null,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "golden/club-seasons/manchester-united-1998-99",
+      "expectedSquadSize": 32,
+      "rows": [
+        {
+          "name": "David Beckham",
+          "position": "MF",
+          "appearances": 55,
+          "goals": 9,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Roy Keane",
+          "position": "MF",
+          "appearances": 55,
+          "goals": 5,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Andy Cole",
+          "position": "FW",
+          "appearances": 50,
+          "goals": 24,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Peter Schmeichel",
+          "position": "GK",
+          "appearances": 56,
+          "goals": 0,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Ryan Giggs",
+          "position": "MF",
+          "appearances": 41,
+          "goals": 10,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "held-out/club-seasons/borussia-dortmund-1996-97",
+      "expectedSquadSize": 27,
+      "rows": [
+        {
+          "name": "Lars Ricken",
+          "position": "MF",
+          "appearances": null,
+          "goals": null,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Andreas Möller",
+          "position": "MF",
+          "appearances": null,
+          "goals": null,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        },
+        {
+          "name": "Stéphane Chapuisat",
+          "position": "FW",
+          "appearances": null,
+          "goals": null,
+          "nationality": null,
+          "provenance": {
+            "table": "season squad / appearances grid",
+            "columns": "Total Apps, Total Goals (all competitions season)"
+          }
+        }
+      ]
+    }
+  ]
+}

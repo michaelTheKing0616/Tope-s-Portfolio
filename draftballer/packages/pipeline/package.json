@@ -1,0 +1,17 @@
+{
+  "name": "@draftballer/pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@draftballer/data": "*",
+    "@draftballer/domain": "*",
+    "@draftballer/era": "*",
+    "cheerio": "^1.2.0",
+    "yaml": "^2.7.0",
+    "zod": "^4.6.7"
+  }
+}

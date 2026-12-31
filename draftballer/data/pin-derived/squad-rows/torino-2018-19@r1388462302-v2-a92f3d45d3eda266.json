@@ -1,0 +1,994 @@
+{
+  "rows": [
+    {
+      "displayName": "Adem Ljajić",
+      "wikipediaPlayerTitle": "Adem Ljajić",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Serbia",
+      "age": 1991,
+      "birthDate": "(1991-09-29)29 September 1991 (aged 27)",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Álex Berenguer",
+      "wikipediaPlayerTitle": "Álex Berenguer",
+      "shirtNumber": 21,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "age": 1995,
+      "birthDate": "(1995-07-04)4 July 1995 (aged 23)",
+      "appearances": 34,
+      "goals": 2,
+      "leagueAppearances": 47,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "goals": 2
+        },
+        {
+          "competition": "serie a",
+          "appearances": 47,
+          "substituteAppearances": 16,
+          "goals": 2
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andrea Belotti",
+      "wikipediaPlayerTitle": "Andrea Belotti",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1993,
+      "birthDate": "(1993-12-20)20 December 1993 (aged 25)",
+      "appearances": 39,
+      "goals": 17,
+      "leagueAppearances": 37,
+      "leagueGoals": 15,
+      "allCompetitionAppearances": 39,
+      "allCompetitionGoals": 17,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 39,
+          "goals": 17
+        },
+        {
+          "competition": "serie a",
+          "appearances": 37,
+          "goals": 15
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Antonio Rosati",
+      "wikipediaPlayerTitle": "Antonio Rosati",
+      "shirtNumber": 25,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Italy",
+      "age": 1983,
+      "birthDate": "(1983-06-26)26 June 1983 (aged 36)",
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Armando Izzo",
+      "wikipediaPlayerTitle": "Armando Izzo",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1992,
+      "birthDate": "(1992-03-02)2 March 1992 (aged 27)",
+      "appearances": 39,
+      "goals": 4,
+      "leagueAppearances": 37,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 39,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 39,
+          "goals": 4
+        },
+        {
+          "competition": "serie a",
+          "appearances": 37,
+          "goals": 4
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Cristian Ansaldi",
+      "wikipediaPlayerTitle": "Cristian Ansaldi",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Argentina",
+      "age": 1986,
+      "birthDate": "(1986-09-20)20 September 1986 (aged 32)",
+      "appearances": 24,
+      "goals": 0,
+      "leagueAppearances": 25,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 24,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 24,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 25,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Daniele Baselli",
+      "wikipediaPlayerTitle": "Daniele Baselli",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1992,
+      "birthDate": "(1992-03-12)12 March 1992 (aged 27)",
+      "appearances": 37,
+      "goals": 5,
+      "leagueAppearances": 41,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "goals": 5
+        },
+        {
+          "competition": "serie a",
+          "appearances": 41,
+          "substituteAppearances": 7,
+          "goals": 4
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 3,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Emiliano Moretti",
+      "wikipediaPlayerTitle": "Emiliano Moretti",
+      "shirtNumber": 24,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1981,
+      "birthDate": "(1981-06-11)11 June 1981 (aged 38)",
+      "appearances": 26,
+      "goals": 0,
+      "leagueAppearances": 26,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 26,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 26,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Erick Ferigra",
+      "wikipediaPlayerTitle": "Erick Ferigra",
+      "shirtNumber": 99,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Ecuador",
+      "age": 1999,
+      "birthDate": "(1999-02-07)7 February 1999 (aged 20)",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gleison Bremer",
+      "wikipediaPlayerTitle": "Gleison Bremer",
+      "shirtNumber": 36,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Brazil",
+      "age": 1997,
+      "birthDate": "(1997-03-18)18 March 1997 (aged 22)",
+      "appearances": 7,
+      "goals": 0,
+      "leagueAppearances": 8,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 7,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 7,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 8,
+          "substituteAppearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Iago Falque",
+      "wikipediaPlayerTitle": "Iago Falque",
+      "shirtNumber": 14,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "age": 1990,
+      "birthDate": "(1990-01-04)4 January 1990 (aged 29)",
+      "appearances": 28,
+      "goals": 6,
+      "leagueAppearances": 33,
+      "leagueGoals": 6,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 6,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 28,
+          "goals": 6
+        },
+        {
+          "competition": "serie a",
+          "appearances": 33,
+          "substituteAppearances": 7,
+          "goals": 6
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Koffi Djidji",
+      "wikipediaPlayerTitle": "Koffi Djidji",
+      "shirtNumber": 30,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Ivory Coast",
+      "age": 1992,
+      "birthDate": "(1992-11-30)30 November 1992 (aged 26)",
+      "appearances": 18,
+      "goals": 0,
+      "leagueAppearances": 18,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 18,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 18,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 18,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lorenzo De Silvestri",
+      "wikipediaPlayerTitle": "Lorenzo De Silvestri",
+      "shirtNumber": 29,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "age": 1988,
+      "birthDate": "(1988-05-23)23 May 1988 (aged 31)",
+      "appearances": 34,
+      "goals": 2,
+      "leagueAppearances": 34,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 34,
+          "goals": 2
+        },
+        {
+          "competition": "serie a",
+          "appearances": 34,
+          "substituteAppearances": 2,
+          "goals": 2
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lyanco",
+      "wikipediaPlayerTitle": "Lyanco",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Brazil",
+      "age": 1997,
+      "birthDate": "(1997-02-01)1 February 1997 (aged 22)",
+      "appearances": 4,
+      "goals": 0,
+      "leagueAppearances": 3,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "M'Baye Niang",
+      "wikipediaPlayerTitle": "M'Baye Niang",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Senegal",
+      "age": 1994,
+      "birthDate": "(1994-12-19)19 December 1994 (aged 24)",
+      "appearances": 26,
+      "goals": 4,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 4,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nicolas Nkoulou",
+      "wikipediaPlayerTitle": "Nicolas Nkoulou",
+      "shirtNumber": 33,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Cameroon",
+      "age": 1990,
+      "birthDate": "(1990-03-27)27 March 1990 (aged 29)",
+      "appearances": 38,
+      "goals": 2,
+      "leagueAppearances": 36,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 2
+        },
+        {
+          "competition": "serie a",
+          "appearances": 36,
+          "goals": 2
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ola Aina",
+      "wikipediaPlayerTitle": "Ola Aina",
+      "shirtNumber": 34,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Nigeria",
+      "age": 1996,
+      "birthDate": "(1996-10-08)8 October 1996 (aged 22)",
+      "appearances": 32,
+      "goals": 1,
+      "leagueAppearances": 38,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 32,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 32,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 38,
+          "substituteAppearances": 8,
+          "goals": 1
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Roberto Soriano",
+      "wikipediaPlayerTitle": "Roberto Soriano",
+      "shirtNumber": 6,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "age": 1991,
+      "birthDate": "(1991-02-08)8 February 1991 (aged 28)",
+      "appearances": 12,
+      "goals": 1,
+      "leagueAppearances": 16,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 12,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 16,
+          "substituteAppearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Salvador Ichazo",
+      "wikipediaPlayerTitle": "Salvador Ichazo",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Uruguay",
+      "age": 1992,
+      "birthDate": "(1992-01-26)26 January 1992 (aged 27)",
+      "appearances": 4,
+      "goals": 0,
+      "leagueAppearances": 4,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Salvatore Sirigu",
+      "wikipediaPlayerTitle": "Salvatore Sirigu",
+      "shirtNumber": 39,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Italy",
+      "age": 1987,
+      "birthDate": "(1987-01-12)12 January 1987 (aged 32)",
+      "appearances": 38,
+      "goals": 0,
+      "leagueAppearances": 36,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 36,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Saša Lukić",
+      "wikipediaPlayerTitle": "Saša Lukić",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Serbia",
+      "age": 1996,
+      "birthDate": "(1996-08-13)13 August 1996 (aged 22)",
+      "appearances": 27,
+      "goals": 2,
+      "leagueAppearances": 37,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 27,
+          "goals": 2
+        },
+        {
+          "competition": "serie a",
+          "appearances": 37,
+          "substituteAppearances": 13,
+          "goals": 2
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Simone Edera",
+      "wikipediaPlayerTitle": "Simone Edera",
+      "shirtNumber": 20,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1997,
+      "birthDate": "(1997-01-09)9 January 1997 (aged 22)",
+      "appearances": 4,
+      "goals": 1,
+      "leagueAppearances": 5,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Simone Zaza",
+      "wikipediaPlayerTitle": "Simone Zaza",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1991,
+      "birthDate": "(1991-06-25)25 June 1991 (aged 28)",
+      "appearances": 30,
+      "goals": 4,
+      "leagueAppearances": 47,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 30,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 30,
+          "goals": 4
+        },
+        {
+          "competition": "serie a",
+          "appearances": 47,
+          "substituteAppearances": 18,
+          "goals": 4
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Soualiho Meïté",
+      "wikipediaPlayerTitle": "Soualiho Meïté",
+      "shirtNumber": 23,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "France",
+      "age": 1994,
+      "birthDate": "(1994-03-17)17 March 1994 (aged 25)",
+      "appearances": 38,
+      "goals": 2,
+      "leagueAppearances": 40,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 38,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 38,
+          "goals": 2
+        },
+        {
+          "competition": "serie a",
+          "appearances": 40,
+          "substituteAppearances": 5,
+          "goals": 2
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tomás Rincón",
+      "wikipediaPlayerTitle": "Tomás Rincón",
+      "shirtNumber": 88,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Venezuela",
+      "age": 1988,
+      "birthDate": "(1988-01-13)13 January 1988 (aged 31)",
+      "appearances": 37,
+      "goals": 1,
+      "leagueAppearances": 36,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 37,
+          "goals": 1
+        },
+        {
+          "competition": "serie a",
+          "appearances": 36,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vincenzo Millico",
+      "wikipediaPlayerTitle": "Vincenzo Millico",
+      "shirtNumber": 72,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 2000,
+      "birthDate": "(2000-08-12)12 August 2000 (aged 18)",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vitalie Damașcan",
+      "wikipediaPlayerTitle": "Vitalie Damașcan",
+      "shirtNumber": 19,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Moldova",
+      "age": 1999,
+      "birthDate": "(1999-01-24)24 January 1999 (aged 20)",
+      "appearances": 1,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vittorio Parigini",
+      "wikipediaPlayerTitle": "Vittorio Parigini",
+      "shirtNumber": 27,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "age": 1996,
+      "birthDate": "(1996-03-25)25 March 1996 (aged 23)",
+      "appearances": 18,
+      "goals": 0,
+      "leagueAppearances": 32,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 18,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "Total",
+          "appearances": 18,
+          "goals": 0
+        },
+        {
+          "competition": "serie a",
+          "appearances": 32,
+          "substituteAppearances": 15,
+          "goals": 0
+        },
+        {
+          "competition": "coppa italia",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

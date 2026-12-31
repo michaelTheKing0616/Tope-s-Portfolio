@@ -1,0 +1,2209 @@
+{
+  "sections": [
+    {
+      "nationHeading": "Denmark",
+      "rows": [
+        {
+          "displayName": "Bent Christensen Arensøe",
+          "wikipediaPlayerTitle": "Bent Christensen Arensøe",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 15,
+          "appearances": 16,
+          "goals": 8,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Brian Laudrup",
+          "wikipediaPlayerTitle": "Brian Laudrup",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 25,
+          "goals": 5,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Claus Christiansen (footballer, born 1967)",
+          "wikipediaPlayerTitle": "Claus Christiansen (footballer, born 1967)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Flemming Povlsen",
+          "wikipediaPlayerTitle": "Flemming Povlsen",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 45,
+          "goals": 17,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Henrik Andersen",
+          "wikipediaPlayerTitle": "Henrik Andersen",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 25,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Henrik Larsen",
+          "wikipediaPlayerTitle": "Henrik Larsen",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 18,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "John Jensen",
+          "wikipediaPlayerTitle": "John Jensen",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 43,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "John Sivebæk",
+          "wikipediaPlayerTitle": "John Sivebæk",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 77,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Johnny Mølby",
+          "wikipediaPlayerTitle": "Johnny Mølby",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 14,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Kent Nielsen (footballer)",
+          "wikipediaPlayerTitle": "Kent Nielsen (footballer)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 50,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Kim Christofte",
+          "wikipediaPlayerTitle": "Kim Christofte",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 11,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Kim Vilfort",
+          "wikipediaPlayerTitle": "Kim Vilfort",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 42,
+          "goals": 6,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Lars Elstrup",
+          "wikipediaPlayerTitle": "Lars Elstrup",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 10,
+          "appearances": 23,
+          "goals": 11,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Lars Olsen",
+          "wikipediaPlayerTitle": "Lars Olsen",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 57,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Mogens Krogh",
+          "wikipediaPlayerTitle": "Mogens Krogh",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 16,
+          "appearances": 1,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Morten Bruun",
+          "wikipediaPlayerTitle": "Morten Bruun",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 11,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Peter Nielsen (footballer)",
+          "wikipediaPlayerTitle": "Peter Nielsen (footballer)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Peter Schmeichel",
+          "wikipediaPlayerTitle": "Peter Schmeichel",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 47,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Torben Frank",
+          "wikipediaPlayerTitle": "Torben Frank",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 14,
+          "appearances": 3,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Torben Piechnik",
+          "wikipediaPlayerTitle": "Torben Piechnik",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 12,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "England",
+      "rows": [
+        {
+          "displayName": "Alan Shearer",
+          "wikipediaPlayerTitle": "Alan Shearer",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 20,
+          "appearances": 2,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Alan Smith (footballer, born 1962)",
+          "wikipediaPlayerTitle": "Alan Smith (footballer, born 1962)",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 17,
+          "appearances": 11,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andy Sinton",
+          "wikipediaPlayerTitle": "Andy Sinton",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Carlton Palmer",
+          "wikipediaPlayerTitle": "Carlton Palmer",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 12,
+          "appearances": 4,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Chris Woods",
+          "wikipediaPlayerTitle": "Chris Woods",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 31,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "David Batty",
+          "wikipediaPlayerTitle": "David Batty",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 8,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "David Platt",
+          "wikipediaPlayerTitle": "David Platt",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 29,
+          "goals": 10,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Des Walker",
+          "wikipediaPlayerTitle": "Des Walker",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 44,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gary Lineker",
+          "wikipediaPlayerTitle": "Gary Lineker",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 10,
+          "appearances": 77,
+          "goals": 48,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Keith Curle",
+          "wikipediaPlayerTitle": "Keith Curle",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Mark Wright (footballer, born 1963)",
+          "wikipediaPlayerTitle": "Mark Wright (footballer, born 1963)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 42,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Martin Keown",
+          "wikipediaPlayerTitle": "Martin Keown",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 6,
+          "goals": 1,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Neil Webb",
+          "wikipediaPlayerTitle": "Neil Webb",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 24,
+          "goals": 3,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Nigel Clough",
+          "wikipediaPlayerTitle": "Nigel Clough",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 7,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Nigel Martyn",
+          "wikipediaPlayerTitle": "Nigel Martyn",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 13,
+          "appearances": 2,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Paul Merson",
+          "wikipediaPlayerTitle": "Paul Merson",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stuart Pearce",
+          "wikipediaPlayerTitle": "Stuart Pearce",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 47,
+          "goals": 2,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tony Daley",
+          "wikipediaPlayerTitle": "Tony Daley",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 5,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tony Dorigo",
+          "wikipediaPlayerTitle": "Tony Dorigo",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 10,
+          "goals": 0,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Trevor Steven",
+          "wikipediaPlayerTitle": "Trevor Steven",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 34,
+          "goals": 4,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "France",
+      "rows": [
+        {
+          "displayName": "Basile Boli",
+          "wikipediaPlayerTitle": "Basile Boli",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 35,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Bernard Casoni",
+          "wikipediaPlayerTitle": "Bernard Casoni",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 24,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Bruno Martini",
+          "wikipediaPlayerTitle": "Bruno Martini",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 22,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Christian Perez (footballer, born 1963)",
+          "wikipediaPlayerTitle": "Christian Perez (footballer, born 1963)",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 19,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Christophe Cocard",
+          "wikipediaPlayerTitle": "Christophe Cocard",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 12,
+          "appearances": 4,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Didier Deschamps",
+          "wikipediaPlayerTitle": "Didier Deschamps",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 21,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Emmanuel Petit",
+          "wikipediaPlayerTitle": "Emmanuel Petit",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 4,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Eric Cantona",
+          "wikipediaPlayerTitle": "Eric Cantona",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 18,
+          "appearances": 24,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Fabrice Divert",
+          "wikipediaPlayerTitle": "Fabrice Divert",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 15,
+          "appearances": 3,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Franck Sauzée",
+          "wikipediaPlayerTitle": "Franck Sauzée",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 25,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Franck Silvestre",
+          "wikipediaPlayerTitle": "Franck Silvestre",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 11,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gilles Rousset",
+          "wikipediaPlayerTitle": "Gilles Rousset",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 19,
+          "appearances": 2,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jean-Philippe Durand",
+          "wikipediaPlayerTitle": "Jean-Philippe Durand",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 20,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jean-Pierre Papin",
+          "wikipediaPlayerTitle": "Jean-Pierre Papin",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 35,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jocelyn Angloma",
+          "wikipediaPlayerTitle": "Jocelyn Angloma",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 10,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Laurent Blanc",
+          "wikipediaPlayerTitle": "Laurent Blanc",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 22,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Luis Fernandez",
+          "wikipediaPlayerTitle": "Luis Fernandez",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 57,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Manuel Amoros",
+          "wikipediaPlayerTitle": "Manuel Amoros",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 79,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Pascal Vahirua",
+          "wikipediaPlayerTitle": "Pascal Vahirua",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 13,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rémi Garde",
+          "wikipediaPlayerTitle": "Rémi Garde",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 6,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Sweden",
+      "rows": [
+        {
+          "displayName": "Anders Limpar",
+          "wikipediaPlayerTitle": "Anders Limpar",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 36,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jan Eriksson (footballer, born 1967)",
+          "wikipediaPlayerTitle": "Jan Eriksson (footballer, born 1967)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 20,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jan Jansson (footballer)",
+          "wikipediaPlayerTitle": "Jan Jansson (footballer)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 5,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Joachim Björklund",
+          "wikipediaPlayerTitle": "Joachim Björklund",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 8,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Joakim Nilsson (footballer, born 1966)",
+          "wikipediaPlayerTitle": "Joakim Nilsson (footballer, born 1966)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 30,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Johnny Ekström",
+          "wikipediaPlayerTitle": "Johnny Ekström",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 20,
+          "appearances": 38,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jonas Thern",
+          "wikipediaPlayerTitle": "Jonas Thern",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 9,
+          "appearances": 34,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Kennet Andersson",
+          "wikipediaPlayerTitle": "Kennet Andersson",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 16,
+          "appearances": 15,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Klas Ingesson",
+          "wikipediaPlayerTitle": "Klas Ingesson",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 23,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Lars Eriksson (footballer, born 1965)",
+          "wikipediaPlayerTitle": "Lars Eriksson (footballer, born 1965)",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 8,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Magnus Erlingmark",
+          "wikipediaPlayerTitle": "Magnus Erlingmark",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 16,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Martin Dahlin",
+          "wikipediaPlayerTitle": "Martin Dahlin",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 17,
+          "appearances": 14,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Mikael Nilsson (footballer, born 1968)",
+          "wikipediaPlayerTitle": "Mikael Nilsson (footballer, born 1968)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 7,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Patrik Andersson",
+          "wikipediaPlayerTitle": "Patrik Andersson",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 9,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Roger Ljung",
+          "wikipediaPlayerTitle": "Roger Ljung",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 34,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Roland Nilsson",
+          "wikipediaPlayerTitle": "Roland Nilsson",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 48,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stefan Rehn",
+          "wikipediaPlayerTitle": "Stefan Rehn",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 28,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stefan Schwarz",
+          "wikipediaPlayerTitle": "Stefan Schwarz",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 13,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Thomas Ravelli",
+          "wikipediaPlayerTitle": "Thomas Ravelli",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 89,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tomas Brolin",
+          "wikipediaPlayerTitle": "Tomas Brolin",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 20,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "CIS",
+      "rows": [
+        {
+          "displayName": "Akhrik Tsveiba",
+          "wikipediaPlayerTitle": "Akhrik Tsveiba",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 22,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andrei Ivanov (footballer, born 1967)",
+          "wikipediaPlayerTitle": "Andrei Ivanov (footballer, born 1967)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 3,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andrei Kanchelskis",
+          "wikipediaPlayerTitle": "Andrei Kanchelskis",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 20,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andrey Chernyshov",
+          "wikipediaPlayerTitle": "Andrey Chernyshov",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 23,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dmitri Kharine",
+          "wikipediaPlayerTitle": "Dmitri Kharine",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 12,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dmitri Kuznetsov (footballer, born 1965)",
+          "wikipediaPlayerTitle": "Dmitri Kuznetsov (footballer, born 1965)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 17,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Igor Dobrovolski",
+          "wikipediaPlayerTitle": "Igor Dobrovolski",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 26,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Igor Kolyvanov",
+          "wikipediaPlayerTitle": "Igor Kolyvanov",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 15,
+          "appearances": 22,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Igor Korneev",
+          "wikipediaPlayerTitle": "Igor Korneev",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 5,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Igor Lediakhov",
+          "wikipediaPlayerTitle": "Igor Lediakhov",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 7,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Igor Shalimov",
+          "wikipediaPlayerTitle": "Igor Shalimov",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 23,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Kakhaber Tskhadadze",
+          "wikipediaPlayerTitle": "Kakhaber Tskhadadze",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 5,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Oleh Kuznetsov",
+          "wikipediaPlayerTitle": "Oleh Kuznetsov",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 60,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Oleksiy Mykhaylychenko",
+          "wikipediaPlayerTitle": "Oleksiy Mykhaylychenko",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 38,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Sergei Aleinikov",
+          "wikipediaPlayerTitle": "Sergei Aleinikov",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 9,
+          "appearances": 75,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Sergei Kiriakov",
+          "wikipediaPlayerTitle": "Sergei Kiriakov",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 13,
+          "appearances": 8,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Sergei Yuran",
+          "wikipediaPlayerTitle": "Sergei Yuran",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 13,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stanislav Cherchesov",
+          "wikipediaPlayerTitle": "Stanislav Cherchesov",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 10,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Viktor Onopko",
+          "wikipediaPlayerTitle": "Viktor Onopko",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 1,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Volodymyr Lyutyi",
+          "wikipediaPlayerTitle": "Volodymyr Lyutyi",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 14,
+          "appearances": 5,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Germany",
+      "rows": [
+        {
+          "displayName": "Andreas Brehme",
+          "wikipediaPlayerTitle": "Andreas Brehme",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 69,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andreas Köpke",
+          "wikipediaPlayerTitle": "Andreas Köpke",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 3,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andreas Möller",
+          "wikipediaPlayerTitle": "Andreas Möller",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 21,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andreas Thom",
+          "wikipediaPlayerTitle": "Andreas Thom",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 13,
+          "appearances": 4,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Bodo Illgner",
+          "wikipediaPlayerTitle": "Bodo Illgner",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 34,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Christian Wörns",
+          "wikipediaPlayerTitle": "Christian Wörns",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 2,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Guido Buchwald",
+          "wikipediaPlayerTitle": "Guido Buchwald",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 51,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jürgen Klinsmann",
+          "wikipediaPlayerTitle": "Jürgen Klinsmann",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 18,
+          "appearances": 36,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jürgen Kohler",
+          "wikipediaPlayerTitle": "Jürgen Kohler",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 42,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Karl-Heinz Riedle",
+          "wikipediaPlayerTitle": "Karl-Heinz Riedle",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 11,
+          "appearances": 20,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Manfred Binz",
+          "wikipediaPlayerTitle": "Manfred Binz",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 11,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Matthias Sammer",
+          "wikipediaPlayerTitle": "Matthias Sammer",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 7,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Michael Frontzeck",
+          "wikipediaPlayerTitle": "Michael Frontzeck",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 17,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Michael Schulz",
+          "wikipediaPlayerTitle": "Michael Schulz",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 1,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rudi Völler",
+          "wikipediaPlayerTitle": "Rudi Völler",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 83,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stefan Effenberg",
+          "wikipediaPlayerTitle": "Stefan Effenberg",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 7,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stefan Reuter",
+          "wikipediaPlayerTitle": "Stefan Reuter",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 32,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Thomas Doll",
+          "wikipediaPlayerTitle": "Thomas Doll",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 9,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Thomas Häßler",
+          "wikipediaPlayerTitle": "Thomas Häßler",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 29,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Thomas Helmer",
+          "wikipediaPlayerTitle": "Thomas Helmer",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 7,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Netherlands",
+      "rows": [
+        {
+          "displayName": "Adri van Tiggelen",
+          "wikipediaPlayerTitle": "Adri van Tiggelen",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 52,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Aron Winter",
+          "wikipediaPlayerTitle": "Aron Winter",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 23,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Berry van Aerle",
+          "wikipediaPlayerTitle": "Berry van Aerle",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 31,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Bryan Roy",
+          "wikipediaPlayerTitle": "Bryan Roy",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 8,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Danny Blind",
+          "wikipediaPlayerTitle": "Danny Blind",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 20,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dennis Bergkamp",
+          "wikipediaPlayerTitle": "Dennis Bergkamp",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 7,
+          "appearances": 13,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Eric Viscaal",
+          "wikipediaPlayerTitle": "Eric Viscaal",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 19,
+          "appearances": 2,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Frank de Boer",
+          "wikipediaPlayerTitle": "Frank de Boer",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 7,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Frank Rijkaard",
+          "wikipediaPlayerTitle": "Frank Rijkaard",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 52,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Hans van Breukelen",
+          "wikipediaPlayerTitle": "Hans van Breukelen",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 69,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jan Wouters",
+          "wikipediaPlayerTitle": "Jan Wouters",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 48,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "John van 't Schip",
+          "wikipediaPlayerTitle": "John van 't Schip",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 36,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Marco van Basten",
+          "wikipediaPlayerTitle": "Marco van Basten",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 51,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Peter Bosz",
+          "wikipediaPlayerTitle": "Peter Bosz",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 5,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Rob Witschge",
+          "wikipediaPlayerTitle": "Rob Witschge",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 7,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ronald Koeman",
+          "wikipediaPlayerTitle": "Ronald Koeman",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 56,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ruud Gullit",
+          "wikipediaPlayerTitle": "Ruud Gullit",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 57,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stanley Menzo",
+          "wikipediaPlayerTitle": "Stanley Menzo",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 13,
+          "appearances": 3,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Wim Jonk",
+          "wikipediaPlayerTitle": "Wim Jonk",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 3,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Wim Kieft",
+          "wikipediaPlayerTitle": "Wim Kieft",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 12,
+          "appearances": 40,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "Scotland",
+      "rows": [
+        {
+          "displayName": "Alan McLaren",
+          "wikipediaPlayerTitle": "Alan McLaren",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 19,
+          "appearances": 3,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ally McCoist",
+          "wikipediaPlayerTitle": "Ally McCoist",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 5,
+          "appearances": 38,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Andy Goram",
+          "wikipediaPlayerTitle": "Andy Goram",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 20,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Brian McClair",
+          "wikipediaPlayerTitle": "Brian McClair",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 6,
+          "appearances": 23,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dave McPherson (footballer)",
+          "wikipediaPlayerTitle": "Dave McPherson (footballer)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 20,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "David Bowman (footballer, born 1964)",
+          "wikipediaPlayerTitle": "David Bowman (footballer, born 1964)",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 18,
+          "appearances": 2,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Derek Whyte",
+          "wikipediaPlayerTitle": "Derek Whyte",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 4,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Duncan Ferguson (footballer)",
+          "wikipediaPlayerTitle": "Duncan Ferguson (footballer)",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 20,
+          "appearances": 2,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gary McAllister",
+          "wikipediaPlayerTitle": "Gary McAllister",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 15,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gordon Durie",
+          "wikipediaPlayerTitle": "Gordon Durie",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 7,
+          "appearances": 19,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Henry Smith (Scottish footballer)",
+          "wikipediaPlayerTitle": "Henry Smith (Scottish footballer)",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 3,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Jim McInally",
+          "wikipediaPlayerTitle": "Jim McInally",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 7,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Kevin Gallacher",
+          "wikipediaPlayerTitle": "Kevin Gallacher",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 14,
+          "appearances": 9,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Maurice Malpas",
+          "wikipediaPlayerTitle": "Maurice Malpas",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 50,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Pat Nevin",
+          "wikipediaPlayerTitle": "Pat Nevin",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 12,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Paul McStay",
+          "wikipediaPlayerTitle": "Paul McStay",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 57,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Richard Gough",
+          "wikipediaPlayerTitle": "Richard Gough",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 56,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stewart McKimmie",
+          "wikipediaPlayerTitle": "Stewart McKimmie",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 9,
+          "appearances": 17,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Stuart McCall",
+          "wikipediaPlayerTitle": "Stuart McCall",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 17,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Tom Boyd (Scottish footballer)",
+          "wikipediaPlayerTitle": "Tom Boyd (Scottish footballer)",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 9,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    },
+    {
+      "nationHeading": "FR Yugoslavia",
+      "rows": [
+        {
+          "displayName": "Branko Brnović",
+          "wikipediaPlayerTitle": "Branko Brnović",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 6,
+          "appearances": 5,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Budimir Vujačić",
+          "wikipediaPlayerTitle": "Budimir Vujačić",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 13,
+          "appearances": 8,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Darko Milanič",
+          "wikipediaPlayerTitle": "Darko Milanič",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 16,
+          "appearances": 5,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dejan Petković",
+          "wikipediaPlayerTitle": "Dejan Petković",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 14,
+          "appearances": 0,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dejan Savićević",
+          "wikipediaPlayerTitle": "Dejan Savićević",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 8,
+          "appearances": 27,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dragan Jakovljević",
+          "wikipediaPlayerTitle": "Dragan Jakovljević",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 19,
+          "appearances": 8,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dragan Stojković",
+          "wikipediaPlayerTitle": "Dragan Stojković",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 10,
+          "appearances": 41,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Dragoje Leković",
+          "wikipediaPlayerTitle": "Dragoje Leković",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 1,
+          "appearances": 14,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Duško Radinović",
+          "wikipediaPlayerTitle": "Duško Radinović",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 20,
+          "appearances": 0,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Džoni Novak",
+          "wikipediaPlayerTitle": "Džoni Novak",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 17,
+          "appearances": 4,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Fahrudin Omerović",
+          "wikipediaPlayerTitle": "Fahrudin Omerović",
+          "positions": [
+            "GK"
+          ],
+          "shirtNumber": 12,
+          "appearances": 8,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Gordan Petrić",
+          "wikipediaPlayerTitle": "Gordan Petrić",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 15,
+          "appearances": 2,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Ilija Najdoski",
+          "wikipediaPlayerTitle": "Ilija Najdoski",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 5,
+          "appearances": 11,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Predrag Mijatović",
+          "wikipediaPlayerTitle": "Predrag Mijatović",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 9,
+          "appearances": 9,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Siniša Mihajlović",
+          "wikipediaPlayerTitle": "Siniša Mihajlović",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 11,
+          "appearances": 4,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Slaviša Jokanović",
+          "wikipediaPlayerTitle": "Slaviša Jokanović",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 4,
+          "appearances": 6,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Slobodan Dubajić",
+          "wikipediaPlayerTitle": "Slobodan Dubajić",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 3,
+          "appearances": 0,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Slobodan Krčmarević",
+          "wikipediaPlayerTitle": "Slobodan Krčmarević",
+          "positions": [
+            "FW"
+          ],
+          "shirtNumber": 18,
+          "appearances": 0,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Vladimir Jugović",
+          "wikipediaPlayerTitle": "Vladimir Jugović",
+          "positions": [
+            "MF"
+          ],
+          "shirtNumber": 7,
+          "appearances": 4,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        },
+        {
+          "displayName": "Vujadin Stanojković",
+          "wikipediaPlayerTitle": "Vujadin Stanojković",
+          "positions": [
+            "DF"
+          ],
+          "shirtNumber": 2,
+          "appearances": 21,
+          "goals": null,
+          "starts": null,
+          "statsIncomplete": false
+        }
+      ]
+    }
+  ]
+}

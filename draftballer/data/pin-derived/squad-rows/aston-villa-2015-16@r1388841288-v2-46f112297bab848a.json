@@ -1,0 +1,869 @@
+{
+  "rows": [
+    {
+      "displayName": "Adama Traoré (footballer, born 1996)",
+      "wikipediaPlayerTitle": "Adama Traoré (footballer, born 1996)",
+      "shirtNumber": 20,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Spain",
+      "age": 1996,
+      "birthDate": "(1996-01-20)20 January 1996 (aged 20)",
+      "appearances": 1,
+      "goals": 1,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Alan Hutton",
+      "wikipediaPlayerTitle": "Alan Hutton",
+      "shirtNumber": 21,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Scotland",
+      "age": 1984,
+      "birthDate": "(1984-11-30)30 November 1984 (aged 31)",
+      "appearances": 28,
+      "goals": 1,
+      "leagueAppearances": 26,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Aly Cissokho",
+      "wikipediaPlayerTitle": "Aly Cissokho",
+      "shirtNumber": 43,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "France",
+      "age": 1987,
+      "birthDate": "(1987-09-15)15 September 1987 (aged 28)",
+      "appearances": 19,
+      "goals": 0,
+      "leagueAppearances": 18,
+      "allCompetitionAppearances": 19,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 18,
+          "appearances": 18
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 19,
+          "appearances": 19
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andre Green",
+      "wikipediaPlayerTitle": "Andre Green",
+      "shirtNumber": 30,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 0,
+      "allCompetitionAppearances": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 0,
+          "appearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ashley Westwood (footballer, born 1990)",
+      "wikipediaPlayerTitle": "Ashley Westwood (footballer, born 1990)",
+      "shirtNumber": 15,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1990,
+      "birthDate": "(1990-04-01)1 April 1990 (aged 26)",
+      "appearances": 36,
+      "goals": 2,
+      "leagueAppearances": 31,
+      "allCompetitionAppearances": 36,
+      "allCompetitionGoals": 2,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Brad Guzan",
+      "wikipediaPlayerTitle": "Brad Guzan",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "United States",
+      "age": 1984,
+      "birthDate": "(1984-09-09)9 September 1984 (aged 31)",
+      "appearances": 1,
+      "substituteAppearances": 0,
+      "goals": 0,
+      "leagueAppearances": 1,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total"
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Callum Robinson",
+      "wikipediaPlayerTitle": "Callum Robinson",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "birthDate": "(1995-02-02)2 February 1995 (aged 21)",
+      "appearances": 5,
+      "goals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Carles Gil",
+      "wikipediaPlayerTitle": "Carles Gil",
+      "shirtNumber": 25,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Spain",
+      "age": 1992,
+      "birthDate": "(1992-11-22)22 November 1992 (aged 23)",
+      "appearances": 21,
+      "goals": 2,
+      "leagueAppearances": 17,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 2,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Carlos Sánchez (footballer, born 1986)",
+      "wikipediaPlayerTitle": "Carlos Sánchez (footballer, born 1986)",
+      "shirtNumber": 24,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Colombia",
+      "age": 1986,
+      "birthDate": "(1986-02-06)6 February 1986 (aged 30)",
+      "appearances": 19,
+      "goals": 1,
+      "leagueAppearances": 16,
+      "allCompetitionAppearances": 19,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 16,
+          "appearances": 16
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup",
+          "starts": 2,
+          "appearances": 2
+        },
+        {
+          "competition": "Total",
+          "starts": 19,
+          "appearances": 19
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Charles N'Zogbia",
+      "wikipediaPlayerTitle": "Charles N'Zogbia",
+      "shirtNumber": 28,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "France",
+      "age": 1986,
+      "birthDate": "(1986-05-28)28 May 1986 (aged 30)",
+      "appearances": 0,
+      "goals": 5,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 5,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 0,
+          "appearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ciaran Clark",
+      "wikipediaPlayerTitle": "Ciaran Clark",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Republic of Ireland",
+      "age": 1989,
+      "birthDate": "(1989-09-26)26 September 1989 (aged 26)",
+      "appearances": 21,
+      "goals": 1,
+      "leagueAppearances": 16,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gabriel Agbonlahor",
+      "wikipediaPlayerTitle": "Gabriel Agbonlahor",
+      "shirtNumber": 11,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "age": 1986,
+      "birthDate": "(1986-10-13)13 October 1986 (aged 29)",
+      "appearances": 14,
+      "goals": 2,
+      "leagueAppearances": 13,
+      "allCompetitionAppearances": 14,
+      "allCompetitionGoals": 2,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gary Gardner",
+      "wikipediaPlayerTitle": "Gary Gardner",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1992,
+      "birthDate": "(1992-06-29)29 June 1992 (aged 24)",
+      "appearances": 18,
+      "goals": 0,
+      "allCompetitionAppearances": 18,
+      "allCompetitionGoals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Idrissa Gueye",
+      "wikipediaPlayerTitle": "Idrissa Gueye",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Senegal",
+      "age": 1989,
+      "birthDate": "(1989-09-26)26 September 1989 (aged 26)",
+      "appearances": 37,
+      "goals": 1,
+      "leagueAppearances": 35,
+      "allCompetitionAppearances": 37,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jack Grealish",
+      "wikipediaPlayerTitle": "Jack Grealish",
+      "shirtNumber": 40,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "England",
+      "age": 1995,
+      "birthDate": "(1995-09-10)10 September 1995 (aged 20)",
+      "appearances": 12,
+      "goals": 1,
+      "leagueAppearances": 9,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Janoi Donacien",
+      "wikipediaPlayerTitle": "Janoi Donacien",
+      "positions": [
+        "DF"
+      ],
+      "age": 1993,
+      "birthDate": "(1993-11-03)3 November 1993 (aged 22)",
+      "appearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jed Steer",
+      "wikipediaPlayerTitle": "Jed Steer",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "age": 1992,
+      "birthDate": "(1992-09-23)23 September 1992 (aged 23)",
+      "appearances": 4,
+      "goals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joe Bennett (footballer)",
+      "wikipediaPlayerTitle": "Joe Bennett (footballer)",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1990,
+      "birthDate": "(1990-03-28)28 March 1990 (aged 26)",
+      "appearances": 0,
+      "goals": 1,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 0,
+          "appearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joe Cole",
+      "wikipediaPlayerTitle": "Joe Cole",
+      "shirtNumber": 12,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 0,
+      "allCompetitionAppearances": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 0,
+          "appearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joleon Lescott",
+      "wikipediaPlayerTitle": "Joleon Lescott",
+      "shirtNumber": 16,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1982,
+      "birthDate": "(1982-08-16)16 August 1982 (aged 33)",
+      "appearances": 31,
+      "goals": 1,
+      "leagueAppearances": 30,
+      "allCompetitionAppearances": 31,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jordan Amavi",
+      "wikipediaPlayerTitle": "Jordan Amavi",
+      "shirtNumber": 23,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "France",
+      "age": 1994,
+      "birthDate": "(1994-03-09)9 March 1994 (aged 22)",
+      "appearances": 11,
+      "goals": 2,
+      "leagueAppearances": 9,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 2,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jordan Ayew",
+      "wikipediaPlayerTitle": "Jordan Ayew",
+      "shirtNumber": 19,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Ghana",
+      "age": 1991,
+      "birthDate": "(1991-09-11)11 September 1991 (aged 24)",
+      "appearances": 30,
+      "goals": 7,
+      "leagueAppearances": 27,
+      "allCompetitionAppearances": 30,
+      "allCompetitionGoals": 7,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jordan Lyden",
+      "wikipediaPlayerTitle": "Jordan Lyden",
+      "shirtNumber": 38,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Australia",
+      "age": 1997,
+      "birthDate": "(1997-01-01)1 January 1997 (aged 19)",
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 2,
+          "appearances": 2
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 2,
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jordan Veretout",
+      "wikipediaPlayerTitle": "Jordan Veretout",
+      "shirtNumber": 17,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "France",
+      "age": 1993,
+      "birthDate": "(1993-03-01)1 March 1993 (aged 23)",
+      "appearances": 23,
+      "goals": 5,
+      "leagueAppearances": 21,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 5,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jores Okore",
+      "wikipediaPlayerTitle": "Jores Okore",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Denmark",
+      "age": 1992,
+      "birthDate": "(1992-08-11)11 August 1992 (aged 23)",
+      "appearances": 13,
+      "goals": 1,
+      "leagueAppearances": 12,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 12,
+          "appearances": 12
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 13,
+          "appearances": 13
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "José Ángel Crespo",
+      "wikipediaPlayerTitle": "José Ángel Crespo",
+      "shirtNumber": 33,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Spain",
+      "age": 1987,
+      "birthDate": "(1987-02-09)9 February 1987 (aged 29)",
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 1,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 2,
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kevin Toner",
+      "wikipediaPlayerTitle": "Kevin Toner",
+      "shirtNumber": 46,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 3,
+      "goals": 1,
+      "leagueAppearances": 3,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kieran Richardson",
+      "wikipediaPlayerTitle": "Kieran Richardson",
+      "shirtNumber": 18,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "age": 1984,
+      "birthDate": "(1984-10-21)21 October 1984 (aged 31)",
+      "appearances": 12,
+      "goals": 1,
+      "leagueAppearances": 8,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Leandro Bacuna",
+      "wikipediaPlayerTitle": "Leandro Bacuna",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "age": 1991,
+      "birthDate": "(1991-08-21)21 August 1991 (aged 24)",
+      "appearances": 31,
+      "goals": 1,
+      "leagueAppearances": 27,
+      "allCompetitionAppearances": 31,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lewis Kinsella",
+      "wikipediaPlayerTitle": "Lewis Kinsella",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1994,
+      "birthDate": "(1994-09-02)2 September 1994 (aged 21)",
+      "appearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Libor Kozák",
+      "wikipediaPlayerTitle": "Libor Kozák",
+      "shirtNumber": 27,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Czech Republic",
+      "age": 1989,
+      "birthDate": "(1989-05-30)30 May 1989 (aged 27)",
+      "appearances": 3,
+      "goals": 4,
+      "leagueAppearances": 3,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 3,
+          "appearances": 3
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 3,
+          "appearances": 3
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mark Bunn (English footballer)",
+      "wikipediaPlayerTitle": "Mark Bunn (English footballer)",
+      "shirtNumber": 31,
+      "positions": [
+        "GK"
+      ],
+      "nationality": "England",
+      "age": 1984,
+      "birthDate": "(1984-11-16)16 November 1984 (aged 31)",
+      "appearances": 12,
+      "goals": 0,
+      "leagueAppearances": 10,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 10,
+          "appearances": 10
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 12,
+          "appearances": 12
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Micah Richards",
+      "wikipediaPlayerTitle": "Micah Richards",
+      "shirtNumber": 4,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1988,
+      "birthDate": "(1988-06-24)24 June 1988 (aged 28)",
+      "appearances": 27,
+      "goals": 1,
+      "leagueAppearances": 23,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nathan Baker (footballer)",
+      "wikipediaPlayerTitle": "Nathan Baker (footballer)",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "England",
+      "age": 1991,
+      "birthDate": "(1991-04-23)23 April 1991 (aged 25)",
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 1,
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rudy Gestede",
+      "wikipediaPlayerTitle": "Rudy Gestede",
+      "shirtNumber": 39,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Benin",
+      "age": 1988,
+      "birthDate": "(1988-10-10)10 October 1988 (aged 27)",
+      "appearances": 18,
+      "goals": 2,
+      "leagueAppearances": 14,
+      "allCompetitionAppearances": 18,
+      "allCompetitionGoals": 2,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rushian Hepburn-Murphy",
+      "wikipediaPlayerTitle": "Rushian Hepburn-Murphy",
+      "shirtNumber": 29,
+      "positions": [
+        "unknown"
+      ],
+      "appearances": 0,
+      "allCompetitionAppearances": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 0,
+          "appearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Scott Sinclair",
+      "wikipediaPlayerTitle": "Scott Sinclair",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "England",
+      "age": 1989,
+      "birthDate": "(1989-03-25)25 March 1989 (aged 27)",
+      "appearances": 24,
+      "goals": 2,
+      "leagueAppearances": 19,
+      "allCompetitionAppearances": 24,
+      "allCompetitionGoals": 2,
+      "competitionStats": [],
+      "statsIncomplete": false
+    }
+  ]
+}

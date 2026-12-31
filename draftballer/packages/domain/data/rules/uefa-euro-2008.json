@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-euro",
+  "edition": "2008",
+  "citedFields": {
+    "teams": {
+      "value": 16,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008",
+        "revisionId": 1388580429,
+        "excerpt": "16"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008",
+        "revisionId": 1388580429,
+        "excerpt": "the tie would be broken by a penalty shootout"
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008",
+        "revisionId": 1388580429,
+        "excerpt": "Spain were only the second nation to win all their group stage fixtures and then the European Championship itself, matching France's achievement from 1984 ."
+      }
+    }
+  }
+}

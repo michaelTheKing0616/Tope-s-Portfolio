@@ -1,0 +1,842 @@
+{
+  "rows": [
+    {
+      "displayName": "Alexander Tettey",
+      "wikipediaPlayerTitle": "Alexander Tettey",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 23,
+      "goals": 2,
+      "leagueAppearances": 23,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 2,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Andre Wisdom",
+      "wikipediaPlayerTitle": "Andre Wisdom",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 13,
+      "goals": 0,
+      "leagueAppearances": 9,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 9,
+          "goals": 0,
+          "appearances": 9
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup",
+          "starts": 3,
+          "goals": 0,
+          "appearances": 3
+        },
+        {
+          "competition": "Total",
+          "starts": 13,
+          "goals": 0,
+          "appearances": 13
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Anthony Andreu",
+      "wikipediaPlayerTitle": "Anthony Andreu",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "starts": 0,
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "Total",
+          "starts": 0,
+          "goals": 0,
+          "appearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Bradley Johnson",
+      "wikipediaPlayerTitle": "Bradley Johnson",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 1,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 2,
+          "goals": 0,
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Cameron Jerome",
+      "wikipediaPlayerTitle": "Cameron Jerome",
+      "positions": [
+        "FW"
+      ],
+      "appearances": 20,
+      "goals": 3,
+      "leagueAppearances": 19,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 20,
+      "allCompetitionGoals": 3,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Declan Rudd",
+      "wikipediaPlayerTitle": "Declan Rudd",
+      "positions": [
+        "GK"
+      ],
+      "appearances": 13,
+      "goals": 0,
+      "leagueAppearances": 11,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 11,
+          "goals": 0,
+          "appearances": 11
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "starts": 3,
+          "goals": 0,
+          "appearances": 3
+        },
+        {
+          "competition": "Total",
+          "starts": 13,
+          "goals": 0,
+          "appearances": 13
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Dieumerci Mbokani",
+      "wikipediaPlayerTitle": "Dieumerci Mbokani",
+      "positions": [
+        "FW"
+      ],
+      "appearances": 16,
+      "goals": 7,
+      "leagueAppearances": 15,
+      "leagueGoals": 7,
+      "allCompetitionAppearances": 16,
+      "allCompetitionGoals": 7,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Elliott Bennett",
+      "wikipediaPlayerTitle": "Elliott Bennett",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gary Hooper",
+      "wikipediaPlayerTitle": "Gary Hooper",
+      "positions": [
+        "FW"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 0,
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 0,
+          "goals": 0,
+          "appearances": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gary O'Neil",
+      "wikipediaPlayerTitle": "Gary O'Neil",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 21,
+      "goals": 0,
+      "leagueAppearances": 19,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 19,
+          "goals": 0,
+          "appearances": 19
+        },
+        {
+          "competition": "fa cup",
+          "starts": 0,
+          "goals": 0,
+          "appearances": 0
+        },
+        {
+          "competition": "league cup",
+          "starts": 2,
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "Total",
+          "starts": 21,
+          "goals": 0,
+          "appearances": 21
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Graham Dorrans",
+      "wikipediaPlayerTitle": "Graham Dorrans",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 16,
+      "goals": 0,
+      "leagueAppearances": 14,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 16,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 14,
+          "goals": 0,
+          "appearances": 14
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 16,
+          "goals": 0,
+          "appearances": 16
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Harry Toffolo",
+      "wikipediaPlayerTitle": "Harry Toffolo",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league"
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ivo Pinto",
+      "wikipediaPlayerTitle": "Ivo Pinto",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 9,
+      "goals": 0,
+      "leagueAppearances": 9,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 9,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 9,
+          "goals": 0,
+          "appearances": 9
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 9,
+          "goals": 0,
+          "appearances": 9
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "John Ruddy",
+      "wikipediaPlayerTitle": "John Ruddy",
+      "positions": [
+        "GK"
+      ],
+      "appearances": 28,
+      "goals": 0,
+      "leagueAppearances": 27,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 28,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 27,
+          "goals": 0,
+          "appearances": 27
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 28,
+          "goals": 0,
+          "appearances": 28
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jonathan Howson",
+      "wikipediaPlayerTitle": "Jonathan Howson",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 35,
+      "goals": 4,
+      "leagueAppearances": 33,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 35,
+      "allCompetitionGoals": 4,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 33,
+          "goals": 3,
+          "appearances": 33
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "goals": 1,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 35,
+          "goals": 4,
+          "appearances": 35
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Jonny Howson",
+      "wikipediaPlayerTitle": "Jonny Howson",
+      "positions": [
+        "unknown"
+      ],
+      "goals": 3,
+      "allCompetitionGoals": 3,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Kyle Lafferty",
+      "wikipediaPlayerTitle": "Kyle Lafferty",
+      "positions": [
+        "FW"
+      ],
+      "appearances": 0,
+      "goals": 0,
+      "leagueAppearances": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lewis Grabban",
+      "wikipediaPlayerTitle": "Lewis Grabban",
+      "positions": [
+        "FW"
+      ],
+      "appearances": 5,
+      "goals": 1,
+      "leagueAppearances": 3,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Martin Olsson",
+      "wikipediaPlayerTitle": "Martin Olsson",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 22,
+      "goals": 1,
+      "leagueAppearances": 20,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 22,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Matt Jarvis",
+      "wikipediaPlayerTitle": "Matt Jarvis",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 12,
+      "goals": 1,
+      "leagueAppearances": 11,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 12,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nathan Redmond",
+      "wikipediaPlayerTitle": "Nathan Redmond",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 25,
+      "goals": 6,
+      "leagueAppearances": 24,
+      "leagueGoals": 6,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 6,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Patrick Bamford",
+      "wikipediaPlayerTitle": "Patrick Bamford",
+      "positions": [
+        "FW"
+      ],
+      "appearances": 2,
+      "goals": 0,
+      "leagueAppearances": 2,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 2,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 2,
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "fa cup"
+        },
+        {
+          "competition": "league cup"
+        },
+        {
+          "competition": "Total",
+          "starts": 2,
+          "goals": 0,
+          "appearances": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ricky van Wolfswinkel",
+      "wikipediaPlayerTitle": "Ricky van Wolfswinkel",
+      "positions": [
+        "FW"
+      ],
+      "appearances": 1,
+      "goals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Robbie Brady",
+      "wikipediaPlayerTitle": "Robbie Brady",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 34,
+      "goals": 3,
+      "leagueAppearances": 34,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 3,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Russell Martin (footballer)",
+      "wikipediaPlayerTitle": "Russell Martin (footballer)",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 31,
+      "goals": 3,
+      "leagueAppearances": 30,
+      "leagueGoals": 3,
+      "allCompetitionAppearances": 31,
+      "allCompetitionGoals": 3,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ryan Bennett (footballer)",
+      "wikipediaPlayerTitle": "Ryan Bennett (footballer)",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 23,
+      "goals": 0,
+      "leagueAppearances": 20,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 23,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 20,
+          "goals": 0,
+          "appearances": 20
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup",
+          "starts": 2,
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "Total",
+          "starts": 23,
+          "goals": 0,
+          "appearances": 23
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sébastien Bassong",
+      "wikipediaPlayerTitle": "Sébastien Bassong",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 34,
+      "goals": 1,
+      "leagueAppearances": 30,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 34,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Steven Naismith",
+      "wikipediaPlayerTitle": "Steven Naismith",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 11,
+      "goals": 1,
+      "leagueAppearances": 11,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 11,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Steven Whittaker",
+      "wikipediaPlayerTitle": "Steven Whittaker",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 8,
+      "goals": 1,
+      "leagueAppearances": 8,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 8,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Timm Klose",
+      "wikipediaPlayerTitle": "Timm Klose",
+      "positions": [
+        "DF"
+      ],
+      "appearances": 10,
+      "goals": 1,
+      "leagueAppearances": 10,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 10,
+      "allCompetitionGoals": 1,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vadis Odjidja-Ofoe",
+      "wikipediaPlayerTitle": "Vadis Odjidja-Ofoe",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 5,
+      "goals": 0,
+      "leagueAppearances": 3,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 3,
+          "goals": 0,
+          "appearances": 3
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup",
+          "starts": 2,
+          "goals": 0,
+          "appearances": 2
+        },
+        {
+          "competition": "Total",
+          "starts": 5,
+          "goals": 0,
+          "appearances": 5
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Wes Hoolahan",
+      "wikipediaPlayerTitle": "Wes Hoolahan",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 26,
+      "goals": 4,
+      "leagueAppearances": 25,
+      "leagueGoals": 4,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 4,
+      "competitionStats": [],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Youssouf Mulumbu",
+      "wikipediaPlayerTitle": "Youssouf Mulumbu",
+      "positions": [
+        "MF"
+      ],
+      "appearances": 6,
+      "goals": 0,
+      "leagueAppearances": 5,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "starts": 5,
+          "goals": 0,
+          "appearances": 5
+        },
+        {
+          "competition": "fa cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "league cup",
+          "starts": 1,
+          "goals": 0,
+          "appearances": 1
+        },
+        {
+          "competition": "Total",
+          "starts": 6,
+          "goals": 0,
+          "appearances": 6
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

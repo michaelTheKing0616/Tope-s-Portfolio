@@ -1,0 +1,342 @@
+{
+  "rows": [
+    {
+      "displayName": "Aldo Docetti",
+      "wikipediaPlayerTitle": null,
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 0,
+      "goals": 0,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Antonio Cabrini",
+      "wikipediaPlayerTitle": "Antonio Cabrini",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 47,
+      "goals": 1,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Beniamino Vignola",
+      "wikipediaPlayerTitle": "Beniamino Vignola",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 40,
+      "goals": 5,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Bruno Limido",
+      "wikipediaPlayerTitle": "Bruno Limido",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 14,
+      "goals": 0,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Cesare Prandelli",
+      "wikipediaPlayerTitle": "Cesare Prandelli",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 19,
+      "goals": 0,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Claudio Gentile",
+      "wikipediaPlayerTitle": "Claudio Gentile",
+      "positions": [
+        "DF"
+      ],
+      "nationality": null,
+      "shirtNumber": null,
+      "appearances": null,
+      "goals": null,
+      "starts": null,
+      "statsIncomplete": true
+    },
+    {
+      "displayName": "Domenico Penzo",
+      "wikipediaPlayerTitle": "Domenico Penzo",
+      "positions": [
+        "FW"
+      ],
+      "nationality": null,
+      "shirtNumber": null,
+      "appearances": null,
+      "goals": null,
+      "starts": null,
+      "statsIncomplete": true
+    },
+    {
+      "displayName": "Gaetano Scirea",
+      "wikipediaPlayerTitle": "Gaetano Scirea",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 48,
+      "goals": 2,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Giovanni Koetting",
+      "wikipediaPlayerTitle": "Giovanni Koetting",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 13,
+      "goals": 1,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Giuseppe Furino",
+      "wikipediaPlayerTitle": "Giuseppe Furino",
+      "positions": [
+        "MF"
+      ],
+      "nationality": null,
+      "shirtNumber": null,
+      "appearances": null,
+      "goals": null,
+      "starts": null,
+      "statsIncomplete": true
+    },
+    {
+      "displayName": "Luciano Bodini",
+      "wikipediaPlayerTitle": "Luciano Bodini",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 24,
+      "goals": null,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Luciano Favero",
+      "wikipediaPlayerTitle": "Luciano Favero",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 48,
+      "goals": 0,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Marco Tardelli",
+      "wikipediaPlayerTitle": "Marco Tardelli",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 42,
+      "goals": 3,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Massimo Bonini",
+      "wikipediaPlayerTitle": "Massimo Bonini",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "San Marino",
+      "shirtNumber": null,
+      "appearances": 47,
+      "goals": 1,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Massimo Briaschi",
+      "wikipediaPlayerTitle": "Massimo Briaschi",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 43,
+      "goals": 22,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mauro Deriggi",
+      "wikipediaPlayerTitle": null,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 0,
+      "goals": 0,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michael Laudrup",
+      "wikipediaPlayerTitle": "Michael Laudrup",
+      "positions": [
+        "FW"
+      ],
+      "nationality": null,
+      "shirtNumber": null,
+      "appearances": null,
+      "goals": null,
+      "starts": null,
+      "statsIncomplete": true
+    },
+    {
+      "displayName": "Michel Platini",
+      "wikipediaPlayerTitle": "Michel Platini",
+      "positions": [
+        "MF"
+      ],
+      "nationality": "France",
+      "shirtNumber": null,
+      "appearances": 46,
+      "goals": 29,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Michele Scola",
+      "wikipediaPlayerTitle": null,
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 0,
+      "goals": 0,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nicola Caricola",
+      "wikipediaPlayerTitle": "Nicola Caricola",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 22,
+      "goals": 0,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Paolo Rossi",
+      "wikipediaPlayerTitle": "Paolo Rossi",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 42,
+      "goals": 10,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sergio Brio",
+      "wikipediaPlayerTitle": "Sergio Brio",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 24,
+      "goals": 2,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Stefano Pioli",
+      "wikipediaPlayerTitle": "Stefano Pioli",
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 24,
+      "goals": 1,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Stefano Tacconi",
+      "wikipediaPlayerTitle": "Stefano Tacconi",
+      "positions": [
+        "GK"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 24,
+      "goals": null,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Vincenzo Mastrototaro",
+      "wikipediaPlayerTitle": null,
+      "positions": [
+        "DF"
+      ],
+      "nationality": "Italy",
+      "shirtNumber": null,
+      "appearances": 0,
+      "goals": 0,
+      "starts": null,
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Zbigniew Boniek",
+      "wikipediaPlayerTitle": "Zbigniew Boniek",
+      "positions": [
+        "FW"
+      ],
+      "nationality": "Poland",
+      "shirtNumber": null,
+      "appearances": 41,
+      "goals": 10,
+      "starts": null,
+      "statsIncomplete": false
+    }
+  ]
+}

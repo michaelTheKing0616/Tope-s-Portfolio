@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-champions-league",
+  "edition": "2018–19",
+  "citedFields": {
+    "teams": {
+      "value": 32,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "Competition proper: 32"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-1998-99-group",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+          "revisionId": 1372870686,
+          "excerpt": "For each win, teams were awarded three points, with one point awarded for each draw."
+        }
+      }
+    },
+    "awayGoalsRule": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-knockout",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League_knockout_phase",
+        "revisionId": 1390240600,
+        "excerpt": "If the aggregate score was level, the away goals rule was applied, i.e."
+      }
+    },
+    "var": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "For the first time, the video assistant referee (VAR) system was used in the competition from the round of 16 onward."
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "Since Liverpool had already qualified for the 2019–20 UEFA Champions League group stage through their league position, the reserved berth for the Champions League winners was given to Red Bull Salzburg , the champions of the 2018–19 Austrian Bundesliga , the 11th-ranked associati"
+      }
+    }
+  }
+}

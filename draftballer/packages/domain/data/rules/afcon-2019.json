@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "afcon",
+  "edition": "2019",
+  "citedFields": {
+    "teams": {
+      "value": 24,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-afcon-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations",
+        "revisionId": 1388610990,
+        "excerpt": "24"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-afcon-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations",
+        "revisionId": 1388610990,
+        "excerpt": "Knockout stage [ edit | edit source ] Main article: 2019 Africa Cup of Nations knockout stage In the knockout stage, extra time and a penalty shoot-out were used to decide the winner if necessary, except for the third place match, where a direct penalty shoot-out, without any ext"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-afcon-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations",
+        "revisionId": 1388610990,
+        "excerpt": "Knockout stage [ edit | edit source ] Main article: 2019 Africa Cup of Nations knockout stage In the knockout stage, extra time and a penalty shoot-out were used to decide the winner if necessary, except for the third place match, where a direct penalty shoot-out, without any ext"
+      }
+    }
+  }
+}

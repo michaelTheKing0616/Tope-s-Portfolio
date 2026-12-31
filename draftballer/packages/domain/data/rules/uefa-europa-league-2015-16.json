@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-europa-league",
+  "edition": "2015–16",
+  "citedFields": {
+    "teams": {
+      "value": 48,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2015-16-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
+        "revisionId": 1388611289,
+        "excerpt": "Competition proper: 48"
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2015-16-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
+        "revisionId": 1388611289,
+        "excerpt": "[ 2 ] Sevilla initially started the 2015–16 European club season in the Champions League as the Europa League title holders, but qualified for the Europa League by finishing third in the Champions League group stage , and successfully defended their title."
+      }
+    }
+  }
+}

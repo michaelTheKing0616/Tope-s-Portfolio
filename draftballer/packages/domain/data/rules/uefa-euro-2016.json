@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-euro",
+  "edition": "2016",
+  "citedFields": {
+    "teams": {
+      "value": 24,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "24"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "[ 60 ] Group winners, runners-up, and the best four third-placed teams advanced to the Round of 16 ."
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "Portugal won the tournament for the first time, following a 1–0 victory after extra time over the host team, France , in the final played at the Stade de France ."
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "In that case, their ranking was determined by a penalty shoot-out ."
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "rules-euro-2016",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016",
+        "revisionId": 1390898256,
+        "excerpt": "[ 6 ] Under the new format, the finalists contested a group stage consisting of six groups of four teams, followed by a knockout stage including three rounds and the final."
+      }
+    }
+  }
+}

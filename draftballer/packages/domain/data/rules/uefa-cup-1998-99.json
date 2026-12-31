@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-cup",
+  "edition": "1998–99",
+  "citedFields": {
+    "teams": {
+      "value": 104,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-1998-99-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
+        "revisionId": 1390426074,
+        "excerpt": "104"
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-1998-99-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
+        "revisionId": 1390426074,
+        "excerpt": "The new format was last played in the 2003–04 season and was later replaced by a Group Stage format in 2004–05."
+      }
+    }
+  }
+}

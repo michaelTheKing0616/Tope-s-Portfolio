@@ -41,7 +41,7 @@ import {
   setHistoricalRatingsIndex,
 } from "@sportverse/rating-engine";
 import { getAwards, getIconicMoments, getFameIndex } from "@sportverse/sports-db";
-import { initPartnershipPairs, setLegendRatings } from "@sportverse/draftballer-core";
+import { initPartnershipPairs, setExpertRatings, setLegendRatings } from "@sportverse/draftballer-core";
 import { setSimPartnershipPairs } from "@sportverse/match-sim";
 
 const app = document.getElementById("app")!;
@@ -204,6 +204,12 @@ async function render() {
         if (legendRes.ok) setLegendRatings(await legendRes.json());
       } catch {
         /* optional */
+      }
+      try {
+        const expertRes = await fetch(`${base}data/m1b-expert-ratings.json`);
+        if (expertRes.ok) setExpertRatings(await expertRes.json());
+      } catch {
+        /* optional until the expert card index is published */
       }
       try {
         const eaRes = await fetch(`${base}data/ea-fc26-index.json`);

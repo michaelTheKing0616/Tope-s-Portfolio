@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "eng-premier-league",
+  "edition": "2023-24",
+  "format": "double_round_robin",
+  "teams": 20,
+  "matchdays": 38,
+  "points": { "win": 3, "draw": 1, "loss": 0 },
+  "tieBreakers": ["points", "goal_difference", "goals_for"],
+  "substitutions": 5,
+  "extraTimeInLeague": false,
+  "var": true
+}

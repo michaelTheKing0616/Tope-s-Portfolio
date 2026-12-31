@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "id": "esp-la-liga",
+  "edition": "2014–15",
+  "citedFields": {
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "rules-la-liga",
+          "pageUrl": "https://en.wikipedia.org/wiki/La_Liga",
+          "revisionId": 1394055641,
+          "excerpt": "Teams receive three points for a win, one point for a draw, and no points for a loss."
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "rules-la-liga",
+          "pageUrl": "https://en.wikipedia.org/wiki/La_Liga",
+          "revisionId": 1394055641,
+          "excerpt": "Teams receive three points for a win, one point for a draw, and no points for a loss."
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "rules-la-liga",
+          "pageUrl": "https://en.wikipedia.org/wiki/La_Liga",
+          "revisionId": 1394055641,
+          "excerpt": "Teams receive three points for a win, one point for a draw, and no points for a loss."
+        }
+      }
+    }
+  }
+}

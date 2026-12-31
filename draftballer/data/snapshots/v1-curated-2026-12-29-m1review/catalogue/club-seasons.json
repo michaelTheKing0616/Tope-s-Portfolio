@@ -1,0 +1,139 @@
+[
+  {
+    "clubSeasonId": "ajax-1994-95",
+    "clubDisplayName": "Ajax",
+    "seasonLabel": "1994–95",
+    "leagueId": "nl-eredivisie",
+    "leagueDisplayName": "Eredivisie",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1994–95 AFC Ajax season",
+    "inInitialCuratedPool": true,
+    "squadCount": 24,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "bayern-munich-1999-00",
+    "clubDisplayName": "Bayern Munich",
+    "seasonLabel": "1999–2000",
+    "leagueId": "de-bundesliga",
+    "leagueDisplayName": "Bundesliga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1999–2000 FC Bayern Munich season",
+    "inInitialCuratedPool": true,
+    "squadCount": 28,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "chelsea-2006-07",
+    "clubDisplayName": "Chelsea",
+    "seasonLabel": "2006–07",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2006–07 Chelsea F.C. season",
+    "inInitialCuratedPool": true,
+    "squadCount": 37,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "fc-barcelona-2008-09",
+    "clubDisplayName": "FC Barcelona",
+    "seasonLabel": "2008–09",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2008–09 FC Barcelona season",
+    "inInitialCuratedPool": true,
+    "squadCount": 19,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "liverpool-1975-76",
+    "clubDisplayName": "Liverpool",
+    "seasonLabel": "1975–76",
+    "leagueId": "eng-first-division",
+    "leagueDisplayName": "English First Division",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1975–76 Liverpool F.C. season",
+    "inInitialCuratedPool": true,
+    "squadCount": 21,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "liverpool-2004-05",
+    "clubDisplayName": "Liverpool",
+    "seasonLabel": "2004–05",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2004–05 Liverpool F.C. season",
+    "inInitialCuratedPool": true,
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "manchester-united-1998-99",
+    "clubDisplayName": "Manchester United",
+    "seasonLabel": "1998–99",
+    "leagueId": "eng-premier-league",
+    "leagueDisplayName": "Premier League",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "1998–99 Manchester United F.C. season",
+    "inInitialCuratedPool": true,
+    "squadCount": 32,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "complete",
+      "results": "partial",
+      "lineup": "missing"
+    }
+  },
+  {
+    "clubSeasonId": "porto-2003-04",
+    "clubDisplayName": "Porto",
+    "seasonLabel": "2003–04",
+    "leagueId": "por-primeira-liga",
+    "leagueDisplayName": "Primeira Liga",
+    "divisionTier": 1,
+    "wikipediaSeasonTitle": "2003–04 FC Porto season",
+    "inInitialCuratedPool": true,
+    "squadCount": 30,
+    "completeness": {
+      "squad": "complete",
+      "playingTime": "missing",
+      "results": "partial",
+      "lineup": "missing"
+    },
+    "notes": "Squad listed on season page but playing-time stats did not reach 90% coverage."
+  }
+]

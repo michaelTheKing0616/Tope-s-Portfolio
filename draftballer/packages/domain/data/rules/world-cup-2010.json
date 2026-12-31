@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fifa-world-cup",
+  "edition": "2010",
+  "format": "group_stage_plus_knockout",
+  "teams": 32,
+  "groupSize": 4,
+  "points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+  },
+  "awayGoalsRule": false,
+  "extraTimeInKnockout": true,
+  "penalties": true,
+  "substitutions": 3,
+  "var": false
+}

@@ -1,0 +1,285 @@
+[
+  {
+    "leagueSeasonId": "esp-la-liga-2008-09",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "seasonLabel": "2008–09",
+    "wikipediaLeagueSeasonTitle": "2008–09 La Liga",
+    "competitionCountry": "spain",
+    "seasonStart": "2008-08-01",
+    "seasonEnd": "2009-05-31",
+    "clubCount": 20,
+    "matchCount": 380,
+    "expectedMatchCount": 380,
+    "matchCountOk": true,
+    "clubs": [
+      {
+        "clubSeasonId": "athletic-club-2008-09",
+        "clubDisplayName": "Athletic Club",
+        "schochasticsIdent": "Athletic Club (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "atletico-madrid-2008-09",
+        "clubDisplayName": "Atlético Madrid",
+        "schochasticsIdent": "Atlético Madrid (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "cd-numancia-2008-09",
+        "clubDisplayName": "CD Numancia",
+        "schochasticsIdent": "CD Numancia (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "deportivo-la-coruna-2008-09",
+        "clubDisplayName": "Deportivo La Coruna",
+        "schochasticsIdent": "Deportivo La Coruna (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "espanyol-2008-09",
+        "clubDisplayName": "Espanyol",
+        "schochasticsIdent": "Espanyol (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "fc-barcelona-2008-09",
+        "clubDisplayName": "FC Barcelona",
+        "schochasticsIdent": "FC Barcelona (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "getafe-2008-09",
+        "clubDisplayName": "Getafe",
+        "schochasticsIdent": "Getafe (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "malaga-cf-2008-09",
+        "clubDisplayName": "Malaga CF",
+        "schochasticsIdent": "Malaga CF (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "mallorca-2008-09",
+        "clubDisplayName": "Mallorca",
+        "schochasticsIdent": "Mallorca (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "osasuna-2008-09",
+        "clubDisplayName": "Osasuna",
+        "schochasticsIdent": "Osasuna (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "racing-santander-2008-09",
+        "clubDisplayName": "Racing Santander",
+        "schochasticsIdent": "Racing Santander (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "real-betis-2008-09",
+        "clubDisplayName": "Real Betis",
+        "schochasticsIdent": "Real Betis (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "real-madrid-2008-09",
+        "clubDisplayName": "Real Madrid",
+        "schochasticsIdent": "Real Madrid (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "real-valladolid-2008-09",
+        "clubDisplayName": "Real Valladolid",
+        "schochasticsIdent": "Real Valladolid (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "recreativo-huelva-2008-09",
+        "clubDisplayName": "Recreativo Huelva",
+        "schochasticsIdent": "Recreativo Huelva (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "sevilla-2008-09",
+        "clubDisplayName": "Sevilla",
+        "schochasticsIdent": "Sevilla (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "sporting-gijon-2008-09",
+        "clubDisplayName": "Sporting Gijon",
+        "schochasticsIdent": "Sporting Gijon (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "ud-almeria-2008-09",
+        "clubDisplayName": "Ud Almeria",
+        "schochasticsIdent": "Ud Almeria (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "valencia-2008-09",
+        "clubDisplayName": "Valencia",
+        "schochasticsIdent": "Valencia (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "villarreal-2008-09",
+        "clubDisplayName": "Villarreal",
+        "schochasticsIdent": "Villarreal (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      }
+    ]
+  },
+  {
+    "leagueSeasonId": "esp-la-liga-2010-11",
+    "leagueId": "esp-la-liga",
+    "leagueDisplayName": "La Liga",
+    "seasonLabel": "2010–11",
+    "wikipediaLeagueSeasonTitle": "2010–11 La Liga",
+    "competitionCountry": "spain",
+    "seasonStart": "2010-08-01",
+    "seasonEnd": "2011-05-31",
+    "clubCount": 20,
+    "matchCount": 380,
+    "expectedMatchCount": 380,
+    "matchCountOk": true,
+    "clubs": [
+      {
+        "clubSeasonId": "athletic-club-2010-11",
+        "clubDisplayName": "Athletic Club",
+        "schochasticsIdent": "Athletic Club (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "atletico-madrid-2010-11",
+        "clubDisplayName": "Atlético Madrid",
+        "schochasticsIdent": "Atlético Madrid (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "deportivo-la-coruna-2010-11",
+        "clubDisplayName": "Deportivo La Coruna",
+        "schochasticsIdent": "Deportivo La Coruna (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "espanyol-2010-11",
+        "clubDisplayName": "Espanyol",
+        "schochasticsIdent": "Espanyol (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "fc-barcelona-2010-11",
+        "clubDisplayName": "FC Barcelona",
+        "schochasticsIdent": "FC Barcelona (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "getafe-2010-11",
+        "clubDisplayName": "Getafe",
+        "schochasticsIdent": "Getafe (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "hercules-cf-2010-11",
+        "clubDisplayName": "Hercules CF",
+        "schochasticsIdent": "Hercules CF (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "levante-ud-2010-11",
+        "clubDisplayName": "Levante Ud",
+        "schochasticsIdent": "Levante Ud (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "malaga-cf-2010-11",
+        "clubDisplayName": "Malaga CF",
+        "schochasticsIdent": "Malaga CF (Spain)",
+        "error": "fetch failed"
+      },
+      {
+        "clubSeasonId": "mallorca-2010-11",
+        "clubDisplayName": "Mallorca",
+        "schochasticsIdent": "Mallorca (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "osasuna-2010-11",
+        "clubDisplayName": "Osasuna",
+        "schochasticsIdent": "Osasuna (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "racing-santander-2010-11",
+        "clubDisplayName": "Racing Santander",
+        "schochasticsIdent": "Racing Santander (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "real-madrid-2010-11",
+        "clubDisplayName": "Real Madrid",
+        "schochasticsIdent": "Real Madrid (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "real-sociedad-2010-11",
+        "clubDisplayName": "Real Sociedad",
+        "schochasticsIdent": "Real Sociedad (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "real-zaragoza-2010-11",
+        "clubDisplayName": "Real Zaragoza",
+        "schochasticsIdent": "Real Zaragoza (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "sevilla-2010-11",
+        "clubDisplayName": "Sevilla",
+        "schochasticsIdent": "Sevilla (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "sporting-gijon-2010-11",
+        "clubDisplayName": "Sporting Gijon",
+        "schochasticsIdent": "Sporting Gijon (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "ud-almeria-2010-11",
+        "clubDisplayName": "Ud Almeria",
+        "schochasticsIdent": "Ud Almeria (Spain)",
+        "wikiLanguage": "en",
+        "skipped": "existing-pin"
+      },
+      {
+        "clubSeasonId": "valencia-2010-11",
+        "clubDisplayName": "Valencia",
+        "schochasticsIdent": "Valencia (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      },
+      {
+        "clubSeasonId": "villarreal-2010-11",
+        "clubDisplayName": "Villarreal",
+        "schochasticsIdent": "Villarreal (Spain)",
+        "error": "NO_USABLE_WIKIPEDIA_PAGE"
+      }
+    ]
+  }
+]

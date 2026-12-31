@@ -1,0 +1,1700 @@
+{
+  "rows": [
+    {
+      "displayName": "Abdoulaye Doucouré",
+      "wikipediaPlayerTitle": "Abdoulaye Doucouré",
+      "positions": [
+        "MF"
+      ],
+      "age": 33,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Adalberto Peñaranda",
+      "wikipediaPlayerTitle": "Adalberto Peñaranda",
+      "positions": [
+        "FW"
+      ],
+      "age": 29,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Adlène Guedioura",
+      "wikipediaPlayerTitle": "Adlène Guedioura",
+      "shirtNumber": 17,
+      "positions": [
+        "MF"
+      ],
+      "age": 41,
+      "appearances": 40,
+      "substituteAppearances": 17,
+      "goals": 1,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 40,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 7,
+          "substituteAppearances": 2,
+          "goals": 1
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 40,
+          "substituteAppearances": 17,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Alessandro Diamanti",
+      "wikipediaPlayerTitle": "Alessandro Diamanti",
+      "shirtNumber": 32,
+      "positions": [
+        "MF"
+      ],
+      "age": 43,
+      "appearances": 6,
+      "substituteAppearances": 3,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 6,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 6,
+          "substituteAppearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Alex Jakubiak",
+      "wikipediaPlayerTitle": "Alex Jakubiak",
+      "shirtNumber": 36,
+      "positions": [
+        "FW"
+      ],
+      "age": 30,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Allan Nyom",
+      "wikipediaPlayerTitle": "Allan Nyom",
+      "shirtNumber": 2,
+      "positions": [
+        "DF"
+      ],
+      "age": 38,
+      "appearances": 39,
+      "substituteAppearances": 3,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 39,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 39,
+          "substituteAppearances": 3,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Almen Abdi",
+      "wikipediaPlayerTitle": "Almen Abdi",
+      "shirtNumber": 22,
+      "positions": [
+        "MF"
+      ],
+      "age": 40,
+      "appearances": 47,
+      "substituteAppearances": 9,
+      "goals": 2,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 47,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 7,
+          "substituteAppearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 47,
+          "substituteAppearances": 9,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ben Watson (footballer, born July 1985)",
+      "wikipediaPlayerTitle": "Ben Watson (footballer, born July 1985)",
+      "shirtNumber": 23,
+      "positions": [
+        "MF"
+      ],
+      "age": 41,
+      "appearances": 45,
+      "substituteAppearances": 4,
+      "goals": 2,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 45,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 45,
+          "substituteAppearances": 4,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Bernard Mensah (footballer, born December 1994)",
+      "wikipediaPlayerTitle": "Bernard Mensah (footballer, born December 1994)",
+      "shirtNumber": 26,
+      "positions": [
+        "FW"
+      ],
+      "age": 32,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Connor Smith (footballer, born 1993)",
+      "wikipediaPlayerTitle": "Connor Smith (footballer, born 1993)",
+      "shirtNumber": 28,
+      "positions": [
+        "MF"
+      ],
+      "age": 33,
+      "appearances": 1,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Costel Pantilimon",
+      "wikipediaPlayerTitle": "Costel Pantilimon",
+      "shirtNumber": 18,
+      "positions": [
+        "GK"
+      ],
+      "age": 39,
+      "appearances": 4,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 4,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Craig Cathcart",
+      "wikipediaPlayerTitle": "Craig Cathcart",
+      "shirtNumber": 15,
+      "positions": [
+        "DF"
+      ],
+      "age": 37,
+      "appearances": 41,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 41,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 41,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Daniel Pudil",
+      "wikipediaPlayerTitle": "Daniel Pudil",
+      "positions": [
+        "DF"
+      ],
+      "age": 41,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Diego Fabbrini",
+      "wikipediaPlayerTitle": "Diego Fabbrini",
+      "positions": [
+        "FW"
+      ],
+      "age": 36,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Essaïd Belkalem",
+      "wikipediaPlayerTitle": "Essaïd Belkalem",
+      "shirtNumber": 27,
+      "positions": [
+        "DF"
+      ],
+      "age": 37,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Étienne Capoue",
+      "wikipediaPlayerTitle": "Étienne Capoue",
+      "shirtNumber": 29,
+      "positions": [
+        "MF"
+      ],
+      "age": 38,
+      "appearances": 36,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 36,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 36,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Fernando Forestieri",
+      "wikipediaPlayerTitle": "Fernando Forestieri",
+      "positions": [
+        "FW"
+      ],
+      "age": 36,
+      "appearances": 1,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Gabriele Angella",
+      "wikipediaPlayerTitle": "Gabriele Angella",
+      "positions": [
+        "DF"
+      ],
+      "age": 37,
+      "appearances": 1,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "George Byers (footballer)",
+      "wikipediaPlayerTitle": "George Byers (footballer)",
+      "shirtNumber": 40,
+      "positions": [
+        "MF"
+      ],
+      "age": 30,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Giedrius Arlauskis",
+      "wikipediaPlayerTitle": "Giedrius Arlauskis",
+      "shirtNumber": 34,
+      "positions": [
+        "GK"
+      ],
+      "age": 39,
+      "appearances": 3,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 3,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Heurelho Gomes",
+      "wikipediaPlayerTitle": "Heurelho Gomes",
+      "shirtNumber": 1,
+      "positions": [
+        "GK"
+      ],
+      "age": 45,
+      "appearances": 39,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 39,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 39,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Ikechi Anya",
+      "wikipediaPlayerTitle": "Ikechi Anya",
+      "shirtNumber": 21,
+      "positions": [
+        "MF"
+      ],
+      "age": 38,
+      "appearances": 48,
+      "substituteAppearances": 15,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 48,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 9,
+          "substituteAppearances": 4,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 48,
+          "substituteAppearances": 15,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Joel Ekstrand",
+      "wikipediaPlayerTitle": "Joel Ekstrand",
+      "shirtNumber": 6,
+      "positions": [
+        "DF"
+      ],
+      "age": 37,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "José Holebas",
+      "wikipediaPlayerTitle": "José Holebas",
+      "shirtNumber": 25,
+      "positions": [
+        "DF"
+      ],
+      "age": 42,
+      "appearances": 13,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 13,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 13,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "José Manuel Jurado",
+      "wikipediaPlayerTitle": "José Manuel Jurado",
+      "shirtNumber": 7,
+      "positions": [
+        "MF"
+      ],
+      "age": 40,
+      "appearances": 31,
+      "substituteAppearances": 1,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 31,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 31,
+          "substituteAppearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Josh Doherty",
+      "wikipediaPlayerTitle": "Josh Doherty",
+      "shirtNumber": 35,
+      "positions": [
+        "DF"
+      ],
+      "age": 30,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Juan Carlos Paredes",
+      "wikipediaPlayerTitle": "Juan Carlos Paredes",
+      "shirtNumber": 14,
+      "positions": [
+        "DF"
+      ],
+      "age": 39,
+      "appearances": 31,
+      "substituteAppearances": 11,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 31,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 31,
+          "substituteAppearances": 11,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Juanfran (footballer, born 1988)",
+      "wikipediaPlayerTitle": "Juanfran (footballer, born 1988)",
+      "positions": [
+        "DF"
+      ],
+      "age": 38,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Lloyd Dyer",
+      "wikipediaPlayerTitle": "Lloyd Dyer",
+      "shirtNumber": 33,
+      "positions": [
+        "MF"
+      ],
+      "age": 44,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mario Suárez (footballer)",
+      "wikipediaPlayerTitle": "Mario Suárez (footballer)",
+      "shirtNumber": 4,
+      "positions": [
+        "MF"
+      ],
+      "age": 39,
+      "appearances": 25,
+      "substituteAppearances": 8,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 25,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 25,
+          "substituteAppearances": 8,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Matěj Vydra",
+      "wikipediaPlayerTitle": "Matěj Vydra",
+      "positions": [
+        "FW"
+      ],
+      "age": 34,
+      "appearances": 1,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 1,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 1,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Mathias Ranégie",
+      "wikipediaPlayerTitle": "Mathias Ranégie",
+      "positions": [
+        "FW"
+      ],
+      "age": 42,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Miguel Britos",
+      "wikipediaPlayerTitle": "Miguel Britos",
+      "shirtNumber": 3,
+      "positions": [
+        "DF"
+      ],
+      "age": 41,
+      "appearances": 27,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 27,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 2,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 27,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Miguel Layún",
+      "wikipediaPlayerTitle": "Miguel Layún",
+      "positions": [
+        "MF"
+      ],
+      "age": 38,
+      "appearances": 5,
+      "substituteAppearances": 1,
+      "goals": 1,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "substituteAppearances": 1,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nathan Aké",
+      "wikipediaPlayerTitle": "Nathan Aké",
+      "shirtNumber": 16,
+      "positions": [
+        "DF"
+      ],
+      "age": 31,
+      "appearances": 32,
+      "substituteAppearances": 4,
+      "goals": 1,
+      "leagueGoals": 1,
+      "allCompetitionAppearances": 32,
+      "allCompetitionGoals": 1,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 1
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 32,
+          "substituteAppearances": 4,
+          "goals": 1
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Nordin Amrabat",
+      "wikipediaPlayerTitle": "Nordin Amrabat",
+      "shirtNumber": 11,
+      "positions": [
+        "MF"
+      ],
+      "age": 39,
+      "appearances": 24,
+      "substituteAppearances": 9,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 24,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 4,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 24,
+          "substituteAppearances": 9,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Obbi Oularé",
+      "wikipediaPlayerTitle": "Obbi Oularé",
+      "shirtNumber": 10,
+      "positions": [
+        "FW"
+      ],
+      "age": 30,
+      "appearances": 5,
+      "substituteAppearances": 2,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 5,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 5,
+          "substituteAppearances": 2,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Odion Ighalo",
+      "wikipediaPlayerTitle": "Odion Ighalo",
+      "shirtNumber": 24,
+      "positions": [
+        "FW"
+      ],
+      "age": 37,
+      "appearances": 46,
+      "substituteAppearances": 4,
+      "goals": 17,
+      "leagueGoals": 15,
+      "allCompetitionAppearances": 46,
+      "allCompetitionGoals": 17,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 15
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 8,
+          "substituteAppearances": 3,
+          "goals": 2
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 46,
+          "substituteAppearances": 4,
+          "goals": 17
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Rene Gilmartin",
+      "wikipediaPlayerTitle": "Rene Gilmartin",
+      "shirtNumber": 13,
+      "positions": [
+        "GK"
+      ],
+      "age": 27,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Sebastian Prödl",
+      "wikipediaPlayerTitle": "Sebastian Prödl",
+      "shirtNumber": 5,
+      "positions": [
+        "DF"
+      ],
+      "age": 39,
+      "appearances": 26,
+      "substituteAppearances": 2,
+      "goals": 2,
+      "leagueGoals": 2,
+      "allCompetitionAppearances": 26,
+      "allCompetitionGoals": 2,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 2
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 3,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 26,
+          "substituteAppearances": 2,
+          "goals": 2
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Steven Berghuis",
+      "wikipediaPlayerTitle": "Steven Berghuis",
+      "shirtNumber": 20,
+      "positions": [
+        "MF"
+      ],
+      "age": 35,
+      "appearances": 21,
+      "substituteAppearances": 10,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 21,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 2,
+          "substituteAppearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 21,
+          "substituteAppearances": 10,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Tommie Hoban",
+      "wikipediaPlayerTitle": "Tommie Hoban",
+      "shirtNumber": 31,
+      "positions": [
+        "DF"
+      ],
+      "age": 32,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Troy Deeney",
+      "wikipediaPlayerTitle": "Troy Deeney",
+      "shirtNumber": 9,
+      "positions": [
+        "FW"
+      ],
+      "age": 38,
+      "appearances": 45,
+      "substituteAppearances": 2,
+      "goals": 17,
+      "leagueGoals": 13,
+      "allCompetitionAppearances": 45,
+      "allCompetitionGoals": 17,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 13
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 5,
+          "goals": 2
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 45,
+          "substituteAppearances": 2,
+          "goals": 17
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Uche Ikpeazu",
+      "wikipediaPlayerTitle": "Uche Ikpeazu",
+      "positions": [
+        "FW"
+      ],
+      "age": 31,
+      "appearances": 0,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 0,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 0,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Valon Behrami",
+      "wikipediaPlayerTitle": "Valon Behrami",
+      "shirtNumber": 8,
+      "positions": [
+        "MF"
+      ],
+      "age": 41,
+      "appearances": 29,
+      "substituteAppearances": 7,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 29,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 1,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 29,
+          "substituteAppearances": 7,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    },
+    {
+      "displayName": "Víctor Ibarbo",
+      "wikipediaPlayerTitle": "Víctor Ibarbo",
+      "shirtNumber": 19,
+      "positions": [
+        "FW"
+      ],
+      "age": 36,
+      "appearances": 8,
+      "substituteAppearances": 4,
+      "goals": 0,
+      "leagueGoals": 0,
+      "allCompetitionAppearances": 8,
+      "allCompetitionGoals": 0,
+      "competitionStats": [
+        {
+          "competition": "premier league",
+          "goals": 0
+        },
+        {
+          "competition": "fa cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "league cup",
+          "appearances": 0,
+          "goals": 0
+        },
+        {
+          "competition": "Total",
+          "appearances": 8,
+          "substituteAppearances": 4,
+          "goals": 0
+        }
+      ],
+      "statsIncomplete": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "id": "uefa-cup",
+  "edition": "2008–09",
+  "citedFields": {
+    "teams": {
+      "value": 80,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
+        "revisionId": 1388592014,
+        "excerpt": "80 (competition proper)157 (qualifying)"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "uel-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
+        "revisionId": 1388592014,
+        "excerpt": "Ukraine's Shakhtar Donetsk defeated Werder Bremen 2–1 after extra time to win their first European title."
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "tournamentId": "world-cup-1998",
+    "displayName": "1998 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "world-cup-2010",
+    "displayName": "2010 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "world-cup-2014",
+    "displayName": "2014 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "euro-2008",
+    "displayName": "UEFA Euro 2008",
+    "teamCount": 16
+  },
+  {
+    "tournamentId": "copa-america-2015",
+    "displayName": "2015 Copa América",
+    "teamCount": 12
+  },
+  {
+    "tournamentId": "afcon-2019",
+    "displayName": "2019 Africa Cup of Nations",
+    "teamCount": 24
+  },
+  {
+    "tournamentId": "euro-2004",
+    "displayName": "UEFA Euro 2004",
+    "teamCount": 16
+  },
+  {
+    "tournamentId": "euro-2016",
+    "displayName": "UEFA Euro 2016",
+    "teamCount": 24
+  },
+  {
+    "tournamentId": "world-cup-2022",
+    "displayName": "2022 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "world-cup-2018",
+    "displayName": "2018 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "copa-america-2019",
+    "displayName": "2019 Copa América",
+    "teamCount": 12
+  },
+  {
+    "tournamentId": "afcon-2023",
+    "displayName": "2023 Africa Cup of Nations",
+    "teamCount": 24
+  },
+  {
+    "tournamentId": "gold-cup-2019",
+    "displayName": "2019 CONCACAF Gold Cup",
+    "teamCount": 16
+  },
+  {
+    "tournamentId": "world-cup-1990",
+    "displayName": "1990 FIFA World Cup",
+    "teamCount": 24
+  },
+  {
+    "tournamentId": "euro-1992",
+    "displayName": "UEFA Euro 1992",
+    "teamCount": 8
+  }
+]
