@@ -11,7 +11,10 @@ import {
   ensureChampionsLeagueRepo,
   loadChampionsLeagueEdition,
 } from "../packages/pipeline/src/sources/openfootball-champions-league.js";
-import { extractUclSeasonFixturesFromWikipedia } from "../packages/pipeline/src/sources/recognition-wikipedia.js";
+import {
+  extractUclSeasonFixturesFromWikipedia,
+  isPlausibleEuropeanClubIdent,
+} from "../packages/pipeline/src/sources/recognition-wikipedia.js";
 
 const root = draftballerRoot();
 const cfg = loadM1Coverage2Config(root);
@@ -20,6 +23,7 @@ if (!cfg) throw new Error("m1-coverage-2.json missing");
 const lock = loadSourcesLock(root);
 const cache = path.join(root, "data/cache/raw");
 const all: Array<Record<string, unknown>> = [];
+const openfootballEditionIds = new Set<string>();
 
 const ofCfg = (
   cfg as {
@@ -48,6 +52,7 @@ if (ofCfg?.length) {
       row.seasonLabel,
     );
     all.push(...fixtures);
+    if (fixtures.length >= 60) openfootballEditionIds.add(row.competitionEditionId);
     console.log("openfootball", row.folder, fixtures.length);
   }
 }
@@ -61,6 +66,10 @@ for (const row of (
     }>;
   }
 ).uefaChampionsLeagueWikipediaPages ?? []) {
+  if (openfootballEditionIds.has(row.competitionEditionId)) {
+    console.log("wikipedia-skip-openfootball", row.pinId);
+    continue;
+  }
   const pin = readPinnedWikipediaParse(row.pinId);
   if (!pin) {
     console.warn("missing pin", row.pinId);
@@ -72,7 +81,11 @@ for (const row of (
     pinId: row.pinId,
     pageUrl: pin.meta.pageUrl,
     revisionId: pin.meta.revisionId,
-  });
+  }).filter(
+    (f) =>
+      isPlausibleEuropeanClubIdent(f.homeClubIdent) &&
+      isPlausibleEuropeanClubIdent(f.awayClubIdent),
+  );
   all.push(...fixtures);
   console.log("wikipedia", row.pinId, fixtures.length);
 }
@@ -97,7 +110,11 @@ for (const row of (
     pinId: row.pinId,
     pageUrl: pin.meta.pageUrl,
     revisionId: pin.meta.revisionId,
-  });
+  }).filter(
+    (f) =>
+      isPlausibleEuropeanClubIdent(f.homeClubIdent) &&
+      isPlausibleEuropeanClubIdent(f.awayClubIdent),
+  );
   all.push(...fixtures);
   console.log("wikipedia-uel", row.pinId, fixtures.length);
 }

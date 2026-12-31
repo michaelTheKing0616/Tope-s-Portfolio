@@ -22,9 +22,26 @@ const uclFixtures = JSON.parse(
   fs.readFileSync(path.join(ROOT, "data/fixtures/european-club/m1-scope.json"), "utf8"),
 ).fixtures;
 
+function plausibleClubIdent(name) {
+  const t = String(name ?? "").replace(/\s+/g, " ").trim();
+  if (t.length < 2 || t.length > 80) return false;
+  if (!/[a-zA-Z]/.test(t)) return false;
+  if (/^UTC[+-]?\d*$/i.test(t) || /^[+-]?\d+$/.test(t)) return false;
+  if (/matchday\s+\d|quarter[- ]final|semi[- ]final|knockout[- ]stage|group[- ]stage|qualifying\s+round|non[- ]champions|\(\d+\s*teams?\)/i.test(t)) {
+    return false;
+  }
+  if (/^\d{1,2}[–-]\d{1,2}\s+\w+\s+\d{4}$/i.test(t)) return false;
+  return true;
+}
+
 function gpgForUclEdition(editionId) {
   const matches = uclFixtures.filter(
-    (f) => f.competitionEditionId === editionId && f.homeGoals != null && f.awayGoals != null,
+    (f) =>
+      f.competitionEditionId === editionId &&
+      f.homeGoals != null &&
+      f.awayGoals != null &&
+      plausibleClubIdent(f.homeClubIdent) &&
+      plausibleClubIdent(f.awayClubIdent),
   );
   if (!matches.length) return 2.85;
   let g = 0;
@@ -155,6 +172,19 @@ const leagueMeta = {
 };
 
 const rulesDir = path.join(ROOT, "packages/domain/data/rules");
+
+function writeRulesUnlessCited(rulesFile, rules) {
+  const p = path.join(rulesDir, rulesFile);
+  if (fs.existsSync(p)) {
+    try {
+      const existing = JSON.parse(fs.readFileSync(p, "utf8"));
+      if (existing?.schemaVersion === 2) return;
+    } catch {
+      /* fall through */
+    }
+  }
+  fs.writeFileSync(p, `${JSON.stringify(rules, null, 2)}\n`);
+}
 const editions = JSON.parse(
   fs.readFileSync(path.join(ROOT, "packages/domain/data/competition-editions.json"), "utf8"),
 );
@@ -183,7 +213,7 @@ for (const [id, meta] of Object.entries(leagueMeta)) {
     awayGoals: false,
   });
   if (wiki.sourceNote) rules.sourceNote = wiki.sourceNote;
-  fs.writeFileSync(path.join(rulesDir, rulesFile), `${JSON.stringify(rules, null, 2)}\n`);
+  writeRulesUnlessCited(rulesFile, rules);
   newEditions.push({
     id,
     competitionKey: meta.key,
@@ -219,13 +249,9 @@ for (const [id, meta] of Object.entries(leagueMeta)) {
   const uefaId = m1c2.uefaClubEditionByLeagueSeason[id];
   if (uefaId) {
     const uefaRulesFile = `${uefaId}.json`;
-    fs.writeFileSync(
-      path.join(rulesDir, uefaRulesFile),
-      `${JSON.stringify(
-        uefaRulesTemplate(meta.season, { awayGoals: endYear < 2021, varEnabled: endYear >= 2018 }),
-        null,
-        2,
-      )}\n`,
+    writeRulesUnlessCited(
+      uefaRulesFile,
+      uefaRulesTemplate(meta.season, { awayGoals: endYear < 2021, varEnabled: endYear >= 2018 }),
     );
     newEditions.push({
       id: uefaId,
@@ -250,14 +276,10 @@ for (const [id, meta] of Object.entries(leagueMeta)) {
   if (uelId) {
     const uelRulesFile = `${uelId}.json`;
     const endYearUel = endYear;
-    fs.writeFileSync(
-      path.join(rulesDir, uelRulesFile),
-      `${JSON.stringify(
-        { ...uefaRulesTemplate(meta.season, { awayGoals: endYearUel < 2021, varEnabled: endYearUel >= 2018 }), id: uelId.startsWith("uefa-cup") ? "uefa-cup" : "uefa-europa-league" },
-        null,
-        2,
-      )}\n`,
-    );
+    writeRulesUnlessCited(uelRulesFile, {
+      ...uefaRulesTemplate(meta.season, { awayGoals: endYearUel < 2021, varEnabled: endYearUel >= 2018 }),
+      id: uelId.startsWith("uefa-cup") ? "uefa-cup" : "uefa-europa-league",
+    });
     newEditions.push({
       id: uelId,
       competitionKey: uelId.startsWith("uefa-cup") ? "uefa-cup" : "uefa-europa-league",
@@ -311,7 +333,8 @@ for (const t of intlTournaments) {
     rules.id = t.key;
     rulesFile = `${t.key}-${t.year}.json`;
   }
-  fs.writeFileSync(path.join(rulesDir, rulesFile), `${JSON.stringify(rules, null, 2)}\n`);
+  rulesFile = `${t.id}.json`;
+  writeRulesUnlessCited(rulesFile, rules);
   newEditions.push({
     id: t.id,
     competitionKey: t.key,

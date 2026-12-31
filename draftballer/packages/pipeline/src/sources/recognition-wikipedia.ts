@@ -307,7 +307,10 @@ export type ParsedCupFinalWinner = {
   winnerWikipediaTitle?: string;
 };
 
-/** Reject timezone tokens and other non-club labels in fixture/cup parsers. */
+const NON_CLUB_FIXTURE_LABEL =
+  /^(?:matchday\s+\d+|qualifying\s+round|qualifying$)|^(?:first|second|third|fourth)\s+qualifying\s+round|knockout[- ]stage|group[- ]stage|quarter[- ]finals?|semi[- ]finals?|round\s+of\s+\d+|play[- ]off|uefa\s+cup$|non[- ]champions|champions\s+from\s+associations|runners[- ]up\s+from\s+associations|winners\s+from\s+the|\(\d+\s*teams?\)|^\d{1,2}[–-]\d{1,2}\s+(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{4}$/i;
+
+/** Reject timezone tokens, round labels, dates, and other non-club labels in fixture/cup parsers. */
 export function isPlausibleEuropeanClubIdent(name: string): boolean {
   const t = name.replace(/\s+/g, " ").trim();
   if (t.length < 2 || t.length > 80) return false;
@@ -316,6 +319,10 @@ export function isPlausibleEuropeanClubIdent(name: string): boolean {
   if (/^[+-]?\d+$/.test(t)) return false;
   if (/^(BST|CET|CEST|EET|EEST|MSK|WET|GMT)$/i.test(t)) return false;
   if (/summer time|standard time$/i.test(t)) return false;
+  if (NON_CLUB_FIXTURE_LABEL.test(t)) return false;
+  if (/\bassociations?\s+\d/i.test(t) && /\b(?:champions?|runners[- ]up|third[- ]placed?)\b/i.test(t)) {
+    return false;
+  }
   return true;
 }
 

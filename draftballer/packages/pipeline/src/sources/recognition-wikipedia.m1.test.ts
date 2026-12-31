@@ -9,6 +9,7 @@ import {
   extractLaLigaLfpTeamOfSeason,
   extractPfaPremierLeagueTeamOfSeason,
   extractSerieATeamOfSeasonFromLeaguePage,
+  isPlausibleEuropeanClubIdent,
 } from "./recognition-wikipedia.js";
 
 const root = draftballerRoot();
@@ -20,6 +21,23 @@ function readPin(pinId: string) {
 
 describe("M1 recognition parsers (pinned Wikipedia)", () => {
   const cfg = loadM1Coverage2Config(root);
+
+  it("isPlausibleEuropeanClubIdent rejects round labels, dates, and time zones", () => {
+    for (const label of [
+      "UTC+2",
+      "+2",
+      "Matchday 6",
+      "Quarter-finals",
+      "9–10 December 2014",
+      "knockout-stage",
+      "Non-champions(10 teams)",
+      "Second qualifying round(32 teams)",
+    ]) {
+      expect(isPlausibleEuropeanClubIdent(label), label).toBe(false);
+    }
+    expect(isPlausibleEuropeanClubIdent("Manchester United")).toBe(true);
+    expect(isPlausibleEuropeanClubIdent("FC Barcelona")).toBe(true);
+  });
 
   it("team of the season: 11 players per published XI", () => {
     const awards = cfg?.awardWikipediaPages?.filter((a) => a.awardKind === "team-of-season") ?? [];
