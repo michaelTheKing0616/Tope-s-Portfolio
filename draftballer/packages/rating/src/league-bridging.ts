@@ -20,10 +20,11 @@ export function baselineShift(lsi: number): number {
   return clamp(LSI_SHIFT_SLOPE * (lsi - 1), LSI_SHIFT_MIN, LSI_SHIFT_MAX);
 }
 
-/** Bridge league-local z to global scale (§3.3 differential bridging). */
+/** Bridge league-local z to global scale (§3.3 differential bridging). Baseline shift applies on OVR, not on z. */
 export function bridgeLeagueZ(leagueZ: number, lsi: number, sensitivity = 1): number {
   const scale = scalingFactor(lsi);
-  return (leagueZ * scale + baselineShift(lsi)) * sensitivity;
+  const effectiveScale = 1 + sensitivity * (scale - 1);
+  return leagueZ * effectiveScale;
 }
 
 export function withinLeagueZToOvr(z: number): number {
@@ -36,7 +37,11 @@ export function applyLeagueAdjustmentToOvr(
   lsi: number,
 ): { adjustedOvr: number; leagueAdjustmentPoints: number } {
   const bridgedZ = bridgeLeagueZ(leagueZ, lsi);
-  const globalOvr = withinLeagueZToOvr(bridgedZ);
+  const globalOvr = clamp(
+    Math.round(withinLeagueZToOvr(bridgedZ) + baselineShift(lsi)),
+    1,
+    99,
+  );
   const leagueAdjustmentPoints = globalOvr - withinLeagueOvr;
   return { adjustedOvr: globalOvr, leagueAdjustmentPoints };
 }

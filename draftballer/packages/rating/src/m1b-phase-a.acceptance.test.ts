@@ -31,6 +31,7 @@ describe("M1B Phase A acceptance", () => {
     const within = withinLeagueZToOvr(leagueZ);
     const strong = applyLeagueAdjustmentToOvr(within, leagueZ, 1.15).adjustedOvr;
     const weak = applyLeagueAdjustmentToOvr(within, leagueZ, 0.7).adjustedOvr;
+    // Same as sportverse worked-example shape (tanh + bounded baseline shift)
     expect(strong - weak).toBeGreaterThan(0);
     expect(strong - weak).toBeLessThan(8);
   });

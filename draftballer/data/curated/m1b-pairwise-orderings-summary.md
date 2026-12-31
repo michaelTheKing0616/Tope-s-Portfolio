@@ -10,7 +10,7 @@
 
 | Split | Matched | Total | % |
 |-------|---------|-------|---|
-| Tuning | 279 | 420 | 66.4% |
-| Held-out | 344 | 480 | 71.7% |
+| Tuning | 230 | 420 | 54.8% |
+| Held-out | 281 | 480 | 58.5% |
 
 Anchors: Oblak, Sterling, Miranda seasons included via `enrichReviewSetWithAnchors`.
