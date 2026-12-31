@@ -669,20 +669,22 @@ export async function runPipeline(options?: {
   for (const t of curated.internationalTournaments) {
     const players = loadWorldCupSquads(wcRepo, t.openfootballEdition, t.nationCodes);
     void worldCupResultsCoverage(wcRepo, t.openfootballEdition);
-  const final = loadWorldCupFinalResult(wcRepo, t.openfootballEdition);
-  if (final.winnerCode || final.runnerUpCode || final.rawFinalLine) {
-    internationalTournamentResults.push({
-      tournamentId: t.tournamentId,
-      winnerNationCode: final.winnerCode,
-      runnerUpNationCode: final.runnerUpCode,
-      notes: final.rawFinalLine,
-      source: {
-        sourceType: "openfootball",
-        sourceId: `openfootball:worldcup:${t.openfootballEdition}:cup.txt`,
-        licence: "CC0",
-      },
-    });
-  }
+    if (m1Coverage2) {
+      const final = loadWorldCupFinalResult(wcRepo, t.openfootballEdition);
+      if (final.winnerCode || final.runnerUpCode || final.rawFinalLine) {
+        internationalTournamentResults.push({
+          tournamentId: t.tournamentId,
+          winnerNationCode: final.winnerCode,
+          runnerUpNationCode: final.runnerUpCode,
+          notes: final.rawFinalLine,
+          source: {
+            sourceType: "openfootball",
+            sourceId: `openfootball:worldcup:${t.openfootballEdition}:cup.txt`,
+            licence: "CC0",
+          },
+        });
+      }
+    }
     const namesPerNation = new Map<string, Map<string, number>>();
     for (const p of players) {
       const bucket = namesPerNation.get(p.nationCode) ?? new Map<string, number>();
@@ -1201,7 +1203,7 @@ export async function runPipeline(options?: {
     writeJson(path.join(outDir, "catalogue/league-seasons.json"), leagueSeasonCatalogue);
   }
   writeJson(path.join(outDir, "international/squads.json"), internationalSquads);
-  if (internationalTournamentResults.length) {
+  if (m1Coverage2 && internationalTournamentResults.length) {
     internationalTournamentResults.sort((a, b) => a.tournamentId.localeCompare(b.tournamentId));
     writeJson(
       path.join(outDir, "international/tournament-results.json"),
