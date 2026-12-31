@@ -17,3 +17,7 @@ execSync("npx tsx scripts/validate-authored-pairwise-reasons.mjs", {
   cwd: root,
   stdio: "inherit",
 });
+execSync("node scripts/validate-m1b-expert-ratings.mjs", {
+  cwd: root,
+  stdio: "inherit",
+});

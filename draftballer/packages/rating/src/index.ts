@@ -21,3 +21,4 @@ export {
   enrichReviewSetWithAnchors,
 } from "./pairwise-orderings.js";
 export * from "./build-from-snapshot.js";
+export * from "./expert-ratings.js";
