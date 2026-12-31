@@ -6,7 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   DEFAULT_SNAPSHOT_ID,
-  compareRebuiltToGit,
+  compareRebuiltToGitAndWorkingTree,
   gitCommittedSnapshotJsonPaths,
 } from "./lib/snapshot-drift-core.mjs";
 
@@ -35,9 +35,10 @@ if (build.status !== 0) {
 
 const rebuiltSnapshotDir = path.join(rebuiltParent, SNAPSHOT_ID);
 const committedPaths = gitCommittedSnapshotJsonPaths(repoRoot, draftballerRel, SNAPSHOT_ID, "HEAD");
-const result = compareRebuiltToGit({
+const result = compareRebuiltToGitAndWorkingTree({
   repoRoot,
   draftballerRel,
+  draftballerRoot,
   snapshotId: SNAPSHOT_ID,
   rebuiltSnapshotDir,
   ref: "HEAD",

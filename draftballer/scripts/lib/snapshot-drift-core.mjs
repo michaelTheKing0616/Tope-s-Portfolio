@@ -62,13 +62,54 @@ export function readGitJson(repoRoot, draftballerRel, snapshotId, relInSnapshot,
   return JSON.parse(text);
 }
 
+export function committedSnapshotDir(draftballerRoot, snapshotId) {
+  return path.join(draftballerRoot, "data/snapshots", snapshotId);
+}
+
+export function readWorkingTreeJson(draftballerRoot, snapshotId, relInSnapshot) {
+  const full = path.join(committedSnapshotDir(draftballerRoot, snapshotId), relInSnapshot);
+  return JSON.parse(fs.readFileSync(full, "utf8"));
+}
+
+function compareRebuiltToBaseline({
+  baselineRelPaths,
+  readBaselineJson,
+  rebuiltSnapshotDir,
+  labelPrefix = "",
+}) {
+  const errors = [];
+  const rebuiltRel = listJsonFiles(rebuiltSnapshotDir);
+  const baselineSet = new Set(baselineRelPaths);
+  const rebuiltSet = new Set(rebuiltRel);
+
+  for (const rel of baselineRelPaths) {
+    if (!rebuiltSet.has(rel)) errors.push(`${labelPrefix}missing rebuilt file ${rel}`);
+  }
+  for (const rel of rebuiltRel) {
+    if (!baselineSet.has(rel)) errors.push(`${labelPrefix}extra rebuilt file ${rel}`);
+  }
+  for (const rel of baselineRelPaths) {
+    if (!rebuiltSet.has(rel)) continue;
+    const normA = normalizeJsonFile(rel, readBaselineJson(rel));
+    const normB = normalizeJsonFile(
+      rel,
+      JSON.parse(fs.readFileSync(path.join(rebuiltSnapshotDir, rel), "utf8")),
+    );
+    if (stableStringify(normA) !== stableStringify(normB)) {
+      errors.push(`${labelPrefix}content mismatch ${rel}`);
+    }
+  }
+  return errors;
+}
+
 /**
- * Compare rebuilt snapshot dir (paths relative to snapshot root) to git at ref.
+ * Compare rebuilt snapshot to git HEAD and to on-disk working tree (catches uncommitted edits).
  * @returns {{ ok: boolean, errors: string[] }}
  */
-export function compareRebuiltToGit({
+export function compareRebuiltToGitAndWorkingTree({
   repoRoot,
   draftballerRel,
+  draftballerRoot,
   snapshotId,
   rebuiltSnapshotDir,
   ref = "HEAD",
@@ -84,29 +125,34 @@ export function compareRebuiltToGit({
     return { ok: false, errors: [`no committed JSON under data/snapshots/${snapshotId}`] };
   }
 
-  const rebuiltRel = listJsonFiles(rebuiltSnapshotDir);
-  const committedSet = new Set(committedRelPaths);
-  const rebuiltSet = new Set(rebuiltRel);
+  errors.push(
+    ...compareRebuiltToBaseline({
+      baselineRelPaths: committedRelPaths,
+      readBaselineJson: (rel) => readGitJson(repoRoot, draftballerRel, snapshotId, rel, ref),
+      rebuiltSnapshotDir,
+    }),
+  );
 
-  for (const rel of committedRelPaths) {
-    if (!rebuiltSet.has(rel)) {
-      errors.push(`missing rebuilt file ${rel}`);
-    }
-  }
-  for (const rel of rebuiltRel) {
-    if (!committedSet.has(rel)) {
-      errors.push(`extra rebuilt file ${rel}`);
-    }
-  }
-
-  for (const rel of committedRelPaths) {
-    if (!rebuiltSet.has(rel)) continue;
-    const normA = normalizeJsonFile(rel, readGitJson(repoRoot, draftballerRel, snapshotId, rel, ref));
-    const normB = normalizeJsonFile(rel, JSON.parse(fs.readFileSync(path.join(rebuiltSnapshotDir, rel), "utf8")));
-    if (stableStringify(normA) !== stableStringify(normB)) {
-      errors.push(`content mismatch ${rel}`);
-    }
+  const workDir = committedSnapshotDir(draftballerRoot, snapshotId);
+  if (fs.existsSync(workDir)) {
+    const workingRelPaths = listJsonFiles(workDir);
+    errors.push(
+      ...compareRebuiltToBaseline({
+        baselineRelPaths: workingRelPaths,
+        readBaselineJson: (rel) => readWorkingTreeJson(draftballerRoot, snapshotId, rel),
+        rebuiltSnapshotDir,
+        labelPrefix: "working-tree ",
+      }),
+    );
   }
 
   return { ok: errors.length === 0, errors };
+}
+
+/** @deprecated use compareRebuiltToGitAndWorkingTree */
+export function compareRebuiltToGit(params) {
+  return compareRebuiltToGitAndWorkingTree({
+    ...params,
+    draftballerRoot: path.join(params.repoRoot, params.draftballerRel),
+  });
 }

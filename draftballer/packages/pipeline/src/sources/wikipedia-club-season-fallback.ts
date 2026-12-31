@@ -136,6 +136,8 @@ async function searchLangForSeasonWithLocalizedClub(
 export type ClubSeasonFallbackOptions = {
   /** Languages to skip (e.g. after EN roster-only failed the 90% gate). */
   skipLanguages?: WikiFallbackLang[];
+  /** When true, skip exhaustive EN search after configured EN title fails (existing unusable EN pin). */
+  skipEnSearch?: boolean;
 };
 
 /** EN first, then home-league language, then remaining CC BY-SA Wikipedias. */
@@ -158,7 +160,7 @@ export async function resolveClubSeasonPageWithFallback(
     if (en) return { ...en, resolvedVia: "en_config" };
   }
 
-  if (!skip.has("en")) {
+  if (!skip.has("en") && !options?.skipEnSearch) {
     const enSearch = await searchLangForSeason("en", input);
     if (enSearch) return enSearch;
   }

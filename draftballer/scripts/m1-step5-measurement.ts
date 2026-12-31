@@ -19,7 +19,7 @@ import {
 } from "../packages/pipeline/src/sources/wikipedia.js";
 import type { WikiFallbackLang } from "../packages/pipeline/src/sources/wikipedia-locale.js";
 
-const STEP5_LEAGUES = [
+const STEP5_ALL_LEAGUES = [
   "esp-la-liga-2008-09",
   "esp-la-liga-2010-11",
   "esp-la-liga-2011-12",
@@ -31,6 +31,8 @@ const STEP5_LEAGUES = [
   "fra-ligue-1-2015-16",
   "eng-first-division-1987-88",
 ] as const;
+
+const DEFERRED_LABEL = "not measured (deferred)";
 
 type Step5SurveySeason = {
   leagueSeasonId: string;
@@ -68,14 +70,14 @@ pts={}
 gf={}
 ga={}
 for _,r in sub.iterrows():
-  for side,ident,gf_,ga_,res in [("h",r.home_ident,r.home_score,r.away_score,r.result),("a",r.away_ident,r.away_score,r.home_score,r.result)]:
-    if side=="h":
-      win=(res=="H"); dr=(res=="D")
-    else:
-      win=(res=="A"); dr=(res=="D")
+  hg, ag = int(r.gh), int(r.ga)
+  for ident, gf_, ga_, win, dr in [
+    (r.home_ident, hg, ag, hg > ag, hg == ag),
+    (r.away_ident, ag, hg, ag > hg, hg == ag),
+  ]:
     pts[ident]=pts.get(ident,0)+(3 if win else 1 if dr else 0)
-    gf[ident]=gf.get(ident,0)+int(gf_)
-    ga[ident]=ga.get(ident,0)+int(ga_)
+    gf[ident]=gf.get(ident,0)+gf_
+    ga[ident]=ga.get(ident,0)+ga_
 print(json.dumps([{"teamIdent":k,"points":pts[k],"goalsFor":gf[k],"goalsAgainst":ga[k]} for k in sorted(pts)]))
 `;
   const raw = JSON.parse(execFileSync("python3", ["-c", py], { encoding: "utf8" })) as Array<{
@@ -102,15 +104,20 @@ function main(): void {
 
   console.log("## Step 5 measurement (post-parser + language fallback)\n");
   console.log(
-    "Eligible = post-cap 90% gate on pinned Wikipedia HTML (`m1-step5-fetch-and-pin.ts` pins).\n",
+    "Measurement-only pins (`m1-step5-fetch-and-pin.ts`); **not** in the M1 six-season snapshot.\n",
+  );
+  console.log(
+    "Eligible = post-cap 90% gate on pinned Wikipedia HTML (`leagueResultsJoined` = Schochastics match count equals n×(n−1)).\n",
   );
   console.log("| League season | Eligible | Table match | Languages used |");
   console.log("| --- | ---: | :---: | --- |");
 
-  for (const lid of STEP5_LEAGUES) {
+  const measuredIds = new Set(survey.map((s) => s.leagueSeasonId));
+
+  for (const lid of STEP5_ALL_LEAGUES) {
     const season = surveyById.get(lid);
-    if (!season) {
-      console.log(`| \`${lid}\` | — | — | (run m1-step5-fetch-and-pin.ts) |`);
+    if (!season || !measuredIds.has(lid)) {
+      console.log(`| \`${lid}\` | ${DEFERRED_LABEL} | — | — |`);
       continue;
     }
 
@@ -179,6 +186,52 @@ function main(): void {
     console.log(
       `| \`${lid}\` | ${eligibleStr} | ${tableStr} | ${[...langs].sort().join(", ") || "en"} |`,
     );
+  }
+
+  const failures: string[] = [];
+  for (const season of survey) {
+    const matchOk = season.matchCountOk === true;
+    for (const club of season.clubs) {
+      if (club.error) {
+        failures.push(
+          `- \`${club.clubSeasonId}\` (${season.leagueSeasonId}): ${club.error}`,
+        );
+        continue;
+      }
+      const pin = readPinnedWikipediaParse(club.clubSeasonId);
+      const lang = (club.wikiLanguage ?? pin?.meta.wikiLanguage ?? "en") as WikiFallbackLang;
+      if (!pin?.html) {
+        failures.push(
+          `- \`${club.clubSeasonId}\` (${season.leagueSeasonId}): missing pin`,
+        );
+        continue;
+      }
+      const rows = extractSquadRowsFromSeasonHtml(pin.html, { wikiLanguage: lang }).map((row) => {
+        const capped = applySeasonStatCaps(row, undefined);
+        return {
+          appearances: capped.allCompetitionAppearances ?? capped.appearances,
+          leagueAppearances: capped.leagueAppearances,
+          allCompetitionAppearances: capped.allCompetitionAppearances,
+          starts: capped.starts,
+        };
+      });
+      const cov = evaluateClubPlayingTimeCoverage(rows);
+      if (
+        !isClubSeasonCoverageEligible({
+          ...cov,
+          hasSquad: rows.length >= 11,
+          leagueResultsJoined: matchOk,
+        })
+      ) {
+        failures.push(
+          `- \`${club.clubSeasonId}\` (${season.leagueSeasonId}): post-cap gate failed (${rows.length} squad rows, lang ${lang})`,
+        );
+      }
+    }
+  }
+  if (failures.length) {
+    console.log("\n### Clubs not meeting the 90% gate (or fetch failed)\n");
+    for (const line of failures) console.log(line);
   }
 }
 

@@ -181,20 +181,65 @@ Parse rate = post-cap appearance coverage on the pinned page (same 90% gate deno
 
 ## Step 5 measurement (post-parser + language fallback)
 
-Eligible = post-cap 90% gate on pinned Wikipedia HTML (snapshot members when ingested, else live parse).
+Measurement-only pins (`m1-step5-fetch-and-pin.ts`); **not** in the M1 six-season snapshot.
+
+Eligible = post-cap 90% gate on pinned Wikipedia HTML (`leagueResultsJoined` = Schochastics match count equals n×(n−1)).
+
+Full live fetch of all ten Step 5 league seasons was stopped after two La Liga seasons finished; the remaining seasons are deferred (see below). The fetch was dominated by Wikipedia + Wikidata HTTP: each club runs EN (configured title, then search with multiple season-token queries and up to six hits per query, each hit fetching a full parse), then `es` / `de` / `it` / `fr` with Wikidata sitelinks and more search — all behind a ~1.2s inter-request throttle and 429/timeout backoff up to 60s. Clubs without a usable EN squad page often burned tens of calls before the next language, which is why only ~7 new pins landed in two hours.
 
 | League season | Eligible | Table match | Languages used |
 | --- | ---: | :---: | --- |
-| `esp-la-liga-2008-09` | 0/20 | no | en |
-| `esp-la-liga-2010-11` | 0/20 | no | en |
-| `esp-la-liga-2011-12` | 0/20 | no | en |
-| `esp-la-liga-2015-16` | 0/20 | no | en |
-| `esp-la-liga-1998-99` | 0/20 | no | en |
-| `de-bundesliga-2012-13` | 0/18 | no | en |
-| `de-bundesliga-2013-14` | 0/18 | no | en |
-| `it-serie-a-2015-16` | 0/20 | no | en |
-| `fra-ligue-1-2015-16` | 0/20 | no | en |
-| `eng-first-division-1987-88` | 0/22 | no | en |
+| `esp-la-liga-2008-09` | 7/20 | no | en |
+| `esp-la-liga-2010-11` | 4/20 | no | en |
+| `esp-la-liga-2011-12` | not measured (deferred) | — | — |
+| `esp-la-liga-2015-16` | not measured (deferred) | — | — |
+| `esp-la-liga-1998-99` | not measured (deferred) | — | — |
+| `de-bundesliga-2012-13` | not measured (deferred) | — | — |
+| `de-bundesliga-2013-14` | not measured (deferred) | — | — |
+| `it-serie-a-2015-16` | not measured (deferred) | — | — |
+| `fra-ligue-1-2015-16` | not measured (deferred) | — | — |
+| `eng-first-division-1987-88` | not measured (deferred) | — | — |
+
+### Clubs not meeting the 90% gate (or fetch failed)
+
+- `cd-numancia-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `fc-barcelona-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `getafe-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `malaga-cf-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `mallorca-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `osasuna-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `racing-santander-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `real-betis-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `real-madrid-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `real-valladolid-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `recreativo-huelva-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `sevilla-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `villarreal-2008-09` (esp-la-liga-2008-09): NO_USABLE_WIKIPEDIA_PAGE
+- `athletic-club-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `deportivo-la-coruna-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `fc-barcelona-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `getafe-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `hercules-cf-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `levante-ud-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `malaga-cf-2010-11` (esp-la-liga-2010-11): fetch failed
+- `mallorca-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `osasuna-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `racing-santander-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `real-sociedad-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `real-zaragoza-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `sevilla-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `sporting-gijon-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `valencia-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+- `villarreal-2010-11` (esp-la-liga-2010-11): NO_USABLE_WIKIPEDIA_PAGE
+
+<details>
+<summary>Per-club Wikipedia language (measured seasons only)</summary>
+
+**esp-la-liga-2008-09:** `athletic-club-2008-09` en; `atletico-madrid-2008-09` en; `cd-numancia-2008-09` —; `deportivo-la-coruna-2008-09` en; `espanyol-2008-09` en; `fc-barcelona-2008-09` —; `getafe-2008-09` —; `malaga-cf-2008-09` —; `mallorca-2008-09` —; `osasuna-2008-09` —; `racing-santander-2008-09` —; `real-betis-2008-09` —; `real-madrid-2008-09` —; `real-valladolid-2008-09` —; `recreativo-huelva-2008-09` —; `sevilla-2008-09` —; `sporting-gijon-2008-09` en; `ud-almeria-2008-09` en; `valencia-2008-09` en; `villarreal-2008-09` —.
+
+**esp-la-liga-2010-11:** `athletic-club-2010-11` —; `atletico-madrid-2010-11` en; `deportivo-la-coruna-2010-11` —; `espanyol-2010-11` en; `fc-barcelona-2010-11` —; `getafe-2010-11` —; `hercules-cf-2010-11` —; `levante-ud-2010-11` —; `malaga-cf-2010-11` —; `mallorca-2010-11` —; `osasuna-2010-11` —; `racing-santander-2010-11` —; `real-madrid-2010-11` en; `real-sociedad-2010-11` —; `real-zaragoza-2010-11` —; `sevilla-2010-11` —; `sporting-gijon-2010-11` —; `ud-almeria-2010-11` en; `valencia-2010-11` —; `villarreal-2010-11` —.
+
+</details>
 
 
 ```bash

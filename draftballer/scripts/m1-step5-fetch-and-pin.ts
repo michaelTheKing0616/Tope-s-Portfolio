@@ -209,6 +209,7 @@ async function main(): Promise<void> {
 
     for (const ident of teams) {
       const display = stripResultsTeamSuffix(ident);
+      console.log(`  club ${display}`);
       const link = matchResultsIdentToSeasonLink(ident, links);
       const clubSeasonId = clubSeasonIdFromParts(display, c.seasonLabel);
       allClubIds.push(clubSeasonId);
@@ -227,32 +228,50 @@ async function main(): Promise<void> {
         continue;
       }
 
-      const resolved = await resolveClubSeasonPageWithFallback({
-        clubSeasonId,
-        clubDisplayName: display,
-        seasonLabel: c.seasonLabel,
-        leagueId: c.leagueId,
-        wikipediaSeasonTitle,
-        wikipediaClubTitle,
-      });
-      if (!resolved) {
+      const existingPin = readPinnedWikipediaParse(clubSeasonId);
+      const skipEnSearch = Boolean(
+        existingPin?.html &&
+          (existingPin.meta.wikiLanguage ?? "en") === "en" &&
+          !pinHasEligibleSquad(clubSeasonId, "en", matchOk),
+      );
+      try {
+        const resolved = await resolveClubSeasonPageWithFallback(
+          {
+            clubSeasonId,
+            clubDisplayName: display,
+            seasonLabel: c.seasonLabel,
+            leagueId: c.leagueId,
+            wikipediaSeasonTitle,
+            wikipediaClubTitle,
+          },
+          { skipEnSearch },
+        );
+        if (!resolved) {
+          clubs.push({
+            clubSeasonId,
+            clubDisplayName: display,
+            schochasticsIdent: ident,
+            error: "NO_USABLE_WIKIPEDIA_PAGE",
+          });
+          continue;
+        }
+        writePinnedWikipediaParse(clubSeasonId, { meta: resolved.meta, html: resolved.html });
         clubs.push({
           clubSeasonId,
           clubDisplayName: display,
           schochasticsIdent: ident,
-          error: "NO_USABLE_WIKIPEDIA_PAGE",
+          wikiLanguage: resolved.sourceLanguage,
+          resolvedVia: resolved.resolvedVia,
+          pageTitle: resolved.meta.title,
         });
-        continue;
+      } catch (err) {
+        clubs.push({
+          clubSeasonId,
+          clubDisplayName: display,
+          schochasticsIdent: ident,
+          error: err instanceof Error ? err.message : String(err),
+        });
       }
-      writePinnedWikipediaParse(clubSeasonId, { meta: resolved.meta, html: resolved.html });
-      clubs.push({
-        clubSeasonId,
-        clubDisplayName: display,
-        schochasticsIdent: ident,
-        wikiLanguage: resolved.sourceLanguage,
-        resolvedVia: resolved.resolvedVia,
-        pageTitle: resolved.meta.title,
-      });
     }
 
     outSurvey.push({
@@ -264,6 +283,25 @@ async function main(): Promise<void> {
       wikipediaLeagueSeasonTitle: leagueTitle,
       clubs,
     });
+
+    const curatedDir = path.join(root, "data/curated");
+    fs.mkdirSync(curatedDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(curatedDir, "m1-step5-survey.json"),
+      `${JSON.stringify(outSurvey, null, 2)}\n`,
+      "utf8",
+    );
+    const step5Ids = [
+      ...new Set([
+        ...outSurvey.flatMap((s) => (s.clubs as Array<{ clubSeasonId: string }>).map((c) => c.clubSeasonId)),
+        ...outSurvey.map((s) => s.leagueSeasonId as string),
+      ]),
+    ];
+    fs.writeFileSync(
+      path.join(curatedDir, "m1-step5-club-ids.json"),
+      `${JSON.stringify({ clubSeasonIds: step5Ids }, null, 2)}\n`,
+      "utf8",
+    );
   }
 
   const curatedDir = path.join(root, "data/curated");
@@ -273,9 +311,15 @@ async function main(): Promise<void> {
     `${JSON.stringify(outSurvey, null, 2)}\n`,
     "utf8",
   );
+  const step5Ids = [
+    ...new Set([
+      ...outSurvey.flatMap((s) => s.clubs.map((c) => c.clubSeasonId as string)),
+      ...outSurvey.map((s) => s.leagueSeasonId),
+    ]),
+  ];
   fs.writeFileSync(
     path.join(curatedDir, "m1-step5-club-ids.json"),
-    `${JSON.stringify({ clubSeasonIds: [...new Set([...allClubIds, ...STEP5_LEAGUES.map((l) => l.leagueSeasonId)])] }, null, 2)}\n`,
+    `${JSON.stringify({ clubSeasonIds: step5Ids }, null, 2)}\n`,
     "utf8",
   );
   console.log("\nWrote m1-step5-survey.json and m1-step5-club-ids.json");
