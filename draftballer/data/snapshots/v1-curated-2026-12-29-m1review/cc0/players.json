@@ -4667,6 +4667,7 @@
     "playerId": "p-clyde-wijnhard",
     "wikidataQid": "Q2313462",
     "displayName": "Clyde Wijnhard",
+    "birthDate": "1973-11-01",
     "nationalities": [
       "Netherlands"
     ],
@@ -4837,6 +4838,7 @@
   },
   {
     "playerId": "p-cristian-romero-footballer-born-1998",
+    "wikidataQid": "Q28058687",
     "displayName": "Cristian Romero (footballer, born 1998)",
     "birthDate": "(1998-04-27)27 April 1998 (aged 24)",
     "nationalities": [
@@ -4847,7 +4849,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:international-squad"
+      "wikidata:Q28058687"
     ]
   },
   {
@@ -7122,6 +7124,7 @@
   },
   {
     "playerId": "p-eric-garcia-footballer-born-2001",
+    "wikidataQid": "Q59938996",
     "displayName": "Eric García (footballer, born 2001)",
     "birthDate": "(2001-01-09)9 January 2001 (aged 21)",
     "nationalities": [
@@ -7132,7 +7135,7 @@
     ],
     "licence": "CC0",
     "sourceIds": [
-      "wikipedia:international-squad"
+      "wikidata:Q59938996"
     ]
   },
   {
@@ -8052,6 +8055,7 @@
     "playerId": "p-fred-grim",
     "wikidataQid": "Q690923",
     "displayName": "Fred Grim",
+    "birthDate": "1965-08-17",
     "nationalities": [
       "Netherlands"
     ],
@@ -15707,6 +15711,7 @@
     "playerId": "p-martijn-reuser",
     "wikidataQid": "Q2478028",
     "displayName": "Martijn Reuser",
+    "birthDate": "1975-02-01",
     "nationalities": [
       "Netherlands"
     ],
@@ -16675,6 +16680,7 @@
     "playerId": "p-michel-kreek",
     "wikidataQid": "Q2439009",
     "displayName": "Michel Kreek",
+    "birthDate": "1971-01-16",
     "nationalities": [
       "Netherlands"
     ],
@@ -18162,6 +18168,7 @@
     "playerId": "p-nordin-wooter",
     "wikidataQid": "Q2146793",
     "displayName": "Nordin Wooter",
+    "birthDate": "1976-08-24",
     "nationalities": [
       "Netherlands"
     ],
@@ -19884,6 +19891,7 @@
     "playerId": "p-raimond-van-der-gouw",
     "wikidataQid": "Q942051",
     "displayName": "Raimond van der Gouw",
+    "birthDate": "1963-03-24",
     "nationalities": [
       "Netherlands"
     ],
@@ -23400,6 +23408,7 @@
     "playerId": "p-tarik-oulida",
     "wikidataQid": "Q602673",
     "displayName": "Tarik Oulida",
+    "birthDate": "1974-01-19",
     "nationalities": [
       "Netherlands"
     ],
