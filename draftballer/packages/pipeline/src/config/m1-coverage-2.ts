@@ -26,9 +26,15 @@ export type M1Coverage2Config = {
   awardWikipediaPages?: Array<{
     awardKind: "ballon-dor" | "team-of-season";
     leagueId?: string;
-    seasonEndYear: number;
+    leagueSeasonId?: string;
+    seasonEndYear?: number;
+    ballonAwardYear?: number;
     wikipediaTitle: string;
     pinId: string;
+    teamOfSeasonParse?:
+      | { style: "pfa-decade"; seasonHeading: string }
+      | { style: "la-liga-league-page" }
+      | { style: "serie-a-league-page" };
   }>;
 };
 

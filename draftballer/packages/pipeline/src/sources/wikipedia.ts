@@ -259,6 +259,8 @@ export type ParsedSquadRow = {
   fromMultiCompGrid?: boolean;
   /** Row has squad stats/position but no player article link (QID may be unknown). */
   missingWikipediaPlayerTitle?: boolean;
+  clubAtTournament?: string;
+  birthDate?: string;
 };
 
 const SQUAD_SECTION_ANCHOR =
@@ -1774,6 +1776,8 @@ function parseInternationalTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<E
     posIdx: number;
     capsIdx: number;
     goalsIdx: number;
+    clubIdx: number;
+    dobIdx: number;
     noIdx: number;
   } | null = null;
 
@@ -1785,6 +1789,8 @@ function parseInternationalTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<E
         posIdx: headerIndex(headers, "pos"),
         capsIdx: headerIndex(headers, "cap"),
         goalsIdx: headerIndex(headers, "goal"),
+        clubIdx: headerIndex(headers, "club", "team"),
+        dobIdx: headerIndex(headers, "date of birth", "d.o.b", "birth"),
         noIdx: headerIndex(headers, "no.", "no ", "number"),
       };
       return;
@@ -1813,6 +1819,14 @@ function parseInternationalTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<E
     if (!wikipediaPlayerTitle && normalizePositionLabel(posRaw) === "unknown") {
       return;
     }
+    const clubRaw =
+      headerIdxs.clubIdx >= 0
+        ? $(cells[headerIdxs.clubIdx]).text().replace(/\s+/g, " ").trim()
+        : undefined;
+    const dobRaw =
+      headerIdxs.dobIdx >= 0
+        ? $(cells[headerIdxs.dobIdx]).text().replace(/\s+/g, " ").trim()
+        : undefined;
     rows.push({
       displayName,
       wikipediaPlayerTitle,
@@ -1821,6 +1835,8 @@ function parseInternationalTable($: cheerio.CheerioAPI, table: cheerio.Cheerio<E
       appearances: headerIdxs.capsIdx >= 0 ? parseIntLoose($(cells[headerIdxs.capsIdx]).text()) : undefined,
       goals: headerIdxs.goalsIdx >= 0 ? parseIntLoose($(cells[headerIdxs.goalsIdx]).text()) : undefined,
       statsIncomplete: false,
+      clubAtTournament: clubRaw || undefined,
+      birthDate: dobRaw || undefined,
     });
   });
   return rows;

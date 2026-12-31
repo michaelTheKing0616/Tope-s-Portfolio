@@ -147,7 +147,9 @@ export const InternationalSquadMemberSchema = z.discriminatedUnion("licence", [
     position: z.string().optional(),
     birthDate: z.string().optional(),
     clubAtTournament: z.string().optional(),
+    capsAtTournament: z.number().optional(),
     internationalGoals: z.number().optional(),
+    wikidataQid: z.string().optional(),
     licence: z.literal("CC-BY-SA-4.0"),
     wikipediaPlayerTitle: z.string().optional(),
     wikipediaPageUrl: z.string().url(),
@@ -295,7 +297,9 @@ export type InternationalSquadMember =
       position?: string;
       birthDate?: string;
       clubAtTournament?: string;
+      capsAtTournament?: number;
       internationalGoals?: number;
+      wikidataQid?: string;
       licence: "CC-BY-SA-4.0";
       wikipediaPlayerTitle?: string;
       wikipediaPageUrl: string;

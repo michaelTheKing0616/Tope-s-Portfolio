@@ -15,8 +15,12 @@ import { playerIdFromWikiTitle } from "../util/player-id.js";
 import { draftballerRoot } from "../config/paths.js";
 import { readPinnedWikipediaParse } from "../sources/wikipedia.js";
 import {
+  countBallonDorMenTableRows,
   extractBallonDorPlacings,
   extractClubSeasonTrophyOutcomes,
+  extractLaLigaLfpTeamOfSeason,
+  extractPfaPremierLeagueTeamOfSeason,
+  extractSerieATeamOfSeasonFromLeaguePage,
 } from "../sources/recognition-wikipedia.js";
 import { loadM1Coverage2Config } from "../config/m1-coverage-2.js";
 import { loadM1CoverageConfig } from "../config/m1-coverage.js";
@@ -83,16 +87,42 @@ export function buildRecognitionRecords(
       const pin = readPinnedWikipediaParse(award.pinId);
       if (!pin) continue;
       if (award.awardKind === "ballon-dor") {
-        for (const row of extractBallonDorPlacings(pin.html)) {
+        const awardYear = award.ballonAwardYear ?? award.seasonEndYear!;
+        const placings = extractBallonDorPlacings(pin.html);
+        for (const row of placings) {
           const playerId = playerIdFromWikiTitle(row.wikipediaPlayerTitle, row.playerLabel);
           out.push({
-            recordId: `ballon:${award.seasonEndYear}:${row.rank}:${playerId}`,
+            recordId: `ballon:${awardYear}:${row.rank}:${playerId}`,
             playerId,
             context: "club",
-            seasonLabel: `${award.seasonEndYear - 1}–${String(award.seasonEndYear).slice(-2)}`,
+            seasonLabel: String(awardYear),
             kind: "ballon-dor",
-            detail: `Ballon d'Or ${award.seasonEndYear} place ${row.rank}`,
+            detail: `Ballon d'Or ${awardYear} place ${row.rank}`,
             numericValue: row.rank,
+            outcome: "known",
+            source: sourceWikipedia(award.pinId, pin.meta),
+          });
+        }
+      }
+      if (award.awardKind === "team-of-season" && award.teamOfSeasonParse) {
+        let members: ReturnType<typeof extractPfaPremierLeagueTeamOfSeason> = [];
+        const p = award.teamOfSeasonParse;
+        if (p.style === "pfa-decade") {
+          members = extractPfaPremierLeagueTeamOfSeason(pin.html, p.seasonHeading);
+        } else if (p.style === "la-liga-league-page") {
+          members = extractLaLigaLfpTeamOfSeason(pin.html);
+        } else if (p.style === "serie-a-league-page") {
+          members = extractSerieATeamOfSeasonFromLeaguePage(pin.html);
+        }
+        for (const m of members) {
+          const playerId = playerIdFromWikiTitle(m.wikipediaPlayerTitle, m.playerLabel);
+          out.push({
+            recordId: `tos:${award.leagueSeasonId}:${playerId}`,
+            playerId,
+            context: "club",
+            seasonLabel: award.leagueSeasonId,
+            kind: "team-of-season",
+            detail: `Team of the season ${award.leagueSeasonId}: ${m.playerLabel}`,
             outcome: "known",
             source: sourceWikipedia(award.pinId, pin.meta),
           });
@@ -122,6 +152,27 @@ export function attachInternationalRecognition(
         numericValue: s.capsAtTournament,
         outcome: "known",
         source: sourceOpenFootball(s.tournamentId),
+      });
+    }
+    if (
+      s.licence === "CC-BY-SA-4.0" &&
+      "capsAtTournament" in s &&
+      typeof s.capsAtTournament === "number"
+    ) {
+      out.push({
+        recordId: `intl-caps:${s.tournamentId}:${s.playerId}`,
+        playerId: s.playerId,
+        context: "international",
+        kind: "international-caps",
+        detail: `Caps at ${s.tournamentId}`,
+        numericValue: s.capsAtTournament,
+        outcome: "known",
+        source: {
+          sourceType: "wikipedia",
+          sourceId: `wikipedia:international-squads:${s.tournamentId}`,
+          pageUrl: s.wikipediaPageUrl,
+          licence: "CC-BY-SA-4.0",
+        },
       });
     }
     if (s.licence === "CC-BY-SA-4.0" && "internationalGoals" in s && s.internationalGoals !== undefined) {

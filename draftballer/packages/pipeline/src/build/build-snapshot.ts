@@ -762,12 +762,17 @@ export async function runPipeline(options?: {
       );
       for (const row of section.rows) {
         const playerId = playerIdFromWikiTitle(row.wikipediaPlayerTitle, row.displayName);
+        if (row.wikipediaPlayerTitle) wikiTitlesForQid.push(row.wikipediaPlayerTitle);
         internationalSquads.push({
           playerId,
           tournamentId: page.tournamentId,
           nationCode,
           displayName: row.displayName,
           position: row.positions[0],
+          birthDate: row.birthDate,
+          clubAtTournament: row.clubAtTournament,
+          capsAtTournament: row.appearances,
+          internationalGoals: row.goals,
           licence: "CC-BY-SA-4.0",
           wikipediaPlayerTitle: row.wikipediaPlayerTitle,
           wikipediaPageUrl: meta.pageUrl,
@@ -776,6 +781,7 @@ export async function runPipeline(options?: {
           playerId,
           tournamentId: page.tournamentId,
           nationCode,
+          capsAtTournament: row.appearances,
           internationalGoals: row.goals,
         });
       }
@@ -787,6 +793,12 @@ export async function runPipeline(options?: {
     : await fetchWikidataQidsForTitles([...new Set(wikiTitlesForQid)]);
   const qids = [...new Set([...titleToQid.values()])];
   const wikidataMap = await fetchIdentitiesForQids(qids);
+
+  for (const s of internationalSquads) {
+    if (s.licence !== "CC-BY-SA-4.0" || !s.wikipediaPlayerTitle) continue;
+    const qid = titleToQid.get(s.wikipediaPlayerTitle);
+    if (qid) s.wikidataQid = qid;
+  }
 
   const clubNatNullBeforeWd = clubMembers.filter((m) => !m.nationality).length;
   for (const m of clubMembers) {

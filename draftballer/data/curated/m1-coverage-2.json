@@ -43,61 +43,99 @@
   "awardWikipediaPages": [
     {
       "awardKind": "ballon-dor",
-      "seasonEndYear": 1999,
-      "wikipediaTitle": "1999 Ballon d'Or",
-      "pinId": "award-ballon-dor-1999"
+      "ballonAwardYear": 1998,
+      "wikipediaTitle": "1998 Ballon d'Or",
+      "pinId": "award-ballon-dor-1998"
     },
     {
       "awardKind": "ballon-dor",
-      "seasonEndYear": 2009,
+      "ballonAwardYear": 2008,
+      "wikipediaTitle": "2008 Ballon d'Or",
+      "pinId": "award-ballon-dor-2008"
+    },
+    {
+      "awardKind": "ballon-dor",
+      "ballonAwardYear": 2009,
       "wikipediaTitle": "2009 Ballon d'Or",
       "pinId": "award-ballon-dor-2009"
     },
     {
       "awardKind": "ballon-dor",
-      "seasonEndYear": 2015,
+      "ballonAwardYear": 2014,
+      "wikipediaTitle": "2014 Ballon d'Or",
+      "pinId": "award-ballon-dor-2014"
+    },
+    {
+      "awardKind": "ballon-dor",
+      "ballonAwardYear": 2015,
       "wikipediaTitle": "2015 Ballon d'Or",
       "pinId": "award-ballon-dor-2015"
     },
     {
       "awardKind": "ballon-dor",
-      "seasonEndYear": 2016,
+      "ballonAwardYear": 2016,
       "wikipediaTitle": "2016 Ballon d'Or",
       "pinId": "award-ballon-dor-2016"
     },
     {
       "awardKind": "ballon-dor",
-      "seasonEndYear": 2019,
+      "ballonAwardYear": 2018,
+      "wikipediaTitle": "2018 Ballon d'Or",
+      "pinId": "award-ballon-dor-2018"
+    },
+    {
+      "awardKind": "ballon-dor",
+      "ballonAwardYear": 2019,
       "wikipediaTitle": "2019 Ballon d'Or",
       "pinId": "award-ballon-dor-2019"
     },
     {
       "awardKind": "team-of-season",
       "leagueId": "eng-premier-league",
-      "seasonEndYear": 1999,
+      "leagueSeasonId": "eng-premier-league-1998-99",
       "wikipediaTitle": "PFA Team of the Year (1990s)",
-      "pinId": "award-pfa-team-1990s"
+      "pinId": "award-pfa-team-1990s",
+      "teamOfSeasonParse": { "style": "pfa-decade", "seasonHeading": "1998–99" }
     },
     {
       "awardKind": "team-of-season",
       "leagueId": "eng-premier-league",
-      "seasonEndYear": 2009,
-      "wikipediaTitle": "PFA Team of the Year",
-      "pinId": "award-pfa-team"
+      "leagueSeasonId": "eng-premier-league-2008-09",
+      "wikipediaTitle": "PFA Team of the Year (2000s)",
+      "pinId": "award-pfa-team-2000s",
+      "teamOfSeasonParse": { "style": "pfa-decade", "seasonHeading": "2008–09" }
     },
     {
       "awardKind": "team-of-season",
       "leagueId": "eng-premier-league",
-      "seasonEndYear": 2016,
-      "wikipediaTitle": "PFA Team of the Year",
-      "pinId": "award-pfa-team"
+      "leagueSeasonId": "eng-premier-league-2015-16",
+      "wikipediaTitle": "PFA Team of the Year (2010s)",
+      "pinId": "award-pfa-team-2010s",
+      "teamOfSeasonParse": { "style": "pfa-decade", "seasonHeading": "2015–16" }
     },
     {
       "awardKind": "team-of-season",
       "leagueId": "eng-premier-league",
-      "seasonEndYear": 2019,
-      "wikipediaTitle": "PFA Team of the Year",
-      "pinId": "award-pfa-team"
+      "leagueSeasonId": "eng-premier-league-2018-19",
+      "wikipediaTitle": "PFA Team of the Year (2010s)",
+      "pinId": "award-pfa-team-2010s",
+      "teamOfSeasonParse": { "style": "pfa-decade", "seasonHeading": "2018–19" }
+    },
+    {
+      "awardKind": "team-of-season",
+      "leagueId": "esp-la-liga",
+      "leagueSeasonId": "esp-la-liga-2014-15",
+      "wikipediaTitle": "2014–15 La Liga",
+      "pinId": "esp-la-liga-2014-15",
+      "teamOfSeasonParse": { "style": "la-liga-league-page" }
+    },
+    {
+      "awardKind": "team-of-season",
+      "leagueId": "it-serie-a",
+      "leagueSeasonId": "it-serie-a-2018-19",
+      "wikipediaTitle": "2018–19 Serie A",
+      "pinId": "it-serie-a-2018-19",
+      "teamOfSeasonParse": { "style": "serie-a-league-page" }
     }
   ]
 }
