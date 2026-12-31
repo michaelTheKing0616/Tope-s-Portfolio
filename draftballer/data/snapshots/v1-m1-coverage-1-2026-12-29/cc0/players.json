@@ -61,8 +61,9 @@
     "playerId": "p-aaron-hughes",
     "wikidataQid": "Q302130",
     "displayName": "Aaron Hughes",
+    "birthDate": "1979-11-08",
     "nationalities": [
-      "Unknown"
+      "Northern Ireland"
     ],
     "positions": [
       "DF"
@@ -92,6 +93,7 @@
     "playerId": "p-aaron-lennon",
     "wikidataQid": "Q175303",
     "displayName": "Aaron Lennon",
+    "birthDate": "1987-04-16",
     "nationalities": [
       "England"
     ],
@@ -137,8 +139,9 @@
     "playerId": "p-aaron-mokoena",
     "wikidataQid": "Q182549",
     "displayName": "Aaron Mokoena",
+    "birthDate": "1980-11-25",
     "nationalities": [
-      "Unknown"
+      "South Africa"
     ],
     "positions": [
       "MF"
@@ -888,8 +891,10 @@
     "playerId": "p-abou-diaby",
     "wikidataQid": "Q1943",
     "displayName": "Abou Diaby",
+    "birthDate": "1986-05-11",
     "nationalities": [
-      "France"
+      "France",
+      "Ivory Coast"
     ],
     "positions": [
       "MF"
@@ -1098,6 +1103,7 @@
     "playerId": "p-adam-federici",
     "wikidataQid": "Q349320",
     "displayName": "Adam Federici",
+    "birthDate": "1985-01-31",
     "nationalities": [
       "Australia"
     ],
@@ -1143,6 +1149,7 @@
     "playerId": "p-adam-lallana",
     "wikidataQid": "Q59719",
     "displayName": "Adam Lallana",
+    "birthDate": "1988-05-10",
     "nationalities": [
       "England"
     ],
@@ -1260,6 +1267,7 @@
     "playerId": "p-adam-nagy",
     "wikidataQid": "Q21034826",
     "displayName": "Ádám Nagy",
+    "birthDate": "1995-06-17",
     "nationalities": [
       "Hungary"
     ],
@@ -1291,8 +1299,10 @@
     "playerId": "p-adam-ounas",
     "wikidataQid": "Q21403452",
     "displayName": "Adam Ounas",
+    "birthDate": "1996-11-11",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "FW"
@@ -1550,6 +1560,7 @@
     "playerId": "p-adem-ljajic",
     "wikidataQid": "Q315282",
     "displayName": "Adem Ljajić",
+    "birthDate": "1991-09-29",
     "nationalities": [
       "Serbia"
     ],
@@ -1611,8 +1622,10 @@
     "playerId": "p-adlene-guedioura",
     "wikidataQid": "Q358660",
     "displayName": "Adlène Guedioura",
+    "birthDate": "1985-11-12",
     "nationalities": [
-      "Unknown"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "MF"
@@ -1642,8 +1655,9 @@
     "playerId": "p-adnan-januzaj",
     "wikidataQid": "Q14558450",
     "displayName": "Adnan Januzaj",
+    "birthDate": "1995-02-05",
     "nationalities": [
-      "Unknown"
+      "Belgium"
     ],
     "positions": [
       "MF"
@@ -1913,6 +1927,7 @@
     "playerId": "p-adrian-mariappa",
     "wikidataQid": "Q10572",
     "displayName": "Adrian Mariappa",
+    "birthDate": "1986-10-03",
     "nationalities": [
       "Jamaica"
     ],
@@ -2034,8 +2049,10 @@
     "playerId": "p-adrien-silva",
     "wikidataQid": "Q2724855",
     "displayName": "Adrien Silva",
+    "birthDate": "1989-03-15",
     "nationalities": [
-      "Portugal"
+      "Portugal",
+      "France"
     ],
     "positions": [
       "MF"
@@ -2063,6 +2080,7 @@
     "playerId": "p-afriyie-acquah",
     "wikidataQid": "Q2707160",
     "displayName": "Afriyie Acquah",
+    "birthDate": "1992-01-05",
     "nationalities": [
       "Ghana"
     ],
@@ -2490,6 +2508,7 @@
     "playerId": "p-aiden-mcgeady",
     "wikidataQid": "Q208700",
     "displayName": "Aiden McGeady",
+    "birthDate": "1986-04-04",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -2837,8 +2856,9 @@
     "playerId": "p-alan-shearer",
     "wikidataQid": "Q483583",
     "displayName": "Alan Shearer",
+    "birthDate": "1970-08-13",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "FW"
@@ -2988,6 +3008,7 @@
     "playerId": "p-albert-ferrer",
     "wikidataQid": "Q316809",
     "displayName": "Albert Ferrer",
+    "birthDate": "1970-06-06",
     "nationalities": [
       "Spain"
     ],
@@ -3271,6 +3292,7 @@
     "playerId": "p-albin-ekdal",
     "wikidataQid": "Q371652",
     "displayName": "Albin Ekdal",
+    "birthDate": "1989-07-28",
     "nationalities": [
       "Sweden"
     ],
@@ -3546,6 +3568,7 @@
     "playerId": "p-aleksandar-kolarov",
     "wikidataQid": "Q211451",
     "displayName": "Aleksandar Kolarov",
+    "birthDate": "1985-11-10",
     "nationalities": [
       "Serbia"
     ],
@@ -3917,6 +3940,7 @@
     "playerId": "p-alessandro-florenzi",
     "wikidataQid": "Q1378371",
     "displayName": "Alessandro Florenzi",
+    "birthDate": "1991-03-11",
     "nationalities": [
       "Italy"
     ],
@@ -4078,8 +4102,9 @@
     "playerId": "p-alessio-cerci",
     "wikidataQid": "Q456365",
     "displayName": "Alessio Cerci",
+    "birthDate": "1987-07-23",
     "nationalities": [
-      "Unknown"
+      "Italy"
     ],
     "positions": [
       "FW"
@@ -4275,6 +4300,7 @@
     "playerId": "p-alex-iwobi",
     "wikidataQid": "Q21091691",
     "displayName": "Alex Iwobi",
+    "birthDate": "1996-05-03",
     "nationalities": [
       "Nigeria"
     ],
@@ -4333,7 +4359,8 @@
   {
     "playerId": "p-alex-manninger",
     "wikidataQid": "Q197697",
-    "displayName": "Alex Manninger",
+    "displayName": "Q197697",
+    "birthDate": "1977-06-04",
     "nationalities": [
       "Austria"
     ],
@@ -4437,6 +4464,7 @@
     "playerId": "p-alex-oxlade-chamberlain",
     "wikidataQid": "Q194149",
     "displayName": "Alex Oxlade-Chamberlain",
+    "birthDate": "1993-08-15",
     "nationalities": [
       "England"
     ],
@@ -4541,8 +4569,10 @@
     "playerId": "p-alex-song",
     "wikidataQid": "Q189012",
     "displayName": "Alex Song",
+    "birthDate": "1987-09-09",
     "nationalities": [
-      "Cameroon"
+      "Cameroon",
+      "France"
     ],
     "positions": [
       "MF"
@@ -4572,6 +4602,7 @@
     "playerId": "p-alexander-callens",
     "wikidataQid": "Q5666126",
     "displayName": "Alexander Callens",
+    "birthDate": "1992-05-04",
     "nationalities": [
       "Peru"
     ],
@@ -4881,6 +4912,7 @@
     "playerId": "p-alexis-sanchez",
     "wikidataQid": "Q180553",
     "displayName": "Alexis Sánchez",
+    "birthDate": "1988-12-19",
     "nationalities": [
       "Chile"
     ],
@@ -4970,6 +5002,7 @@
     "playerId": "p-alfre-finnbogason",
     "wikidataQid": "Q40771",
     "displayName": "Alfreð Finnbogason",
+    "birthDate": "1989-02-01",
     "nationalities": [
       "Iceland"
     ],
@@ -5377,6 +5410,7 @@
     "playerId": "p-alisson-becker",
     "wikidataQid": "Q18237361",
     "displayName": "Alisson Becker",
+    "birthDate": "1992-10-02",
     "nationalities": [
       "Brazil"
     ],
@@ -5423,7 +5457,8 @@
   {
     "playerId": "p-allan-footballer-born-1991",
     "wikidataQid": "Q2470512",
-    "displayName": "Allan (footballer, born 1991)",
+    "displayName": "Allan",
+    "birthDate": "1991-01-08",
     "nationalities": [
       "Brazil"
     ],
@@ -5485,6 +5520,7 @@
     "playerId": "p-allan-nielsen",
     "wikidataQid": "Q554761",
     "displayName": "Allan Nielsen",
+    "birthDate": "1971-03-13",
     "nationalities": [
       "Denmark"
     ],
@@ -5500,8 +5536,10 @@
     "playerId": "p-allan-nyom",
     "wikidataQid": "Q2705713",
     "displayName": "Allan Nyom",
+    "birthDate": "1988-05-10",
     "nationalities": [
-      "Cameroon"
+      "Cameroon",
+      "France"
     ],
     "positions": [
       "DF"
@@ -5669,6 +5707,7 @@
     "playerId": "p-alvaro-arbeloa",
     "wikidataQid": "Q250901",
     "displayName": "Álvaro Arbeloa",
+    "birthDate": "1983-01-17",
     "nationalities": [
       "Spain"
     ],
@@ -6005,6 +6044,7 @@
     "playerId": "p-amadou-diawara",
     "wikidataQid": "Q20859426",
     "displayName": "Amadou Diawara",
+    "birthDate": "1997-07-17",
     "nationalities": [
       "Guinea"
     ],
@@ -6509,8 +6549,9 @@
     "playerId": "p-andranik-teymourian",
     "wikidataQid": "Q314996",
     "displayName": "Andranik Teymourian",
+    "birthDate": "1983-03-06",
     "nationalities": [
-      "Unknown"
+      "Iran"
     ],
     "positions": [
       "MF"
@@ -6621,6 +6662,7 @@
     "playerId": "p-andre-frank-zambo-anguissa",
     "wikidataQid": "Q21039587",
     "displayName": "André-Frank Zambo Anguissa",
+    "birthDate": "1995-11-16",
     "nationalities": [
       "Cameroon"
     ],
@@ -6636,6 +6678,7 @@
     "playerId": "p-andre-gomes",
     "wikidataQid": "Q519008",
     "displayName": "André Gomes",
+    "birthDate": "1993-07-30",
     "nationalities": [
       "Portugal"
     ],
@@ -6711,8 +6754,9 @@
     "playerId": "p-andre-ooijer",
     "wikidataQid": "Q208020",
     "displayName": "André Ooijer",
+    "birthDate": "1974-07-11",
     "nationalities": [
-      "Unknown"
+      "Netherlands"
     ],
     "positions": [
       "DF"
@@ -6742,6 +6786,7 @@
     "playerId": "p-andre-schurrle",
     "wikidataQid": "Q58377",
     "displayName": "André Schürrle",
+    "birthDate": "1990-11-06",
     "nationalities": [
       "Germany"
     ],
@@ -6803,6 +6848,7 @@
     "playerId": "p-andrea-barzagli",
     "wikidataQid": "Q107051",
     "displayName": "Andrea Barzagli",
+    "birthDate": "1981-05-08",
     "nationalities": [
       "Italy"
     ],
@@ -7126,6 +7172,7 @@
     "playerId": "p-andreas-ivanschitz",
     "wikidataQid": "Q296837",
     "displayName": "Andreas Ivanschitz",
+    "birthDate": "1983-10-15",
     "nationalities": [
       "Austria"
     ],
@@ -7579,6 +7626,7 @@
     "playerId": "p-andrey-arshavin",
     "wikidataQid": "Q47230",
     "displayName": "Andrey Arshavin",
+    "birthDate": "1981-05-29",
     "nationalities": [
       "Russia"
     ],
@@ -7689,6 +7737,7 @@
     "playerId": "p-andriy-yarmolenko",
     "wikidataQid": "Q310328",
     "displayName": "Andriy Yarmolenko",
+    "birthDate": "1989-10-23",
     "nationalities": [
       "Ukraine"
     ],
@@ -7948,7 +7997,8 @@
   {
     "playerId": "p-andy-king-footballer-born-1988",
     "wikidataQid": "Q526445",
-    "displayName": "Andy King (footballer, born 1988)",
+    "displayName": "Andy King",
+    "birthDate": "1988-10-29",
     "nationalities": [
       "Wales"
     ],
@@ -8408,6 +8458,7 @@
     "playerId": "p-angelo-ogbonna",
     "wikidataQid": "Q312937",
     "displayName": "Angelo Ogbonna",
+    "birthDate": "1988-05-23",
     "nationalities": [
       "Italy"
     ],
@@ -8598,6 +8649,7 @@
     "playerId": "p-ante-coric",
     "wikidataQid": "Q16837911",
     "displayName": "Ante Ćorić",
+    "birthDate": "1997-04-14",
     "nationalities": [
       "Croatia"
     ],
@@ -8796,9 +8848,10 @@
   {
     "playerId": "p-anthony-martial",
     "wikidataQid": "Q2091463",
-    "displayName": "Anthony Martial",
+    "displayName": "Felipe Hernández del Ángel",
+    "birthDate": "1995-12-05",
     "nationalities": [
-      "Unknown"
+      "France"
     ],
     "positions": [
       "FW"
@@ -9111,6 +9164,7 @@
     "playerId": "p-antonio-candreva",
     "wikidataQid": "Q32556",
     "displayName": "Antonio Candreva",
+    "birthDate": "1987-02-28",
     "nationalities": [
       "Italy"
     ],
@@ -9306,6 +9360,7 @@
     "playerId": "p-antonio-rukavina",
     "wikidataQid": "Q321567",
     "displayName": "Antonio Rukavina",
+    "birthDate": "1984-01-26",
     "nationalities": [
       "Serbia"
     ],
@@ -9349,8 +9404,9 @@
     "playerId": "p-antonio-valencia",
     "wikidataQid": "Q174486",
     "displayName": "Antonio Valencia",
+    "birthDate": "1985-08-04",
     "nationalities": [
-      "Unknown"
+      "Ecuador"
     ],
     "positions": [
       "MF"
@@ -9428,8 +9484,9 @@
     "playerId": "p-arda-turan",
     "wikidataQid": "Q487459",
     "displayName": "Arda Turan",
+    "birthDate": "1987-01-30",
     "nationalities": [
-      "Unknown"
+      "Turkey"
     ],
     "positions": [
       "MF"
@@ -9569,6 +9626,7 @@
     "playerId": "p-aritz-aduriz",
     "wikidataQid": "Q54105",
     "displayName": "Aritz Aduriz",
+    "birthDate": "1981-02-11",
     "nationalities": [
       "Spain"
     ],
@@ -9905,6 +9963,7 @@
     "playerId": "p-aron-gunnarsson",
     "wikidataQid": "Q781755",
     "displayName": "Aron Gunnarsson",
+    "birthDate": "1989-04-22",
     "nationalities": [
       "Iceland"
     ],
@@ -10014,6 +10073,7 @@
     "playerId": "p-arthur-boka",
     "wikidataQid": "Q312508",
     "displayName": "Arthur Boka",
+    "birthDate": "1983-04-02",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -10029,8 +10089,10 @@
     "playerId": "p-arthur-masuaku",
     "wikidataQid": "Q16010783",
     "displayName": "Arthur Masuaku",
+    "birthDate": "1993-11-07",
     "nationalities": [
-      "Democratic Republic of the Congo"
+      "Democratic Republic of the Congo",
+      "France"
     ],
     "positions": [
       "DF"
@@ -10076,6 +10138,7 @@
     "playerId": "p-artur-boruc",
     "wikidataQid": "Q207800",
     "displayName": "Artur Boruc",
+    "birthDate": "1980-02-20",
     "nationalities": [
       "Poland"
     ],
@@ -10303,9 +10366,10 @@
   {
     "playerId": "p-ashley-williams-footballer",
     "wikidataQid": "Q528983",
-    "displayName": "Ashley Williams (footballer)",
+    "displayName": "Ashley Williams",
+    "birthDate": "1984-08-23",
     "nationalities": [
-      "Unknown"
+      "Wales"
     ],
     "positions": [
       "DF"
@@ -10319,8 +10383,9 @@
     "playerId": "p-ashley-young",
     "wikidataQid": "Q10602",
     "displayName": "Ashley Young",
+    "birthDate": "1985-07-09",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "MF"
@@ -10380,8 +10445,10 @@
     "playerId": "p-asmir-begovic",
     "wikidataQid": "Q431368",
     "displayName": "Asmir Begović",
+    "birthDate": "1987-06-20",
     "nationalities": [
-      "Bosnia and Herzegovina"
+      "Bosnia and Herzegovina",
+      "Canada"
     ],
     "positions": [
       "GK"
@@ -10553,6 +10620,7 @@
     "playerId": "p-augusto-fernandez",
     "wikidataQid": "Q545665",
     "displayName": "Augusto Fernández",
+    "birthDate": "1986-04-10",
     "nationalities": [
       "Argentina"
     ],
@@ -10948,6 +11016,7 @@
     "playerId": "p-baba-rahman",
     "wikidataQid": "Q317389",
     "displayName": "Baba Rahman",
+    "birthDate": "1994-07-02",
     "nationalities": [
       "Ghana"
     ],
@@ -10979,6 +11048,7 @@
     "playerId": "p-bacary-sagna",
     "wikidataQid": "Q1938",
     "displayName": "Bacary Sagna",
+    "birthDate": "1983-02-14",
     "nationalities": [
       "France"
     ],
@@ -11026,8 +11096,10 @@
     "playerId": "p-bafetimbi-gomis",
     "wikidataQid": "Q11966",
     "displayName": "Bafétimbi Gomis",
+    "birthDate": "1985-08-06",
     "nationalities": [
-      "Unknown"
+      "France",
+      "Senegal"
     ],
     "positions": [
       "FW"
@@ -11332,6 +11404,7 @@
     "playerId": "p-bartosz-kapustka",
     "wikidataQid": "Q17386152",
     "displayName": "Bartosz Kapustka",
+    "birthDate": "1996-12-23",
     "nationalities": [
       "Poland"
     ],
@@ -11347,6 +11420,7 @@
     "playerId": "p-bartosz-salamon",
     "wikidataQid": "Q2637408",
     "displayName": "Bartosz Salamon",
+    "birthDate": "1991-05-01",
     "nationalities": [
       "Poland"
     ],
@@ -11410,7 +11484,8 @@
   {
     "playerId": "p-bastos-angolan-footballer",
     "wikidataQid": "Q4865527",
-    "displayName": "Bastos (Angolan footballer)",
+    "displayName": "Bartolomeu Jacinto Quissanga",
+    "birthDate": "1991-03-27",
     "nationalities": [
       "Angola"
     ],
@@ -11577,7 +11652,8 @@
   {
     "playerId": "p-ben-foster-footballer",
     "wikidataQid": "Q10585",
-    "displayName": "Ben Foster (footballer)",
+    "displayName": "Ben Foster",
+    "birthDate": "1983-04-03",
     "nationalities": [
       "England"
     ],
@@ -11932,6 +12008,7 @@
     "playerId": "p-benjamin-mendy",
     "wikidataQid": "Q2896171",
     "displayName": "Benjamin Mendy",
+    "birthDate": "1994-07-17",
     "nationalities": [
       "France"
     ],
@@ -12040,8 +12117,10 @@
     "playerId": "p-benoit-assou-ekotto",
     "wikidataQid": "Q77863",
     "displayName": "Benoît Assou-Ekotto",
+    "birthDate": "1984-03-24",
     "nationalities": [
-      "Unknown"
+      "Cameroon",
+      "France"
     ],
     "positions": [
       "DF"
@@ -12158,7 +12237,8 @@
   {
     "playerId": "p-bernard-footballer",
     "wikidataQid": "Q137242",
-    "displayName": "Bernard (footballer)",
+    "displayName": "Bernard",
+    "birthDate": "1992-09-08",
     "nationalities": [
       "Brazil"
     ],
@@ -12340,6 +12420,7 @@
     "playerId": "p-bernd-leno",
     "wikidataQid": "Q309966",
     "displayName": "Bernd Leno",
+    "birthDate": "1992-03-04",
     "nationalities": [
       "Germany"
     ],
@@ -12414,7 +12495,8 @@
   {
     "playerId": "p-beto-footballer-born-1982",
     "wikidataQid": "Q313955",
-    "displayName": "Beto (footballer, born 1982)",
+    "displayName": "Beto",
+    "birthDate": "1982-05-01",
     "nationalities": [
       "Portugal"
     ],
@@ -12476,6 +12558,7 @@
     "playerId": "p-billy-mckinlay",
     "wikidataQid": "Q773304",
     "displayName": "Billy McKinlay",
+    "birthDate": "1969-04-22",
     "nationalities": [
       "Scotland"
     ],
@@ -12553,6 +12636,7 @@
     "playerId": "p-bjarne-goldb-k",
     "wikidataQid": "Q681412",
     "displayName": "Bjarne Goldbæk",
+    "birthDate": "1968-10-06",
     "nationalities": [
       "Denmark"
     ],
@@ -12584,8 +12668,10 @@
     "playerId": "p-blaise-matuidi",
     "wikidataQid": "Q1921",
     "displayName": "Blaise Matuidi",
+    "birthDate": "1987-04-09",
     "nationalities": [
-      "France"
+      "France",
+      "Angola"
     ],
     "positions": [
       "MF"
@@ -12631,8 +12717,10 @@
     "playerId": "p-blerim-dzemaili",
     "wikidataQid": "Q253348",
     "displayName": "Blerim Džemaili",
+    "birthDate": "1986-04-12",
     "nationalities": [
-      "Unknown"
+      "Switzerland",
+      "North Macedonia"
     ],
     "positions": [
       "MF"
@@ -12784,6 +12872,7 @@
     "playerId": "p-bojan-jokic",
     "wikidataQid": "Q314736",
     "displayName": "Bojan Jokić",
+    "birthDate": "1986-05-17",
     "nationalities": [
       "Slovenia"
     ],
@@ -13022,8 +13111,9 @@
     "playerId": "p-bostjan-cesar",
     "wikidataQid": "Q346712",
     "displayName": "Boštjan Cesar",
+    "birthDate": "1982-07-09",
     "nationalities": [
-      "Unknown"
+      "Slovenia"
     ],
     "positions": [
       "unknown"
@@ -13133,6 +13223,7 @@
     "playerId": "p-brad-friedel",
     "wikidataQid": "Q241378",
     "displayName": "Brad Friedel",
+    "birthDate": "1971-05-18",
     "nationalities": [
       "United States"
     ],
@@ -13148,6 +13239,7 @@
     "playerId": "p-brad-guzan",
     "wikidataQid": "Q219167",
     "displayName": "Brad Guzan",
+    "birthDate": "1984-09-09",
     "nationalities": [
       "United States"
     ],
@@ -13176,9 +13268,10 @@
   {
     "playerId": "p-brad-jones-footballer",
     "wikidataQid": "Q299228",
-    "displayName": "Brad Jones (footballer)",
+    "displayName": "Brad Jones",
+    "birthDate": "1982-03-19",
     "nationalities": [
-      "Unknown"
+      "Australia"
     ],
     "positions": [
       "GK"
@@ -13320,6 +13413,7 @@
     "playerId": "p-branislav-ivanovic",
     "wikidataQid": "Q181921",
     "displayName": "Branislav Ivanović",
+    "birthDate": "1984-02-22",
     "nationalities": [
       "Serbia"
     ],
@@ -13489,8 +13583,9 @@
     "playerId": "p-brett-emerton",
     "wikidataQid": "Q294419",
     "displayName": "Brett Emerton",
+    "birthDate": "1979-02-22",
     "nationalities": [
-      "Unknown"
+      "Australia"
     ],
     "positions": [
       "unknown"
@@ -13614,6 +13709,7 @@
     "playerId": "p-brian-laudrup",
     "wikidataQid": "Q212854",
     "displayName": "Brian Laudrup",
+    "birthDate": "1969-02-22",
     "nationalities": [
       "Denmark"
     ],
@@ -13747,6 +13843,7 @@
     "playerId": "p-brown-ideye",
     "wikidataQid": "Q266436",
     "displayName": "Brown Ideye",
+    "birthDate": "1988-10-10",
     "nationalities": [
       "Nigeria"
     ],
@@ -13778,6 +13875,7 @@
     "playerId": "p-bruno-alves",
     "wikidataQid": "Q193000",
     "displayName": "Bruno Alves",
+    "birthDate": "1981-11-27",
     "nationalities": [
       "Portugal"
     ],
@@ -13914,6 +14012,7 @@
     "playerId": "p-bruno-soriano",
     "wikidataQid": "Q370395",
     "displayName": "Bruno Soriano",
+    "birthDate": "1984-06-12",
     "nationalities": [
       "Spain"
     ],
@@ -15080,6 +15179,7 @@
     "playerId": "p-carlos-bacca",
     "wikidataQid": "Q74681",
     "displayName": "Carlos Bacca",
+    "birthDate": "1986-09-08",
     "nationalities": [
       "Colombia"
     ],
@@ -15369,6 +15469,7 @@
     "playerId": "p-carlos-kameni",
     "wikidataQid": "Q213106",
     "displayName": "Carlos Kameni",
+    "birthDate": "1984-02-18",
     "nationalities": [
       "Cameroon"
     ],
@@ -15679,8 +15780,9 @@
     "playerId": "p-carlos-tevez",
     "wikidataQid": "Q50600",
     "displayName": "Carlos Tevez",
+    "birthDate": "1984-02-05",
     "nationalities": [
-      "Unknown"
+      "Argentina"
     ],
     "positions": [
       "FW"
@@ -15726,6 +15828,7 @@
     "playerId": "p-carlos-vela",
     "wikidataQid": "Q47950",
     "displayName": "Carlos Vela",
+    "birthDate": "1989-03-01",
     "nationalities": [
       "Mexico"
     ],
@@ -16054,6 +16157,7 @@
     "playerId": "p-cedric-soares",
     "wikidataQid": "Q481330",
     "displayName": "Cédric Soares",
+    "birthDate": "1991-08-31",
     "nationalities": [
       "Portugal"
     ],
@@ -16069,6 +16173,7 @@
     "playerId": "p-celestine-babayaro",
     "wikidataQid": "Q312354",
     "displayName": "Celestine Babayaro",
+    "birthDate": "1978-08-29",
     "nationalities": [
       "Nigeria"
     ],
@@ -16147,7 +16252,9 @@
     "playerId": "p-cenk-tosun",
     "wikidataQid": "Q377432",
     "displayName": "Cenk Tosun",
+    "birthDate": "1991-06-07",
     "nationalities": [
+      "Germany",
       "Turkey"
     ],
     "positions": [
@@ -16286,6 +16393,7 @@
     "playerId": "p-cesc-fabregas",
     "wikidataQid": "Q17499",
     "displayName": "Cesc Fàbregas",
+    "birthDate": "1987-05-04",
     "nationalities": [
       "Spain"
     ],
@@ -16379,6 +16487,7 @@
     "playerId": "p-chancel-mbemba",
     "wikidataQid": "Q3196721",
     "displayName": "Chancel Mbemba",
+    "birthDate": "1994-08-08",
     "nationalities": [
       "Democratic Republic of the Congo"
     ],
@@ -16702,6 +16811,7 @@
     "playerId": "p-cheick-tiote",
     "wikidataQid": "Q310668",
     "displayName": "Cheick Tioté",
+    "birthDate": "1986-06-21",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -16966,8 +17076,9 @@
     "playerId": "p-chris-baird",
     "wikidataQid": "Q376237",
     "displayName": "Chris Baird",
+    "birthDate": "1982-02-25",
     "nationalities": [
-      "Unknown"
+      "Northern Ireland"
     ],
     "positions": [
       "DF"
@@ -17236,8 +17347,9 @@
     "playerId": "p-chris-smalling",
     "wikidataQid": "Q29491",
     "displayName": "Chris Smalling",
+    "birthDate": "1989-11-22",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "DF"
@@ -17280,7 +17392,8 @@
   {
     "playerId": "p-chris-wood-footballer-born-1991",
     "wikidataQid": "Q74548",
-    "displayName": "Chris Wood (footballer, born 1991)",
+    "displayName": "Chris Wood",
+    "birthDate": "1991-12-07",
     "nationalities": [
       "New Zealand"
     ],
@@ -17310,6 +17423,7 @@
     "playerId": "p-christian-atsu",
     "wikidataQid": "Q919182",
     "displayName": "Christian Atsu",
+    "birthDate": "1992-01-10",
     "nationalities": [
       "Ghana"
     ],
@@ -17341,6 +17455,7 @@
     "playerId": "p-christian-benteke",
     "wikidataQid": "Q60326",
     "displayName": "Christian Benteke",
+    "birthDate": "1990-12-03",
     "nationalities": [
       "Belgium"
     ],
@@ -17388,6 +17503,7 @@
     "playerId": "p-christian-dailly",
     "wikidataQid": "Q740296",
     "displayName": "Christian Dailly",
+    "birthDate": "1973-10-23",
     "nationalities": [
       "Scotland"
     ],
@@ -17434,6 +17550,7 @@
     "playerId": "p-christian-fuchs",
     "wikidataQid": "Q355837",
     "displayName": "Christian Fuchs",
+    "birthDate": "1986-04-07",
     "nationalities": [
       "Austria"
     ],
@@ -17463,6 +17580,7 @@
     "playerId": "p-christian-kabasele",
     "wikidataQid": "Q2057994",
     "displayName": "Christian Kabasele",
+    "birthDate": "1991-02-24",
     "nationalities": [
       "Belgium"
     ],
@@ -17931,8 +18049,10 @@
     "playerId": "p-ciaran-clark",
     "wikidataQid": "Q350976",
     "displayName": "Ciaran Clark",
+    "birthDate": "1989-09-26",
     "nationalities": [
-      "Republic of Ireland"
+      "Republic of Ireland",
+      "England"
     ],
     "positions": [
       "DF"
@@ -17992,6 +18112,7 @@
     "playerId": "p-ciro-immobile",
     "wikidataQid": "Q458101",
     "displayName": "Ciro Immobile",
+    "birthDate": "1990-02-20",
     "nationalities": [
       "Italy"
     ],
@@ -18087,8 +18208,10 @@
     "playerId": "p-claudio-bravo",
     "wikidataQid": "Q313161",
     "displayName": "Claudio Bravo",
+    "birthDate": "1983-04-13",
     "nationalities": [
-      "Chile"
+      "Chile",
+      "Spain"
     ],
     "positions": [
       "GK"
@@ -18332,8 +18455,9 @@
     "playerId": "p-clint-dempsey",
     "wikidataQid": "Q201860",
     "displayName": "Clint Dempsey",
+    "birthDate": "1983-03-09",
     "nationalities": [
-      "Unknown"
+      "United States"
     ],
     "positions": [
       "MF"
@@ -18346,7 +18470,8 @@
   {
     "playerId": "p-clinton-n-jie",
     "wikidataQid": "Q5134192",
-    "displayName": "Clinton N'Jie",
+    "displayName": "Clinton Njie",
+    "birthDate": "1993-08-15",
     "nationalities": [
       "Cameroon"
     ],
@@ -18435,6 +18560,7 @@
     "playerId": "p-colin-calderwood",
     "wikidataQid": "Q513921",
     "displayName": "Colin Calderwood",
+    "birthDate": "1965-01-20",
     "nationalities": [
       "Scotland"
     ],
@@ -18754,8 +18880,9 @@
     "playerId": "p-corry-evans",
     "wikidataQid": "Q853594",
     "displayName": "Corry Evans",
+    "birthDate": "1990-07-30",
     "nationalities": [
-      "Unknown"
+      "Northern Ireland"
     ],
     "positions": [
       "MF"
@@ -18815,6 +18942,7 @@
     "playerId": "p-costel-pantilimon",
     "wikidataQid": "Q439309",
     "displayName": "Costel Pantilimon",
+    "birthDate": "1987-02-01",
     "nationalities": [
       "Romania"
     ],
@@ -18919,8 +19047,9 @@
     "playerId": "p-craig-cathcart",
     "wikidataQid": "Q458316",
     "displayName": "Craig Cathcart",
+    "birthDate": "1989-02-06",
     "nationalities": [
-      "Unknown"
+      "Northern Ireland"
     ],
     "positions": [
       "DF"
@@ -19090,8 +19219,10 @@
     "playerId": "p-cristhian-stuani",
     "wikidataQid": "Q2608851",
     "displayName": "Cristhian Stuani",
+    "birthDate": "1986-10-12",
     "nationalities": [
-      "Uruguay"
+      "Uruguay",
+      "Italy"
     ],
     "positions": [
       "FW"
@@ -19119,8 +19250,9 @@
     "playerId": "p-cristian-ansaldi",
     "wikidataQid": "Q716089",
     "displayName": "Cristian Ansaldi",
+    "birthDate": "1986-09-20",
     "nationalities": [
-      "Unknown"
+      "Argentina"
     ],
     "positions": [
       "DF"
@@ -19258,6 +19390,7 @@
     "playerId": "p-cristian-gamboa",
     "wikidataQid": "Q577471",
     "displayName": "Cristian Gamboa",
+    "birthDate": "1989-10-24",
     "nationalities": [
       "Costa Rica"
     ],
@@ -19363,8 +19496,10 @@
     "playerId": "p-cristian-rodriguez",
     "wikidataQid": "Q314376",
     "displayName": "Cristian Rodríguez",
+    "birthDate": "1985-09-30",
     "nationalities": [
-      "Unknown"
+      "Uruguay",
+      "Italy"
     ],
     "positions": [
       "MF"
@@ -19424,6 +19559,7 @@
     "playerId": "p-cristian-zapata",
     "wikidataQid": "Q316762",
     "displayName": "Cristián Zapata",
+    "birthDate": "1986-09-30",
     "nationalities": [
       "Colombia"
     ],
@@ -19531,8 +19667,9 @@
     "playerId": "p-cuco-martina",
     "wikidataQid": "Q279073",
     "displayName": "Cuco Martina",
+    "birthDate": "1989-09-25",
     "nationalities": [
-      "Unknown"
+      "Netherlands"
     ],
     "positions": [
       "DF"
@@ -19634,6 +19771,7 @@
     "playerId": "p-cyrus-christie",
     "wikidataQid": "Q5201080",
     "displayName": "Cyrus Christie",
+    "birthDate": "1992-09-30",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -20058,6 +20196,7 @@
     "playerId": "p-dan-petrescu",
     "wikidataQid": "Q1159141",
     "displayName": "Dan Petrescu",
+    "birthDate": "1967-12-22",
     "nationalities": [
       "Romania"
     ],
@@ -20212,6 +20351,7 @@
     "playerId": "p-daniel-agger",
     "wikidataQid": "Q184205",
     "displayName": "Daniel Agger",
+    "birthDate": "1984-12-12",
     "nationalities": [
       "Denmark"
     ],
@@ -20784,8 +20924,9 @@
     "playerId": "p-daniel-pudil",
     "wikidataQid": "Q10732",
     "displayName": "Daniel Pudil",
+    "birthDate": "1985-09-27",
     "nationalities": [
-      "Unknown"
+      "Czech Republic"
     ],
     "positions": [
       "DF"
@@ -20813,6 +20954,7 @@
     "playerId": "p-daniel-sturridge",
     "wikidataQid": "Q222231",
     "displayName": "Daniel Sturridge",
+    "birthDate": "1989-09-01",
     "nationalities": [
       "England"
     ],
@@ -20906,6 +21048,7 @@
     "playerId": "p-daniele-de-rossi",
     "wikidataQid": "Q168497",
     "displayName": "Daniele De Rossi",
+    "birthDate": "1983-07-24",
     "nationalities": [
       "Italy"
     ],
@@ -21413,7 +21556,8 @@
   {
     "playerId": "p-danny-rose-footballer-born-1990",
     "wikidataQid": "Q83498",
-    "displayName": "Danny Rose (footballer, born 1990)",
+    "displayName": "Danny Rose",
+    "birthDate": "1990-07-02",
     "nationalities": [
       "England"
     ],
@@ -21429,8 +21573,9 @@
     "playerId": "p-danny-shittu",
     "wikidataQid": "Q314731",
     "displayName": "Danny Shittu",
+    "birthDate": "1980-09-02",
     "nationalities": [
-      "Unknown"
+      "Nigeria"
     ],
     "positions": [
       "DF"
@@ -21536,6 +21681,7 @@
     "playerId": "p-danny-welbeck",
     "wikidataQid": "Q188457",
     "displayName": "Danny Welbeck",
+    "birthDate": "1990-11-26",
     "nationalities": [
       "England"
     ],
@@ -21611,6 +21757,7 @@
     "playerId": "p-dany-nounkeu",
     "wikidataQid": "Q595517",
     "displayName": "Dany Nounkeu",
+    "birthDate": "1986-04-11",
     "nationalities": [
       "Cameroon"
     ],
@@ -21833,6 +21980,7 @@
     "playerId": "p-darren-anderton",
     "wikidataQid": "Q363608",
     "displayName": "Darren Anderton",
+    "birthDate": "1972-03-03",
     "nationalities": [
       "England"
     ],
@@ -21917,7 +22065,8 @@
   {
     "playerId": "p-darren-jackson-scottish-footballer",
     "wikidataQid": "Q2538027",
-    "displayName": "Darren Jackson (Scottish footballer)",
+    "displayName": "Darren Jackson",
+    "birthDate": "1966-07-25",
     "nationalities": [
       "Scotland"
     ],
@@ -21996,6 +22145,7 @@
     "playerId": "p-darren-randolph",
     "wikidataQid": "Q3016542",
     "displayName": "Darren Randolph",
+    "birthDate": "1987-05-12",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -22055,8 +22205,10 @@
     "playerId": "p-darryl-powell",
     "wikidataQid": "Q2302524",
     "displayName": "Darryl Powell",
+    "birthDate": "1971-11-15",
     "nationalities": [
-      "Unknown"
+      "Jamaica",
+      "England"
     ],
     "positions": [
       "MF"
@@ -22102,6 +22254,7 @@
     "playerId": "p-darwin-machis",
     "wikidataQid": "Q2758078",
     "displayName": "Darwin Machís",
+    "birthDate": "1993-02-07",
     "nationalities": [
       "Venezuela"
     ],
@@ -22117,6 +22270,7 @@
     "playerId": "p-daryl-janmaat",
     "wikidataQid": "Q196069",
     "displayName": "Daryl Janmaat",
+    "birthDate": "1989-07-22",
     "nationalities": [
       "Netherlands"
     ],
@@ -22132,6 +22286,7 @@
     "playerId": "p-daryl-murphy",
     "wikidataQid": "Q2447742",
     "displayName": "Daryl Murphy",
+    "birthDate": "1983-03-15",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -22249,8 +22404,9 @@
     "playerId": "p-david-batty",
     "wikidataQid": "Q362555",
     "displayName": "David Batty",
+    "birthDate": "1968-12-02",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "MF"
@@ -22425,8 +22581,9 @@
     "playerId": "p-david-de-gea",
     "wikidataQid": "Q150268",
     "displayName": "David de Gea",
+    "birthDate": "1990-11-07",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
       "GK"
@@ -22866,6 +23023,7 @@
     "playerId": "p-david-luiz",
     "wikidataQid": "Q193706",
     "displayName": "David Luiz",
+    "birthDate": "1987-04-22",
     "nationalities": [
       "Brazil"
     ],
@@ -22897,8 +23055,9 @@
     "playerId": "p-david-meyler",
     "wikidataQid": "Q126332",
     "displayName": "David Meyler",
+    "birthDate": "1989-05-29",
     "nationalities": [
-      "Unknown"
+      "Republic of Ireland"
     ],
     "positions": [
       "MF"
@@ -23064,8 +23223,10 @@
     "playerId": "p-david-ospina",
     "wikidataQid": "Q436987",
     "displayName": "David Ospina",
+    "birthDate": "1988-08-31",
     "nationalities": [
-      "Colombia"
+      "Colombia",
+      "France"
     ],
     "positions": [
       "GK"
@@ -23206,6 +23367,7 @@
     "playerId": "p-david-seaman",
     "wikidataQid": "Q214498",
     "displayName": "David Seaman",
+    "birthDate": "1963-09-19",
     "nationalities": [
       "England"
     ],
@@ -23221,6 +23383,7 @@
     "playerId": "p-david-silva",
     "wikidataQid": "Q161069",
     "displayName": "David Silva",
+    "birthDate": "1986-01-08",
     "nationalities": [
       "Spain"
     ],
@@ -23341,9 +23504,10 @@
   {
     "playerId": "p-david-weir-scottish-footballer",
     "wikidataQid": "Q464467",
-    "displayName": "David Weir (Scottish footballer)",
+    "displayName": "David Weir",
+    "birthDate": "1970-05-10",
     "nationalities": [
-      "Unknown"
+      "Scotland"
     ],
     "positions": [
       "DF"
@@ -23538,7 +23702,8 @@
   {
     "playerId": "p-davinson-sanchez",
     "wikidataQid": "Q20737387",
-    "displayName": "Davinson Sánchez",
+    "displayName": "Dávinson Sánchez",
+    "birthDate": "1996-06-12",
     "nationalities": [
       "Colombia"
     ],
@@ -23584,6 +23749,7 @@
     "playerId": "p-dawid-kownacki",
     "wikidataQid": "Q15983214",
     "displayName": "Dawid Kownacki",
+    "birthDate": "1997-03-14",
     "nationalities": [
       "Poland"
     ],
@@ -24047,6 +24213,7 @@
     "playerId": "p-dele-alli",
     "wikidataQid": "Q10553748",
     "displayName": "Dele Alli",
+    "birthDate": "1996-04-11",
     "nationalities": [
       "England"
     ],
@@ -24260,8 +24427,10 @@
     "playerId": "p-denis-cheryshev",
     "wikidataQid": "Q246417",
     "displayName": "Denis Cheryshev",
+    "birthDate": "1990-12-26",
     "nationalities": [
-      "Russia"
+      "Russia",
+      "Spain"
     ],
     "positions": [
       "MF"
@@ -24403,6 +24572,7 @@
     "playerId": "p-dennis-bergkamp",
     "wikidataQid": "Q185389",
     "displayName": "Dennis Bergkamp",
+    "birthDate": "1969-05-10",
     "nationalities": [
       "Netherlands"
     ],
@@ -24526,8 +24696,9 @@
     "playerId": "p-deon-burton",
     "wikidataQid": "Q2456848",
     "displayName": "Deon Burton",
+    "birthDate": "1976-10-25",
     "nationalities": [
-      "Unknown"
+      "Jamaica"
     ],
     "positions": [
       "FW"
@@ -24557,8 +24728,9 @@
     "playerId": "p-derek-boateng",
     "wikidataQid": "Q299542",
     "displayName": "Derek Boateng",
+    "birthDate": "1983-05-02",
     "nationalities": [
-      "Unknown"
+      "Ghana"
     ],
     "positions": [
       "MF"
@@ -24807,8 +24979,10 @@
     "playerId": "p-diafra-sakho",
     "wikidataQid": "Q1208103",
     "displayName": "Diafra Sakho",
+    "birthDate": "1989-12-24",
     "nationalities": [
-      "Senegal"
+      "Senegal",
+      "France"
     ],
     "positions": [
       "FW"
@@ -24852,8 +25026,9 @@
     "playerId": "p-dickson-etuhu",
     "wikidataQid": "Q310660",
     "displayName": "Dickson Etuhu",
+    "birthDate": "1982-06-08",
     "nationalities": [
-      "Unknown"
+      "Nigeria"
     ],
     "positions": [
       "MF"
@@ -24990,8 +25165,9 @@
     "playerId": "p-didier-zokora",
     "wikidataQid": "Q207397",
     "displayName": "Didier Zokora",
+    "birthDate": "1980-12-14",
     "nationalities": [
-      "Unknown"
+      "Ivory Coast"
     ],
     "positions": [
       "MF"
@@ -25187,7 +25363,9 @@
     "playerId": "p-diego-costa",
     "wikidataQid": "Q459707",
     "displayName": "Diego Costa",
+    "birthDate": "1988-10-07",
     "nationalities": [
+      "Brazil",
       "Spain"
     ],
     "positions": [
@@ -25277,8 +25455,10 @@
     "playerId": "p-diego-laxalt",
     "wikidataQid": "Q6999245",
     "displayName": "Diego Laxalt",
+    "birthDate": "1993-02-07",
     "nationalities": [
-      "Uruguay"
+      "Uruguay",
+      "Italy"
     ],
     "positions": [
       "DF"
@@ -25656,6 +25836,7 @@
     "playerId": "p-dimitri-payet",
     "wikidataQid": "Q376247",
     "displayName": "Dimitri Payet",
+    "birthDate": "1987-03-29",
     "nationalities": [
       "France"
     ],
@@ -25882,6 +26063,7 @@
     "playerId": "p-dirk-kuyt",
     "wikidataQid": "Q294214",
     "displayName": "Dirk Kuyt",
+    "birthDate": "1980-07-22",
     "nationalities": [
       "Netherlands"
     ],
@@ -25913,6 +26095,7 @@
     "playerId": "p-divock-origi",
     "wikidataQid": "Q4254043",
     "displayName": "Divock Origi",
+    "birthDate": "1995-04-18",
     "nationalities": [
       "Belgium"
     ],
@@ -26232,6 +26415,7 @@
     "playerId": "p-domenico-criscito",
     "wikidataQid": "Q215527",
     "displayName": "Domenico Criscito",
+    "birthDate": "1986-12-30",
     "nationalities": [
       "Italy"
     ],
@@ -26391,6 +26575,7 @@
     "playerId": "p-doneil-henry",
     "wikidataQid": "Q3713834",
     "displayName": "Doneil Henry",
+    "birthDate": "1993-04-20",
     "nationalities": [
       "Canada"
     ],
@@ -26532,6 +26717,7 @@
     "playerId": "p-douglas-costa",
     "wikidataQid": "Q391680",
     "displayName": "Douglas Costa",
+    "birthDate": "1990-09-14",
     "nationalities": [
       "Brazil"
     ],
@@ -26705,7 +26891,8 @@
   {
     "playerId": "p-duda-footballer-born-1980",
     "wikidataQid": "Q329533",
-    "displayName": "Duda (footballer, born 1980)",
+    "displayName": "Duda",
+    "birthDate": "1980-06-27",
     "nationalities": [
       "Portugal"
     ],
@@ -27002,6 +27189,7 @@
     "playerId": "p-duvan-zapata",
     "wikidataQid": "Q577481",
     "displayName": "Duván Zapata",
+    "birthDate": "1991-04-01",
     "nationalities": [
       "Colombia"
     ],
@@ -27172,8 +27360,9 @@
     "playerId": "p-ebi-smolarek",
     "wikidataQid": "Q245295",
     "displayName": "Ebi Smolarek",
+    "birthDate": "1981-01-09",
     "nationalities": [
-      "Unknown"
+      "Poland"
     ],
     "positions": [
       "FW"
@@ -27187,6 +27376,7 @@
     "playerId": "p-ed-de-goey",
     "wikidataQid": "Q342401",
     "displayName": "Ed de Goey",
+    "birthDate": "1966-12-20",
     "nationalities": [
       "Netherlands"
     ],
@@ -27480,6 +27670,7 @@
     "playerId": "p-edgar-barreto",
     "wikidataQid": "Q311676",
     "displayName": "Édgar Barreto",
+    "birthDate": "1984-07-15",
     "nationalities": [
       "Paraguay"
     ],
@@ -27620,6 +27811,7 @@
     "playerId": "p-edin-dzeko",
     "wikidataQid": "Q153786",
     "displayName": "Edin Džeko",
+    "birthDate": "1986-03-17",
     "nationalities": [
       "Bosnia and Herzegovina"
     ],
@@ -27899,8 +28091,10 @@
     "playerId": "p-eduardo-da-silva",
     "wikidataQid": "Q180444",
     "displayName": "Eduardo da Silva",
+    "birthDate": "1983-02-25",
     "nationalities": [
-      "Croatia"
+      "Croatia",
+      "Brazil"
     ],
     "positions": [
       "FW"
@@ -28137,6 +28331,7 @@
     "playerId": "p-egil-stenstad",
     "wikidataQid": "Q987890",
     "displayName": "Egil Østenstad",
+    "birthDate": "1972-01-02",
     "nationalities": [
       "Norway"
     ],
@@ -28247,6 +28442,7 @@
     "playerId": "p-elano",
     "wikidataQid": "Q207407",
     "displayName": "Elano",
+    "birthDate": "1981-06-14",
     "nationalities": [
       "Brazil"
     ],
@@ -28278,8 +28474,11 @@
     "playerId": "p-eldin-jakupovic",
     "wikidataQid": "Q458781",
     "displayName": "Eldin Jakupović",
+    "birthDate": "1984-10-02",
     "nationalities": [
-      "Switzerland"
+      "Switzerland",
+      "Bosnia and Herzegovina",
+      "Socialist Federal Republic of Yugoslavia"
     ],
     "positions": [
       "GK"
@@ -28307,6 +28506,7 @@
     "playerId": "p-eliaquim-mangala",
     "wikidataQid": "Q579231",
     "displayName": "Eliaquim Mangala",
+    "birthDate": "1991-02-13",
     "nationalities": [
       "France"
     ],
@@ -28536,6 +28736,7 @@
     "playerId": "p-elseid-hysaj",
     "wikidataQid": "Q5367516",
     "displayName": "Elseid Hysaj",
+    "birthDate": "1994-02-02",
     "nationalities": [
       "Albania"
     ],
@@ -28629,6 +28830,7 @@
     "playerId": "p-emanuel-pogatetz",
     "wikidataQid": "Q310504",
     "displayName": "Emanuel Pogatetz",
+    "birthDate": "1983-01-16",
     "nationalities": [
       "Austria"
     ],
@@ -28672,6 +28874,7 @@
     "playerId": "p-emanuele-giaccherini",
     "wikidataQid": "Q195878",
     "displayName": "Emanuele Giaccherini",
+    "birthDate": "1985-05-05",
     "nationalities": [
       "Italy"
     ],
@@ -28819,6 +29022,7 @@
     "playerId": "p-emil-hallfre-sson",
     "wikidataQid": "Q2715111",
     "displayName": "Emil Hallfreðsson",
+    "birthDate": "1984-06-29",
     "nationalities": [
       "Iceland"
     ],
@@ -29090,6 +29294,7 @@
     "playerId": "p-emmanuel-agyemang-badu",
     "wikidataQid": "Q511220",
     "displayName": "Emmanuel Agyemang-Badu",
+    "birthDate": "1990-12-02",
     "nationalities": [
       "Ghana"
     ],
@@ -29119,6 +29324,7 @@
     "playerId": "p-emmanuel-eboue",
     "wikidataQid": "Q192856",
     "displayName": "Emmanuel Eboué",
+    "birthDate": "1983-06-04",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -29134,6 +29340,7 @@
     "playerId": "p-emmanuel-emenike",
     "wikidataQid": "Q918473",
     "displayName": "Emmanuel Emenike",
+    "birthDate": "1987-05-10",
     "nationalities": [
       "Nigeria"
     ],
@@ -29211,6 +29418,7 @@
     "playerId": "p-emmanuel-petit",
     "wikidataQid": "Q269883",
     "displayName": "Emmanuel Petit",
+    "birthDate": "1970-09-22",
     "nationalities": [
       "France"
     ],
@@ -29286,8 +29494,10 @@
     "playerId": "p-emre-can",
     "wikidataQid": "Q27694",
     "displayName": "Emre Can",
+    "birthDate": "1994-01-12",
     "nationalities": [
-      "Germany"
+      "Germany",
+      "Turkey"
     ],
     "positions": [
       "MF"
@@ -29497,7 +29707,8 @@
   {
     "playerId": "p-enzo-perez",
     "wikidataQid": "Q926353",
-    "displayName": "Enzo Pérez",
+    "displayName": "Enzo Nicolás Pérez",
+    "birthDate": "1986-02-22",
     "nationalities": [
       "Argentina"
     ],
@@ -29812,6 +30023,7 @@
     "playerId": "p-erick-pulgar",
     "wikidataQid": "Q16911636",
     "displayName": "Erick Pulgar",
+    "birthDate": "1994-01-15",
     "nationalities": [
       "Chile"
     ],
@@ -29843,8 +30055,9 @@
     "playerId": "p-erik-durm",
     "wikidataQid": "Q823064",
     "displayName": "Erik Durm",
+    "birthDate": "1992-05-12",
     "nationalities": [
-      "Unknown"
+      "Germany"
     ],
     "positions": [
       "DF"
@@ -29924,6 +30137,7 @@
     "playerId": "p-erik-lamela",
     "wikidataQid": "Q337617",
     "displayName": "Erik Lamela",
+    "birthDate": "1992-03-04",
     "nationalities": [
       "Argentina"
     ],
@@ -30126,7 +30340,9 @@
     "playerId": "p-espen-baardsen",
     "wikidataQid": "Q2540333",
     "displayName": "Espen Baardsen",
+    "birthDate": "1977-12-07",
     "nationalities": [
+      "United States",
       "Norway"
     ],
     "positions": [
@@ -30141,8 +30357,9 @@
     "playerId": "p-essaid-belkalem",
     "wikidataQid": "Q2113669",
     "displayName": "Essaïd Belkalem",
+    "birthDate": "1989-01-01",
     "nationalities": [
-      "Unknown"
+      "Algeria"
     ],
     "positions": [
       "DF"
@@ -30308,6 +30525,7 @@
     "playerId": "p-etrit-berisha",
     "wikidataQid": "Q1523030",
     "displayName": "Etrit Berisha",
+    "birthDate": "1989-03-10",
     "nationalities": [
       "Albania"
     ],
@@ -30417,6 +30635,7 @@
     "playerId": "p-ever-banega",
     "wikidataQid": "Q19392",
     "displayName": "Éver Banega",
+    "birthDate": "1988-06-29",
     "nationalities": [
       "Argentina"
     ],
@@ -30584,6 +30803,7 @@
     "playerId": "p-fabian-balbuena",
     "wikidataQid": "Q16297591",
     "displayName": "Fabián Balbuena",
+    "birthDate": "1991-08-23",
     "nationalities": [
       "Paraguay"
     ],
@@ -30613,6 +30833,7 @@
     "playerId": "p-fabian-delph",
     "wikidataQid": "Q166285",
     "displayName": "Fabian Delph",
+    "birthDate": "1989-11-21",
     "nationalities": [
       "England"
     ],
@@ -30676,6 +30897,7 @@
     "playerId": "p-fabian-orellana",
     "wikidataQid": "Q367851",
     "displayName": "Fabián Orellana",
+    "birthDate": "1986-01-27",
     "nationalities": [
       "Chile"
     ],
@@ -30829,6 +31051,7 @@
     "playerId": "p-fabio-coentrao",
     "wikidataQid": "Q484384",
     "displayName": "Fábio Coentrão",
+    "birthDate": "1988-03-11",
     "nationalities": [
       "Portugal"
     ],
@@ -30916,6 +31139,7 @@
     "playerId": "p-fabio-quagliarella",
     "wikidataQid": "Q45900",
     "displayName": "Fabio Quagliarella",
+    "birthDate": "1983-01-31",
     "nationalities": [
       "Italy"
     ],
@@ -30975,8 +31199,9 @@
     "playerId": "p-fabrice-ondoa",
     "wikidataQid": "Q17364451",
     "displayName": "Fabrice Ondoa",
+    "birthDate": "1995-12-24",
     "nationalities": [
-      "Unknown"
+      "Cameroon"
     ],
     "positions": [
       "GK"
@@ -31204,8 +31429,10 @@
     "playerId": "p-faouzi-ghoulam",
     "wikidataQid": "Q2484011",
     "displayName": "Faouzi Ghoulam",
+    "birthDate": "1991-02-01",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "DF"
@@ -31361,8 +31588,10 @@
     "playerId": "p-faycal-fajr",
     "wikidataQid": "Q3067712",
     "displayName": "Fayçal Fajr",
+    "birthDate": "1988-08-01",
     "nationalities": [
-      "Morocco"
+      "Morocco",
+      "France"
     ],
     "positions": [
       "MF"
@@ -31420,6 +31649,7 @@
     "playerId": "p-federico-bernardeschi",
     "wikidataQid": "Q15220993",
     "displayName": "Federico Bernardeschi",
+    "birthDate": "1994-02-16",
     "nationalities": [
       "Italy"
     ],
@@ -31519,6 +31749,7 @@
     "playerId": "p-federico-fazio",
     "wikidataQid": "Q342350",
     "displayName": "Federico Fazio",
+    "birthDate": "1987-03-17",
     "nationalities": [
       "Argentina"
     ],
@@ -31533,9 +31764,10 @@
   {
     "playerId": "p-federico-fernandez-footballer",
     "wikidataQid": "Q713501",
-    "displayName": "Federico Fernández (footballer)",
+    "displayName": "Federico Fernández",
+    "birthDate": "1989-02-21",
     "nationalities": [
-      "Unknown"
+      "Argentina"
     ],
     "positions": [
       "DF"
@@ -31563,6 +31795,7 @@
     "playerId": "p-federico-marchetti",
     "wikidataQid": "Q80128",
     "displayName": "Federico Marchetti",
+    "birthDate": "1983-02-07",
     "nationalities": [
       "Italy"
     ],
@@ -31620,6 +31853,7 @@
     "playerId": "p-federico-santander",
     "wikidataQid": "Q2448058",
     "displayName": "Federico Santander",
+    "birthDate": "1991-06-04",
     "nationalities": [
       "Paraguay"
     ],
@@ -31711,8 +31945,10 @@
     "playerId": "p-felipe-caicedo",
     "wikidataQid": "Q351473",
     "displayName": "Felipe Caicedo",
+    "birthDate": "1988-09-05",
     "nationalities": [
-      "Ecuador"
+      "Ecuador",
+      "Spain"
     ],
     "positions": [
       "FW"
@@ -31891,7 +32127,8 @@
   {
     "playerId": "p-fernandinho-footballer-born-may-1985",
     "wikidataQid": "Q459356",
-    "displayName": "Fernandinho (footballer, born May 1985)",
+    "displayName": "Fernandinho",
+    "birthDate": "1985-05-04",
     "nationalities": [
       "Brazil"
     ],
@@ -32015,6 +32252,7 @@
     "playerId": "p-fernando-llorente",
     "wikidataQid": "Q187891",
     "displayName": "Fernando Llorente",
+    "birthDate": "1985-02-26",
     "nationalities": [
       "Spain"
     ],
@@ -32094,7 +32332,8 @@
   {
     "playerId": "p-fernando-navarro-spanish-footballer",
     "wikidataQid": "Q310022",
-    "displayName": "Fernando Navarro (Spanish footballer)",
+    "displayName": "Fernando Navarro",
+    "birthDate": "1982-06-25",
     "nationalities": [
       "Spain"
     ],
@@ -32301,6 +32540,7 @@
     "playerId": "p-filip-bradaric",
     "wikidataQid": "Q16115059",
     "displayName": "Filip Bradarić",
+    "birthDate": "1992-01-11",
     "nationalities": [
       "Croatia"
     ],
@@ -32332,6 +32572,7 @@
     "playerId": "p-filip-helander",
     "wikidataQid": "Q2946166",
     "displayName": "Filip Helander",
+    "birthDate": "1993-04-22",
     "nationalities": [
       "Sweden"
     ],
@@ -32622,6 +32863,7 @@
     "playerId": "p-florent-malouda",
     "wikidataQid": "Q1913",
     "displayName": "Florent Malouda",
+    "birthDate": "1980-06-13",
     "nationalities": [
       "France"
     ],
@@ -32700,6 +32942,7 @@
     "playerId": "p-florian-thauvin",
     "wikidataQid": "Q27476",
     "displayName": "Florian Thauvin",
+    "birthDate": "1993-01-26",
     "nationalities": [
       "France"
     ],
@@ -32715,6 +32958,7 @@
     "playerId": "p-florin-andone",
     "wikidataQid": "Q18223242",
     "displayName": "Florin Andone",
+    "birthDate": "1993-04-11",
     "nationalities": [
       "Romania"
     ],
@@ -33364,6 +33608,7 @@
     "playerId": "p-franck-kessie",
     "wikidataQid": "Q18044401",
     "displayName": "Franck Kessié",
+    "birthDate": "1996-12-19",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -33581,6 +33826,7 @@
     "playerId": "p-frank-leboeuf",
     "wikidataQid": "Q290769",
     "displayName": "Frank Leboeuf",
+    "birthDate": "1968-01-22",
     "nationalities": [
       "France"
     ],
@@ -33613,8 +33859,10 @@
     "playerId": "p-frank-sinclair",
     "wikidataQid": "Q657039",
     "displayName": "Frank Sinclair",
+    "birthDate": "1971-12-03",
     "nationalities": [
-      "Unknown"
+      "Jamaica",
+      "England"
     ],
     "positions": [
       "DF"
@@ -33722,6 +33970,7 @@
     "playerId": "p-fraser-forster",
     "wikidataQid": "Q348813",
     "displayName": "Fraser Forster",
+    "birthDate": "1988-03-17",
     "nationalities": [
       "England"
     ],
@@ -33892,8 +34141,10 @@
     "playerId": "p-frederic-veseli",
     "wikidataQid": "Q3090268",
     "displayName": "Frédéric Veseli",
+    "birthDate": "1992-11-20",
     "nationalities": [
-      "Albania"
+      "Albania",
+      "Switzerland"
     ],
     "positions": [
       "DF"
@@ -33939,8 +34190,9 @@
     "playerId": "p-fredrik-stoor",
     "wikidataQid": "Q290903",
     "displayName": "Fredrik Stoor",
+    "birthDate": "1984-02-28",
     "nationalities": [
-      "Unknown"
+      "Sweden"
     ],
     "positions": [
       "DF"
@@ -34463,6 +34715,7 @@
     "playerId": "p-gael-clichy",
     "wikidataQid": "Q1929",
     "displayName": "Gaël Clichy",
+    "birthDate": "1985-07-26",
     "nationalities": [
       "France"
     ],
@@ -34522,8 +34775,10 @@
     "playerId": "p-gaetan-bong",
     "wikidataQid": "Q128889",
     "displayName": "Gaëtan Bong",
+    "birthDate": "1988-04-25",
     "nationalities": [
-      "Cameroon"
+      "Cameroon",
+      "France"
     ],
     "positions": [
       "DF"
@@ -34630,6 +34885,7 @@
     "playerId": "p-gareth-barry",
     "wikidataQid": "Q191855",
     "displayName": "Gareth Barry",
+    "birthDate": "1981-02-23",
     "nationalities": [
       "England"
     ],
@@ -34673,6 +34929,7 @@
     "playerId": "p-gareth-mcauley",
     "wikidataQid": "Q933750",
     "displayName": "Gareth McAuley",
+    "birthDate": "1979-12-05",
     "nationalities": [
       "Northern Ireland"
     ],
@@ -34688,6 +34945,7 @@
     "playerId": "p-gareth-southgate",
     "wikidataQid": "Q316681",
     "displayName": "Gareth Southgate",
+    "birthDate": "1970-09-03",
     "nationalities": [
       "England"
     ],
@@ -34815,6 +35073,7 @@
     "playerId": "p-gary-cahill",
     "wikidataQid": "Q223827",
     "displayName": "Gary Cahill",
+    "birthDate": "1985-12-19",
     "nationalities": [
       "England"
     ],
@@ -35089,8 +35348,9 @@
     "playerId": "p-gaston-ramirez",
     "wikidataQid": "Q437673",
     "displayName": "Gastón Ramírez",
+    "birthDate": "1990-12-02",
     "nationalities": [
-      "Unknown"
+      "Uruguay"
     ],
     "positions": [
       "unknown"
@@ -35253,9 +35513,10 @@
   {
     "playerId": "p-gelson-fernandes",
     "wikidataQid": "Q213095",
-    "displayName": "Gelson Fernandes",
+    "displayName": "Gélson Fernandes",
+    "birthDate": "1986-09-02",
     "nationalities": [
-      "Unknown"
+      "Switzerland"
     ],
     "positions": [
       "MF"
@@ -35333,8 +35594,9 @@
     "playerId": "p-geoff-cameron",
     "wikidataQid": "Q1362010",
     "displayName": "Geoff Cameron",
+    "birthDate": "1985-07-11",
     "nationalities": [
-      "Unknown"
+      "United States"
     ],
     "positions": [
       "DF"
@@ -35634,6 +35896,7 @@
     "playerId": "p-georginio-wijnaldum",
     "wikidataQid": "Q372379",
     "displayName": "Georginio Wijnaldum",
+    "birthDate": "1990-11-11",
     "nationalities": [
       "Netherlands"
     ],
@@ -36037,6 +36300,7 @@
     "playerId": "p-gervinho",
     "wikidataQid": "Q208025",
     "displayName": "Gervinho",
+    "birthDate": "1987-05-27",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -36250,6 +36514,7 @@
     "playerId": "p-giancarlo-gonzalez",
     "wikidataQid": "Q3105178",
     "displayName": "Giancarlo González",
+    "birthDate": "1988-02-08",
     "nationalities": [
       "Costa Rica"
     ],
@@ -36586,9 +36851,10 @@
   {
     "playerId": "p-gilberto-footballer-born-1976",
     "wikidataQid": "Q311335",
-    "displayName": "Gilberto (footballer, born 1976)",
+    "displayName": "Gilberto da Silva Melo",
+    "birthDate": "1976-04-25",
     "nationalities": [
-      "Unknown"
+      "Brazil"
     ],
     "positions": [
       "MF"
@@ -36618,8 +36884,10 @@
     "playerId": "p-giles-barnes",
     "wikidataQid": "Q1010483",
     "displayName": "Giles Barnes",
+    "birthDate": "1988-08-05",
     "nationalities": [
-      "Unknown"
+      "Jamaica",
+      "England"
     ],
     "positions": [
       "MF"
@@ -36679,6 +36947,7 @@
     "playerId": "p-giorgio-chiellini",
     "wikidataQid": "Q80306",
     "displayName": "Giorgio Chiellini",
+    "birthDate": "1984-08-14",
     "nationalities": [
       "Italy"
     ],
@@ -37049,8 +37318,9 @@
     "playerId": "p-glenn-whelan",
     "wikidataQid": "Q316698",
     "displayName": "Glenn Whelan",
+    "birthDate": "1984-01-13",
     "nationalities": [
-      "Unknown"
+      "Republic of Ireland"
     ],
     "positions": [
       "MF"
@@ -37203,9 +37473,11 @@
   {
     "playerId": "p-gokhan-inler",
     "wikidataQid": "Q298448",
-    "displayName": "Gökhan Inler",
+    "displayName": "Gökhan İnler",
+    "birthDate": "1984-06-27",
     "nationalities": [
-      "Switzerland"
+      "Switzerland",
+      "Turkey"
     ],
     "positions": [
       "MF"
@@ -37267,8 +37539,10 @@
     "playerId": "p-gonzalo-higuain",
     "wikidataQid": "Q483846",
     "displayName": "Gonzalo Higuaín",
+    "birthDate": "1987-12-10",
     "nationalities": [
-      "Argentina"
+      "Argentina",
+      "France"
     ],
     "positions": [
       "FW"
@@ -37482,6 +37756,7 @@
     "playerId": "p-graeme-le-saux",
     "wikidataQid": "Q360616",
     "displayName": "Graeme Le Saux",
+    "birthDate": "1968-10-17",
     "nationalities": [
       "England"
     ],
@@ -37658,6 +37933,7 @@
     "playerId": "p-graziano-pelle",
     "wikidataQid": "Q218680",
     "displayName": "Graziano Pellè",
+    "birthDate": "1985-07-15",
     "nationalities": [
       "Italy"
     ],
@@ -38014,8 +38290,9 @@
     "playerId": "p-gunnar-halle",
     "wikidataQid": "Q635584",
     "displayName": "Gunnar Halle",
+    "birthDate": "1965-08-11",
     "nationalities": [
-      "Unknown"
+      "Norway"
     ],
     "positions": [
       "DF"
@@ -38225,8 +38502,9 @@
     "playerId": "p-gylfi-sigur-sson",
     "wikidataQid": "Q59105",
     "displayName": "Gylfi Sigurðsson",
+    "birthDate": "1989-09-08",
     "nationalities": [
-      "Unknown"
+      "Iceland"
     ],
     "positions": [
       "MF"
@@ -38334,8 +38612,10 @@
     "playerId": "p-hakan-calhanoglu",
     "wikidataQid": "Q763465",
     "displayName": "Hakan Çalhanoğlu",
+    "birthDate": "1994-02-08",
     "nationalities": [
-      "Turkey"
+      "Turkey",
+      "Germany"
     ],
     "positions": [
       "FW"
@@ -38735,8 +39015,10 @@
     "playerId": "p-haris-medunjanin",
     "wikidataQid": "Q361153",
     "displayName": "Haris Medunjanin",
+    "birthDate": "1985-03-08",
     "nationalities": [
-      "Bosnia and Herzegovina"
+      "Bosnia and Herzegovina",
+      "Netherlands"
     ],
     "positions": [
       "MF"
@@ -39276,6 +39558,7 @@
     "playerId": "p-hector-bellerin",
     "wikidataQid": "Q14947422",
     "displayName": "Héctor Bellerín",
+    "birthDate": "1995-03-19",
     "nationalities": [
       "Spain"
     ],
@@ -39631,8 +39914,10 @@
     "playerId": "p-henri-saivet",
     "wikidataQid": "Q32091",
     "displayName": "Henri Saivet",
+    "birthDate": "1990-10-26",
     "nationalities": [
-      "Senegal"
+      "Senegal",
+      "France"
     ],
     "positions": [
       "MF"
@@ -39864,7 +40149,8 @@
   {
     "playerId": "p-hernan-perez-footballer-born-1989",
     "wikidataQid": "Q1340644",
-    "displayName": "Hernán Pérez (footballer, born 1989)",
+    "displayName": "Hernán Pérez",
+    "birthDate": "1989-02-25",
     "nationalities": [
       "Paraguay"
     ],
@@ -39912,8 +40198,9 @@
     "playerId": "p-heurelho-gomes",
     "wikidataQid": "Q177885",
     "displayName": "Heurelho Gomes",
+    "birthDate": "1981-02-15",
     "nationalities": [
-      "Unknown"
+      "Brazil"
     ],
     "positions": [
       "GK"
@@ -40667,6 +40954,7 @@
     "playerId": "p-iago-aspas",
     "wikidataQid": "Q26380",
     "displayName": "Iago Aspas",
+    "birthDate": "1987-08-01",
     "nationalities": [
       "Spain"
     ],
@@ -40999,8 +41287,9 @@
     "playerId": "p-ibrahim-afellay",
     "wikidataQid": "Q165014",
     "displayName": "Ibrahim Afellay",
+    "birthDate": "1986-04-02",
     "nationalities": [
-      "Unknown"
+      "Netherlands"
     ],
     "positions": [
       "MF"
@@ -41153,9 +41442,11 @@
   {
     "playerId": "p-ibrahima-cisse-footballer-born-1994",
     "wikidataQid": "Q4040096",
-    "displayName": "Ibrahima Cissé (footballer, born 1994)",
+    "displayName": "Ibrahima Cissé",
+    "birthDate": "1994-02-28",
     "nationalities": [
-      "Guinea"
+      "Guinea",
+      "Belgium"
     ],
     "positions": [
       "MF"
@@ -41292,8 +41583,9 @@
     "playerId": "p-ignacio-maria-gonzalez",
     "wikidataQid": "Q315653",
     "displayName": "Ignacio María González",
+    "birthDate": "1982-05-14",
     "nationalities": [
-      "Unknown"
+      "Uruguay"
     ],
     "positions": [
       "MF"
@@ -41321,6 +41613,7 @@
     "playerId": "p-ignazio-abate",
     "wikidataQid": "Q213007",
     "displayName": "Ignazio Abate",
+    "birthDate": "1986-11-12",
     "nationalities": [
       "Italy"
     ],
@@ -41449,8 +41742,9 @@
     "playerId": "p-igor-stimac",
     "wikidataQid": "Q515039",
     "displayName": "Igor Štimac",
+    "birthDate": "1967-09-06",
     "nationalities": [
-      "Unknown"
+      "Croatia"
     ],
     "positions": [
       "DF"
@@ -42014,6 +42308,7 @@
     "playerId": "p-isco",
     "wikidataQid": "Q80892",
     "displayName": "Isco",
+    "birthDate": "1992-04-21",
     "nationalities": [
       "Spain"
     ],
@@ -42043,6 +42338,7 @@
     "playerId": "p-islam-slimani",
     "wikidataQid": "Q1347269",
     "displayName": "Islam Slimani",
+    "birthDate": "1988-06-18",
     "nationalities": [
       "Algeria"
     ],
@@ -42074,7 +42370,9 @@
     "playerId": "p-ismael-bennacer",
     "wikidataQid": "Q20740627",
     "displayName": "Ismaël Bennacer",
+    "birthDate": "1997-12-01",
     "nationalities": [
+      "Algeria",
       "France"
     ],
     "positions": [
@@ -42568,8 +42866,10 @@
     "playerId": "p-ivan-rakitic",
     "wikidataQid": "Q115453",
     "displayName": "Ivan Rakitić",
+    "birthDate": "1988-03-10",
     "nationalities": [
-      "Croatia"
+      "Croatia",
+      "Switzerland"
     ],
     "positions": [
       "MF"
@@ -42627,6 +42927,7 @@
     "playerId": "p-ivan-strinic",
     "wikidataQid": "Q314083",
     "displayName": "Ivan Strinić",
+    "birthDate": "1987-07-17",
     "nationalities": [
       "Croatia"
     ],
@@ -42923,8 +43224,9 @@
     "playerId": "p-jack-butland",
     "wikidataQid": "Q313089",
     "displayName": "Jack Butland",
+    "birthDate": "1993-03-10",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "GK"
@@ -43057,6 +43359,7 @@
     "playerId": "p-jack-wilshere",
     "wikidataQid": "Q15199",
     "displayName": "Jack Wilshere",
+    "birthDate": "1992-01-01",
     "nationalities": [
       "England"
     ],
@@ -43120,8 +43423,9 @@
     "playerId": "p-jacob-laursen",
     "wikidataQid": "Q536035",
     "displayName": "Jacob Laursen",
+    "birthDate": "1971-10-06",
     "nationalities": [
-      "Unknown"
+      "Denmark"
     ],
     "positions": [
       "DF"
@@ -43661,6 +43965,7 @@
     "playerId": "p-james-chester",
     "wikidataQid": "Q546799",
     "displayName": "James Chester",
+    "birthDate": "1989-01-23",
     "nationalities": [
       "Wales"
     ],
@@ -43675,7 +43980,8 @@
   {
     "playerId": "p-james-collins-footballer-born-1983",
     "wikidataQid": "Q158980",
-    "displayName": "James Collins (footballer, born 1983)",
+    "displayName": "James Collins",
+    "birthDate": "1983-08-23",
     "nationalities": [
       "Wales"
     ],
@@ -43767,7 +44073,8 @@
   {
     "playerId": "p-james-mccarthy-footballer",
     "wikidataQid": "Q529013",
-    "displayName": "James McCarthy (footballer)",
+    "displayName": "James McCarthy",
+    "birthDate": "1990-11-12",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -43783,8 +44090,10 @@
     "playerId": "p-james-mcclean",
     "wikidataQid": "Q284784",
     "displayName": "James McClean",
+    "birthDate": "1989-04-22",
     "nationalities": [
-      "Republic of Ireland"
+      "Republic of Ireland",
+      "Northern Ireland"
     ],
     "positions": [
       "MF"
@@ -43814,6 +44123,7 @@
     "playerId": "p-james-milner",
     "wikidataQid": "Q191136",
     "displayName": "James Milner",
+    "birthDate": "1986-01-04",
     "nationalities": [
       "England"
     ],
@@ -43857,8 +44167,10 @@
     "playerId": "p-james-rodriguez",
     "wikidataQid": "Q368441",
     "displayName": "James Rodríguez",
+    "birthDate": "1991-07-12",
     "nationalities": [
-      "Colombia"
+      "Colombia",
+      "Spain"
     ],
     "positions": [
       "MF"
@@ -44187,6 +44499,7 @@
     "playerId": "p-jamie-vardy",
     "wikidataQid": "Q6147586",
     "displayName": "Jamie Vardy",
+    "birthDate": "1987-01-11",
     "nationalities": [
       "England"
     ],
@@ -44545,6 +44858,7 @@
     "playerId": "p-jannik-vestergaard",
     "wikidataQid": "Q66358",
     "displayName": "Jannik Vestergaard",
+    "birthDate": "1992-08-03",
     "nationalities": [
       "Denmark"
     ],
@@ -45080,6 +45394,7 @@
     "playerId": "p-javier-aquino",
     "wikidataQid": "Q2408770",
     "displayName": "Javier Aquino",
+    "birthDate": "1990-02-11",
     "nationalities": [
       "Mexico"
     ],
@@ -45139,6 +45454,7 @@
     "playerId": "p-javier-hernandez",
     "wikidataQid": "Q165125",
     "displayName": "Javier Hernández",
+    "birthDate": "1988-06-01",
     "nationalities": [
       "Mexico"
     ],
@@ -45168,8 +45484,9 @@
     "playerId": "p-javier-margas",
     "wikidataQid": "Q933450",
     "displayName": "Javier Margas",
+    "birthDate": "1969-05-10",
     "nationalities": [
-      "Unknown"
+      "Chile"
     ],
     "positions": [
       "DF"
@@ -45183,8 +45500,10 @@
     "playerId": "p-javier-mascherano",
     "wikidataQid": "Q161571",
     "displayName": "Javier Mascherano",
+    "birthDate": "1984-06-08",
     "nationalities": [
-      "Argentina"
+      "Argentina",
+      "Italy"
     ],
     "positions": [
       "DF"
@@ -45212,6 +45531,7 @@
     "playerId": "p-javier-pastore",
     "wikidataQid": "Q276434",
     "displayName": "Javier Pastore",
+    "birthDate": "1989-06-20",
     "nationalities": [
       "Argentina"
     ],
@@ -45393,6 +45713,7 @@
     "playerId": "p-jazz-richards",
     "wikidataQid": "Q2463858",
     "displayName": "Jazz Richards",
+    "birthDate": "1991-04-12",
     "nationalities": [
       "Wales"
     ],
@@ -45609,7 +45930,8 @@
   {
     "playerId": "p-jean-michael-seri",
     "wikidataQid": "Q6171506",
-    "displayName": "Jean Michaël Seri",
+    "displayName": "Jean Seri",
+    "birthDate": "1991-07-19",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -45655,8 +45977,10 @@
     "playerId": "p-jean-sylvain-babin",
     "wikidataQid": "Q514145",
     "displayName": "Jean-Sylvain Babin",
+    "birthDate": "1986-10-14",
     "nationalities": [
-      "Unknown"
+      "Martinique",
+      "France"
     ],
     "positions": [
       "DF"
@@ -45714,8 +46038,9 @@
     "playerId": "p-jeff-hendrick",
     "wikidataQid": "Q390793",
     "displayName": "Jeff Hendrick",
+    "birthDate": "1992-01-31",
     "nationalities": [
-      "Unknown"
+      "Republic of Ireland"
     ],
     "positions": [
       "unknown"
@@ -45805,6 +46130,7 @@
     "playerId": "p-jefferson-lerma",
     "wikidataQid": "Q16300824",
     "displayName": "Jefferson Lerma",
+    "birthDate": "1994-10-25",
     "nationalities": [
       "Colombia"
     ],
@@ -45820,8 +46146,9 @@
     "playerId": "p-jefferson-montero",
     "wikidataQid": "Q2300455",
     "displayName": "Jefferson Montero",
+    "birthDate": "1989-09-01",
     "nationalities": [
-      "Unknown"
+      "Ecuador"
     ],
     "positions": [
       "MF"
@@ -45881,6 +46208,7 @@
     "playerId": "p-jeison-murillo",
     "wikidataQid": "Q254521",
     "displayName": "Jeison Murillo",
+    "birthDate": "1992-05-27",
     "nationalities": [
       "Colombia"
     ],
@@ -45959,6 +46287,7 @@
     "playerId": "p-jens-stryger-larsen",
     "wikidataQid": "Q137369",
     "displayName": "Jens Stryger Larsen",
+    "birthDate": "1991-02-21",
     "nationalities": [
       "Denmark"
     ],
@@ -45974,6 +46303,7 @@
     "playerId": "p-jeremain-lens",
     "wikidataQid": "Q519678",
     "displayName": "Jeremain Lens",
+    "birthDate": "1987-11-24",
     "nationalities": [
       "Netherlands"
     ],
@@ -46111,6 +46441,7 @@
     "playerId": "p-jermain-defoe",
     "wikidataQid": "Q188746",
     "displayName": "Jermain Defoe",
+    "birthDate": "1982-10-07",
     "nationalities": [
       "England"
     ],
@@ -46404,8 +46735,9 @@
     "playerId": "p-jesse-lingard",
     "wikidataQid": "Q6186603",
     "displayName": "Jesse Lingard",
+    "birthDate": "1992-12-15",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "MF"
@@ -46495,6 +46827,7 @@
     "playerId": "p-jesus-navas",
     "wikidataQid": "Q185093",
     "displayName": "Jesús Navas",
+    "birthDate": "1985-11-21",
     "nationalities": [
       "Spain"
     ],
@@ -46772,8 +47105,9 @@
     "playerId": "p-jimmy-floyd-hasselbaink",
     "wikidataQid": "Q223176",
     "displayName": "Jimmy Floyd Hasselbaink",
+    "birthDate": "1972-03-27",
     "nationalities": [
-      "Unknown"
+      "Netherlands"
     ],
     "positions": [
       "FW"
@@ -46877,6 +47211,7 @@
     "playerId": "p-jo",
     "wikidataQid": "Q314099",
     "displayName": "Jô",
+    "birthDate": "1987-03-20",
     "nationalities": [
       "Brazil"
     ],
@@ -47035,6 +47370,7 @@
     "playerId": "p-joao-moutinho",
     "wikidataQid": "Q222151",
     "displayName": "João Moutinho",
+    "birthDate": "1986-09-08",
     "nationalities": [
       "Portugal"
     ],
@@ -47063,7 +47399,8 @@
   {
     "playerId": "p-joao-pereira-footballer-born-1984",
     "wikidataQid": "Q192565",
-    "displayName": "João Pereira (footballer, born 1984)",
+    "displayName": "João Pereira",
+    "birthDate": "1984-02-25",
     "nationalities": [
       "Portugal"
     ],
@@ -47331,6 +47668,7 @@
     "playerId": "p-joe-hart",
     "wikidataQid": "Q187184",
     "displayName": "Joe Hart",
+    "birthDate": "1987-04-19",
     "nationalities": [
       "England"
     ],
@@ -47346,6 +47684,7 @@
     "playerId": "p-joe-ledley",
     "wikidataQid": "Q370527",
     "displayName": "Joe Ledley",
+    "birthDate": "1987-01-23",
     "nationalities": [
       "Wales"
     ],
@@ -47580,8 +47919,10 @@
     "playerId": "p-joel-matip",
     "wikidataQid": "Q57567",
     "displayName": "Joël Matip",
+    "birthDate": "1991-08-08",
     "nationalities": [
-      "Cameroon"
+      "Cameroon",
+      "Germany"
     ],
     "positions": [
       "DF"
@@ -47595,8 +47936,9 @@
     "playerId": "p-joel-obi",
     "wikidataQid": "Q326480",
     "displayName": "Joel Obi",
+    "birthDate": "1991-05-22",
     "nationalities": [
-      "Unknown"
+      "Nigeria"
     ],
     "positions": [
       "unknown"
@@ -47762,6 +48104,7 @@
     "playerId": "p-johan-djourou",
     "wikidataQid": "Q215770",
     "displayName": "Johan Djourou",
+    "birthDate": "1987-01-18",
     "nationalities": [
       "Switzerland"
     ],
@@ -47777,8 +48120,9 @@
     "playerId": "p-johan-elmander",
     "wikidataQid": "Q244806",
     "displayName": "Johan Elmander",
+    "birthDate": "1981-05-27",
     "nationalities": [
-      "Unknown"
+      "Sweden"
     ],
     "positions": [
       "FW"
@@ -47856,8 +48200,9 @@
     "playerId": "p-johann-berg-gu-mundsson",
     "wikidataQid": "Q170038",
     "displayName": "Jóhann Berg Guðmundsson",
+    "birthDate": "1991-10-27",
     "nationalities": [
-      "Unknown"
+      "Iceland"
     ],
     "positions": [
       "unknown"
@@ -48035,9 +48380,10 @@
   {
     "playerId": "p-john-collins-footballer-born-1968",
     "wikidataQid": "Q720921",
-    "displayName": "John Collins (footballer, born 1968)",
+    "displayName": "John Collins",
+    "birthDate": "1968-01-31",
     "nationalities": [
-      "Unknown"
+      "Scotland"
     ],
     "positions": [
       "MF"
@@ -48273,6 +48619,7 @@
     "playerId": "p-john-o-shea",
     "wikidataQid": "Q306351",
     "displayName": "John O'Shea",
+    "birthDate": "1981-04-30",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -48335,6 +48682,7 @@
     "playerId": "p-john-paintsil",
     "wikidataQid": "Q213129",
     "displayName": "John Paintsil",
+    "birthDate": "1981-06-15",
     "nationalities": [
       "Ghana"
     ],
@@ -48500,6 +48848,7 @@
     "playerId": "p-john-utaka",
     "wikidataQid": "Q147111",
     "displayName": "John Utaka",
+    "birthDate": "1982-01-08",
     "nationalities": [
       "Nigeria"
     ],
@@ -48874,8 +49223,9 @@
     "playerId": "p-jonas-gutierrez",
     "wikidataQid": "Q208087",
     "displayName": "Jonás Gutiérrez",
+    "birthDate": "1983-07-05",
     "nationalities": [
-      "Unknown"
+      "Argentina"
     ],
     "positions": [
       "MF"
@@ -48921,8 +49271,9 @@
     "playerId": "p-jonas-lossl",
     "wikidataQid": "Q1670298",
     "displayName": "Jonas Lössl",
+    "birthDate": "1989-02-01",
     "nationalities": [
-      "Unknown"
+      "Denmark"
     ],
     "positions": [
       "GK"
@@ -49088,8 +49439,10 @@
     "playerId": "p-jonathan-dos-santos",
     "wikidataQid": "Q17492",
     "displayName": "Jonathan dos Santos",
+    "birthDate": "1990-04-26",
     "nationalities": [
-      "Mexico"
+      "Mexico",
+      "Spain"
     ],
     "positions": [
       "MF"
@@ -49466,6 +49819,7 @@
     "playerId": "p-jonathan-spector",
     "wikidataQid": "Q161041",
     "displayName": "Jonathan Spector",
+    "birthDate": "1986-03-01",
     "nationalities": [
       "United States"
     ],
@@ -49513,8 +49867,9 @@
     "playerId": "p-jonathan-walters",
     "wikidataQid": "Q319810",
     "displayName": "Jonathan Walters",
+    "birthDate": "1983-09-20",
     "nationalities": [
-      "Unknown"
+      "Republic of Ireland"
     ],
     "positions": [
       "FW"
@@ -49630,8 +49985,10 @@
     "playerId": "p-jonny-evans",
     "wikidataQid": "Q29495",
     "displayName": "Jonny Evans",
+    "birthDate": "1988-01-03",
     "nationalities": [
-      "Unknown"
+      "Northern Ireland",
+      "Republic of Ireland"
     ],
     "positions": [
       "DF"
@@ -49844,6 +50201,7 @@
     "playerId": "p-jordan-lukaku",
     "wikidataQid": "Q3323347",
     "displayName": "Jordan Lukaku",
+    "birthDate": "1994-07-25",
     "nationalities": [
       "Belgium"
     ],
@@ -50098,6 +50456,7 @@
     "playerId": "p-jordy-clasie",
     "wikidataQid": "Q198068",
     "displayName": "Jordy Clasie",
+    "birthDate": "1991-06-27",
     "nationalities": [
       "Netherlands"
     ],
@@ -50786,6 +51145,7 @@
     "playerId": "p-jose-fonte",
     "wikidataQid": "Q2736254",
     "displayName": "José Fonte",
+    "birthDate": "1983-12-22",
     "nationalities": [
       "Portugal"
     ],
@@ -50833,8 +51193,10 @@
     "playerId": "p-jose-holebas",
     "wikidataQid": "Q161044",
     "displayName": "José Holebas",
+    "birthDate": "1984-06-27",
     "nationalities": [
-      "Unknown"
+      "Greece",
+      "Germany"
     ],
     "positions": [
       "DF"
@@ -50847,7 +51209,8 @@
   {
     "playerId": "p-jose-izquierdo-footballer-born-1992",
     "wikidataQid": "Q5940681",
-    "displayName": "José Izquierdo (footballer, born 1992)",
+    "displayName": "José Izquierdo",
+    "birthDate": "1992-07-07",
     "nationalities": [
       "Colombia"
     ],
@@ -51526,6 +51889,7 @@
     "playerId": "p-joseph-yobo",
     "wikidataQid": "Q147896",
     "displayName": "Joseph Yobo",
+    "birthDate": "1980-09-06",
     "nationalities": [
       "Nigeria"
     ],
@@ -52131,8 +52495,9 @@
     "playerId": "p-juan-carlos-paredes",
     "wikidataQid": "Q383669",
     "displayName": "Juan Carlos Paredes",
+    "birthDate": "1987-07-08",
     "nationalities": [
-      "Unknown"
+      "Ecuador"
     ],
     "positions": [
       "DF"
@@ -52250,8 +52615,9 @@
     "playerId": "p-juan-cuadrado",
     "wikidataQid": "Q509374",
     "displayName": "Juan Cuadrado",
+    "birthDate": "1988-05-26",
     "nationalities": [
-      "Unknown"
+      "Colombia"
     ],
     "positions": [
       "MF"
@@ -52373,9 +52739,11 @@
   {
     "playerId": "p-juan-iturbe",
     "wikidataQid": "Q968361",
-    "displayName": "Juan Iturbe",
+    "displayName": "Juan Manuel Iturbe",
+    "birthDate": "1993-06-04",
     "nationalities": [
-      "Paraguay"
+      "Paraguay",
+      "Argentina"
     ],
     "positions": [
       "FW"
@@ -52433,8 +52801,9 @@
     "playerId": "p-juan-mata",
     "wikidataQid": "Q168740",
     "displayName": "Juan Mata",
+    "birthDate": "1988-04-28",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
       "MF"
@@ -52462,8 +52831,10 @@
     "playerId": "p-juan-musso",
     "wikidataQid": "Q5951550",
     "displayName": "Juan Musso",
+    "birthDate": "1994-05-06",
     "nationalities": [
-      "Argentina"
+      "Argentina",
+      "Italy"
     ],
     "positions": [
       "GK"
@@ -52564,9 +52935,10 @@
   {
     "playerId": "p-juanfran-footballer-born-1985",
     "wikidataQid": "Q210914",
-    "displayName": "Juanfran (footballer, born 1985)",
+    "displayName": "Juanfran Torres",
+    "birthDate": "1985-01-09",
     "nationalities": [
-      "Unknown"
+      "Spain"
     ],
     "positions": [
       "DF"
@@ -52623,9 +52995,11 @@
   {
     "playerId": "p-juanpi",
     "wikidataQid": "Q3792950",
-    "displayName": "Juanpi",
+    "displayName": "Juan Pablo Añor",
+    "birthDate": "1994-01-24",
     "nationalities": [
-      "Venezuela"
+      "Venezuela",
+      "Spain"
     ],
     "positions": [
       "MF"
@@ -53282,6 +53656,7 @@
     "playerId": "p-juraj-kucka",
     "wikidataQid": "Q314093",
     "displayName": "Juraj Kucka",
+    "birthDate": "1987-02-26",
     "nationalities": [
       "Slovakia"
     ],
@@ -53701,6 +54076,7 @@
     "playerId": "p-kalu-uche",
     "wikidataQid": "Q215474",
     "displayName": "Kalu Uche",
+    "birthDate": "1982-11-15",
     "nationalities": [
       "Nigeria"
     ],
@@ -54123,6 +54499,7 @@
     "playerId": "p-karol-linetty",
     "wikidataQid": "Q6373051",
     "displayName": "Karol Linetty",
+    "birthDate": "1995-02-02",
     "nationalities": [
       "Poland"
     ],
@@ -54138,8 +54515,9 @@
     "playerId": "p-kasey-keller",
     "wikidataQid": "Q356814",
     "displayName": "Kasey Keller",
+    "birthDate": "1969-11-29",
     "nationalities": [
-      "Unknown"
+      "United States"
     ],
     "positions": [
       "GK"
@@ -54353,9 +54731,11 @@
   {
     "playerId": "p-keita-balde",
     "wikidataQid": "Q14945895",
-    "displayName": "Keita Baldé",
+    "displayName": "Keita Balde",
+    "birthDate": "1995-03-08",
     "nationalities": [
-      "Senegal"
+      "Senegal",
+      "Spain"
     ],
     "positions": [
       "FW"
@@ -54481,6 +54861,7 @@
     "playerId": "p-kelechi-iheanacho",
     "wikidataQid": "Q15506789",
     "displayName": "Kelechi Iheanacho",
+    "birthDate": "1996-10-03",
     "nationalities": [
       "Nigeria"
     ],
@@ -54734,6 +55115,7 @@
     "playerId": "p-kepa-arrizabalaga",
     "wikidataQid": "Q3195361",
     "displayName": "Kepa Arrizabalaga",
+    "birthDate": "1994-10-03",
     "nationalities": [
       "Spain"
     ],
@@ -54884,6 +55266,7 @@
     "playerId": "p-kevin-gallacher",
     "wikidataQid": "Q520644",
     "displayName": "Kevin Gallacher",
+    "birthDate": "1966-11-23",
     "nationalities": [
       "Scotland"
     ],
@@ -55146,6 +55529,7 @@
     "playerId": "p-kevin-mirallas",
     "wikidataQid": "Q316917",
     "displayName": "Kevin Mirallas",
+    "birthDate": "1987-10-05",
     "nationalities": [
       "Belgium"
     ],
@@ -55235,8 +55619,10 @@
     "playerId": "p-kevin-prince-boateng",
     "wikidataQid": "Q151034",
     "displayName": "Kevin-Prince Boateng",
+    "birthDate": "1987-03-06",
     "nationalities": [
-      "Unknown"
+      "Ghana",
+      "Germany"
     ],
     "positions": [
       "MF"
@@ -55324,6 +55710,7 @@
     "playerId": "p-kevin-wimmer",
     "wikidataQid": "Q10552708",
     "displayName": "Kevin Wimmer",
+    "birthDate": "1992-11-15",
     "nationalities": [
       "Austria"
     ],
@@ -55626,8 +56013,9 @@
     "playerId": "p-ki-sung-yueng",
     "wikidataQid": "Q313083",
     "displayName": "Ki Sung-yueng",
+    "birthDate": "1989-01-24",
     "nationalities": [
-      "Unknown"
+      "South Korea"
     ],
     "positions": [
       "MF"
@@ -56377,6 +56765,7 @@
     "playerId": "p-kolo-toure",
     "wikidataQid": "Q147589",
     "displayName": "Kolo Touré",
+    "birthDate": "1981-03-19",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -56530,6 +56919,7 @@
     "playerId": "p-kostas-manolas",
     "wikidataQid": "Q650452",
     "displayName": "Kostas Manolas",
+    "birthDate": "1991-06-14",
     "nationalities": [
       "Greece"
     ],
@@ -56625,8 +57015,9 @@
     "playerId": "p-kristoffer-nordfeldt",
     "wikidataQid": "Q1398221",
     "displayName": "Kristoffer Nordfeldt",
+    "birthDate": "1989-06-23",
     "nationalities": [
-      "Unknown"
+      "Sweden"
     ],
     "positions": [
       "GK"
@@ -56769,6 +57160,7 @@
     "playerId": "p-kwadwo-asamoah",
     "wikidataQid": "Q298466",
     "displayName": "Kwadwo Asamoah",
+    "birthDate": "1988-12-09",
     "nationalities": [
       "Ghana"
     ],
@@ -56872,8 +57264,9 @@
     "playerId": "p-kyle-lafferty",
     "wikidataQid": "Q1369793",
     "displayName": "Kyle Lafferty",
+    "birthDate": "1987-09-16",
     "nationalities": [
-      "Unknown"
+      "Northern Ireland"
     ],
     "positions": [
       "FW"
@@ -56961,7 +57354,8 @@
   {
     "playerId": "p-ladislav-krejci-footballer-born-1992",
     "wikidataQid": "Q1986401",
-    "displayName": "Ladislav Krejčí (footballer, born 1992)",
+    "displayName": "Ladislav Krejčí",
+    "birthDate": "1992-07-05",
     "nationalities": [
       "Czech Republic"
     ],
@@ -57149,6 +57543,7 @@
     "playerId": "p-lars-jacobsen",
     "wikidataQid": "Q213134",
     "displayName": "Lars Jacobsen",
+    "birthDate": "1979-09-20",
     "nationalities": [
       "Denmark"
     ],
@@ -57179,7 +57574,8 @@
   {
     "playerId": "p-lass-bangoura",
     "wikidataQid": "Q2408067",
-    "displayName": "Lass Bangoura",
+    "displayName": "Alhassane Bangoura",
+    "birthDate": "1992-03-30",
     "nationalities": [
       "Guinea"
     ],
@@ -57289,9 +57685,11 @@
   {
     "playerId": "p-lauren-cameroonian-footballer",
     "wikidataQid": "Q314755",
-    "displayName": "Lauren (Cameroonian footballer)",
+    "displayName": "Lauren",
+    "birthDate": "1977-01-19",
     "nationalities": [
-      "Cameroon"
+      "Cameroon",
+      "Spain"
     ],
     "positions": [
       "DF"
@@ -57379,6 +57777,7 @@
     "playerId": "p-laurent-koscielny",
     "wikidataQid": "Q1915",
     "displayName": "Laurent Koscielny",
+    "birthDate": "1985-09-10",
     "nationalities": [
       "France"
     ],
@@ -57518,8 +57917,9 @@
     "playerId": "p-leandro-bacuna",
     "wikidataQid": "Q249344",
     "displayName": "Leandro Bacuna",
+    "birthDate": "1991-08-21",
     "nationalities": [
-      "Unknown"
+      "Netherlands"
     ],
     "positions": [
       "MF"
@@ -57732,6 +58132,7 @@
     "playerId": "p-lee-chung-yong",
     "wikidataQid": "Q217104",
     "displayName": "Lee Chung-yong",
+    "birthDate": "1988-07-02",
     "nationalities": [
       "South Korea"
     ],
@@ -58141,6 +58542,7 @@
     "playerId": "p-leighton-baines",
     "wikidataQid": "Q187989",
     "displayName": "Leighton Baines",
+    "birthDate": "1984-12-11",
     "nationalities": [
       "England"
     ],
@@ -58260,8 +58662,10 @@
     "playerId": "p-leon-balogun",
     "wikidataQid": "Q509422",
     "displayName": "Leon Balogun",
+    "birthDate": "1988-06-28",
     "nationalities": [
-      "Nigeria"
+      "Nigeria",
+      "Germany"
     ],
     "positions": [
       "DF"
@@ -58379,6 +58783,7 @@
     "playerId": "p-leonardo-bonucci",
     "wikidataQid": "Q208050",
     "displayName": "Leonardo Bonucci",
+    "birthDate": "1987-05-01",
     "nationalities": [
       "Italy"
     ],
@@ -58528,8 +58933,9 @@
     "playerId": "p-leroy-fer",
     "wikidataQid": "Q795537",
     "displayName": "Leroy Fer",
+    "birthDate": "1990-01-05",
     "nationalities": [
-      "Unknown"
+      "Netherlands"
     ],
     "positions": [
       "MF"
@@ -58560,6 +58966,7 @@
     "playerId": "p-les-ferdinand",
     "wikidataQid": "Q311709",
     "displayName": "Les Ferdinand",
+    "birthDate": "1966-12-08",
     "nationalities": [
       "England"
     ],
@@ -58911,8 +59318,11 @@
     "playerId": "p-liassine-cadamuro",
     "wikidataQid": "Q2526070",
     "displayName": "Liassine Cadamuro",
+    "birthDate": "1988-03-05",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France",
+      "Italy"
     ],
     "positions": [
       "DF"
@@ -59232,6 +59642,7 @@
     "playerId": "p-loic-remy",
     "wikidataQid": "Q114859",
     "displayName": "Loïc Rémy",
+    "birthDate": "1987-01-02",
     "nationalities": [
       "France"
     ],
@@ -59345,6 +59756,7 @@
     "playerId": "p-lorenzo-insigne",
     "wikidataQid": "Q1756086",
     "displayName": "Lorenzo Insigne",
+    "birthDate": "1991-06-04",
     "nationalities": [
       "Italy"
     ],
@@ -59483,8 +59895,10 @@
     "playerId": "p-loukas-vyntra",
     "wikidataQid": "Q318553",
     "displayName": "Loukas Vyntra",
+    "birthDate": "1981-02-05",
     "nationalities": [
-      "Greece"
+      "Greece",
+      "Czechoslovakia"
     ],
     "positions": [
       "DF"
@@ -59777,6 +60191,7 @@
     "playerId": "p-lucas-biglia",
     "wikidataQid": "Q436230",
     "displayName": "Lucas Biglia",
+    "birthDate": "1986-01-30",
     "nationalities": [
       "Argentina"
     ],
@@ -59822,6 +60237,7 @@
     "playerId": "p-lucas-digne",
     "wikidataQid": "Q72648",
     "displayName": "Lucas Digne",
+    "birthDate": "1993-07-20",
     "nationalities": [
       "France"
     ],
@@ -59882,6 +60298,7 @@
     "playerId": "p-lucas-neill",
     "wikidataQid": "Q215358",
     "displayName": "Lucas Neill",
+    "birthDate": "1978-03-09",
     "nationalities": [
       "Australia"
     ],
@@ -59956,8 +60373,9 @@
     "playerId": "p-lucas-radebe",
     "wikidataQid": "Q349473",
     "displayName": "Lucas Radebe",
+    "birthDate": "1969-04-12",
     "nationalities": [
-      "Unknown"
+      "South Africa"
     ],
     "positions": [
       "DF"
@@ -60018,6 +60436,7 @@
     "playerId": "p-lucas-vazquez",
     "wikidataQid": "Q5981954",
     "displayName": "Lucas Vázquez",
+    "birthDate": "1991-07-01",
     "nationalities": [
       "Spain"
     ],
@@ -60592,6 +61011,7 @@
     "playerId": "p-luis-muriel",
     "wikidataQid": "Q1032597",
     "displayName": "Luis Muriel",
+    "birthDate": "1991-04-16",
     "nationalities": [
       "Colombia"
     ],
@@ -60842,6 +61262,7 @@
     "playerId": "p-luka-milivojevic",
     "wikidataQid": "Q3702687",
     "displayName": "Luka Milivojević",
+    "birthDate": "1991-04-07",
     "nationalities": [
       "Serbia"
     ],
@@ -60905,6 +61326,7 @@
     "playerId": "p-lukas-lerager",
     "wikidataQid": "Q16064486",
     "displayName": "Lukas Lerager",
+    "birthDate": "1993-07-12",
     "nationalities": [
       "Denmark"
     ],
@@ -61204,9 +61626,11 @@
   {
     "playerId": "p-m-baye-niang",
     "wikidataQid": "Q26522",
-    "displayName": "M'Baye Niang",
+    "displayName": "Mbaye Niang",
+    "birthDate": "1994-12-19",
     "nationalities": [
-      "Senegal"
+      "Senegal",
+      "France"
     ],
     "positions": [
       "FW"
@@ -61236,6 +61660,7 @@
     "playerId": "p-maarten-stekelenburg",
     "wikidataQid": "Q182685",
     "displayName": "Maarten Stekelenburg",
+    "birthDate": "1982-09-22",
     "nationalities": [
       "Netherlands"
     ],
@@ -61616,8 +62041,10 @@
     "playerId": "p-mamadou-sakho",
     "wikidataQid": "Q312183",
     "displayName": "Mamadou Sakho",
+    "birthDate": "1990-02-13",
     "nationalities": [
-      "France"
+      "France",
+      "Senegal"
     ],
     "positions": [
       "DF"
@@ -61661,8 +62088,9 @@
     "playerId": "p-mame-biram-diouf",
     "wikidataQid": "Q19051",
     "displayName": "Mame Biram Diouf",
+    "birthDate": "1987-12-16",
     "nationalities": [
-      "Unknown"
+      "Senegal"
     ],
     "positions": [
       "FW"
@@ -62136,6 +62564,7 @@
     "playerId": "p-marc-bartra",
     "wikidataQid": "Q310625",
     "displayName": "Marc Bartra",
+    "birthDate": "1991-01-15",
     "nationalities": [
       "Spain"
     ],
@@ -62613,9 +63042,11 @@
   {
     "playerId": "p-marcelo-footballer-born-1988",
     "wikidataQid": "Q38136",
-    "displayName": "Marcelo (footballer, born 1988)",
+    "displayName": "Marcelo Vieira",
+    "birthDate": "1988-05-12",
     "nationalities": [
-      "Brazil"
+      "Brazil",
+      "Spain"
     ],
     "positions": [
       "DF"
@@ -62771,6 +63202,7 @@
     "playerId": "p-marcin-wasilewski",
     "wikidataQid": "Q310658",
     "displayName": "Marcin Wasilewski",
+    "birthDate": "1980-06-09",
     "nationalities": [
       "Poland"
     ],
@@ -62786,6 +63218,7 @@
     "playerId": "p-marco-amelia",
     "wikidataQid": "Q234866",
     "displayName": "Marco Amelia",
+    "birthDate": "1982-04-02",
     "nationalities": [
       "Italy"
     ],
@@ -63017,6 +63450,7 @@
     "playerId": "p-marco-parolo",
     "wikidataQid": "Q949938",
     "displayName": "Marco Parolo",
+    "birthDate": "1985-01-25",
     "nationalities": [
       "Italy"
     ],
@@ -63286,8 +63720,9 @@
     "playerId": "p-marcos-rojo",
     "wikidataQid": "Q507890",
     "displayName": "Marcos Rojo",
+    "birthDate": "1990-03-20",
     "nationalities": [
-      "Unknown"
+      "Argentina"
     ],
     "positions": [
       "DF"
@@ -63393,8 +63828,10 @@
     "playerId": "p-marcus-gayle",
     "wikidataQid": "Q10592",
     "displayName": "Marcus Gayle",
+    "birthDate": "1970-09-27",
     "nationalities": [
-      "Jamaica"
+      "Jamaica",
+      "England"
     ],
     "positions": [
       "FW"
@@ -63516,7 +63953,8 @@
   {
     "playerId": "p-marek-cech-slovak-footballer",
     "wikidataQid": "Q310559",
-    "displayName": "Marek Čech (Slovak footballer)",
+    "displayName": "Marek Čech",
+    "birthDate": "1983-01-26",
     "nationalities": [
       "Slovakia"
     ],
@@ -63532,6 +63970,7 @@
     "playerId": "p-marek-hamsik",
     "wikidataQid": "Q201825",
     "displayName": "Marek Hamšík",
+    "birthDate": "1987-07-27",
     "nationalities": [
       "Slovakia"
     ],
@@ -63939,8 +64378,9 @@
     "playerId": "p-mario-mandzukic",
     "wikidataQid": "Q187171",
     "displayName": "Mario Mandžukić",
+    "birthDate": "1986-05-21",
     "nationalities": [
-      "Unknown"
+      "Croatia"
     ],
     "positions": [
       "FW"
@@ -63970,6 +64410,7 @@
     "playerId": "p-mario-melchiot",
     "wikidataQid": "Q354629",
     "displayName": "Mario Melchiot",
+    "birthDate": "1976-11-04",
     "nationalities": [
       "Netherlands"
     ],
@@ -64034,6 +64475,7 @@
     "playerId": "p-mario-rui",
     "wikidataQid": "Q3869208",
     "displayName": "Mário Rui",
+    "birthDate": "1991-05-27",
     "nationalities": [
       "Portugal"
     ],
@@ -64205,8 +64647,9 @@
     "playerId": "p-mariusz-stepinski",
     "wikidataQid": "Q1392512",
     "displayName": "Mariusz Stępiński",
+    "birthDate": "1995-05-12",
     "nationalities": [
-      "Unknown"
+      "Poland"
     ],
     "positions": [
       "unknown"
@@ -64610,6 +65053,7 @@
     "playerId": "p-mark-schwarzer",
     "wikidataQid": "Q159057",
     "displayName": "Mark Schwarzer",
+    "birthDate": "1972-10-06",
     "nationalities": [
       "Australia"
     ],
@@ -64745,8 +65189,9 @@
     "playerId": "p-marko-arnautovic",
     "wikidataQid": "Q313575",
     "displayName": "Marko Arnautović",
+    "birthDate": "1989-04-19",
     "nationalities": [
-      "Unknown"
+      "Austria"
     ],
     "positions": [
       "FW"
@@ -64853,6 +65298,7 @@
     "playerId": "p-marko-pjaca",
     "wikidataQid": "Q15039855",
     "displayName": "Marko Pjaca",
+    "birthDate": "1995-05-06",
     "nationalities": [
       "Croatia"
     ],
@@ -64868,6 +65314,7 @@
     "playerId": "p-marko-rog",
     "wikidataQid": "Q18201931",
     "displayName": "Marko Rog",
+    "birthDate": "1995-07-19",
     "nationalities": [
       "Croatia"
     ],
@@ -64964,6 +65411,7 @@
     "playerId": "p-markus-suttner",
     "wikidataQid": "Q676126",
     "displayName": "Markus Suttner",
+    "birthDate": "1987-04-16",
     "nationalities": [
       "Austria"
     ],
@@ -65079,8 +65527,9 @@
     "playerId": "p-marouane-fellaini",
     "wikidataQid": "Q275169",
     "displayName": "Marouane Fellaini",
+    "birthDate": "1987-11-22",
     "nationalities": [
-      "Unknown"
+      "Belgium"
     ],
     "positions": [
       "MF"
@@ -65276,8 +65725,10 @@
     "playerId": "p-martin-demichelis",
     "wikidataQid": "Q150947",
     "displayName": "Martín Demichelis",
+    "birthDate": "1980-12-20",
     "nationalities": [
-      "Argentina"
+      "Argentina",
+      "Italy"
     ],
     "positions": [
       "DF"
@@ -65365,8 +65816,9 @@
     "playerId": "p-martin-hiden",
     "wikidataQid": "Q434646",
     "displayName": "Martin Hiden",
+    "birthDate": "1973-03-11",
     "nationalities": [
-      "Unknown"
+      "Austria"
     ],
     "positions": [
       "DF"
@@ -65442,6 +65894,7 @@
     "playerId": "p-martin-keown",
     "wikidataQid": "Q314405",
     "displayName": "Martin Keown",
+    "birthDate": "1966-07-24",
     "nationalities": [
       "England"
     ],
@@ -65471,8 +65924,9 @@
     "playerId": "p-martin-olsson",
     "wikidataQid": "Q312935",
     "displayName": "Martin Olsson",
+    "birthDate": "1988-05-17",
     "nationalities": [
-      "Unknown"
+      "Sweden"
     ],
     "positions": [
       "DF"
@@ -65565,6 +66019,7 @@
     "playerId": "p-martin-skrtel",
     "wikidataQid": "Q192913",
     "displayName": "Martin Škrtel",
+    "birthDate": "1984-12-15",
     "nationalities": [
       "Slovakia"
     ],
@@ -65994,7 +66449,9 @@
     "playerId": "p-massadio-haidara",
     "wikidataQid": "Q970858",
     "displayName": "Massadio Haïdara",
+    "birthDate": "1992-12-02",
     "nationalities": [
+      "Mali",
       "France"
     ],
     "positions": [
@@ -66253,8 +66710,9 @@
     "playerId": "p-mathias-j-rgensen",
     "wikidataQid": "Q248938",
     "displayName": "Mathias Jørgensen",
+    "birthDate": "1990-04-23",
     "nationalities": [
-      "Unknown"
+      "Denmark"
     ],
     "positions": [
       "DF"
@@ -66282,6 +66740,7 @@
     "playerId": "p-mathieu-debuchy",
     "wikidataQid": "Q1908",
     "displayName": "Mathieu Debuchy",
+    "birthDate": "1985-07-28",
     "nationalities": [
       "France"
     ],
@@ -66525,9 +66984,10 @@
   {
     "playerId": "p-matt-elliott-footballer",
     "wikidataQid": "Q2618115",
-    "displayName": "Matt Elliott (footballer)",
+    "displayName": "Matt Elliott",
+    "birthDate": "1968-11-01",
     "nationalities": [
-      "Unknown"
+      "Scotland"
     ],
     "positions": [
       "DF"
@@ -66641,6 +67101,7 @@
     "playerId": "p-matt-miazga",
     "wikidataQid": "Q16236909",
     "displayName": "Matt Miazga",
+    "birthDate": "1995-07-19",
     "nationalities": [
       "United States"
     ],
@@ -66726,8 +67187,9 @@
     "playerId": "p-matteo-darmian",
     "wikidataQid": "Q44788",
     "displayName": "Matteo Darmian",
+    "birthDate": "1989-12-02",
     "nationalities": [
-      "Unknown"
+      "Italy"
     ],
     "positions": [
       "DF"
@@ -66975,6 +67437,7 @@
     "playerId": "p-matthew-upson",
     "wikidataQid": "Q201837",
     "displayName": "Matthew Upson",
+    "birthDate": "1979-04-18",
     "nationalities": [
       "England"
     ],
@@ -67048,6 +67511,7 @@
     "playerId": "p-mattia-de-sciglio",
     "wikidataQid": "Q379805",
     "displayName": "Mattia De Sciglio",
+    "birthDate": "1992-10-20",
     "nationalities": [
       "Italy"
     ],
@@ -67077,6 +67541,7 @@
     "playerId": "p-mattia-perin",
     "wikidataQid": "Q861615",
     "displayName": "Mattia Perin",
+    "birthDate": "1992-11-10",
     "nationalities": [
       "Italy"
     ],
@@ -67451,8 +67916,10 @@
     "playerId": "p-max-gradel",
     "wikidataQid": "Q714036",
     "displayName": "Max Gradel",
+    "birthDate": "1987-11-30",
     "nationalities": [
-      "Ivory Coast"
+      "Ivory Coast",
+      "France"
     ],
     "positions": [
       "MF"
@@ -67730,6 +68197,7 @@
     "playerId": "p-maynor-figueroa",
     "wikidataQid": "Q312064",
     "displayName": "Maynor Figueroa",
+    "birthDate": "1983-05-02",
     "nationalities": [
       "Honduras"
     ],
@@ -67841,8 +68309,10 @@
     "playerId": "p-medhi-benatia",
     "wikidataQid": "Q462779",
     "displayName": "Medhi Benatia",
+    "birthDate": "1987-04-17",
     "nationalities": [
-      "Morocco"
+      "Morocco",
+      "France"
     ],
     "positions": [
       "DF"
@@ -67888,7 +68358,9 @@
     "playerId": "p-mehdi-bourabia",
     "wikidataQid": "Q10492080",
     "displayName": "Mehdi Bourabia",
+    "birthDate": "1991-08-07",
     "nationalities": [
+      "Morocco",
       "France"
     ],
     "positions": [
@@ -67918,9 +68390,11 @@
   {
     "playerId": "p-mehdi-lacen",
     "wikidataQid": "Q431562",
-    "displayName": "Mehdi Lacen",
+    "displayName": "Medhi Lacen",
+    "birthDate": "1984-03-15",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "MF"
@@ -68285,8 +68759,10 @@
     "playerId": "p-mesut-ozil",
     "wikidataQid": "Q83488",
     "displayName": "Mesut Özil",
+    "birthDate": "1988-10-15",
     "nationalities": [
-      "Germany"
+      "Germany",
+      "Turkey"
     ],
     "positions": [
       "MF"
@@ -68589,8 +69065,9 @@
     "playerId": "p-michael-carrick",
     "wikidataQid": "Q29566",
     "displayName": "Michael Carrick",
+    "birthDate": "1981-07-28",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "MF"
@@ -68633,9 +69110,10 @@
   {
     "playerId": "p-michael-dawson-footballer",
     "wikidataQid": "Q59192",
-    "displayName": "Michael Dawson (footballer)",
+    "displayName": "Michael Dawson",
+    "birthDate": "1983-11-18",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "DF"
@@ -68768,6 +69246,7 @@
     "playerId": "p-michael-krohn-dehli",
     "wikidataQid": "Q221570",
     "displayName": "Michael Krohn-Dehli",
+    "birthDate": "1983-06-06",
     "nationalities": [
       "Denmark"
     ],
@@ -69255,6 +69734,7 @@
     "playerId": "p-michel-vorm",
     "wikidataQid": "Q208518",
     "displayName": "Michel Vorm",
+    "birthDate": "1983-10-20",
     "nationalities": [
       "Netherlands"
     ],
@@ -69421,6 +69901,7 @@
     "playerId": "p-miguel-almiron",
     "wikidataQid": "Q16145667",
     "displayName": "Miguel Almirón",
+    "birthDate": "1994-02-10",
     "nationalities": [
       "Paraguay"
     ],
@@ -69590,8 +70071,9 @@
     "playerId": "p-miguel-layun",
     "wikidataQid": "Q2358664",
     "displayName": "Miguel Layún",
+    "birthDate": "1988-06-25",
     "nationalities": [
-      "Unknown"
+      "Mexico"
     ],
     "positions": [
       "MF"
@@ -69699,6 +70181,7 @@
     "playerId": "p-miguel-veloso",
     "wikidataQid": "Q244363",
     "displayName": "Miguel Veloso",
+    "birthDate": "1986-05-11",
     "nationalities": [
       "Portugal"
     ],
@@ -70077,6 +70560,7 @@
     "playerId": "p-mikel-san-jose",
     "wikidataQid": "Q312437",
     "displayName": "Mikel San José",
+    "birthDate": "1989-05-30",
     "nationalities": [
       "Spain"
     ],
@@ -70153,7 +70637,8 @@
   {
     "playerId": "p-miku-footballer",
     "wikidataQid": "Q359179",
-    "displayName": "Miku (footballer)",
+    "displayName": "Miku",
+    "birthDate": "1985-08-19",
     "nationalities": [
       "Venezuela"
     ],
@@ -70185,6 +70670,7 @@
     "playerId": "p-milan-badelj",
     "wikidataQid": "Q433120",
     "displayName": "Milan Badelj",
+    "birthDate": "1989-02-25",
     "nationalities": [
       "Croatia"
     ],
@@ -70297,6 +70783,7 @@
     "playerId": "p-milan-skriniar",
     "wikidataQid": "Q891520",
     "displayName": "Milan Škriniar",
+    "birthDate": "1995-02-11",
     "nationalities": [
       "Slovakia"
     ],
@@ -70312,6 +70799,7 @@
     "playerId": "p-mile-jedinak",
     "wikidataQid": "Q321330",
     "displayName": "Mile Jedinak",
+    "birthDate": "1984-08-03",
     "nationalities": [
       "Australia"
     ],
@@ -70485,8 +70973,11 @@
     "playerId": "p-miralem-pjanic",
     "wikidataQid": "Q146907",
     "displayName": "Miralem Pjanić",
+    "birthDate": "1990-04-02",
     "nationalities": [
-      "Bosnia and Herzegovina"
+      "Bosnia and Herzegovina",
+      "Luxembourg",
+      "France"
     ],
     "positions": [
       "MF"
@@ -70499,9 +70990,10 @@
   {
     "playerId": "p-miranda-footballer-born-1984",
     "wikidataQid": "Q318119",
-    "displayName": "Miranda (footballer, born 1984)",
+    "displayName": "Miranda",
+    "birthDate": "1984-09-07",
     "nationalities": [
-      "Unknown"
+      "Brazil"
     ],
     "positions": [
       "DF"
@@ -70605,6 +71097,7 @@
     "playerId": "p-miroslav-stoch",
     "wikidataQid": "Q299515",
     "displayName": "Miroslav Stoch",
+    "birthDate": "1989-10-19",
     "nationalities": [
       "Slovakia"
     ],
@@ -70990,6 +71483,7 @@
     "playerId": "p-mohamed-elneny",
     "wikidataQid": "Q3318533",
     "displayName": "Mohamed Elneny",
+    "birthDate": "1992-07-11",
     "nationalities": [
       "Egypt"
     ],
@@ -71018,9 +71512,11 @@
   {
     "playerId": "p-mohamed-fares",
     "wikidataQid": "Q18719399",
-    "displayName": "Mohamed Fares",
+    "displayName": "Mohamed Farès",
+    "birthDate": "1996-02-15",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "DF"
@@ -71082,6 +71578,7 @@
     "playerId": "p-mohamed-salah",
     "wikidataQid": "Q1354960",
     "displayName": "Mohamed Salah",
+    "birthDate": "1992-06-15",
     "nationalities": [
       "Egypt"
     ],
@@ -71391,8 +71888,10 @@
     "playerId": "p-molla-wague",
     "wikidataQid": "Q404194",
     "displayName": "Molla Wagué",
+    "birthDate": "1991-02-21",
     "nationalities": [
-      "Mali"
+      "Mali",
+      "France"
     ],
     "positions": [
       "DF"
@@ -71484,8 +71983,9 @@
     "playerId": "p-morgan-schneiderlin",
     "wikidataQid": "Q1361462",
     "displayName": "Morgan Schneiderlin",
+    "birthDate": "1989-11-08",
     "nationalities": [
-      "Unknown"
+      "France"
     ],
     "positions": [
       "MF"
@@ -71682,7 +72182,8 @@
   {
     "playerId": "p-mousa-dembele-belgian-footballer",
     "wikidataQid": "Q59194",
-    "displayName": "Mousa Dembélé (Belgian footballer)",
+    "displayName": "Mousa Dembélé",
+    "birthDate": "1987-07-16",
     "nationalities": [
       "Belgium"
     ],
@@ -71776,6 +72277,7 @@
     "playerId": "p-moussa-sissoko",
     "wikidataQid": "Q60545",
     "displayName": "Moussa Sissoko",
+    "birthDate": "1989-08-16",
     "nationalities": [
       "France"
     ],
@@ -71885,8 +72387,10 @@
     "playerId": "p-muhamed-besic",
     "wikidataQid": "Q369771",
     "displayName": "Muhamed Bešić",
+    "birthDate": "1992-09-10",
     "nationalities": [
-      "Bosnia and Herzegovina"
+      "Bosnia and Herzegovina",
+      "Germany"
     ],
     "positions": [
       "MF"
@@ -72114,8 +72618,10 @@
     "playerId": "p-n-golo-kante",
     "wikidataQid": "Q16665941",
     "displayName": "N'Golo Kanté",
+    "birthDate": "1991-03-29",
     "nationalities": [
-      "France"
+      "France",
+      "Mali"
     ],
     "positions": [
       "MF"
@@ -72129,8 +72635,10 @@
     "playerId": "p-nabil-bentaleb",
     "wikidataQid": "Q15410320",
     "displayName": "Nabil Bentaleb",
+    "birthDate": "1994-11-24",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "MF"
@@ -72206,8 +72714,10 @@
     "playerId": "p-nabil-ghilas",
     "wikidataQid": "Q8314759",
     "displayName": "Nabil Ghilas",
+    "birthDate": "1990-04-20",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "FW"
@@ -72221,6 +72731,7 @@
     "playerId": "p-naby-keita",
     "wikidataQid": "Q17325280",
     "displayName": "Naby Keïta",
+    "birthDate": "1995-02-10",
     "nationalities": [
       "Guinea"
     ],
@@ -72252,7 +72763,9 @@
     "playerId": "p-nacer-chadli",
     "wikidataQid": "Q795451",
     "displayName": "Nacer Chadli",
+    "birthDate": "1989-08-02",
     "nationalities": [
+      "Morocco",
       "Belgium"
     ],
     "positions": [
@@ -72280,7 +72793,8 @@
   {
     "playerId": "p-nacho-footballer-born-1990",
     "wikidataQid": "Q503137",
-    "displayName": "Nacho (footballer, born 1990)",
+    "displayName": "Nacho",
+    "birthDate": "1990-01-18",
     "nationalities": [
       "Spain"
     ],
@@ -72296,6 +72810,7 @@
     "playerId": "p-nacho-monreal",
     "wikidataQid": "Q342219",
     "displayName": "Nacho Monreal",
+    "birthDate": "1986-02-26",
     "nationalities": [
       "Spain"
     ],
@@ -72327,8 +72842,10 @@
     "playerId": "p-nadir-belhadj",
     "wikidataQid": "Q350335",
     "displayName": "Nadir Belhadj",
+    "birthDate": "1982-06-18",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "DF"
@@ -72374,8 +72891,9 @@
     "playerId": "p-nahki-wells",
     "wikidataQid": "Q10513923",
     "displayName": "Nahki Wells",
+    "birthDate": "1990-06-01",
     "nationalities": [
-      "Unknown"
+      "Bermuda"
     ],
     "positions": [
       "unknown"
@@ -72484,9 +73002,10 @@
   {
     "playerId": "p-nani-footballer",
     "wikidataQid": "Q482947",
-    "displayName": "Nani (footballer)",
+    "displayName": "Nani",
+    "birthDate": "1986-11-17",
     "nationalities": [
-      "Unknown"
+      "Portugal"
     ],
     "positions": [
       "MF"
@@ -72783,6 +73302,7 @@
     "playerId": "p-nathaniel-clyne",
     "wikidataQid": "Q714067",
     "displayName": "Nathaniel Clyne",
+    "birthDate": "1991-04-05",
     "nationalities": [
       "England"
     ],
@@ -73086,6 +73606,7 @@
     "playerId": "p-neil-sullivan",
     "wikidataQid": "Q2361704",
     "displayName": "Neil Sullivan",
+    "birthDate": "1970-02-24",
     "nationalities": [
       "Scotland"
     ],
@@ -73100,9 +73621,10 @@
   {
     "playerId": "p-neil-taylor-footballer",
     "wikidataQid": "Q1191188",
-    "displayName": "Neil Taylor (footballer)",
+    "displayName": "Neil Taylor",
+    "birthDate": "1989-02-07",
     "nationalities": [
-      "Unknown"
+      "Wales"
     ],
     "positions": [
       "DF"
@@ -73228,6 +73750,7 @@
     "playerId": "p-nelson-vivas",
     "wikidataQid": "Q2332951",
     "displayName": "Nelson Vivas",
+    "birthDate": "1969-10-18",
     "nationalities": [
       "Argentina"
     ],
@@ -73243,6 +73766,7 @@
     "playerId": "p-nemanja-matic",
     "wikidataQid": "Q297603",
     "displayName": "Nemanja Matić",
+    "birthDate": "1988-08-01",
     "nationalities": [
       "Serbia"
     ],
@@ -73304,8 +73828,10 @@
     "playerId": "p-nemanja-vidic",
     "wikidataQid": "Q163564",
     "displayName": "Nemanja Vidić",
+    "birthDate": "1981-10-21",
     "nationalities": [
-      "Unknown"
+      "Serbia",
+      "Yugoslavia"
     ],
     "positions": [
       "DF"
@@ -73643,6 +74169,7 @@
     "playerId": "p-nicklas-bendtner",
     "wikidataQid": "Q167240",
     "displayName": "Nicklas Bendtner",
+    "birthDate": "1988-01-16",
     "nationalities": [
       "Denmark"
     ],
@@ -73731,6 +74258,7 @@
     "playerId": "p-niclas-alexandersson",
     "wikidataQid": "Q258214",
     "displayName": "Niclas Alexandersson",
+    "birthDate": "1971-12-29",
     "nationalities": [
       "Sweden"
     ],
@@ -73910,6 +74438,7 @@
     "playerId": "p-nicolas-anelka",
     "wikidataQid": "Q1939",
     "displayName": "Nicolas Anelka",
+    "birthDate": "1979-03-14",
     "nationalities": [
       "France"
     ],
@@ -74182,8 +74711,9 @@
     "playerId": "p-nigel-de-jong",
     "wikidataQid": "Q185650",
     "displayName": "Nigel de Jong",
+    "birthDate": "1984-11-30",
     "nationalities": [
-      "Unknown"
+      "Netherlands"
     ],
     "positions": [
       "MF"
@@ -74197,8 +74727,9 @@
     "playerId": "p-nigel-martyn",
     "wikidataQid": "Q291022",
     "displayName": "Nigel Martyn",
+    "birthDate": "1966-08-11",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "GK"
@@ -74270,8 +74801,9 @@
     "playerId": "p-nikica-jelavic",
     "wikidataQid": "Q221233",
     "displayName": "Nikica Jelavić",
+    "birthDate": "1985-08-27",
     "nationalities": [
-      "Unknown"
+      "Croatia"
     ],
     "positions": [
       "FW"
@@ -74333,8 +74865,10 @@
     "playerId": "p-niko-kranjcar",
     "wikidataQid": "Q84272",
     "displayName": "Niko Kranjčar",
+    "birthDate": "1984-08-13",
     "nationalities": [
-      "Croatia"
+      "Croatia",
+      "Austria"
     ],
     "positions": [
       "MF"
@@ -74750,6 +75284,7 @@
     "playerId": "p-nolito",
     "wikidataQid": "Q456617",
     "displayName": "Nolito",
+    "birthDate": "1986-10-15",
     "nationalities": [
       "Spain"
     ],
@@ -74781,7 +75316,9 @@
     "playerId": "p-nordin-amrabat",
     "wikidataQid": "Q374523",
     "displayName": "Nordin Amrabat",
+    "birthDate": "1987-03-31",
     "nationalities": [
+      "Netherlands",
       "Morocco"
     ],
     "positions": [
@@ -74988,8 +75525,9 @@
     "playerId": "p-obafemi-martins",
     "wikidataQid": "Q207548",
     "displayName": "Obafemi Martins",
+    "birthDate": "1984-10-28",
     "nationalities": [
-      "Unknown"
+      "Nigeria"
     ],
     "positions": [
       "FW"
@@ -75033,8 +75571,9 @@
     "playerId": "p-odion-ighalo",
     "wikidataQid": "Q928969",
     "displayName": "Odion Ighalo",
+    "birthDate": "1989-06-16",
     "nationalities": [
-      "Unknown"
+      "Nigeria"
     ],
     "positions": [
       "FW"
@@ -75223,8 +75762,9 @@
     "playerId": "p-ola-aina",
     "wikidataQid": "Q20730338",
     "displayName": "Ola Aina",
+    "birthDate": "1996-10-08",
     "nationalities": [
-      "England"
+      "Nigeria"
     ],
     "positions": [
       "DF"
@@ -75238,6 +75778,7 @@
     "playerId": "p-ola-toivonen",
     "wikidataQid": "Q11956",
     "displayName": "Ola Toivonen",
+    "birthDate": "1986-07-03",
     "nationalities": [
       "Sweden"
     ],
@@ -75411,7 +75952,8 @@
   {
     "playerId": "p-oleksandr-zinchenko-footballer",
     "wikidataQid": "Q19636859",
-    "displayName": "Oleksandr Zinchenko (footballer)",
+    "displayName": "Oleksandr Zinchenko",
+    "birthDate": "1996-12-15",
     "nationalities": [
       "Ukraine"
     ],
@@ -75868,6 +76410,7 @@
     "playerId": "p-orestis-karnezis",
     "wikidataQid": "Q179457",
     "displayName": "Orestis Karnezis",
+    "birthDate": "1985-07-11",
     "nationalities": [
       "Greece"
     ],
@@ -76130,7 +76673,8 @@
   {
     "playerId": "p-oscar-footballer-born-1991",
     "wikidataQid": "Q19497",
-    "displayName": "Oscar (footballer, born 1991)",
+    "displayName": "Oscar",
+    "birthDate": "1991-09-09",
     "nationalities": [
       "Brazil"
     ],
@@ -76162,6 +76706,7 @@
     "playerId": "p-oscar-hiljemark",
     "wikidataQid": "Q152067",
     "displayName": "Oscar Hiljemark",
+    "birthDate": "1992-06-28",
     "nationalities": [
       "Sweden"
     ],
@@ -76864,6 +77409,7 @@
     "playerId": "p-pablo-zabaleta",
     "wikidataQid": "Q244790",
     "displayName": "Pablo Zabaleta",
+    "birthDate": "1985-01-16",
     "nationalities": [
       "Argentina"
     ],
@@ -76893,8 +77439,9 @@
     "playerId": "p-paddy-mcnair",
     "wikidataQid": "Q18142105",
     "displayName": "Paddy McNair",
+    "birthDate": "1995-04-27",
     "nationalities": [
-      "Unknown"
+      "Northern Ireland"
     ],
     "positions": [
       "DF"
@@ -77316,9 +77863,10 @@
   {
     "playerId": "p-park-ji-sung",
     "wikidataQid": "Q50603",
-    "displayName": "Park Ji-sung",
+    "displayName": "Park Ji-Sung",
+    "birthDate": "1981-02-25",
     "nationalities": [
-      "Unknown"
+      "South Korea"
     ],
     "positions": [
       "MF"
@@ -77485,8 +78033,10 @@
     "playerId": "p-patrice-evra",
     "wikidataQid": "Q1916",
     "displayName": "Patrice Evra",
+    "birthDate": "1981-05-15",
     "nationalities": [
-      "Unknown"
+      "France",
+      "Senegal"
     ],
     "positions": [
       "DF"
@@ -78040,7 +78590,8 @@
   {
     "playerId": "p-paul-hall-footballer",
     "wikidataQid": "Q2438140",
-    "displayName": "Paul Hall (footballer)",
+    "displayName": "Paul Hall",
+    "birthDate": "1972-07-03",
     "nationalities": [
       "Jamaica"
     ],
@@ -78084,6 +78635,7 @@
     "playerId": "p-paul-ince",
     "wikidataQid": "Q311171",
     "displayName": "Paul Ince",
+    "birthDate": "1967-10-21",
     "nationalities": [
       "England"
     ],
@@ -78229,6 +78781,7 @@
     "playerId": "p-paul-merson",
     "wikidataQid": "Q430740",
     "displayName": "Paul Merson",
+    "birthDate": "1968-03-20",
     "nationalities": [
       "England"
     ],
@@ -78274,8 +78827,9 @@
     "playerId": "p-paul-pogba",
     "wikidataQid": "Q129027",
     "displayName": "Paul Pogba",
+    "birthDate": "1993-03-15",
     "nationalities": [
-      "Unknown"
+      "France"
     ],
     "positions": [
       "MF"
@@ -79191,9 +79745,11 @@
   {
     "playerId": "p-pepe-footballer-born-1983",
     "wikidataQid": "Q485697",
-    "displayName": "Pepe (footballer, born 1983)",
+    "displayName": "Pepe",
+    "birthDate": "1983-02-26",
     "nationalities": [
-      "Portugal"
+      "Portugal",
+      "Brazil"
     ],
     "positions": [
       "DF"
@@ -79207,6 +79763,7 @@
     "playerId": "p-pepe-reina",
     "wikidataQid": "Q163666",
     "displayName": "Pepe Reina",
+    "birthDate": "1982-08-31",
     "nationalities": [
       "Spain"
     ],
@@ -79268,6 +79825,7 @@
     "playerId": "p-per-mertesacker",
     "wikidataQid": "Q70550",
     "displayName": "Per Mertesacker",
+    "birthDate": "1984-09-29",
     "nationalities": [
       "Germany"
     ],
@@ -79283,8 +79841,9 @@
     "playerId": "p-percy-tau",
     "wikidataQid": "Q27527436",
     "displayName": "Percy Tau",
+    "birthDate": "1994-05-13",
     "nationalities": [
-      "Unknown"
+      "South Africa"
     ],
     "positions": [
       "FW"
@@ -79449,8 +80008,9 @@
     "playerId": "p-peter-crouch",
     "wikidataQid": "Q180939",
     "displayName": "Peter Crouch",
+    "birthDate": "1981-01-30",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "FW"
@@ -79659,8 +80219,10 @@
     "playerId": "p-peter-odemwingie",
     "wikidataQid": "Q311329",
     "displayName": "Peter Odemwingie",
+    "birthDate": "1981-07-15",
     "nationalities": [
-      "Unknown"
+      "Nigeria",
+      "Russia"
     ],
     "positions": [
       "FW"
@@ -79929,6 +80491,7 @@
     "playerId": "p-phil-jagielka",
     "wikidataQid": "Q208933",
     "displayName": "Phil Jagielka",
+    "birthDate": "1982-08-17",
     "nationalities": [
       "England"
     ],
@@ -79957,9 +80520,10 @@
   {
     "playerId": "p-phil-jones-footballer-born-1992",
     "wikidataQid": "Q206641",
-    "displayName": "Phil Jones (footballer, born 1992)",
+    "displayName": "Phil Jones",
+    "birthDate": "1992-02-21",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "DF"
@@ -80130,6 +80694,7 @@
     "playerId": "p-philipp-degen",
     "wikidataQid": "Q116067",
     "displayName": "Philipp Degen",
+    "birthDate": "1983-02-15",
     "nationalities": [
       "Switzerland"
     ],
@@ -80189,6 +80754,7 @@
     "playerId": "p-philippe-clement",
     "wikidataQid": "Q1338480",
     "displayName": "Philippe Clement",
+    "birthDate": "1974-03-22",
     "nationalities": [
       "Belgium"
     ],
@@ -80204,8 +80770,11 @@
     "playerId": "p-philippe-coutinho",
     "wikidataQid": "Q311872",
     "displayName": "Philippe Coutinho",
+    "birthDate": "1992-06-12",
     "nationalities": [
-      "Brazil"
+      "Brazil",
+      "Spain",
+      "Portugal"
     ],
     "positions": [
       "MF"
@@ -80916,8 +81485,10 @@
     "playerId": "p-radamel-falcao",
     "wikidataQid": "Q138172",
     "displayName": "Radamel Falcao",
+    "birthDate": "1986-02-10",
     "nationalities": [
-      "Colombia"
+      "Colombia",
+      "Venezuela"
     ],
     "positions": [
       "FW"
@@ -80961,6 +81532,7 @@
     "playerId": "p-radja-nainggolan",
     "wikidataQid": "Q517192",
     "displayName": "Radja Nainggolan",
+    "birthDate": "1988-05-04",
     "nationalities": [
       "Belgium"
     ],
@@ -81507,8 +82079,9 @@
     "playerId": "p-ramadan-sobhi",
     "wikidataQid": "Q17306422",
     "displayName": "Ramadan Sobhi",
+    "birthDate": "1997-01-23",
     "nationalities": [
-      "Unknown"
+      "Egypt"
     ],
     "positions": [
       "MF"
@@ -81616,8 +82189,9 @@
     "playerId": "p-ramires",
     "wikidataQid": "Q204407",
     "displayName": "Ramires",
+    "birthDate": "1987-03-24",
     "nationalities": [
-      "Unknown"
+      "Brazil"
     ],
     "positions": [
       "MF"
@@ -81631,6 +82205,7 @@
     "playerId": "p-ramiro-funes-mori",
     "wikidataQid": "Q401554",
     "displayName": "Ramiro Funes Mori",
+    "birthDate": "1991-03-05",
     "nationalities": [
       "Argentina"
     ],
@@ -81662,6 +82237,7 @@
     "playerId": "p-ramon-azeez",
     "wikidataQid": "Q3418515",
     "displayName": "Ramon Azeez",
+    "birthDate": "1992-12-12",
     "nationalities": [
       "Nigeria"
     ],
@@ -81912,6 +82488,7 @@
     "playerId": "p-raul-albiol",
     "wikidataQid": "Q4599",
     "displayName": "Raúl Albiol",
+    "birthDate": "1985-09-04",
     "nationalities": [
       "Spain"
     ],
@@ -82530,6 +83107,7 @@
     "playerId": "p-rene-krhin",
     "wikidataQid": "Q298491",
     "displayName": "Rene Krhin",
+    "birthDate": "1990-05-21",
     "nationalities": [
       "Slovenia"
     ],
@@ -83015,8 +83593,9 @@
     "playerId": "p-ricardo-gardner",
     "wikidataQid": "Q317754",
     "displayName": "Ricardo Gardner",
+    "birthDate": "1978-09-25",
     "nationalities": [
-      "Unknown"
+      "Jamaica"
     ],
     "positions": [
       "MF"
@@ -83126,7 +83705,8 @@
   {
     "playerId": "p-ricardo-pereira-footballer-born-1993",
     "wikidataQid": "Q3718523",
-    "displayName": "Ricardo Pereira (footballer, born 1993)",
+    "displayName": "Ricardo Pereira",
+    "birthDate": "1993-10-06",
     "nationalities": [
       "Portugal"
     ],
@@ -83142,6 +83722,7 @@
     "playerId": "p-ricardo-quaresma",
     "wikidataQid": "Q188241",
     "displayName": "Ricardo Quaresma",
+    "birthDate": "1983-09-26",
     "nationalities": [
       "Portugal"
     ],
@@ -83241,6 +83822,7 @@
     "playerId": "p-riccardo-montolivo",
     "wikidataQid": "Q153002",
     "displayName": "Riccardo Montolivo",
+    "birthDate": "1985-01-18",
     "nationalities": [
       "Italy"
     ],
@@ -83396,8 +83978,9 @@
     "playerId": "p-richard-garcia",
     "wikidataQid": "Q440584",
     "displayName": "Richard Garcia",
+    "birthDate": "1981-09-04",
     "nationalities": [
-      "Unknown"
+      "Australia"
     ],
     "positions": [
       "MF"
@@ -83527,6 +84110,7 @@
     "playerId": "p-richard-kingson",
     "wikidataQid": "Q217097",
     "displayName": "Richard Kingson",
+    "birthDate": "1978-06-13",
     "nationalities": [
       "Ghana"
     ],
@@ -83705,6 +84289,7 @@
     "playerId": "p-rickie-lambert",
     "wikidataQid": "Q511720",
     "displayName": "Rickie Lambert",
+    "birthDate": "1982-02-16",
     "nationalities": [
       "England"
     ],
@@ -83778,8 +84363,10 @@
     "playerId": "p-rigobert-song",
     "wikidataQid": "Q215533",
     "displayName": "Rigobert Song",
+    "birthDate": "1976-07-01",
     "nationalities": [
-      "Cameroon"
+      "Cameroon",
+      "France"
     ],
     "positions": [
       "DF"
@@ -83807,8 +84394,9 @@
     "playerId": "p-rio-ferdinand",
     "wikidataQid": "Q483417",
     "displayName": "Rio Ferdinand",
+    "birthDate": "1978-11-07",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "DF"
@@ -83882,8 +84470,10 @@
     "playerId": "p-riyad-mahrez",
     "wikidataQid": "Q8338725",
     "displayName": "Riyad Mahrez",
+    "birthDate": "1991-02-21",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "MF"
@@ -84013,8 +84603,9 @@
     "playerId": "p-rob-lee",
     "wikidataQid": "Q465004",
     "displayName": "Rob Lee",
+    "birthDate": "1966-02-01",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "MF"
@@ -84070,8 +84661,9 @@
     "playerId": "p-robbie-brady",
     "wikidataQid": "Q45538",
     "displayName": "Robbie Brady",
+    "birthDate": "1992-01-14",
     "nationalities": [
-      "Unknown"
+      "Republic of Ireland"
     ],
     "positions": [
       "MF"
@@ -84085,8 +84677,10 @@
     "playerId": "p-robbie-earle",
     "wikidataQid": "Q975790",
     "displayName": "Robbie Earle",
+    "birthDate": "1965-01-27",
     "nationalities": [
-      "Jamaica"
+      "Jamaica",
+      "England"
     ],
     "positions": [
       "MF"
@@ -84130,6 +84724,7 @@
     "playerId": "p-robbie-keane",
     "wikidataQid": "Q184612",
     "displayName": "Robbie Keane",
+    "birthDate": "1980-07-08",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -84309,6 +84904,7 @@
     "playerId": "p-robert-green",
     "wikidataQid": "Q200770",
     "displayName": "Robert Green",
+    "birthDate": "1980-01-18",
     "nationalities": [
       "England"
     ],
@@ -84371,6 +84967,7 @@
     "playerId": "p-robert-koren",
     "wikidataQid": "Q213032",
     "displayName": "Robert Koren",
+    "birthDate": "1980-09-20",
     "nationalities": [
       "Slovenia"
     ],
@@ -84648,8 +85245,10 @@
     "playerId": "p-roberto-di-matteo",
     "wikidataQid": "Q193348",
     "displayName": "Roberto Di Matteo",
+    "birthDate": "1970-05-29",
     "nationalities": [
-      "Italy"
+      "Italy",
+      "Switzerland"
     ],
     "positions": [
       "MF"
@@ -84709,6 +85308,7 @@
     "playerId": "p-roberto-firmino",
     "wikidataQid": "Q602525",
     "displayName": "Roberto Firmino",
+    "birthDate": "1991-10-02",
     "nationalities": [
       "Brazil"
     ],
@@ -84766,6 +85366,7 @@
     "playerId": "p-roberto-pereyra",
     "wikidataQid": "Q93504",
     "displayName": "Roberto Pereyra",
+    "birthDate": "1991-01-07",
     "nationalities": [
       "Argentina"
     ],
@@ -84795,6 +85396,7 @@
     "playerId": "p-roberto-rosales",
     "wikidataQid": "Q596146",
     "displayName": "Roberto Rosales",
+    "birthDate": "1988-11-20",
     "nationalities": [
       "Venezuela"
     ],
@@ -84868,6 +85470,7 @@
     "playerId": "p-robin-olsen",
     "wikidataQid": "Q6799321",
     "displayName": "Robin Olsen",
+    "birthDate": "1990-01-08",
     "nationalities": [
       "Sweden"
     ],
@@ -84883,6 +85486,7 @@
     "playerId": "p-robin-van-persie",
     "wikidataQid": "Q2339",
     "displayName": "Robin van Persie",
+    "birthDate": "1983-08-06",
     "nationalities": [
       "Netherlands"
     ],
@@ -84898,6 +85502,7 @@
     "playerId": "p-robinho",
     "wikidataQid": "Q58441",
     "displayName": "Robinho",
+    "birthDate": "1984-01-25",
     "nationalities": [
       "Brazil"
     ],
@@ -85026,9 +85631,11 @@
   {
     "playerId": "p-rodrigo-footballer-born-1991",
     "wikidataQid": "Q376394",
-    "displayName": "Rodrigo (footballer, born 1991)",
+    "displayName": "Rodrigo",
+    "birthDate": "1991-03-06",
     "nationalities": [
-      "Spain"
+      "Spain",
+      "Brazil"
     ],
     "positions": [
       "FW"
@@ -85074,6 +85681,7 @@
     "playerId": "p-rodrigo-palacio",
     "wikidataQid": "Q310635",
     "displayName": "Rodrigo Palacio",
+    "birthDate": "1982-02-05",
     "nationalities": [
       "Argentina"
     ],
@@ -85632,8 +86240,9 @@
     "playerId": "p-roman-pavlyuchenko",
     "wikidataQid": "Q168029",
     "displayName": "Roman Pavlyuchenko",
+    "birthDate": "1981-12-15",
     "nationalities": [
-      "Unknown"
+      "Russia"
     ],
     "positions": [
       "FW"
@@ -85886,8 +86495,9 @@
     "playerId": "p-ron-robert-zieler",
     "wikidataQid": "Q155049",
     "displayName": "Ron-Robert Zieler",
+    "birthDate": "1989-02-12",
     "nationalities": [
-      "Unknown"
+      "Germany"
     ],
     "positions": [
       "GK"
@@ -86298,6 +86908,7 @@
     "playerId": "p-ross-barkley",
     "wikidataQid": "Q326240",
     "displayName": "Ross Barkley",
+    "birthDate": "1993-12-05",
     "nationalities": [
       "England"
     ],
@@ -86528,6 +87139,7 @@
     "playerId": "p-ruben-loftus-cheek",
     "wikidataQid": "Q18616995",
     "displayName": "Ruben Loftus-Cheek",
+    "birthDate": "1996-01-23",
     "nationalities": [
       "England"
     ],
@@ -87001,6 +87613,7 @@
     "playerId": "p-ryan-babel",
     "wikidataQid": "Q184218",
     "displayName": "Ryan Babel",
+    "birthDate": "1986-12-19",
     "nationalities": [
       "Netherlands"
     ],
@@ -87044,6 +87657,7 @@
     "playerId": "p-ryan-bertrand",
     "wikidataQid": "Q296391",
     "displayName": "Ryan Bertrand",
+    "birthDate": "1989-08-05",
     "nationalities": [
       "England"
     ],
@@ -87233,8 +87847,9 @@
     "playerId": "p-ryan-nelsen",
     "wikidataQid": "Q208557",
     "displayName": "Ryan Nelsen",
+    "birthDate": "1977-10-18",
     "nationalities": [
-      "Unknown"
+      "New Zealand"
     ],
     "positions": [
       "DF"
@@ -87542,6 +88157,7 @@
     "playerId": "p-sadio-mane",
     "wikidataQid": "Q209942",
     "displayName": "Sadio Mané",
+    "birthDate": "1992-04-10",
     "nationalities": [
       "Senegal"
     ],
@@ -87605,7 +88221,9 @@
     "playerId": "p-saido-berahino",
     "wikidataQid": "Q7399978",
     "displayName": "Saido Berahino",
+    "birthDate": "1993-08-04",
     "nationalities": [
+      "Burundi",
       "England"
     ],
     "positions": [
@@ -87828,6 +88446,7 @@
     "playerId": "p-salomon-rondon",
     "wikidataQid": "Q357613",
     "displayName": "Salomón Rondón",
+    "birthDate": "1989-09-16",
     "nationalities": [
       "Venezuela"
     ],
@@ -87917,6 +88536,7 @@
     "playerId": "p-salvatore-sirigu",
     "wikidataQid": "Q299779",
     "displayName": "Salvatore Sirigu",
+    "birthDate": "1987-01-12",
     "nationalities": [
       "Italy"
     ],
@@ -88148,8 +88768,9 @@
     "playerId": "p-sam-vokes",
     "wikidataQid": "Q930371",
     "displayName": "Sam Vokes",
+    "birthDate": "1989-10-21",
     "nationalities": [
-      "Unknown"
+      "Wales"
     ],
     "positions": [
       "unknown"
@@ -88240,8 +88861,10 @@
     "playerId": "p-sami-khedira",
     "wikidataQid": "Q54094",
     "displayName": "Sami Khedira",
+    "birthDate": "1987-04-04",
     "nationalities": [
-      "Germany"
+      "Germany",
+      "Tunisia"
     ],
     "positions": [
       "MF"
@@ -88270,7 +88893,8 @@
   {
     "playerId": "p-samir-handanovic",
     "wikidataQid": "Q213002",
-    "displayName": "Samir Handanović",
+    "displayName": "Q213002",
+    "birthDate": "1984-07-14",
     "nationalities": [
       "Slovenia"
     ],
@@ -88286,8 +88910,10 @@
     "playerId": "p-samir-nasri",
     "wikidataQid": "Q1920",
     "displayName": "Samir Nasri",
+    "birthDate": "1987-06-26",
     "nationalities": [
-      "France"
+      "France",
+      "Algeria"
     ],
     "positions": [
       "MF"
@@ -88315,8 +88941,10 @@
     "playerId": "p-sammir",
     "wikidataQid": "Q166506",
     "displayName": "Sammir",
+    "birthDate": "1987-04-23",
     "nationalities": [
-      "Croatia"
+      "Croatia",
+      "Brazil"
     ],
     "positions": [
       "MF"
@@ -88790,6 +89418,7 @@
     "playerId": "p-santi-cazorla",
     "wikidataQid": "Q185225",
     "displayName": "Santi Cazorla",
+    "birthDate": "1984-12-13",
     "nationalities": [
       "Spain"
     ],
@@ -89080,8 +89709,9 @@
     "playerId": "p-savo-milosevic",
     "wikidataQid": "Q240456",
     "displayName": "Savo Milošević",
+    "birthDate": "1973-09-02",
     "nationalities": [
-      "Unknown"
+      "Serbia"
     ],
     "positions": [
       "FW"
@@ -89111,8 +89741,9 @@
     "playerId": "p-scot-gemmill",
     "wikidataQid": "Q1320117",
     "displayName": "Scot Gemmill",
+    "birthDate": "1971-01-02",
     "nationalities": [
-      "Unknown"
+      "Scotland"
     ],
     "positions": [
       "MF"
@@ -89335,8 +89966,10 @@
     "playerId": "p-sead-kolasinac",
     "wikidataQid": "Q127914",
     "displayName": "Sead Kolašinac",
+    "birthDate": "1993-06-20",
     "nationalities": [
-      "Bosnia and Herzegovina"
+      "Bosnia and Herzegovina",
+      "Germany"
     ],
     "positions": [
       "DF"
@@ -89350,6 +89983,7 @@
     "playerId": "p-seamus-coleman",
     "wikidataQid": "Q316724",
     "displayName": "Séamus Coleman",
+    "birthDate": "1988-10-11",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -89605,6 +90239,7 @@
     "playerId": "p-sebastian-larsson",
     "wikidataQid": "Q83638",
     "displayName": "Sebastian Larsson",
+    "birthDate": "1985-06-06",
     "nationalities": [
       "Sweden"
     ],
@@ -89620,8 +90255,9 @@
     "playerId": "p-sebastian-prodl",
     "wikidataQid": "Q315289",
     "displayName": "Sebastian Prödl",
+    "birthDate": "1987-06-21",
     "nationalities": [
-      "Unknown"
+      "Austria"
     ],
     "positions": [
       "DF"
@@ -89679,8 +90315,10 @@
     "playerId": "p-sebastien-bassong",
     "wikidataQid": "Q318539",
     "displayName": "Sébastien Bassong",
+    "birthDate": "1986-07-09",
     "nationalities": [
-      "Unknown"
+      "Cameroon",
+      "France"
     ],
     "positions": [
       "DF"
@@ -89954,6 +90592,7 @@
     "playerId": "p-senad-lulic",
     "wikidataQid": "Q453512",
     "displayName": "Senad Lulić",
+    "birthDate": "1986-01-18",
     "nationalities": [
       "Bosnia and Herzegovina"
     ],
@@ -90079,8 +90718,10 @@
     "playerId": "p-serge-aurier",
     "wikidataQid": "Q60605",
     "displayName": "Serge Aurier",
+    "birthDate": "1992-12-24",
     "nationalities": [
-      "Ivory Coast"
+      "Ivory Coast",
+      "France"
     ],
     "positions": [
       "DF"
@@ -90278,7 +90919,8 @@
   {
     "playerId": "p-sergio-aguero",
     "wikidataQid": "Q119562",
-    "displayName": "Sergio Agüero",
+    "displayName": "Q119562",
+    "birthDate": "1988-06-02",
     "nationalities": [
       "Argentina"
     ],
@@ -90413,7 +91055,8 @@
   {
     "playerId": "p-sergio-garcia-footballer-born-1983",
     "wikidataQid": "Q313201",
-    "displayName": "Sergio García (footballer, born 1983)",
+    "displayName": "Sergio García de la Fuente",
+    "birthDate": "1983-06-09",
     "nationalities": [
       "Spain"
     ],
@@ -90486,7 +91129,8 @@
   {
     "playerId": "p-sergio-ramos",
     "wikidataQid": "Q483309",
-    "displayName": "Sergio Ramos",
+    "displayName": "Q483309",
+    "birthDate": "1986-03-30",
     "nationalities": [
       "Spain"
     ],
@@ -90502,6 +91146,7 @@
     "playerId": "p-sergio-rico",
     "wikidataQid": "Q6125605",
     "displayName": "Sergio Rico",
+    "birthDate": "1993-09-01",
     "nationalities": [
       "Spain"
     ],
@@ -90517,8 +91162,9 @@
     "playerId": "p-sergio-romero",
     "wikidataQid": "Q215463",
     "displayName": "Sergio Romero",
+    "birthDate": "1987-02-22",
     "nationalities": [
-      "Unknown"
+      "Argentina"
     ],
     "positions": [
       "GK"
@@ -90624,6 +91270,7 @@
     "playerId": "p-seydou-doumbia",
     "wikidataQid": "Q299244",
     "displayName": "Seydou Doumbia",
+    "birthDate": "1987-12-31",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -90730,8 +91377,10 @@
     "playerId": "p-shane-duffy",
     "wikidataQid": "Q2627900",
     "displayName": "Shane Duffy",
+    "birthDate": "1992-01-01",
     "nationalities": [
-      "Republic of Ireland"
+      "Republic of Ireland",
+      "Northern Ireland"
     ],
     "positions": [
       "DF"
@@ -90761,6 +91410,7 @@
     "playerId": "p-shane-long",
     "wikidataQid": "Q297964",
     "displayName": "Shane Long",
+    "birthDate": "1987-01-22",
     "nationalities": [
       "Republic of Ireland"
     ],
@@ -90932,8 +91582,9 @@
     "playerId": "p-shay-given",
     "wikidataQid": "Q215812",
     "displayName": "Shay Given",
+    "birthDate": "1976-04-20",
     "nationalities": [
-      "Unknown"
+      "Republic of Ireland"
     ],
     "positions": [
       "GK"
@@ -91115,6 +91766,7 @@
     "playerId": "p-shinji-okazaki",
     "wikidataQid": "Q310612",
     "displayName": "Shinji Okazaki",
+    "birthDate": "1986-04-16",
     "nationalities": [
       "Japan"
     ],
@@ -91162,6 +91814,7 @@
     "playerId": "p-shkodran-mustafi",
     "wikidataQid": "Q694014",
     "displayName": "Shkodran Mustafi",
+    "birthDate": "1992-04-17",
     "nationalities": [
       "Germany"
     ],
@@ -91193,8 +91846,10 @@
     "playerId": "p-shola-ameobi",
     "wikidataQid": "Q313085",
     "displayName": "Shola Ameobi",
+    "birthDate": "1981-10-12",
     "nationalities": [
-      "Unknown"
+      "Nigeria",
+      "England"
     ],
     "positions": [
       "FW"
@@ -91412,8 +92067,9 @@
     "playerId": "p-silvio-maric",
     "wikidataQid": "Q2712083",
     "displayName": "Silvio Marić",
+    "birthDate": "1975-03-20",
     "nationalities": [
-      "Unknown"
+      "Croatia"
     ],
     "positions": [
       "MF"
@@ -91487,6 +92143,7 @@
     "playerId": "p-sime-vrsaljko",
     "wikidataQid": "Q391628",
     "displayName": "Šime Vrsaljko",
+    "birthDate": "1992-01-10",
     "nationalities": [
       "Croatia"
     ],
@@ -91546,8 +92203,10 @@
     "playerId": "p-simon-dawkins",
     "wikidataQid": "Q2012337",
     "displayName": "Simon Dawkins",
+    "birthDate": "1987-12-01",
     "nationalities": [
-      "Unknown"
+      "England",
+      "Jamaica"
     ],
     "positions": [
       "MF"
@@ -91934,6 +92593,7 @@
     "playerId": "p-simone-zaza",
     "wikidataQid": "Q3961288",
     "displayName": "Simone Zaza",
+    "birthDate": "1991-06-25",
     "nationalities": [
       "Italy"
     ],
@@ -92077,8 +92737,10 @@
     "playerId": "p-slaven-bilic",
     "wikidataQid": "Q489107",
     "displayName": "Slaven Bilić",
+    "birthDate": "1968-09-11",
     "nationalities": [
-      "Unknown"
+      "Socialist Federal Republic of Yugoslavia",
+      "Croatia"
     ],
     "positions": [
       "DF"
@@ -92170,8 +92832,10 @@
     "playerId": "p-sofiane-feghouli",
     "wikidataQid": "Q334890",
     "displayName": "Sofiane Feghouli",
+    "birthDate": "1989-12-26",
     "nationalities": [
-      "Algeria"
+      "Algeria",
+      "France"
     ],
     "positions": [
       "MF"
@@ -92217,6 +92881,7 @@
     "playerId": "p-sokratis-papastathopoulos",
     "wikidataQid": "Q192923",
     "displayName": "Sokratis Papastathopoulos",
+    "birthDate": "1988-06-09",
     "nationalities": [
       "Greece"
     ],
@@ -92232,8 +92897,10 @@
     "playerId": "p-sol-bamba",
     "wikidataQid": "Q350107",
     "displayName": "Sol Bamba",
+    "birthDate": "1985-01-13",
     "nationalities": [
-      "Ivory Coast"
+      "Ivory Coast",
+      "France"
     ],
     "positions": [
       "DF"
@@ -92698,6 +93365,7 @@
     "playerId": "p-stefan-radu",
     "wikidataQid": "Q171534",
     "displayName": "Ștefan Radu",
+    "birthDate": "1986-10-22",
     "nationalities": [
       "Romania"
     ],
@@ -92843,6 +93511,7 @@
     "playerId": "p-stefano-sturaro",
     "wikidataQid": "Q15731856",
     "displayName": "Stefano Sturaro",
+    "birthDate": "1993-03-09",
     "nationalities": [
       "Italy"
     ],
@@ -92874,8 +93543,10 @@
     "playerId": "p-steffen-freund",
     "wikidataQid": "Q505864",
     "displayName": "Steffen Freund",
+    "birthDate": "1970-01-19",
     "nationalities": [
-      "Germany"
+      "Germany",
+      "East Germany"
     ],
     "positions": [
       "MF"
@@ -92985,8 +93656,11 @@
     "playerId": "p-stephan-el-shaarawy",
     "wikidataQid": "Q12984",
     "displayName": "Stephan El Shaarawy",
+    "birthDate": "1992-10-27",
     "nationalities": [
-      "Italy"
+      "Italy",
+      "Egypt",
+      "Venezuela"
     ],
     "positions": [
       "FW"
@@ -93000,6 +93674,7 @@
     "playerId": "p-stephan-lichtsteiner",
     "wikidataQid": "Q208586",
     "displayName": "Stephan Lichtsteiner",
+    "birthDate": "1984-01-16",
     "nationalities": [
       "Switzerland"
     ],
@@ -93063,8 +93738,9 @@
     "playerId": "p-stephane-guivarc-h",
     "wikidataQid": "Q125669",
     "displayName": "Stéphane Guivarc'h",
+    "birthDate": "1970-09-06",
     "nationalities": [
-      "Unknown"
+      "France"
     ],
     "positions": [
       "FW"
@@ -93096,8 +93772,10 @@
     "playerId": "p-stephane-mbia",
     "wikidataQid": "Q312928",
     "displayName": "Stéphane Mbia",
+    "birthDate": "1986-05-20",
     "nationalities": [
-      "Cameroon"
+      "Cameroon",
+      "France"
     ],
     "positions": [
       "MF"
@@ -93141,6 +93819,7 @@
     "playerId": "p-stephane-sessegnon",
     "wikidataQid": "Q150207",
     "displayName": "Stéphane Sessègnon",
+    "birthDate": "1984-06-01",
     "nationalities": [
       "Benin"
     ],
@@ -93419,9 +94098,10 @@
   {
     "playerId": "p-stephen-ward-footballer",
     "wikidataQid": "Q334576",
-    "displayName": "Stephen Ward (footballer)",
+    "displayName": "Stephen Ward",
+    "birthDate": "1985-08-20",
     "nationalities": [
-      "Unknown"
+      "Republic of Ireland"
     ],
     "positions": [
       "unknown"
@@ -93829,6 +94509,7 @@
     "playerId": "p-steve-mcmanaman",
     "wikidataQid": "Q294501",
     "displayName": "Steve McManaman",
+    "birthDate": "1972-02-11",
     "nationalities": [
       "England"
     ],
@@ -93858,8 +94539,10 @@
     "playerId": "p-steve-mounie",
     "wikidataQid": "Q21064219",
     "displayName": "Steve Mounié",
+    "birthDate": "1994-09-29",
     "nationalities": [
-      "Unknown"
+      "Benin",
+      "France"
     ],
     "positions": [
       "FW"
@@ -94076,6 +94759,7 @@
     "playerId": "p-steven-davis",
     "wikidataQid": "Q355807",
     "displayName": "Steven Davis",
+    "birthDate": "1985-01-01",
     "nationalities": [
       "Northern Ireland"
     ],
@@ -94091,8 +94775,9 @@
     "playerId": "p-steven-defour",
     "wikidataQid": "Q430865",
     "displayName": "Steven Defour",
+    "birthDate": "1988-04-15",
     "nationalities": [
-      "Unknown"
+      "Belgium"
     ],
     "positions": [
       "unknown"
@@ -94179,6 +94864,7 @@
     "playerId": "p-steven-nzonzi",
     "wikidataQid": "Q442492",
     "displayName": "Steven Nzonzi",
+    "birthDate": "1988-12-15",
     "nationalities": [
       "France"
     ],
@@ -94194,6 +94880,7 @@
     "playerId": "p-steven-pienaar",
     "wikidataQid": "Q193488",
     "displayName": "Steven Pienaar",
+    "birthDate": "1982-03-17",
     "nationalities": [
       "South Africa"
     ],
@@ -94309,6 +94996,7 @@
     "playerId": "p-stig-inge-bj-rnebye",
     "wikidataQid": "Q261069",
     "displayName": "Stig Inge Bjørnebye",
+    "birthDate": "1969-12-11",
     "nationalities": [
       "Norway"
     ],
@@ -95070,8 +95758,9 @@
     "playerId": "p-tamas-kadar",
     "wikidataQid": "Q195689",
     "displayName": "Tamás Kádár",
+    "birthDate": "1990-03-14",
     "nationalities": [
-      "Unknown"
+      "Hungary"
     ],
     "positions": [
       "DF"
@@ -95441,8 +96130,10 @@
     "playerId": "p-terence-kongolo",
     "wikidataQid": "Q218858",
     "displayName": "Terence Kongolo",
+    "birthDate": "1994-02-14",
     "nationalities": [
-      "Unknown"
+      "Netherlands",
+      "Switzerland"
     ],
     "positions": [
       "DF"
@@ -95724,6 +96415,7 @@
     "playerId": "p-theofanis-gekas",
     "wikidataQid": "Q201885",
     "displayName": "Theofanis Gekas",
+    "birthDate": "1980-05-23",
     "nationalities": [
       "Greece"
     ],
@@ -95755,8 +96447,10 @@
     "playerId": "p-thiago-cionek",
     "wikidataQid": "Q1493831",
     "displayName": "Thiago Cionek",
+    "birthDate": "1986-04-21",
     "nationalities": [
-      "Poland"
+      "Poland",
+      "Brazil"
     ],
     "positions": [
       "DF"
@@ -96090,8 +96784,9 @@
     "playerId": "p-thomas-myhre",
     "wikidataQid": "Q353623",
     "displayName": "Thomas Myhre",
+    "birthDate": "1973-10-16",
     "nationalities": [
-      "Unknown"
+      "Norway"
     ],
     "positions": [
       "GK"
@@ -96200,6 +96895,7 @@
     "playerId": "p-thomas-vermaelen",
     "wikidataQid": "Q184177",
     "displayName": "Thomas Vermaelen",
+    "birthDate": "1985-11-14",
     "nationalities": [
       "Belgium"
     ],
@@ -96419,6 +97115,7 @@
     "playerId": "p-tim-cahill",
     "wikidataQid": "Q187238",
     "displayName": "Tim Cahill",
+    "birthDate": "1979-12-06",
     "nationalities": [
       "Australia"
     ],
@@ -96450,6 +97147,7 @@
     "playerId": "p-tim-flowers",
     "wikidataQid": "Q527271",
     "displayName": "Tim Flowers",
+    "birthDate": "1967-02-03",
     "nationalities": [
       "England"
     ],
@@ -96465,6 +97163,7 @@
     "playerId": "p-tim-howard",
     "wikidataQid": "Q200785",
     "displayName": "Tim Howard",
+    "birthDate": "1979-03-06",
     "nationalities": [
       "United States"
     ],
@@ -96480,6 +97179,7 @@
     "playerId": "p-tim-krul",
     "wikidataQid": "Q296979",
     "displayName": "Tim Krul",
+    "birthDate": "1988-04-03",
     "nationalities": [
       "Netherlands"
     ],
@@ -96978,8 +97678,9 @@
     "playerId": "p-tom-heaton",
     "wikidataQid": "Q357912",
     "displayName": "Tom Heaton",
+    "birthDate": "1986-04-15",
     "nationalities": [
-      "Unknown"
+      "England"
     ],
     "positions": [
       "unknown"
@@ -97145,6 +97846,7 @@
     "playerId": "p-tomas-rincon",
     "wikidataQid": "Q210279",
     "displayName": "Tomás Rincón",
+    "birthDate": "1988-01-13",
     "nationalities": [
       "Venezuela"
     ],
@@ -97521,6 +98223,7 @@
     "playerId": "p-toni-kroos",
     "wikidataQid": "Q131234",
     "displayName": "Toni Kroos",
+    "birthDate": "1990-01-04",
     "nationalities": [
       "Germany"
     ],
@@ -97612,6 +98315,7 @@
     "playerId": "p-tony-adams",
     "wikidataQid": "Q299391",
     "displayName": "Tony Adams",
+    "birthDate": "1966-10-10",
     "nationalities": [
       "England"
     ],
@@ -97799,6 +98503,7 @@
     "playerId": "p-tore-andre-flo",
     "wikidataQid": "Q215944",
     "displayName": "Tore André Flo",
+    "birthDate": "1973-06-15",
     "nationalities": [
       "Norway"
     ],
@@ -98168,6 +98873,7 @@
     "playerId": "p-tuncay-sanl",
     "wikidataQid": "Q310199",
     "displayName": "Tuncay Şanlı",
+    "birthDate": "1982-01-16",
     "nationalities": [
       "Turkey"
     ],
@@ -98437,8 +99143,9 @@
     "playerId": "p-ukasz-fabianski",
     "wikidataQid": "Q40596",
     "displayName": "Łukasz Fabiański",
+    "birthDate": "1985-04-18",
     "nationalities": [
-      "Unknown"
+      "Poland"
     ],
     "positions": [
       "GK"
@@ -98501,6 +99208,7 @@
     "playerId": "p-ukasz-teodorczyk",
     "wikidataQid": "Q4025656",
     "displayName": "Łukasz Teodorczyk",
+    "birthDate": "1991-06-03",
     "nationalities": [
       "Poland"
     ],
@@ -98761,8 +99469,9 @@
     "playerId": "p-valon-behrami",
     "wikidataQid": "Q217389",
     "displayName": "Valon Behrami",
+    "birthDate": "1985-04-19",
     "nationalities": [
-      "Unknown"
+      "Switzerland"
     ],
     "positions": [
       "MF"
@@ -98790,6 +99499,7 @@
     "playerId": "p-valter-birsa",
     "wikidataQid": "Q213112",
     "displayName": "Valter Birsa",
+    "birthDate": "1986-08-07",
     "nationalities": [
       "Slovenia"
     ],
@@ -98914,8 +99624,9 @@
     "playerId": "p-vedran-corluka",
     "wikidataQid": "Q206306",
     "displayName": "Vedran Ćorluka",
+    "birthDate": "1986-02-05",
     "nationalities": [
-      "Unknown"
+      "Croatia"
     ],
     "positions": [
       "DF"
@@ -98945,6 +99656,7 @@
     "playerId": "p-vegard-heggem",
     "wikidataQid": "Q719749",
     "displayName": "Vegard Heggem",
+    "birthDate": "1975-07-13",
     "nationalities": [
       "Norway"
     ],
@@ -99138,8 +99850,9 @@
     "playerId": "p-victor-ibarbo",
     "wikidataQid": "Q2117509",
     "displayName": "Víctor Ibarbo",
+    "birthDate": "1990-05-19",
     "nationalities": [
-      "Unknown"
+      "Colombia"
     ],
     "positions": [
       "FW"
@@ -99185,8 +99898,9 @@
     "playerId": "p-victor-lindelof",
     "wikidataQid": "Q4125587",
     "displayName": "Victor Lindelöf",
+    "birthDate": "1994-07-17",
     "nationalities": [
-      "Unknown"
+      "Sweden"
     ],
     "positions": [
       "DF"
@@ -99200,8 +99914,10 @@
     "playerId": "p-victor-moses",
     "wikidataQid": "Q295637",
     "displayName": "Victor Moses",
+    "birthDate": "1990-12-12",
     "nationalities": [
-      "Unknown"
+      "Nigeria",
+      "England"
     ],
     "positions": [
       "MF"
@@ -99337,6 +100053,7 @@
     "playerId": "p-victor-wanyama",
     "wikidataQid": "Q459897",
     "displayName": "Victor Wanyama",
+    "birthDate": "1991-06-25",
     "nationalities": [
       "Kenya"
     ],
@@ -99508,8 +100225,9 @@
     "playerId": "p-vince-grella",
     "wikidataQid": "Q310965",
     "displayName": "Vince Grella",
+    "birthDate": "1979-10-05",
     "nationalities": [
-      "Unknown"
+      "Australia"
     ],
     "positions": [
       "MF"
@@ -99588,6 +100306,7 @@
     "playerId": "p-vincent-kompany",
     "wikidataQid": "Q201381",
     "displayName": "Vincent Kompany",
+    "birthDate": "1986-04-10",
     "nationalities": [
       "Belgium"
     ],
@@ -99825,6 +100544,7 @@
     "playerId": "p-vlad-chiriches",
     "wikidataQid": "Q1849128",
     "displayName": "Vlad Chiricheș",
+    "birthDate": "1989-11-14",
     "nationalities": [
       "Romania"
     ],
@@ -99983,9 +100703,10 @@
   {
     "playerId": "p-vladimir-weiss-footballer-born-1989",
     "wikidataQid": "Q217507",
-    "displayName": "Vladimír Weiss (footballer, born 1989)",
+    "displayName": "Vladimír Weiss",
+    "birthDate": "1989-11-30",
     "nationalities": [
-      "Unknown"
+      "Slovakia"
     ],
     "positions": [
       "MF"
@@ -100547,8 +101268,9 @@
     "playerId": "p-wes-hoolahan",
     "wikidataQid": "Q1100531",
     "displayName": "Wes Hoolahan",
+    "birthDate": "1982-05-20",
     "nationalities": [
-      "Unknown"
+      "Republic of Ireland"
     ],
     "positions": [
       "MF"
@@ -100562,6 +101284,7 @@
     "playerId": "p-wes-morgan",
     "wikidataQid": "Q1392500",
     "displayName": "Wes Morgan",
+    "birthDate": "1984-01-21",
     "nationalities": [
       "Jamaica"
     ],
@@ -100718,6 +101441,7 @@
     "playerId": "p-wilfred-ndidi",
     "wikidataQid": "Q19587938",
     "displayName": "Wilfred Ndidi",
+    "birthDate": "1996-12-16",
     "nationalities": [
       "Nigeria"
     ],
@@ -100749,6 +101473,7 @@
     "playerId": "p-wilfried-bony",
     "wikidataQid": "Q370339",
     "displayName": "Wilfried Bony",
+    "birthDate": "1988-12-10",
     "nationalities": [
       "Ivory Coast"
     ],
@@ -100780,7 +101505,9 @@
     "playerId": "p-wilfried-zaha",
     "wikidataQid": "Q713711",
     "displayName": "Wilfried Zaha",
+    "birthDate": "1992-11-10",
     "nationalities": [
+      "Ivory Coast",
       "England"
     ],
     "positions": [
@@ -101084,8 +101811,10 @@
     "playerId": "p-william-troost-ekong",
     "wikidataQid": "Q15884045",
     "displayName": "William Troost-Ekong",
+    "birthDate": "1993-09-01",
     "nationalities": [
-      "Nigeria"
+      "Nigeria",
+      "Netherlands"
     ],
     "positions": [
       "DF"
@@ -101098,7 +101827,8 @@
   {
     "playerId": "p-willian-footballer-born-1988",
     "wikidataQid": "Q73480",
-    "displayName": "Willian (footballer, born 1988)",
+    "displayName": "Willian",
+    "birthDate": "1988-08-09",
     "nationalities": [
       "Brazil"
     ],
@@ -101158,8 +101888,10 @@
     "playerId": "p-willy-caballero",
     "wikidataQid": "Q441986",
     "displayName": "Willy Caballero",
+    "birthDate": "1981-09-28",
     "nationalities": [
-      "Argentina"
+      "Argentina",
+      "Spain"
     ],
     "positions": [
       "GK"
@@ -101301,8 +102033,9 @@
     "playerId": "p-wilson-palacios",
     "wikidataQid": "Q299503",
     "displayName": "Wilson Palacios",
+    "birthDate": "1984-07-29",
     "nationalities": [
-      "Unknown"
+      "Honduras"
     ],
     "positions": [
       "MF"
@@ -101316,6 +102049,7 @@
     "playerId": "p-wim-jonk",
     "wikidataQid": "Q352236",
     "displayName": "Wim Jonk",
+    "birthDate": "1966-10-12",
     "nationalities": [
       "Netherlands"
     ],
@@ -101348,8 +102082,10 @@
     "playerId": "p-winston-reid",
     "wikidataQid": "Q150289",
     "displayName": "Winston Reid",
+    "birthDate": "1988-07-03",
     "nationalities": [
-      "New Zealand"
+      "New Zealand",
+      "Denmark"
     ],
     "positions": [
       "DF"
@@ -101676,7 +102412,8 @@
   {
     "playerId": "p-yakubu-footballer",
     "wikidataQid": "Q202410",
-    "displayName": "Yakubu (footballer)",
+    "displayName": "Yakubu",
+    "birthDate": "1982-11-22",
     "nationalities": [
       "Nigeria"
     ],
@@ -101796,6 +102533,7 @@
     "playerId": "p-yannick-bolasie",
     "wikidataQid": "Q4022527",
     "displayName": "Yannick Bolasie",
+    "birthDate": "1989-05-24",
     "nationalities": [
       "Democratic Republic of the Congo"
     ],
@@ -102069,6 +102807,7 @@
     "playerId": "p-yerry-mina",
     "wikidataQid": "Q16648816",
     "displayName": "Yerry Mina",
+    "birthDate": "1994-09-23",
     "nationalities": [
       "Colombia"
     ],
@@ -102192,8 +102931,10 @@
     "playerId": "p-yohan-benalouane",
     "wikidataQid": "Q2517101",
     "displayName": "Yohan Benalouane",
+    "birthDate": "1987-03-28",
     "nationalities": [
-      "Tunisia"
+      "Tunisia",
+      "France"
     ],
     "positions": [
       "DF"
@@ -102207,6 +102948,7 @@
     "playerId": "p-yohan-cabaye",
     "wikidataQid": "Q1910",
     "displayName": "Yohan Cabaye",
+    "birthDate": "1986-01-14",
     "nationalities": [
       "France"
     ],
@@ -102631,8 +103373,10 @@
     "playerId": "p-youssouf-mulumbu",
     "wikidataQid": "Q556595",
     "displayName": "Youssouf Mulumbu",
+    "birthDate": "1987-01-25",
     "nationalities": [
-      "Unknown"
+      "France",
+      "Democratic Republic of the Congo"
     ],
     "positions": [
       "MF"
@@ -102994,6 +103738,7 @@
     "playerId": "p-yvind-leonhardsen",
     "wikidataQid": "Q329901",
     "displayName": "Øyvind Leonhardsen",
+    "birthDate": "1970-08-17",
     "nationalities": [
       "Norway"
     ],
@@ -103431,8 +104176,9 @@
     "playerId": "p-zoltan-gera",
     "wikidataQid": "Q218943",
     "displayName": "Zoltán Gera",
+    "birthDate": "1979-04-22",
     "nationalities": [
-      "Unknown"
+      "Hungary"
     ],
     "positions": [
       "MF"
@@ -103508,8 +104254,9 @@
     "playerId": "p-zoran-tosic",
     "wikidataQid": "Q211596",
     "displayName": "Zoran Tošić",
+    "birthDate": "1987-04-28",
     "nationalities": [
-      "Unknown"
+      "Serbia"
     ],
     "positions": [
       "MF"
