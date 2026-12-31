@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "flagCount": 608,
+  "flagCount": 606,
   "flags": [
     {
       "kind": "engine-gap",
@@ -6217,17 +6217,6 @@
     {
       "kind": "engine-gap",
       "tier": "c",
-      "playerId": "p-mauro-icardi",
-      "clubSeasonId": "inter-2018-19",
-      "expertOverall": 84,
-      "engineOvr": 57,
-      "gap": 27,
-      "leagueApps": 34,
-      "reason": "Mauro Icardi remained Inter's captain and main striker for most of the year, scoring 11 league goals before the late dressing-room rupture. The finishing level was still high; the collapse in trust cuts confidence more than the underlying grade."
-    },
-    {
-      "kind": "engine-gap",
-      "tier": "c",
       "playerId": "p-ivan-perisic",
       "clubSeasonId": "inter-2018-19",
       "expertOverall": 81,
@@ -6356,17 +6345,6 @@
       "gap": 26,
       "leagueApps": 0,
       "reason": "Fringe attacking midfielder Alen Halilović made only a few Milan appearances. The sample is too small for more than a cameo rating."
-    },
-    {
-      "kind": "engine-gap",
-      "tier": "c",
-      "playerId": "p-lorenzo-insigne",
-      "clubSeasonId": "napoli-2018-19",
-      "expertOverall": 85,
-      "engineOvr": 58,
-      "gap": 27,
-      "leagueApps": 32,
-      "reason": "Lorenzo Insigne captained Napoli under Ancelotti and remained the left-sided creator, scoring 10 league goals as the club finished runners-up. He was a star wide forward on the same scale as the better Premier League wide starters."
     },
     {
       "kind": "engine-gap",

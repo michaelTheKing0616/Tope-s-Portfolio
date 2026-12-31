@@ -3405,12 +3405,6 @@
     },
     {
       "kind": "engine-gap",
-      "playerId": "p-mauro-icardi",
-      "clubSeasonId": "inter-2018-19",
-      "resolution": "adjusted 82->84 because Icardi still scored 11 league goals for Inter before the late rupture with the club. That finishing level sits above an ordinary starter, below Quagliarella's capocannoniere season."
-    },
-    {
-      "kind": "engine-gap",
       "playerId": "p-ivan-perisic",
       "clubSeasonId": "inter-2018-19",
       "resolution": "kept because the Croatian started all 38 Inter league matches and scored eight times from the left, a two-way wide starter in the fourth-place side."
@@ -3480,12 +3474,6 @@
       "playerId": "p-alen-halilovic",
       "clubSeasonId": "milan-2018-19",
       "resolution": "kept because the Croatian playmaker made no Serie A appearances for Milan and only three cup outings, a fringe attacker behind Suso and Calhanoglu."
-    },
-    {
-      "kind": "engine-gap",
-      "playerId": "p-lorenzo-insigne",
-      "clubSeasonId": "napoli-2018-19",
-      "resolution": "adjusted 83->85 because Insigne captained Napoli and remained the left-sided creator in a second-place season. That wide-forward level sits with Firmino's Liverpool year."
     },
     {
       "kind": "engine-gap",

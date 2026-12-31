@@ -34,14 +34,14 @@
       "higherClubSeasonId": "manchester-city-2018-19",
       "lowerPlayerId": "p-samir-handanovic",
       "lowerClubSeasonId": "inter-2018-19",
-      "resolution": "Handanović stays at 87 and Ederson at 86. Handanović won Serie A Best Goalkeeper; Ederson's treble season was excellent distribution behind a dominant side."
+      "resolution": "Kept as a tie at 86. Ederson's treble season and Handanović's Serie A Best Goalkeeper year are both high-level keeper seasons, and the late-2010s league gap does not lift Handanović above Ederson."
     },
     {
       "higherPlayerId": "p-claudio-bravo",
       "higherClubSeasonId": "fc-barcelona-2014-15",
       "lowerPlayerId": "p-samir-handanovic",
       "lowerClubSeasonId": "inter-2018-19",
-      "resolution": "Handanović stays at 87 and Bravo at 86. Handanović's award-winning Inter season edges Bravo's Zamora year in Barcelona's treble."
+      "resolution": "Kept as a tie at 86. Bravo kept through Barcelona's treble and Handanović won Serie A Best Goalkeeper; neither season is clearly higher on the reviewed scale."
     },
     {
       "higherPlayerId": "p-wojciech-szczesny",
@@ -259,6 +259,13 @@
       "lowerPlayerId": "p-paul-scholes",
       "lowerClubSeasonId": "manchester-united-1998-99",
       "resolution": "Kept as a tie at 87. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
+    },
+    {
+      "higherPlayerId": "p-miralem-pjanic",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "lowerPlayerId": "p-cesc-fabregas",
+      "lowerClubSeasonId": "arsenal-fc-2008-09",
+      "resolution": "Fàbregas stays at 85 and Pjanić at 84. Pjanić made Serie A Team of the Season, and the late-2010s league gap keeps that season just below Fàbregas's Arsenal creator year."
     }
   ]
 }

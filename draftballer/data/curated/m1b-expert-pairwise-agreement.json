@@ -1,7 +1,7 @@
 {
   "pairCount": 885,
-  "agree": 858,
-  "agreementPct": 0.9694915254237289,
+  "agree": 857,
+  "agreementPct": 0.9683615819209039,
   "missing": 0,
   "byPosition": {
     "GK": {
@@ -29,10 +29,10 @@
       "agreementPct": 0.9666666666666667
     },
     "CM": {
-      "agree": 102,
+      "agree": 101,
       "total": 105,
       "missing": 0,
-      "agreementPct": 0.9714285714285714
+      "agreementPct": 0.9619047619047619
     },
     "AM": {
       "agree": 71,
@@ -72,9 +72,9 @@
       "higherOverall": 86,
       "lowerPlayerId": "p-samir-handanovic",
       "lowerClubSeasonId": "inter-2018-19",
-      "lowerOverall": 87,
+      "lowerOverall": 86,
       "pairReason": "Ederson won the league, FA Cup and League Cup; Handanović made Serie A’s Team of the Season for fourth-placed Inter.",
-      "resolution": "Handanović stays at 87 and Ederson at 86. Handanović won Serie A Best Goalkeeper; Ederson's treble season was excellent distribution behind a dominant side."
+      "resolution": "Kept as a tie at 86. Ederson's treble season and Handanović's Serie A Best Goalkeeper year are both high-level keeper seasons, and the late-2010s league gap does not lift Handanović above Ederson."
     },
     {
       "positionGroup": "GK",
@@ -83,9 +83,9 @@
       "higherOverall": 86,
       "lowerPlayerId": "p-samir-handanovic",
       "lowerClubSeasonId": "inter-2018-19",
-      "lowerOverall": 87,
+      "lowerOverall": 86,
       "pairReason": "Bravo kept through Barcelona’s treble; Handanović made Serie A’s Team of the Season for fourth-placed Inter.",
-      "resolution": "Handanović stays at 87 and Bravo at 86. Handanović's award-winning Inter season edges Bravo's Zamora year in Barcelona's treble."
+      "resolution": "Kept as a tie at 86. Bravo kept through Barcelona's treble and Handanović won Serie A Best Goalkeeper; neither season is clearly higher on the reviewed scale."
     },
     {
       "positionGroup": "GK",
@@ -97,6 +97,17 @@
       "lowerOverall": 83,
       "pairReason": "In the same season Szczęsny won Serie A while De Gea’s United finished sixth.",
       "resolution": "Kept as a tie at 83. Szczesny won Serie A and De Gea had a weaker United year, but both were reliable starters rather than clearly separated seasons."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-giorgio-chiellini",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "higherOverall": 85,
+      "lowerPlayerId": "p-kalidou-koulibaly",
+      "lowerClubSeasonId": "napoli-2018-19",
+      "lowerOverall": 85,
+      "pairReason": "Chiellini won Serie A and made the Team of the Season; Koulibaly also made that XI for second-placed Napoli.",
+      "resolution": "Kept as a tie at 85. Both made the Serie A Team of the Season; the title does not put Chiellini above Koulibaly."
     },
     {
       "positionGroup": "CB",
@@ -198,17 +209,6 @@
       "resolution": "Kept as a tie at 88. Ramos and Godin were both elite centre-backs in 2014-15; appearance counts do not separate the season level."
     },
     {
-      "positionGroup": "CB",
-      "higherPlayerId": "p-stefan-de-vrij",
-      "higherClubSeasonId": "inter-2018-19",
-      "higherOverall": 81,
-      "lowerPlayerId": "p-harry-maguire",
-      "lowerClubSeasonId": "leicester-city-2018-19",
-      "lowerOverall": 81,
-      "pairReason": "De Vrij made 28 appearances as Inter finished fourth; Maguire made 31 appearances as Leicester finished ninth.",
-      "resolution": "Kept as a tie at 81. De Vrij and Maguire were both solid starting centre-backs; league position does not separate them."
-    },
-    {
       "positionGroup": "FB",
       "higherPlayerId": "p-marcelo-footballer-born-1988",
       "higherClubSeasonId": "real-madrid-2014-15",
@@ -284,6 +284,17 @@
       "lowerOverall": 88,
       "pairReason": "Vieira made the Team of the Season; Lampard scored 12 league goals as Chelsea finished third.",
       "resolution": "Kept as a tie at 88. Vieira's Team of the Season year and Lampard's goal-heavy Chelsea season are the same midfield level."
+    },
+    {
+      "positionGroup": "CM",
+      "higherPlayerId": "p-miralem-pjanic",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "higherOverall": 84,
+      "lowerPlayerId": "p-cesc-fabregas",
+      "lowerClubSeasonId": "arsenal-fc-2008-09",
+      "lowerOverall": 85,
+      "pairReason": "Pjanić made Serie A’s Team of the Season; Fàbregas made 22 appearances.",
+      "resolution": "Fàbregas stays at 85 and Pjanić at 84. Pjanić made Serie A Team of the Season, and the late-2010s league gap keeps that season just below Fàbregas's Arsenal creator year."
     },
     {
       "positionGroup": "CM",
