@@ -2,8 +2,8 @@
 
 - Snapshot: `v1-m1-coverage-1-2026-12-29`
 - Rating version: `m1b-untuned-1.0.0`
-- Authored pairwise: 637 (tuning 406, held-out 231); split mix: `{"FB":{"tuning":32,"heldOut":17},"W":{"tuning":22,"heldOut":18},"GK":{"tuning":86,"heldOut":57},"CB":{"tuning":104,"heldOut":53},"DM":{"tuning":49,"heldOut":18},"CM":{"tuning":31,"heldOut":17},"ST":{"tuning":28,"heldOut":20},"AM":{"tuning":54,"heldOut":31}}`
-- Pairwise pairs: 637 (CSV: `data/curated/m1b-expected-pairwise-orderings.csv`)
+- Authored pairwise: 677 (tuning 452, held-out 225); split mix: `{"W":{"tuning":26,"heldOut":11},"FB":{"tuning":42,"heldOut":12},"AM":{"tuning":61,"heldOut":36},"CM":{"tuning":27,"heldOut":18},"ST":{"tuning":38,"heldOut":20},"GK":{"tuning":95,"heldOut":47},"CB":{"tuning":121,"heldOut":54},"DM":{"tuning":42,"heldOut":27}}`
+- Pairwise pairs: 677 (CSV: `data/curated/m1b-expected-pairwise-orderings.csv`)
 - Authored from football priors + sourced season facts — **not** from engine OVR or expertPriorScore.
 - **Do not tune** until Tope review.
 
@@ -11,27 +11,27 @@
 
 | Split | Matched | Total | % |
 |-------|---------|-------|---|
-| Tuning | 331 | 406 | 81.5% |
-| Held-out | 186 | 231 | 80.5% |
+| Tuning | 364 | 452 | 80.5% |
+| Held-out | 185 | 225 | 82.2% |
 
 ### By position group (tuning)
 
-- GK: 83.7% (72/86)
-- CB: 80.8% (84/104)
-- FB: 78.1% (25/32)
-- DM: 85.7% (42/49)
-- CM: 74.2% (23/31)
-- AM: 75.9% (41/54)
-- W: 100.0% (22/22)
-- ST: 78.6% (22/28)
+- GK: 84.2% (80/95)
+- CB: 72.7% (88/121)
+- FB: 76.2% (32/42)
+- DM: 83.3% (35/42)
+- CM: 77.8% (21/27)
+- AM: 85.2% (52/61)
+- W: 100.0% (26/26)
+- ST: 78.9% (30/38)
 
 ### By position group (held-out)
 
-- GK: 86.0% (49/57)
-- CB: 71.7% (38/53)
-- FB: 82.4% (14/17)
-- DM: 77.8% (14/18)
-- CM: 76.5% (13/17)
-- AM: 83.9% (26/31)
-- W: 94.4% (17/18)
-- ST: 75.0% (15/20)
+- GK: 89.4% (42/47)
+- CB: 79.6% (43/54)
+- FB: 75.0% (9/12)
+- DM: 81.5% (22/27)
+- CM: 61.1% (11/18)
+- AM: 80.6% (29/36)
+- W: 90.9% (10/11)
+- ST: 95.0% (19/20)
