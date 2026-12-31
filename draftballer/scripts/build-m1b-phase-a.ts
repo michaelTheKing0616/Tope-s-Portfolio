@@ -68,7 +68,6 @@ const afterOblak = ratingBundle.ratings.find(
 const kaneBySeason = ratingBundle.ratings
   .filter((r) => r.playerId === "p-harry-kane")
   .sort((a, b) => a.seasonLabel.localeCompare(b.seasonLabel));
-const afterKane = kaneBySeason[0]?.ovr;
 const after31 = ratingBundle.ratings.filter((r) => r.ovr === 31).length;
 
 const authoredDir = path.join(root, "data/curated/m1b-pairwise-authored");
