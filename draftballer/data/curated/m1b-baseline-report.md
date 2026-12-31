@@ -1,6 +1,6 @@
 # M1B Phase A baseline report (untuned)
 
-Generated: 2026-12-31T14:26:24.904Z
+Generated: 2026-12-31T15:00:58.384Z
 
 ## Data fix — before / after (same formula, playing-time inference + squad de-cluster)
 
@@ -17,7 +17,7 @@ After squad de-cluster and the league-apps ≥3 filter, **34** club-season rows 
 
 ## Pairwise split (seed `m1b-pair-split-v2`, stratified by position group)
 
-Held-out share: **32.9%** (target 28–38%). Per-bucket counts: `{"GK":{"tuning":119,"heldOut":56},"CB":{"tuning":140,"heldOut":71},"FB":{"tuning":68,"heldOut":42},"DM":{"tuning":43,"heldOut":17},"CM":{"tuning":69,"heldOut":36},"AM":{"tuning":54,"heldOut":19},"W":{"tuning":52,"heldOut":25},"ST":{"tuning":49,"heldOut":25}}`.
+Held-out share: **34.0%** (target 28–38%). Per-bucket counts: `{"GK":{"tuning":119,"heldOut":56},"CB":{"tuning":138,"heldOut":73},"FB":{"tuning":66,"heldOut":44},"DM":{"tuning":43,"heldOut":17},"CM":{"tuning":66,"heldOut":39},"AM":{"tuning":53,"heldOut":20},"W":{"tuning":51,"heldOut":26},"ST":{"tuning":48,"heldOut":26}}`.
 
 ## Spread
 
@@ -27,8 +27,8 @@ Held-out share: **32.9%** (target 28–38%). Per-bucket counts: `{"GK":{"tuning"
 
 ## Pairwise baseline
 
-- Tuning: 90.9% (540/594)
-- Held-out: 86.3% (251/291)
+- Tuning: 89.2% (521/584)
+- Held-out: 82.7% (249/301)
 
 ## Top 25 OVR
 

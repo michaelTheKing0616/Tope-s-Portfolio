@@ -54,7 +54,9 @@ for (const season of fs.readdirSync(ratingsDir).sort()) {
       const key = `${row.playerId}\0${row.clubSeasonId}`;
       const member = memberByKey.get(key);
       const engineOvr = engineByKey.get(key);
-      const apps = member?.leagueAppearances ?? member?.appearances ?? 0;
+      const leagueApps = member?.leagueAppearances ?? 0;
+      const allApps = member?.appearances ?? 0;
+      const apps = Math.max(leagueApps, allApps);
       const leagueSeasonId = leagueByClub.get(row.clubSeasonId);
       if (engineOvr != null && Math.abs(row.overall - engineOvr) >= 10) {
         flags.push({

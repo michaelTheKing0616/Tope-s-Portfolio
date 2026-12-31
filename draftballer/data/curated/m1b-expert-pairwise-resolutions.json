@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "resolutions": [
+    {
+      "higherPlayerId": "p-edwin-van-der-sar",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "lowerPlayerId": "p-claudio-bravo",
+      "lowerClubSeasonId": "fc-barcelona-2014-15",
+      "resolution": "Kept as a tie at 86. Van der Sar and Bravo were both high-level title-winning keepers; appearance counts and the treble do not separate the season level."
+    },
+    {
+      "higherPlayerId": "p-edwin-van-der-sar",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "lowerPlayerId": "p-ederson-footballer-born-1993",
+      "lowerClubSeasonId": "manchester-city-2018-19",
+      "resolution": "Kept as a tie at 86. Van der Sar's Team of the Season year and Ederson's treble season are the same goalkeeping band."
+    },
+    {
+      "higherPlayerId": "p-edwin-van-der-sar",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "lowerPlayerId": "p-samir-handanovic",
+      "lowerClubSeasonId": "inter-2018-19",
+      "resolution": "Kept as a tie at 86. Handanovic was Serie A's standout keeper and Van der Sar was United's title-winning starter; neither season is clearly higher."
+    },
+    {
+      "higherPlayerId": "p-peter-schmeichel",
+      "higherClubSeasonId": "manchester-united-1998-99",
+      "lowerPlayerId": "p-david-de-gea",
+      "lowerClubSeasonId": "manchester-united-2015-16",
+      "resolution": "Kept as a tie at 87. Schmeichel's treble year and De Gea's outstanding 2015-16 shot-stopping season are the same elite band."
+    },
+    {
+      "higherPlayerId": "p-ederson-footballer-born-1993",
+      "higherClubSeasonId": "manchester-city-2018-19",
+      "lowerPlayerId": "p-samir-handanovic",
+      "lowerClubSeasonId": "inter-2018-19",
+      "resolution": "Kept as a tie at 86. Ederson's treble season and Handanovic's Team of the Season year are the same goalkeeping level."
+    },
+    {
+      "higherPlayerId": "p-claudio-bravo",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "lowerPlayerId": "p-samir-handanovic",
+      "lowerClubSeasonId": "inter-2018-19",
+      "resolution": "Kept as a tie at 86. Bravo's treble season and Handanovic's standout Inter year are not separated by team trophies."
+    },
+    {
+      "higherPlayerId": "p-wojciech-szczesny",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "lowerPlayerId": "p-david-de-gea",
+      "lowerClubSeasonId": "manchester-united-2018-19",
+      "resolution": "Kept as a tie at 83. Szczesny won Serie A and De Gea had a weaker United year, but both were reliable starters rather than clearly separated seasons."
+    },
+    {
+      "higherPlayerId": "p-joe-hart",
+      "higherClubSeasonId": "manchester-city-2015-16",
+      "lowerPlayerId": "p-thibaut-courtois",
+      "lowerClubSeasonId": "chelsea-2015-16",
+      "resolution": "Kept as a tie at 82. Hart played more games, but Courtois remained a high-level keeper in a poor Chelsea season; the minutes gap does not change the band."
+    },
+    {
+      "higherPlayerId": "p-giorgio-chiellini",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "lowerPlayerId": "p-kalidou-koulibaly",
+      "lowerClubSeasonId": "napoli-2018-19",
+      "resolution": "Kept as a tie at 85. Both made the Serie A Team of the Season; the title does not put Chiellini above Koulibaly."
+    },
+    {
+      "higherPlayerId": "p-giorgio-chiellini",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "lowerPlayerId": "p-raphael-varane",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "resolution": "Kept as a tie at 85. Chiellini's title year and Varane's Madrid season are the same centre-back band."
+    },
+    {
+      "higherPlayerId": "p-kalidou-koulibaly",
+      "higherClubSeasonId": "napoli-2018-19",
+      "lowerPlayerId": "p-raphael-varane",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "resolution": "Kept as a tie at 85. Koulibaly's Team of the Season year and Varane's Madrid season are the same level. Terry remains above Koulibaly."
+    },
+    {
+      "higherPlayerId": "p-gerard-pique",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "lowerPlayerId": "p-sergio-ramos",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "resolution": "Kept as a tie at 88. Pique won the treble and Ramos captained Madrid; both were elite centre-backs that season."
+    },
+    {
+      "higherPlayerId": "p-gerard-pique",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "lowerPlayerId": "p-diego-godin",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "resolution": "Kept as a tie at 88. Pique's treble and Godin's dominant Atletico season are the same elite centre-back band."
+    },
+    {
+      "higherPlayerId": "p-leonardo-bonucci",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "lowerPlayerId": "p-miranda-footballer-born-1984",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "resolution": "Kept as a tie at 84. Bonucci's title year and Miranda's Atletico season are the same starter band."
+    },
+    {
+      "higherPlayerId": "p-rio-ferdinand",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "lowerPlayerId": "p-sergio-ramos",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "resolution": "Kept as a tie at 88. Ferdinand's title-winning Team of the Season year and Ramos's elite Madrid season are the same level."
+    },
+    {
+      "higherPlayerId": "p-rio-ferdinand",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "lowerPlayerId": "p-diego-godin",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "resolution": "Kept as a tie at 88. Ferdinand and Godin were both elite centre-backs; the league title does not separate them."
+    },
+    {
+      "higherPlayerId": "p-sergio-ramos",
+      "higherClubSeasonId": "real-madrid-2014-15",
+      "lowerPlayerId": "p-diego-godin",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "resolution": "Kept as a tie at 88. Ramos and Godin were both elite centre-backs in 2014-15; appearance counts do not separate the season level."
+    },
+    {
+      "higherPlayerId": "p-stefan-de-vrij",
+      "higherClubSeasonId": "inter-2018-19",
+      "lowerPlayerId": "p-harry-maguire",
+      "lowerClubSeasonId": "leicester-city-2018-19",
+      "resolution": "Kept as a tie at 81. De Vrij and Maguire were both solid starting centre-backs; league position does not separate them."
+    },
+    {
+      "higherPlayerId": "p-marcelo-footballer-born-1988",
+      "higherClubSeasonId": "real-madrid-2014-15",
+      "lowerPlayerId": "p-ashley-cole",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "resolution": "Kept as a tie at 86. Marcelo and Cole were both elite left-backs; attacking output and the FA Cup do not separate the season level."
+    },
+    {
+      "higherPlayerId": "p-kyle-walker",
+      "higherClubSeasonId": "manchester-city-2018-19",
+      "lowerPlayerId": "p-ashley-cole",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "resolution": "Kept as a tie at 86. Walker's treble season and Cole's elite Chelsea year are the same full-back band."
+    },
+    {
+      "higherPlayerId": "p-trent-alexander-arnold",
+      "higherClubSeasonId": "liverpool-2018-19",
+      "lowerPlayerId": "p-ashley-cole",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "resolution": "Kept as a tie at 86. Alexander-Arnold's creative right-back season and Cole's defensive left-back season are the same level."
+    },
+    {
+      "higherPlayerId": "p-n-golo-kante",
+      "higherClubSeasonId": "leicester-city-2015-16",
+      "lowerPlayerId": "p-n-golo-kante",
+      "lowerClubSeasonId": "chelsea-2018-19",
+      "resolution": "Kept as a tie at 87. Kante's Leicester title year and Chelsea Europa League year were both elite holding seasons."
+    },
+    {
+      "higherPlayerId": "p-michael-ballack",
+      "higherClubSeasonId": "chelsea-2008-09",
+      "lowerPlayerId": "p-fabinho-footballer-born-1993",
+      "lowerClubSeasonId": "liverpool-2018-19",
+      "resolution": "Kept as a tie at 83. Ballack's full Chelsea campaign and Fabinho's shorter but high-level Liverpool season are the same band."
+    },
+    {
+      "higherPlayerId": "p-paul-scholes",
+      "higherClubSeasonId": "manchester-united-1998-99",
+      "lowerPlayerId": "p-paul-pogba",
+      "lowerClubSeasonId": "manchester-united-2018-19",
+      "resolution": "Kept as a tie at 86. Scholes's treble year and Pogba's high-level United season are the same midfield band."
+    },
+    {
+      "higherPlayerId": "p-paul-scholes",
+      "higherClubSeasonId": "manchester-united-1998-99",
+      "lowerPlayerId": "p-koke-footballer-born-1992",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "resolution": "Kept as a tie at 86. Scholes and Koke were both high-level starters; trophies do not separate the season level."
+    },
+    {
+      "higherPlayerId": "p-patrick-vieira",
+      "higherClubSeasonId": "arsenal-fc-1998-99",
+      "lowerPlayerId": "p-frank-lampard",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "resolution": "Kept as a tie at 88. Vieira's Team of the Season year and Lampard's goal-heavy Chelsea season are the same midfield level."
+    },
+    {
+      "higherPlayerId": "p-blaise-matuidi",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "lowerPlayerId": "p-aaron-ramsey",
+      "lowerClubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "Kept as a tie at 80. Matuidi and Ramsey were both useful starters; the title does not separate them."
+    },
+    {
+      "higherPlayerId": "p-mesut-ozil",
+      "higherClubSeasonId": "arsenal-fc-2015-16",
+      "lowerPlayerId": "p-james-rodriguez",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "resolution": "Kept as a tie at 86. Ozil's creative Arsenal season and Rodriguez's first Madrid season are the same attacking-midfield band."
+    },
+    {
+      "higherPlayerId": "p-christian-eriksen",
+      "higherClubSeasonId": "tottenham-hotspur-2015-16",
+      "lowerPlayerId": "p-dele-alli",
+      "lowerClubSeasonId": "tottenham-hotspur-2015-16",
+      "resolution": "Kept as a tie at 84. In the same Tottenham season Eriksen and Alli were both high-level starters in different roles."
+    },
+    {
+      "higherPlayerId": "p-federico-bernardeschi",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "lowerPlayerId": "p-alex-iwobi",
+      "lowerClubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "Kept as a tie at 76. Bernardeschi and Iwobi were both regular wide starters at a similar season level."
+    },
+    {
+      "higherPlayerId": "p-didier-drogba",
+      "higherClubSeasonId": "chelsea-2008-09",
+      "lowerPlayerId": "p-robin-van-persie",
+      "lowerClubSeasonId": "arsenal-fc-2008-09",
+      "resolution": "Kept as a tie at 85. Drogba's big-game Chelsea season and Van Persie's Arsenal season are the same striker band."
+    },
+    {
+      "higherPlayerId": "p-troy-deeney",
+      "higherClubSeasonId": "watford-fc-2015-16",
+      "lowerPlayerId": "p-felipe-caicedo",
+      "lowerClubSeasonId": "lazio-2018-19",
+      "resolution": "Kept as a tie at 77. Deeney and Caicedo were both solid starting strikers at a similar level."
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "pairCount": 885,
+  "agree": 853,
+  "agreementPct": 0.9638418079096045,
+  "missing": 0,
+  "byPosition": {
+    "GK": {
+      "agree": 167,
+      "total": 175,
+      "missing": 0,
+      "agreementPct": 0.9542857142857143
+    },
+    "CB": {
+      "agree": 201,
+      "total": 211,
+      "missing": 0,
+      "agreementPct": 0.95260663507109
+    },
+    "FB": {
+      "agree": 107,
+      "total": 110,
+      "missing": 0,
+      "agreementPct": 0.9727272727272728
+    },
+    "DM": {
+      "agree": 58,
+      "total": 60,
+      "missing": 0,
+      "agreementPct": 0.9666666666666667
+    },
+    "CM": {
+      "agree": 101,
+      "total": 105,
+      "missing": 0,
+      "agreementPct": 0.9619047619047619
+    },
+    "AM": {
+      "agree": 71,
+      "total": 73,
+      "missing": 0,
+      "agreementPct": 0.9726027397260274
+    },
+    "W": {
+      "agree": 76,
+      "total": 77,
+      "missing": 0,
+      "agreementPct": 0.987012987012987
+    },
+    "ST": {
+      "agree": 72,
+      "total": 74,
+      "missing": 0,
+      "agreementPct": 0.972972972972973
+    }
+  },
+  "disagreements": [
+    {
+      "positionGroup": "GK",
+      "higherPlayerId": "p-edwin-van-der-sar",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-claudio-bravo",
+      "lowerClubSeasonId": "fc-barcelona-2014-15",
+      "lowerOverall": 86,
+      "pairReason": "Van der Sar made 49 appearances as United retained the title; Bravo won a treble with Barcelona but shared a shorter La Liga campaign of 37 appearances.",
+      "resolution": "Kept as a tie at 86. Van der Sar and Bravo were both high-level title-winning keepers; appearance counts and the treble do not separate the season level."
+    },
+    {
+      "positionGroup": "GK",
+      "higherPlayerId": "p-edwin-van-der-sar",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-ederson-footballer-born-1993",
+      "lowerClubSeasonId": "manchester-city-2018-19",
+      "lowerOverall": 86,
+      "pairReason": "Van der Sar’s 2008–09 season combined a league title with a Team of the Season place; Ederson’s domestic treble with City was excellent without matching that individual recognition.",
+      "resolution": "Kept as a tie at 86. Van der Sar's Team of the Season year and Ederson's treble season are the same goalkeeping band."
+    },
+    {
+      "positionGroup": "GK",
+      "higherPlayerId": "p-edwin-van-der-sar",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-samir-handanovic",
+      "lowerClubSeasonId": "inter-2018-19",
+      "lowerOverall": 86,
+      "pairReason": "Van der Sar was the champion club’s keeper; Handanović made Serie A’s Team of the Season for a fourth-placed Inter side.",
+      "resolution": "Kept as a tie at 86. Handanovic was Serie A's standout keeper and Van der Sar was United's title-winning starter; neither season is clearly higher."
+    },
+    {
+      "positionGroup": "GK",
+      "higherPlayerId": "p-peter-schmeichel",
+      "higherClubSeasonId": "manchester-united-1998-99",
+      "higherOverall": 87,
+      "lowerPlayerId": "p-david-de-gea",
+      "lowerClubSeasonId": "manchester-united-2015-16",
+      "lowerOverall": 87,
+      "pairReason": "Schmeichel was the treble-winning United keeper; De Gea’s 2015–16 Team of the Season place came in a year United finished fifth and won only the FA Cup.",
+      "resolution": "Kept as a tie at 87. Schmeichel's treble year and De Gea's outstanding 2015-16 shot-stopping season are the same elite band."
+    },
+    {
+      "positionGroup": "GK",
+      "higherPlayerId": "p-ederson-footballer-born-1993",
+      "higherClubSeasonId": "manchester-city-2018-19",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-samir-handanovic",
+      "lowerClubSeasonId": "inter-2018-19",
+      "lowerOverall": 86,
+      "pairReason": "Ederson won the league, FA Cup and League Cup; Handanović made Serie A’s Team of the Season for fourth-placed Inter.",
+      "resolution": "Kept as a tie at 86. Ederson's treble season and Handanovic's Team of the Season year are the same goalkeeping level."
+    },
+    {
+      "positionGroup": "GK",
+      "higherPlayerId": "p-claudio-bravo",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-samir-handanovic",
+      "lowerClubSeasonId": "inter-2018-19",
+      "lowerOverall": 86,
+      "pairReason": "Bravo kept through Barcelona’s treble; Handanović made Serie A’s Team of the Season for fourth-placed Inter.",
+      "resolution": "Kept as a tie at 86. Bravo's treble season and Handanovic's standout Inter year are not separated by team trophies."
+    },
+    {
+      "positionGroup": "GK",
+      "higherPlayerId": "p-wojciech-szczesny",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "higherOverall": 83,
+      "lowerPlayerId": "p-david-de-gea",
+      "lowerClubSeasonId": "manchester-united-2018-19",
+      "lowerOverall": 83,
+      "pairReason": "In the same season Szczęsny won Serie A while De Gea’s United finished sixth.",
+      "resolution": "Kept as a tie at 83. Szczesny won Serie A and De Gea had a weaker United year, but both were reliable starters rather than clearly separated seasons."
+    },
+    {
+      "positionGroup": "GK",
+      "higherPlayerId": "p-joe-hart",
+      "higherClubSeasonId": "manchester-city-2015-16",
+      "higherOverall": 82,
+      "lowerPlayerId": "p-thibaut-courtois",
+      "lowerClubSeasonId": "chelsea-2015-16",
+      "lowerOverall": 82,
+      "pairReason": "Hart made 35 appearances as City finished fourth; Courtois made 23 as Chelsea finished tenth.",
+      "resolution": "Kept as a tie at 82. Hart played more games, but Courtois remained a high-level keeper in a poor Chelsea season; the minutes gap does not change the band."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-giorgio-chiellini",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "higherOverall": 85,
+      "lowerPlayerId": "p-kalidou-koulibaly",
+      "lowerClubSeasonId": "napoli-2018-19",
+      "lowerOverall": 85,
+      "pairReason": "Chiellini won Serie A and made the Team of the Season; Koulibaly also made that XI for second-placed Napoli.",
+      "resolution": "Kept as a tie at 85. Both made the Serie A Team of the Season; the title does not put Chiellini above Koulibaly."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-giorgio-chiellini",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "higherOverall": 85,
+      "lowerPlayerId": "p-raphael-varane",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "lowerOverall": 85,
+      "pairReason": "Chiellini’s title-winning Team of the Season year outranks Varane’s 33-game Madrid season.",
+      "resolution": "Kept as a tie at 85. Chiellini's title year and Varane's Madrid season are the same centre-back band."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-kalidou-koulibaly",
+      "higherClubSeasonId": "napoli-2018-19",
+      "higherOverall": 85,
+      "lowerPlayerId": "p-raphael-varane",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "lowerOverall": 85,
+      "pairReason": "Koulibaly’s Team of the Season year outranks Varane’s 33-game Madrid season.",
+      "resolution": "Kept as a tie at 85. Koulibaly's Team of the Season year and Varane's Madrid season are the same level. Terry remains above Koulibaly."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-gerard-pique",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-sergio-ramos",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "lowerOverall": 88,
+      "pairReason": "In the same season Piqué won the treble and made La Liga’s Team of the Season while Ramos’s Madrid finished second.",
+      "resolution": "Kept as a tie at 88. Pique won the treble and Ramos captained Madrid; both were elite centre-backs that season."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-gerard-pique",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-diego-godin",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "lowerOverall": 88,
+      "pairReason": "Piqué won the treble; Godín made 48 appearances as Atlético finished third.",
+      "resolution": "Kept as a tie at 88. Pique's treble and Godin's dominant Atletico season are the same elite centre-back band."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-leonardo-bonucci",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "higherOverall": 84,
+      "lowerPlayerId": "p-miranda-footballer-born-1984",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "lowerOverall": 84,
+      "pairReason": "Bonucci won Serie A with Juventus; Miranda made 36 appearances as Atlético finished third.",
+      "resolution": "Kept as a tie at 84. Bonucci's title year and Miranda's Atletico season are the same starter band."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-rio-ferdinand",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-sergio-ramos",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "lowerOverall": 88,
+      "pairReason": "Ferdinand won the league; Ramos made 27 appearances as Madrid finished second.",
+      "resolution": "Kept as a tie at 88. Ferdinand's title-winning Team of the Season year and Ramos's elite Madrid season are the same level."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-rio-ferdinand",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-diego-godin",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "lowerOverall": 88,
+      "pairReason": "Ferdinand won the Premier League; Godín made 48 appearances as Atlético finished third.",
+      "resolution": "Kept as a tie at 88. Ferdinand and Godin were both elite centre-backs; the league title does not separate them."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-sergio-ramos",
+      "higherClubSeasonId": "real-madrid-2014-15",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-diego-godin",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "lowerOverall": 88,
+      "pairReason": "In the same season Ramos made 27 appearances as Madrid finished second while Godín made 48 appearances as Atlético finished third.",
+      "resolution": "Kept as a tie at 88. Ramos and Godin were both elite centre-backs in 2014-15; appearance counts do not separate the season level."
+    },
+    {
+      "positionGroup": "CB",
+      "higherPlayerId": "p-stefan-de-vrij",
+      "higherClubSeasonId": "inter-2018-19",
+      "higherOverall": 81,
+      "lowerPlayerId": "p-harry-maguire",
+      "lowerClubSeasonId": "leicester-city-2018-19",
+      "lowerOverall": 81,
+      "pairReason": "De Vrij made 28 appearances as Inter finished fourth; Maguire made 31 appearances as Leicester finished ninth.",
+      "resolution": "Kept as a tie at 81. De Vrij and Maguire were both solid starting centre-backs; league position does not separate them."
+    },
+    {
+      "positionGroup": "FB",
+      "higherPlayerId": "p-marcelo-footballer-born-1988",
+      "higherClubSeasonId": "real-madrid-2014-15",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-ashley-cole",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "lowerOverall": 86,
+      "pairReason": "Marcelo was Madrid’s attacking left-back in a second-place season and offered more in the final third; Cole won the FA Cup with Chelsea, but Marcelo’s all-round full-back play ranked higher.",
+      "resolution": "Kept as a tie at 86. Marcelo and Cole were both elite left-backs; attacking output and the FA Cup do not separate the season level."
+    },
+    {
+      "positionGroup": "FB",
+      "higherPlayerId": "p-kyle-walker",
+      "higherClubSeasonId": "manchester-city-2018-19",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-ashley-cole",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "lowerOverall": 86,
+      "pairReason": "Walker made 33 appearances in City’s domestic treble; Cole won the FA Cup with Chelsea.",
+      "resolution": "Kept as a tie at 86. Walker's treble season and Cole's elite Chelsea year are the same full-back band."
+    },
+    {
+      "positionGroup": "FB",
+      "higherPlayerId": "p-trent-alexander-arnold",
+      "higherClubSeasonId": "liverpool-2018-19",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-ashley-cole",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "lowerOverall": 86,
+      "pairReason": "Alexander-Arnold made the Team of the Season and won Europe; Cole won the FA Cup with Chelsea.",
+      "resolution": "Kept as a tie at 86. Alexander-Arnold's creative right-back season and Cole's defensive left-back season are the same level."
+    },
+    {
+      "positionGroup": "DM",
+      "higherPlayerId": "p-n-golo-kante",
+      "higherClubSeasonId": "leicester-city-2015-16",
+      "higherOverall": 87,
+      "lowerPlayerId": "p-n-golo-kante",
+      "lowerClubSeasonId": "chelsea-2018-19",
+      "lowerOverall": 87,
+      "pairReason": "Kanté’s Leicester season ended with the Premier League title; his later Chelsea year brought a Europa League win and third place, a lesser peak.",
+      "resolution": "Kept as a tie at 87. Kante's Leicester title year and Chelsea Europa League year were both elite holding seasons."
+    },
+    {
+      "positionGroup": "DM",
+      "higherPlayerId": "p-michael-ballack",
+      "higherClubSeasonId": "chelsea-2008-09",
+      "higherOverall": 83,
+      "lowerPlayerId": "p-fabinho-footballer-born-1993",
+      "lowerClubSeasonId": "liverpool-2018-19",
+      "lowerOverall": 83,
+      "pairReason": "Ballack played a full Chelsea campaign; Fabinho won Europe after only 21 appearances.",
+      "resolution": "Kept as a tie at 83. Ballack's full Chelsea campaign and Fabinho's shorter but high-level Liverpool season are the same band."
+    },
+    {
+      "positionGroup": "CM",
+      "higherPlayerId": "p-paul-scholes",
+      "higherClubSeasonId": "manchester-united-1998-99",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-paul-pogba",
+      "lowerClubSeasonId": "manchester-united-2018-19",
+      "lowerOverall": 86,
+      "pairReason": "Scholes won three major trophies with United; Pogba started for sixth-placed United twenty years later.",
+      "resolution": "Kept as a tie at 86. Scholes's treble year and Pogba's high-level United season are the same midfield band."
+    },
+    {
+      "positionGroup": "CM",
+      "higherPlayerId": "p-paul-scholes",
+      "higherClubSeasonId": "manchester-united-1998-99",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-koke-footballer-born-1992",
+      "lowerClubSeasonId": "atletico-madrid-2014-15",
+      "lowerOverall": 86,
+      "pairReason": "Scholes scored and created through United’s treble; Koke started as Atlético finished third.",
+      "resolution": "Kept as a tie at 86. Scholes and Koke were both high-level starters; trophies do not separate the season level."
+    },
+    {
+      "positionGroup": "CM",
+      "higherPlayerId": "p-patrick-vieira",
+      "higherClubSeasonId": "arsenal-fc-1998-99",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-frank-lampard",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "lowerOverall": 88,
+      "pairReason": "Vieira made the Team of the Season; Lampard scored 12 league goals as Chelsea finished third.",
+      "resolution": "Kept as a tie at 88. Vieira's Team of the Season year and Lampard's goal-heavy Chelsea season are the same midfield level."
+    },
+    {
+      "positionGroup": "CM",
+      "higherPlayerId": "p-blaise-matuidi",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "higherOverall": 80,
+      "lowerPlayerId": "p-aaron-ramsey",
+      "lowerClubSeasonId": "arsenal-fc-2018-19",
+      "lowerOverall": 80,
+      "pairReason": "Matuidi covered Juventus’s left side in a title year; Ramsey started as Arsenal finished fifth.",
+      "resolution": "Kept as a tie at 80. Matuidi and Ramsey were both useful starters; the title does not separate them."
+    },
+    {
+      "positionGroup": "AM",
+      "higherPlayerId": "p-mesut-ozil",
+      "higherClubSeasonId": "arsenal-fc-2015-16",
+      "higherOverall": 86,
+      "lowerPlayerId": "p-james-rodriguez",
+      "lowerClubSeasonId": "real-madrid-2014-15",
+      "lowerOverall": 86,
+      "pairReason": "Özil created throughout Arsenal’s second-place season; Rodríguez started for Madrid as the club also finished second.",
+      "resolution": "Kept as a tie at 86. Ozil's creative Arsenal season and Rodriguez's first Madrid season are the same attacking-midfield band."
+    },
+    {
+      "positionGroup": "AM",
+      "higherPlayerId": "p-christian-eriksen",
+      "higherClubSeasonId": "tottenham-hotspur-2015-16",
+      "higherOverall": 84,
+      "lowerPlayerId": "p-dele-alli",
+      "lowerClubSeasonId": "tottenham-hotspur-2015-16",
+      "lowerOverall": 84,
+      "pairReason": "In the same Tottenham season Eriksen was the more established creator while Alli broke through as a goalscoring midfielder.",
+      "resolution": "Kept as a tie at 84. In the same Tottenham season Eriksen and Alli were both high-level starters in different roles."
+    },
+    {
+      "positionGroup": "W",
+      "higherPlayerId": "p-federico-bernardeschi",
+      "higherClubSeasonId": "juventus-fc-2018-19",
+      "higherOverall": 76,
+      "lowerPlayerId": "p-alex-iwobi",
+      "lowerClubSeasonId": "arsenal-fc-2018-19",
+      "lowerOverall": 76,
+      "pairReason": "Bernardeschi started for the Serie A champions; Iwobi started as Arsenal finished fifth.",
+      "resolution": "Kept as a tie at 76. Bernardeschi and Iwobi were both regular wide starters at a similar season level."
+    },
+    {
+      "positionGroup": "ST",
+      "higherPlayerId": "p-didier-drogba",
+      "higherClubSeasonId": "chelsea-2008-09",
+      "higherOverall": 85,
+      "lowerPlayerId": "p-robin-van-persie",
+      "lowerClubSeasonId": "arsenal-fc-2008-09",
+      "lowerOverall": 85,
+      "pairReason": "In the same season Drogba started as Chelsea finished third and won the FA Cup while Van Persie started as Arsenal finished fourth.",
+      "resolution": "Kept as a tie at 85. Drogba's big-game Chelsea season and Van Persie's Arsenal season are the same striker band."
+    },
+    {
+      "positionGroup": "ST",
+      "higherPlayerId": "p-troy-deeney",
+      "higherClubSeasonId": "watford-fc-2015-16",
+      "higherOverall": 77,
+      "lowerPlayerId": "p-felipe-caicedo",
+      "lowerClubSeasonId": "lazio-2018-19",
+      "lowerOverall": 77,
+      "pairReason": "Deeney started for Watford; Caicedo started for Lazio.",
+      "resolution": "Kept as a tie at 77. Deeney and Caicedo were both solid starting strikers at a similar level."
+    }
+  ]
+}
