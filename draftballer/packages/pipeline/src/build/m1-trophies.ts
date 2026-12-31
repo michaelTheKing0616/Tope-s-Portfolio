@@ -47,24 +47,41 @@ function resolveClubSeasonId(
   winnerLabel: string,
   catalogue: ClubSeasonCatalogueEntry[],
   clubMap: ReturnType<typeof loadResultsClubMap>,
+  winnerWikipediaTitle?: string,
 ): string | undefined {
   const bucket = clubMap?.[leagueSeasonId];
   if (bucket) {
     const norm = winnerLabel.toLowerCase();
+    const wikiNorm = winnerWikipediaTitle?.toLowerCase();
     for (const row of Object.values(bucket)) {
       if (!row.clubSeasonId) continue;
       const names = [row.clubDisplayName, row.wikipediaClubTitle, row.wikipediaFinalTableLabel].filter(
         Boolean,
       ) as string[];
-      if (names.some((n) => n.toLowerCase() === norm || norm.includes(n.toLowerCase()))) {
+      if (
+        wikiNorm &&
+        names.some((n) => n.toLowerCase() === wikiNorm || wikiNorm.startsWith(n.toLowerCase()))
+      ) {
+        return row.clubSeasonId;
+      }
+      if (names.some((n) => n.toLowerCase() === norm || norm === n.toLowerCase())) {
         return row.clubSeasonId;
       }
     }
   }
+  if (winnerWikipediaTitle) {
+    const slug = winnerWikipediaTitle.toLowerCase().replace(/\s+/g, "-").replace(/\.f\.c\./g, "");
+    const bySlug = catalogue.find(
+      (c) =>
+        c.leagueSeasonId === leagueSeasonId &&
+        c.clubSeasonId.includes(slug.replace(/[^a-z0-9-]/g, "").slice(0, 24)),
+    );
+    if (bySlug) return bySlug.clubSeasonId;
+  }
   return catalogue.find(
     (c) =>
       c.leagueSeasonId === leagueSeasonId &&
-      c.clubDisplayName.toLowerCase().includes(winnerLabel.toLowerCase().split(" ")[0]!),
+      c.clubDisplayName.toLowerCase() === winnerLabel.toLowerCase(),
   )?.clubSeasonId;
 }
 
@@ -185,6 +202,7 @@ export function buildM1TrophyRecognition(
       parsed.winnerClubLabel,
       catalogue,
       clubMap,
+      parsed.winnerWikipediaTitle,
     );
     if (!winnerClubSeasonId) continue;
     out.push({

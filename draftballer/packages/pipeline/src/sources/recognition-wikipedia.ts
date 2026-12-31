@@ -303,7 +303,38 @@ export function extractSerieATeamOfSeasonFromLeaguePage(html: string): TeamOfSea
 
 export type ParsedCupFinalWinner = {
   winnerClubLabel?: string;
+  /** English Wikipedia article title of the winning club when linked in the scorebox. */
+  winnerWikipediaTitle?: string;
 };
+
+/** Reject timezone tokens and other non-club labels in fixture/cup parsers. */
+export function isPlausibleEuropeanClubIdent(name: string): boolean {
+  const t = name.replace(/\s+/g, " ").trim();
+  if (t.length < 2 || t.length > 80) return false;
+  if (!/[a-zA-ZÀ-ÖØ-öø-ÿ]/.test(t)) return false;
+  if (/^UTC[+-]?\d*$/i.test(t)) return false;
+  if (/^[+-]?\d+$/.test(t)) return false;
+  if (/^(BST|CET|CEST|EET|EEST|MSK|WET|GMT)$/i.test(t)) return false;
+  if (/summer time|standard time$/i.test(t)) return false;
+  return true;
+}
+
+function clubLabelFromFootballBoxCell($: cheerio.CheerioAPI, cell: cheerio.Cheerio<Element>): string {
+  return clubFromFootballBoxCell($, cell).label;
+}
+
+function clubFromFootballBoxCell(
+  $: cheerio.CheerioAPI,
+  cell: cheerio.Cheerio<Element>,
+): { label: string; wikiTitle?: string } {
+  const link = cell.find('a[href^="/wiki/"]').filter((__, a) => {
+    const href = $(a).attr("href") ?? "";
+    return !/Western_European|Summer_Time|Time_zone|UTC/i.test(href);
+  }).first();
+  const href = link.attr("href") ?? "";
+  const label = (link.text() || cell.text()).replace(/\s+/g, " ").trim();
+  return { label, wikiTitle: wikiTitleFromHref(href || undefined) };
+}
 
 /** Cup final article — winner from infobox / footballbox (CC BY-SA). */
 function pushUclFixture(
@@ -320,7 +351,14 @@ function pushUclFixture(
   homeGoals: number,
   awayGoals: number,
 ) {
-  if (!home || !away || homeGoals > 15 || awayGoals > 15) return;
+  if (
+    !isPlausibleEuropeanClubIdent(home) ||
+    !isPlausibleEuropeanClubIdent(away) ||
+    homeGoals > 15 ||
+    awayGoals > 15
+  ) {
+    return;
+  }
   const fixtureId = `wikiucl:${ctx.competitionEditionId}:${home}:${away}:${homeGoals}-${awayGoals}:${out.length}`
     .replace(/\s+/g, "-")
     .slice(0, 140);
@@ -364,11 +402,36 @@ export function extractUclSeasonFixturesFromWikipedia(
   const out: EuropeanClubFixture[] = [];
   const scoreRe = /(\d+)\s*[–-]\s*(\d+)/;
 
+  $("table.fevent").each((_, table) => {
+    const $t = $(table);
+    const homeCell = $t.find("th.fhome").first();
+    const awayCell = $t.find("th.faway").first();
+    const home = clubLabelFromFootballBoxCell($, homeCell);
+    const away = clubLabelFromFootballBoxCell($, awayCell);
+    const scoreTxt = $t.find("th.fscore").first().text();
+    const sm = scoreTxt.match(scoreRe);
+    if (!sm) return;
+    pushUclFixture(
+      out,
+      ctx,
+      home,
+      away,
+      parseInt(sm[1]!, 10),
+      parseInt(sm[2]!, 10),
+    );
+  });
+
   $(".footballbox").each((_, box) => {
     const $b = $(box);
+    if ($b.find("table.fevent").length) return;
     const teams = $b.find('a[href^="/wiki/"]').filter((__, a) => {
       const t = $(a).text().trim();
-      return t.length > 1 && !/stadium|referee|venue/i.test(t);
+      const href = $(a).attr("href") ?? "";
+      return (
+        t.length > 1 &&
+        isPlausibleEuropeanClubIdent(t) &&
+        !/stadium|referee|venue|summer time|utc/i.test(`${t} ${href}`)
+      );
     });
     if (teams.length < 2) return;
     const home = $(teams[0]).text().replace(/\s+/g, " ").trim();
@@ -401,6 +464,7 @@ export function extractUclSeasonFixturesFromWikipedia(
       const link = $(cell).find('a[href^="/wiki/"]').first();
       const label = (link.text() || t).trim();
       if (!label || /^\d+$/.test(label) || label.length > 80) return;
+      if (!isPlausibleEuropeanClubIdent(label)) return;
       if (isLikelyClubArticleTitle(label) || /\bFC\b|\bUnited\b| Madrid| Milan| Barcelona| Bayern| Juventus/i.test(label)) {
         if (!home) home = label;
         else if (!away && label !== home) away = label;
@@ -408,6 +472,7 @@ export function extractUclSeasonFixturesFromWikipedia(
       else if (!away && label !== home) away = label;
     });
     if (!home || !away || scoreIdx < 0) return;
+    if (!isPlausibleEuropeanClubIdent(home) || !isPlausibleEuropeanClubIdent(away)) return;
     const sm = $(cells[scoreIdx]).text().match(scoreRe);
     if (!sm) return;
     pushUclFixture(out, ctx, home, away, parseInt(sm[1]!, 10), parseInt(sm[2]!, 10));
@@ -417,28 +482,85 @@ export function extractUclSeasonFixturesFromWikipedia(
 
 export function extractCupFinalWinnerFromWikipedia(html: string): ParsedCupFinalWinner {
   const $ = cheerio.load(html);
+  const scoreRe = /(\d+)\s*[–-]\s*(\d+)/;
+
+  let winnerFromBox: string | undefined;
+  let winnerWikiTitle: string | undefined;
+  $("table.fevent").each((_, table) => {
+    if (winnerFromBox) return;
+    const $t = $(table);
+    const homeCell = clubFromFootballBoxCell($, $t.find("th.fhome").first());
+    const awayCell = clubFromFootballBoxCell($, $t.find("th.faway").first());
+    const home = homeCell.label;
+    const away = awayCell.label;
+    const sm = $t.find("th.fscore").first().text().match(scoreRe);
+    if (!sm || !isPlausibleEuropeanClubIdent(home) || !isPlausibleEuropeanClubIdent(away)) return;
+    const hg = parseInt(sm[1]!, 10);
+    const ag = parseInt(sm[2]!, 10);
+    const notes = $t.text().toLowerCase();
+    let winnerSide: "home" | "away" | undefined;
+    if (hg === ag) {
+      const box = $t.closest(".footballbox");
+      const penText = box.length ? box.text() : notes;
+      const penIdx = penText.toLowerCase().indexOf("penalties");
+      if (penIdx >= 0) {
+        const pm = penText.slice(penIdx).match(/(\d+)\s*[–-]\s*(\d+)/);
+        if (pm) {
+          const ph = parseInt(pm[1]!, 10);
+          const pa = parseInt(pm[2]!, 10);
+          if (ph > pa) winnerSide = "home";
+          else if (pa > ph) winnerSide = "away";
+        }
+      }
+    } else if (hg > ag) winnerSide = "home";
+    else if (ag > hg) winnerSide = "away";
+    if (winnerSide === "home") {
+      winnerFromBox = home;
+      winnerWikiTitle = homeCell.wikiTitle;
+    } else if (winnerSide === "away") {
+      winnerFromBox = away;
+      winnerWikiTitle = awayCell.wikiTitle;
+    }
+  });
+  if (winnerFromBox) {
+    return { winnerClubLabel: winnerFromBox, winnerWikipediaTitle: winnerWikiTitle };
+  }
+
   const teamScores: Array<{ label: string; goals: number }> = [];
-  $(".footballbox, .footballbox-grid, table.plainlinks").each((_, box) => {
+  $(".footballbox, .footballbox-grid").each((_, box) => {
     const $b = $(box);
     $b.find(".fleft, .fright, .tleft, .tright").each((__, side) => {
       const link = $(side).find('a[href^="/wiki/"]').first();
       const label = link.text().replace(/\s+/g, " ").trim();
       const scoreTxt = $(side).find(".score, .fscore").first().text();
-      const goals = parseInt(scoreTxt.replace(/\D/g, ""), 10);
-      if (label && Number.isFinite(goals)) teamScores.push({ label, goals });
+      const sm = scoreTxt.match(scoreRe);
+      const goals = sm ? parseInt(sm[1]!, 10) : parseInt(scoreTxt.replace(/\D/g, ""), 10);
+      if (label && isPlausibleEuropeanClubIdent(label) && Number.isFinite(goals)) {
+        teamScores.push({ label, goals });
+      }
     });
   });
   if (teamScores.length >= 2) {
     teamScores.sort((a, b) => b.goals - a.goals);
     return { winnerClubLabel: teamScores[0]!.label };
   }
+
   let winnerClubLabel: string | undefined;
-  $(".infobox tr").each((_, tr) => {
-    const th = $(tr).find("th").first().text().toLowerCase();
-    if (!/champion|winner|team./.test(th)) return;
-    const link = $(tr).find("td a[href^='/wiki/']").first();
-    const label = (link.text() || $(tr).find("td").first().text()).replace(/\s+/g, " ").trim();
-    if (label.length > 1) winnerClubLabel = label.split(/\s*\n/)[0]!.trim();
+  $(".infobox tr, .infobox .infobox-data").each((_, row) => {
+    const th = $(row).find("th, .infobox-label").first().text().toLowerCase();
+    if (!/champion|winner/.test(th)) return;
+    const link = $(row).find("td a[href^='/wiki/'], a[href^='/wiki/']").first();
+    const label = (link.text() || $(row).find("td, .infobox-data").first().text())
+      .replace(/\s+/g, " ")
+      .trim()
+      .split(/\s*\(as/)[0]!
+      .trim();
+    if (label.length > 1 && isPlausibleEuropeanClubIdent(label)) {
+      winnerClubLabel = label;
+      winnerWikiTitle = link.length
+        ? wikiTitleFromHref(link.attr("href"))
+        : winnerWikiTitle;
+    }
   });
-  return { winnerClubLabel };
+  return { winnerClubLabel, winnerWikipediaTitle: winnerWikiTitle };
 }

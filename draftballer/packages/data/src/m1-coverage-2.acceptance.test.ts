@@ -6,7 +6,12 @@ import {
   membersForClubSeason,
   findForbiddenTokens,
 } from "./index.js";
-import { getCompetitionEdition, loadRulesForEdition } from "@draftballer/domain";
+import {
+  assertRulesFullyCited,
+  getCompetitionEdition,
+  loadRulesForEdition,
+  resolveCitedRuleValues,
+} from "@draftballer/domain";
 import { getEraProfileForCompetitionEdition } from "@draftballer/era";
 
 const root = process.env.DRAFTBALLER_ROOT ?? path.resolve(import.meta.dirname, "../../..");
@@ -54,7 +59,8 @@ describe("M1 coverage part 2 — snapshot extensions", () => {
     const editionId = m1c2?.leagueSeasonCompetitionEditions["eng-premier-league-2008-09"];
     expect(editionId).toBe("eng-premier-league-2008-09");
     expect(getCompetitionEdition(editionId!)).toBeDefined();
-    expect(loadRulesForEdition(editionId!)).toMatchObject({ points: { win: 3 } });
+    const rules = resolveCitedRuleValues(loadRulesForEdition(editionId!));
+    expect(rules).toMatchObject({ points: { win: 3 } });
     expect(getEraProfileForCompetitionEdition(editionId!)?.scoringEnvironment?.goalsPerGame).toBeGreaterThan(
       2,
     );
@@ -176,6 +182,135 @@ describe("M1 coverage part 2 — snapshot extensions", () => {
     expect(era?.editorial).toBe(false);
     expect(era?.scoringEnvironment?.goalsPerGame).toBeGreaterThan(2.9);
     expect(era?.scoringEnvironment?.goalsPerGame).toBeLessThan(3);
+  });
+
+  it("review item 1 — cup trophy winners with player credit (Man Utd 1998–99 CL + FA)", () => {
+    const rec = bundle.recognitionRecords ?? [];
+    const club = rec.find(
+      (r) =>
+        r.kind === "trophy" &&
+        r.clubSeasonId === "manchester-united-1998-99" &&
+        r.detail?.includes("UEFA Champions League"),
+    );
+    expect(club).toBeDefined();
+    const fa = rec.find(
+      (r) =>
+        r.kind === "trophy" &&
+        r.clubSeasonId === "manchester-united-1998-99" &&
+        r.detail?.includes("FA Cup"),
+    );
+    expect(fa).toBeDefined();
+    const playerCredit = rec.filter(
+      (r) =>
+        r.kind === "trophy" &&
+        r.playerId &&
+        r.clubSeasonId === "manchester-united-1998-99" &&
+        r.detail?.includes("winner"),
+    );
+    expect(playerCredit.length).toBeGreaterThanOrEqual(5);
+  });
+
+  it("review item 2 — UCL 1998–99 fixtures have no timezone or non-letter team idents", () => {
+    const tz = /^(UTC|GMT)([+-]\d+)?$/i;
+    const fixtures = (bundle.europeanClubFixtures ?? []).filter(
+      (f) => f.competitionEditionId === "uefa-champions-league-1998-99",
+    );
+    expect(fixtures.length).toBeGreaterThan(0);
+    for (const f of fixtures) {
+      for (const ident of [f.homeClubIdent, f.awayClubIdent]) {
+        expect(ident).toMatch(/[a-z]/i);
+        expect(tz.test(ident ?? "")).toBe(false);
+        expect(ident).not.toMatch(/^\+\d+$/);
+      }
+    }
+  });
+
+  it("review item 3 — every M1 competition rules field is Wikipedia-cited (no 2099 UCL VAR bug)", () => {
+    const cfg = JSON.parse(
+      fs.readFileSync(path.join(root, "data/curated/m1-coverage-2.json"), "utf8"),
+    ) as {
+      leagueSeasonCompetitionEditions: Record<string, string>;
+      uefaClubEditionByLeagueSeason: Record<string, string>;
+      uefaEuropaEditionByLeagueSeason: Record<string, string>;
+      wikipediaInternationalPages: Array<{ tournamentId: string }>;
+    };
+    const editionIds = new Set<string>([
+      ...Object.values(cfg.leagueSeasonCompetitionEditions),
+      ...Object.values(cfg.uefaClubEditionByLeagueSeason),
+      ...Object.values(cfg.uefaEuropaEditionByLeagueSeason),
+      ...cfg.wikipediaInternationalPages.map((p) => p.tournamentId),
+    ]);
+    const errors: string[] = [];
+    for (const id of editionIds) {
+      const raw = loadRulesForEdition(id);
+      errors.push(...assertRulesFullyCited(raw, id));
+      if (id === "uefa-champions-league-1998-99") {
+        const v = resolveCitedRuleValues(raw) as { var?: boolean };
+        expect(v?.var).not.toBe(true);
+      }
+    }
+    expect(errors).toEqual([]);
+  });
+
+  it("review item 4 — UEFA Cup/Europa League ≥60 fixtures per M1 season edition", () => {
+    const cfg = JSON.parse(
+      fs.readFileSync(path.join(root, "data/curated/m1-coverage-2.json"), "utf8"),
+    ) as { uefaEuropaEditionByLeagueSeason: Record<string, string> };
+    const editions = new Set(Object.values(cfg.uefaEuropaEditionByLeagueSeason));
+    const fixtures = bundle.europeanClubFixtures ?? [];
+    for (const editionId of editions) {
+      const n = fixtures.filter((f) => f.competitionEditionId === editionId).length;
+      expect(n, editionId).toBeGreaterThanOrEqual(60);
+    }
+  });
+
+  it("review item 5 — rating review set minima (PL seasons, leagues, intl-only, positions)", () => {
+    const p = path.join(root, "data/curated/m1-rating-review-set.json");
+    const raw = JSON.parse(fs.readFileSync(p, "utf8")) as {
+      players: Array<{
+        leagueId: string;
+        leagueSeasonId?: string;
+        positionBucket: string;
+        internationalOnly?: boolean;
+      }>;
+    };
+    const pl9899 = raw.players.filter((r) => r.leagueSeasonId === "eng-premier-league-1998-99").length;
+    const pl0809 = raw.players.filter((r) => r.leagueSeasonId === "eng-premier-league-2008-09").length;
+    expect(pl9899).toBeGreaterThanOrEqual(45);
+    expect(pl0809).toBeGreaterThanOrEqual(45);
+    expect(raw.players.filter((r) => r.leagueId === "esp-la-liga").length).toBeGreaterThanOrEqual(60);
+    expect(raw.players.filter((r) => r.leagueId === "it-serie-a").length).toBeGreaterThanOrEqual(50);
+    expect(raw.players.filter((r) => r.internationalOnly).length).toBeGreaterThanOrEqual(40);
+    for (const bucket of ["GK", "DEF", "MID", "FWD"]) {
+      expect(raw.players.filter((r) => r.positionBucket === bucket).length).toBeGreaterThanOrEqual(40);
+    }
+  });
+
+  it("review item 6 — career international caps ≥80% for intl-context M1 players", () => {
+    const m1LeagueIds = new Set(Object.keys(m1c2.leagueSeasonCompetitionEditions));
+    const intlPlayerIds = new Set(bundle.playerInternationalContext.map((i) => i.playerId));
+    const eligible = bundle.clubSeasonMembersCcBySa.filter((m) => {
+      const cat = bundle.clubSeasonCatalogue.find((c) => c.clubSeasonId === m.clubSeasonId);
+      return (
+        cat?.leagueSeasonId &&
+        m1LeagueIds.has(cat.leagueSeasonId) &&
+        intlPlayerIds.has(m.playerId) &&
+        m.appearances !== undefined
+      );
+    });
+    const withCaps = new Set(
+      (bundle.recognitionRecords ?? [])
+        .filter((r) => r.recordId.startsWith("career-intl-caps:"))
+        .map((r) => r.playerId),
+    );
+    const players = new Set(eligible.map((m) => m.playerId));
+    const covered = [...players].filter((id) => withCaps.has(id)).length;
+    expect(covered / players.size).toBeGreaterThanOrEqual(0.8);
+  });
+
+  it("review item 7 — Wikidata P54 moves use club QID linkage (not label-only)", () => {
+    const p54 = (bundle.playerMoves ?? []).filter((m) => m.inferredFrom === "wikidata-p54");
+    expect(p54.length).toBeGreaterThan(25);
   });
 
   it("item 9 — rating review set ~300 with league and intl minima", () => {

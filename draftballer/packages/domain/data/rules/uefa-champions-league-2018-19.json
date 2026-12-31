@@ -1,17 +1,149 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "uefa-champions-league",
   "edition": "2018–19",
-  "format": "group_stage_plus_knockout",
-  "groupSize": 4,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "awayGoalsRule": true,
-  "extraTimeInKnockout": true,
-  "penalties": true,
-  "substitutions": 3,
-  "var": true
+  "citedFields": {
+    "teams": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "3 Teams"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 8,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-2018-19-season",
+          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+          "revisionId": 1390268721,
+          "excerpt": "win points=3"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-2018-19-season",
+          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+          "revisionId": 1390268721,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-2018-19-season",
+          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+          "revisionId": 1390268721,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "away goals rule mentioned"
+      }
+    },
+    "var": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "VAR mentioned"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2018-19-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+        "revisionId": 1390268721,
+        "excerpt": "group stage plus knockout"
+      }
+    }
+  }
 }

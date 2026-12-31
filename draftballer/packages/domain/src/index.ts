@@ -23,3 +23,12 @@ export function loadRulesForEdition(editionId: string): unknown {
   if (!fs.existsSync(p)) return undefined;
   return JSON.parse(fs.readFileSync(p, "utf8")) as unknown;
 }
+
+export {
+  assertRulesFullyCited,
+  isCitedRulesDocument,
+  resolveCitedRuleValues,
+  type CitedCompetitionRulesDocument,
+  type CitedValue,
+  type RulesFieldCitation,
+} from "./cited-rules.js";

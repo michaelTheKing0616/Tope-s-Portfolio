@@ -28,19 +28,42 @@ type Candidate = {
   displayName: string;
   clubSeasonId: string;
   leagueId: string;
+  leagueSeasonId?: string;
   seasonLabel: string;
   positionBucket: string;
   eraBucket: string;
   score: number;
   reason: string;
+  internationalOnly?: boolean;
 };
+
+const clubPlayerIds = new Set<string>();
+for (const m of bundle.clubSeasonMembersCcBySa) {
+  const cat = catalogueByClub.get(m.clubSeasonId);
+  if (cat?.leagueSeasonId && m1Leagues.has(cat.leagueSeasonId)) clubPlayerIds.add(m.playerId);
+}
 
 const candidates: Candidate[] = [];
 for (const m of bundle.clubSeasonMembersCcBySa) {
   const cat = catalogueByClub.get(m.clubSeasonId);
   if (!cat?.leagueSeasonId || !m1Leagues.has(cat.leagueSeasonId)) continue;
   if (cat.coverage && !cat.coverage.eligible) continue;
-  const hasApps = m.appearances !== undefined && m.ageAtSeasonStart !== undefined;
+  const seasonParts = cat.seasonLabel.match(/(\d{4})[–-](\d{2,4})/);
+  const startY = seasonParts ? parseInt(seasonParts[1]!, 10) : 2000;
+  let endYear = seasonParts
+    ? seasonParts[2]!.length === 4
+      ? parseInt(seasonParts[2]!, 10)
+      : startY + parseInt(seasonParts[2]!, 10)
+    : 2000;
+  if (seasonParts && seasonParts[2]!.length === 2) {
+    const yy = parseInt(seasonParts[2]!, 10);
+    const century = Math.floor(startY / 100) * 100;
+    endYear = century + yy;
+    if (endYear < startY) endYear += 100;
+  }
+  const hasApps =
+    m.appearances !== undefined &&
+    (m.ageAtSeasonStart !== undefined || endYear < 2016);
   const hasGoals = m.goals !== undefined;
   const rec = (recognitionByPlayer.get(m.playerId) ?? 0) > 0;
   const intl = intlByPlayer.has(m.playerId);
@@ -51,7 +74,6 @@ for (const m of bundle.clubSeasonMembersCcBySa) {
     (intl ? 1 : 0) +
     (m.starts !== undefined ? 1 : 0) +
     Math.min((m.appearances ?? 0) / 30, 1);
-  const endYear = parseInt(cat.seasonLabel.split("–")[1]!.replace(/^(\d{2})$/, "20$1"), 10);
   const eraBucket = endYear < 2005 ? "1990s" : endYear < 2015 ? "2000s-early-2010s" : "2010s-late";
   const pos = (m.positions[0] ?? "unknown").toUpperCase();
   const positionBucket = /GK|Goal/.test(pos)
@@ -70,6 +92,7 @@ for (const m of bundle.clubSeasonMembersCcBySa) {
     displayName: m.displayName,
     clubSeasonId: m.clubSeasonId,
     leagueId: cat.leagueId,
+    leagueSeasonId: cat.leagueSeasonId,
     seasonLabel: cat.seasonLabel,
     positionBucket,
     eraBucket,
@@ -78,15 +101,35 @@ for (const m of bundle.clubSeasonMembersCcBySa) {
   });
 }
 
+for (const squad of bundle.internationalSquads) {
+  if (!squad.playerId || clubPlayerIds.has(squad.playerId)) continue;
+  candidates.push({
+    playerId: squad.playerId,
+    displayName: squad.displayName ?? squad.playerId,
+    clubSeasonId: `intl-only:${squad.tournamentId}:${squad.playerId}`,
+    leagueId: "international-only",
+    seasonLabel: squad.tournamentId,
+    positionBucket: "MID",
+    eraBucket: "2010s-late",
+    score: 2,
+    reason: "International-only selection (M1 tournament squad, no M1 club-season row)",
+    internationalOnly: true,
+  });
+}
+
 candidates.sort((a, b) => b.score - a.score);
 
 const MIN_BY_LEAGUE: Record<string, number> = {
-  "eng-premier-league": 35,
-  "it-serie-a": 30,
-  "esp-la-liga": 25,
+  "eng-premier-league": 80,
+  "it-serie-a": 50,
+  "esp-la-liga": 60,
+};
+const MIN_BY_LEAGUE_SEASON: Record<string, number> = {
+  "eng-premier-league-1998-99": 45,
+  "eng-premier-league-2008-09": 45,
 };
 const MIN_BY_POSITION = 40;
-const MIN_WITH_INTL = 45;
+const MIN_INTL_ONLY = 40;
 
 function pickBalanced(max: number): typeof candidates {
   const picked: Candidate[] = [];
@@ -96,11 +139,11 @@ function pickBalanced(max: number): typeof candidates {
   const hasPicked = (c: Candidate) =>
     picked.some((p) => p.playerId === c.playerId && p.seasonLabel === c.seasonLabel);
 
-  const tryPick = (c: Candidate) => {
-    if (picked.length >= max) return false;
+  const tryPick = (c: Candidate, ignoreCap = false) => {
+    if (picked.length >= max && !c.internationalOnly && !ignoreCap) return false;
     if (hasPicked(c)) return false;
     const k = key(c);
-    if ((counts.get(k) ?? 0) >= cap) return false;
+    if (!ignoreCap && !c.internationalOnly && (counts.get(k) ?? 0) >= cap) return false;
     picked.push(c);
     counts.set(k, (counts.get(k) ?? 0) + 1);
     return true;
@@ -110,9 +153,32 @@ function pickBalanced(max: number): typeof candidates {
     picked.filter((p) => p.leagueId === leagueId).length;
   const posCount = (bucket: string) =>
     picked.filter((p) => p.positionBucket === bucket).length;
-  const intlCount = () =>
-    picked.filter((p) => intlByPlayer.has(p.playerId)).length;
+  const leagueSeasonCount = (leagueSeasonId: string) =>
+    picked.filter((p) => p.leagueSeasonId === leagueSeasonId).length;
+  const intlOnlyCount = () => picked.filter((p) => p.internationalOnly).length;
 
+  for (const [leagueId, min] of Object.entries(MIN_BY_LEAGUE)) {
+    for (const c of candidates) {
+      if (leagueCount(leagueId) >= min) break;
+      if (c.leagueId === leagueId) tryPick(c, true);
+    }
+  }
+  for (const [ls, min] of Object.entries(MIN_BY_LEAGUE_SEASON)) {
+    for (const c of candidates) {
+      if (leagueSeasonCount(ls) >= min) break;
+      if (c.leagueSeasonId === ls) tryPick(c, true);
+    }
+  }
+
+  for (const c of candidates) {
+    if (picked.length >= max) break;
+    for (const [ls, min] of Object.entries(MIN_BY_LEAGUE_SEASON)) {
+      if (c.leagueSeasonId === ls && leagueSeasonCount(ls) < min) {
+        tryPick(c);
+        break;
+      }
+    }
+  }
   for (const c of candidates) {
     if (picked.length >= max) break;
     for (const [leagueId, min] of Object.entries(MIN_BY_LEAGUE)) {
@@ -129,8 +195,8 @@ function pickBalanced(max: number): typeof candidates {
     }
   }
   for (const c of candidates) {
-    if (intlCount() >= MIN_WITH_INTL) break;
-    if (intlByPlayer.has(c.playerId)) tryPick(c);
+    if (intlOnlyCount() >= MIN_INTL_ONLY) break;
+    if (c.internationalOnly) tryPick(c, true);
   }
   for (const c of candidates) {
     if (picked.length >= max) break;
@@ -141,7 +207,40 @@ function pickBalanced(max: number): typeof candidates {
     if (hasPicked(c)) continue;
     picked.push(c);
   }
-  return picked;
+
+  for (const [ls, min] of Object.entries(MIN_BY_LEAGUE_SEASON)) {
+    while (leagueSeasonCount(ls) < min) {
+      const c = candidates.find(
+        (x) => x.leagueSeasonId === ls && !hasPicked(x),
+      );
+      if (!c) break;
+      const without = picked.pop();
+      picked.push(c);
+      if (without && !hasPicked(without)) picked.push(without);
+    }
+  }
+  const swapIn = (c: Candidate) => {
+    if (hasPicked(c)) return true;
+    if (picked.length < max) return tryPick(c, true);
+    const dropIdx = picked.findLastIndex(
+      (p) => !p.internationalOnly && p.leagueId === "eng-premier-league",
+    );
+    if (dropIdx < 0) return false;
+    picked[dropIdx] = c;
+    return true;
+  };
+  for (const [leagueId, min] of Object.entries(MIN_BY_LEAGUE)) {
+    while (leagueCount(leagueId) < min) {
+      const c = candidates.find((x) => x.leagueId === leagueId && !hasPicked(x));
+      if (!c || !swapIn(c)) break;
+    }
+  }
+  while (intlOnlyCount() < MIN_INTL_ONLY) {
+    const c = candidates.find((x) => x.internationalOnly && !hasPicked(x));
+    if (!c) break;
+    tryPick(c, true);
+  }
+  return picked.slice(0, max);
 }
 
 const review = pickBalanced(300);
@@ -154,7 +253,9 @@ const out = {
     displayName: r.displayName,
     clubSeasonId: r.clubSeasonId,
     leagueId: r.leagueId,
+    leagueSeasonId: r.leagueSeasonId,
     seasonLabel: r.seasonLabel,
+    internationalOnly: r.internationalOnly ?? false,
     positionBucket: r.positionBucket,
     eraBucket: r.eraBucket,
     reason: r.reason,

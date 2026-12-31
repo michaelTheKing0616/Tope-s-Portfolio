@@ -64,7 +64,7 @@ async function enrichSpells(qids, chunkSize = 12) {
     const chunk = qids.slice(i, i + chunkSize);
     const values = chunk.map((q) => `wd:${q}`).join(" ");
     const query = `
-SELECT ?player ?teamLabel ?start ?end WHERE {
+SELECT ?player ?team ?teamLabel ?start ?end WHERE {
   VALUES ?player { ${values} }
   ?player p:P54 ?stmt .
   ?stmt ps:P54 ?team .
@@ -79,6 +79,7 @@ SELECT ?player ?teamLabel ?start ?end WHERE {
       const qid = b.player.value.split("/").pop();
       const spell = {
         teamLabel: b.teamLabel.value,
+        teamQid: b.team?.value?.split("/").pop(),
         start: b.start?.value?.slice(0, 10),
         end: b.end?.value?.slice(0, 10),
       };

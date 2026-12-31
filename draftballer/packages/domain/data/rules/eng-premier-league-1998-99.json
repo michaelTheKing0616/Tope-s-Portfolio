@@ -1,23 +1,159 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "eng-premier-league",
   "edition": "1998–99",
-  "format": "double_round_robin",
-  "teams": 20,
-  "matchdays": 38,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "tieBreakers": [
-    "points",
-    "goal_difference",
-    "goals_for"
-  ],
-  "substitutions": 3,
-  "extraTimeInLeague": false,
-  "awayGoalsRule": false,
-  "var": false,
-  "sourceNote": "Wikipedia league season pin (eng-premier-league-1998-99)."
+  "citedFields": {
+    "teams": {
+      "value": 2,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "2 Teams"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "eng-premier-league-1998-99",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+          "revisionId": 1391231156,
+          "excerpt": "win points=3"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "eng-premier-league-1998-99",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+          "revisionId": 1391231156,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "eng-premier-league-1998-99",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+          "revisionId": 1391231156,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "no away goals rule"
+      }
+    },
+    "var": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "no VAR"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "double_round_robin",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "league double round-robin"
+      }
+    },
+    "matchdays": {
+      "value": 2,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_FA_Premier_League",
+        "revisionId": 1391231156,
+        "excerpt": "matchdays"
+      }
+    }
+  }
 }

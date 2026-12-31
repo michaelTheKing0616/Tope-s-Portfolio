@@ -4912,7 +4912,106 @@
     "Tyler Boyd (soccer)": "Q7859955",
     "Tyler Miller (soccer)": "Q20709860",
     "Wil Trapp": "Q15148032",
-    "Zack Steffen": "Q18633850"
+    "Zack Steffen": "Q18633850",
+    "AFC Bournemouth": "Q19568",
+    "Wimbledon F.C.": "Q19482",
+    "Arsenal F.C.": "Q9617",
+    "Atalanta": "Q190323",
+    "Yokohama F. Marinos": "Q854932",
+    "Karlsruher SC": "Q105853",
+    "Persepolis F.C.": "Q242260",
+    "Maccabi Petah Tikva F.C.": "Q49711",
+    "C.D. Santa Clara": "Q740637",
+    "USM Alger": "Q912225",
+    "MC El Eulma": "Q2742749",
+    "S.C. Damash Gilan": "Q620811",
+    "Misr Lel Makkasa SC": "Q3049707",
+    "Admira Wacker": "Q698702",
+    "Guangzhou City F.C.": "Q1192340",
+    "C.D. Pinhalnovense": "Q2980334",
+    "Burscough F.C.": "Q18310",
+    "Bush Bucks F.C.": "Q2928709",
+    "Deportes Iquique": "Q642824",
+    "Wembley F.C.": "Q890769",
+    "Villarreal CF B": "Q1094113",
+    "Varzim S.C.": "Q1429473",
+    "VV Noordwijk": "Q7907662",
+    "Leyton Orient F.C.": "Q19595",
+    "FK Zvijezda 09": "Q12760468",
+    "Magesi F.C.": "Q28223143",
+    "Sertanense F.C.": "Q635326",
+    "SC Geislingen": "Q319826",
+    "Bloemfontein Young Tigers": "Q4927331",
+    "FK Poprad": "Q5426336",
+    "Syracuse Orange men's soccer": "Q9169796",
+    "Royal Eagles F.C.": "Q20981902",
+    "Rot Weiss Ahlen": "Q170125",
+    "BKV Előre SC": "Q642801",
+    "FC Vidnoye": "Q4110666",
+    "Hannover 96 II": "Q16573990",
+    "Ashton United F.C.": "Q18283",
+    "C.D. Cova da Piedade": "Q17524289",
+    "GPS Portland Phoenix": "Q5514337",
+    "Atlético Madrid C": "Q2975407",
+    "FC Wiltz 71": "Q1387887",
+    "Acf Fiorentina": "Q2052",
+    "Aston Villa": "Q18711",
+    "Athletic Bilbao": "Q8687",
+    "Atlético Madrid": "Q8701",
+    "Blackburn Rovers": "Q19446",
+    "Bologna": "Q1891",
+    "Bolton Wanderers": "Q19451",
+    "Brighton & Hove Albion": "Q19453",
+    "Cagliari": "Q1897",
+    "Cardiff City": "Q18662",
+    "Charlton Athletic F.C.": "Q19462",
+    "Chelsea": "Q207346",
+    "Coventry City F.C.": "Q19580",
+    "Crystal Palace": "Q19467",
+    "Derby County F.C.": "Q19470",
+    "Elche CF": "Q10512",
+    "Empoli": "Q6697",
+    "RCD Espanyol": "Q8780",
+    "Everton": "Q235387",
+    "FC Barcelona": "Q7156",
+    "Frosinone Calcio": "Q845043",
+    "Fulham": "Q3367868",
+    "Genoa": "Q1449",
+    "Getafe CF": "Q8806",
+    "Granada CF": "Q8812",
+    "Inter": "Q236203",
+    "Juventus FC": "Q1422",
+    "Lazio": "Q1282",
+    "Leeds United": "Q1128631",
+    "Leicester City": "Q19481",
+    "Levante UD": "Q8823",
+    "Liverpool": "Q24826",
+    "Málaga CF": "Q8857",
+    "Manchester City": "Q50602",
+    "Manchester United": "Q18656",
+    "Milan": "Q490",
+    "Newcastle United": "Q18716",
+    "Norwich City": "Q18721",
+    "Nottingham Forest F.C.": "Q19490",
+    "Parma": "Q2683",
+    "Rayo Vallecano": "Q10300",
+    "Real Sociedad": "Q10315",
+    "Roma": "Q227814",
+    "SD Eibar": "Q770740",
+    "Sevilla": "Q10329",
+    "Sheffield Wednesday F.C.": "Q19498",
+    "Southampton": "Q79848",
+    "Stoke City": "Q18736",
+    "Sunderland A.F.C.": "Q18739",
+    "Torino": "Q2768",
+    "Tottenham Hotspur F.C.": "Q18741",
+    "UD Almería": "Q10407",
+    "Valencia": "Q8818",
+    "Villarreal CF": "Q12297",
+    "West Bromwich Albion": "Q18744",
+    "West Ham United F.C.": "Q18747",
+    "Wigan Athletic": "Q18750",
+    "Wolverhampton Wanderers": "Q19500"
   },
   "identitiesByQid": {
     "Q1935": {
@@ -71451,7 +71550,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2008-06-13",
-        "end": "2019-06-30"
+        "end": "2019-06-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Pumas UNAM",
@@ -71603,7 +71703,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2017-01-01",
-        "end": "2020-01-01"
+        "end": "2020-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Sheffield United F.C.",
@@ -71637,7 +71738,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2021-01-01",
-        "end": "2024-08-01"
+        "end": "2024-08-01",
+        "teamQid": "Q9617"
       }
     ],
     "Q182549": [
@@ -71893,7 +71995,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2000-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Club Africain",
@@ -71971,7 +72074,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2003-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "TSV 1860 München",
@@ -72031,7 +72135,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2024-01-23",
-        "end": "2024-07-23"
+        "end": "2024-07-23",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Al Sadd Sports Club",
@@ -72062,7 +72167,8 @@
       {
         "teamLabel": "Maccabi Petah Tikva F.C.",
         "start": "2020-01-01",
-        "end": "2021-01-01"
+        "end": "2021-01-01",
+        "teamQid": "Q49711"
       },
       {
         "teamLabel": "Deportes Tolima",
@@ -72087,7 +72193,8 @@
       {
         "teamLabel": "C.D. Santa Clara",
         "start": "2018-08-01",
-        "end": "2019-01-01"
+        "end": "2019-01-01",
+        "teamQid": "Q740637"
       },
       {
         "teamLabel": "RNK Split",
@@ -72122,7 +72229,8 @@
       {
         "teamLabel": "USM Alger",
         "start": "2011-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q912225"
       },
       {
         "teamLabel": "ES Sétif",
@@ -72153,7 +72261,8 @@
       {
         "teamLabel": "MC El Eulma",
         "start": "2006-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q2742749"
       },
       {
         "teamLabel": "MC Algiers",
@@ -72868,7 +72977,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2006-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q9617"
       }
     ],
     "Q16218584": [
@@ -73193,7 +73303,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2015-01-01",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Reading F.C.",
@@ -73243,7 +73354,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2007-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Southampton F.C.",
@@ -74543,7 +74655,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1994-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Gendarmerie Tehran F.C.",
@@ -74688,7 +74801,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1993-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Bargh Shiraz F.C.",
@@ -75151,7 +75265,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2004-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Shimizu S-Pulse",
@@ -77013,7 +77128,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1997-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Juventus FC",
@@ -77100,7 +77216,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2015-07-01",
-        "end": "2019-08-08"
+        "end": "2019-08-08",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Fulham F.C.",
@@ -77391,12 +77508,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2006-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2005-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arta/Solar7",
@@ -77422,7 +77541,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2011-01-01",
-        "end": "2017-01-01"
+        "end": "2017-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Liverpool F.C.",
@@ -77912,7 +78032,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2014-01-01",
-        "end": "2018-01-22"
+        "end": "2018-01-22",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Cobreloa",
@@ -78494,12 +78615,14 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1994-01-01",
-        "end": "1996-01-01"
+        "end": "1996-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2003-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Al Sadd Sports Club",
@@ -78927,7 +79050,8 @@
       {
         "teamLabel": "S.C. Damash Gilan",
         "start": "2011-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q620811"
       },
       {
         "teamLabel": "N.E.C.",
@@ -78972,12 +79096,14 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2022-01-01",
-        "end": "2024-07-16"
+        "end": "2024-07-16",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2016-01-01",
-        "end": "2020-07-27"
+        "end": "2020-07-27",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Royal Antwerp F.C.",
@@ -79033,7 +79159,8 @@
       {
         "teamLabel": "Misr Lel Makkasa SC",
         "start": "2022-01-01",
-        "end": "2022-01-01"
+        "end": "2022-01-01",
+        "teamQid": "Q3049707"
       },
       {
         "teamLabel": "Wadi Degla SC",
@@ -79045,12 +79172,14 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2013-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2006-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "C.S. Marítimo",
@@ -79101,7 +79230,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2001-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "Paykan F.C.",
@@ -79514,12 +79644,14 @@
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2002-01-01",
-        "end": "2003-01-01"
+        "end": "2003-01-01",
+        "teamQid": "Q1192340"
       },
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2002-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q1192340"
       }
     ],
     "Q16146388": [
@@ -80130,7 +80262,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Rah Ahan F.C.",
@@ -82353,7 +82486,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2009-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Kairat",
@@ -82804,7 +82938,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1989-01-01",
-        "end": "1992-01-01"
+        "end": "1992-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Portsmouth F.C.",
@@ -83698,7 +83833,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2012-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Forest Green Rovers F.C.",
@@ -86070,12 +86206,14 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2015-01-01",
-        "end": "2020-01-01"
+        "end": "2020-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2014-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Dolcan Ząbki",
@@ -86174,7 +86312,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1998-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "LA Galaxy",
@@ -86472,12 +86611,14 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2007-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2017-05-30",
-        "end": "2021-07-01"
+        "end": "2021-07-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "R.A.A. Louviéroise",
@@ -86550,7 +86691,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "FK Sloboda Tuzla",
@@ -87783,7 +87925,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2007-07-12",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Manchester City F.C.",
@@ -88900,7 +89043,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1998-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Foolad F.C.",
@@ -89454,7 +89598,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2018-01-01",
-        "end": "2022-01-01"
+        "end": "2022-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Fulham F.C.",
@@ -91306,7 +91451,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2012-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "C.D. Nacional",
@@ -91340,7 +91486,8 @@
       {
         "teamLabel": "C.D. Pinhalnovense",
         "start": "2008-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q2980334"
       },
       {
         "teamLabel": "S.C. Praiense",
@@ -91454,7 +91601,8 @@
     ],
     "Q912462": [
       {
-        "teamLabel": "Burscough F.C."
+        "teamLabel": "Burscough F.C.",
+        "teamQid": "Q18310"
       },
       {
         "teamLabel": "Barrow A.F.C."
@@ -91601,7 +91749,8 @@
       {
         "teamLabel": "Bush Bucks F.C.",
         "start": "1990-01-01",
-        "end": "1996-01-01"
+        "end": "1996-01-01",
+        "teamQid": "Q2928709"
       }
     ],
     "Q900542": [
@@ -91702,7 +91851,8 @@
     "Q5733453": [
       {
         "teamLabel": "Deportes Iquique",
-        "start": "2013-01-01"
+        "start": "2013-01-01",
+        "teamQid": "Q642824"
       }
     ],
     "Q198064": [
@@ -91847,7 +91997,8 @@
       {
         "teamLabel": "Wembley F.C.",
         "start": "2012-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q890769"
       },
       {
         "teamLabel": "Milwaukee Rampage",
@@ -92063,7 +92214,8 @@
       {
         "teamLabel": "Villarreal CF B",
         "start": "2004-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q1094113"
       }
     ],
     "Q850284": [
@@ -92134,7 +92286,8 @@
       },
       {
         "teamLabel": "Varzim S.C.",
-        "start": "2015-01-01"
+        "start": "2015-01-01",
+        "teamQid": "Q1429473"
       }
     ],
     "Q912636": [
@@ -92192,7 +92345,8 @@
     "Q59306386": [
       {
         "teamLabel": "Arsenal F.C.",
-        "start": "2018-01-01"
+        "start": "2018-01-01",
+        "teamQid": "Q9617"
       }
     ],
     "Q325997": [
@@ -92280,7 +92434,8 @@
       {
         "teamLabel": "Varzim S.C.",
         "start": "2007-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q1429473"
       },
       {
         "teamLabel": "U.D. Oliveirense",
@@ -94338,7 +94493,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2005-11-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "UD Salamanca",
@@ -94751,7 +94907,8 @@
       },
       {
         "teamLabel": "USM Alger",
-        "start": "2012-01-01"
+        "start": "2012-01-01",
+        "teamQid": "Q912225"
       },
       {
         "teamLabel": "Paradou AC",
@@ -94912,12 +95069,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2020-01-01",
-        "end": "2020-06-30"
+        "end": "2020-06-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2020-08-24",
-        "end": "2024-06-30"
+        "end": "2024-06-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Fulham F.C.",
@@ -95171,7 +95330,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2003-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arenys de Mar"
@@ -95950,7 +96110,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "1996-01-01",
-        "end": "1996-01-01"
+        "end": "1996-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Swindon Town F.C.",
@@ -96490,7 +96651,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2015-01-01",
-        "end": "2016-01-01"
+        "end": "2016-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Newcastle United F.C.",
@@ -98406,7 +98568,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2001-01-01",
-        "end": "2003-01-01"
+        "end": "2003-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "Bayer 04 Leverkusen",
@@ -100439,7 +100602,8 @@
       {
         "teamLabel": "Maccabi Petah Tikva F.C.",
         "start": "2008-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q49711"
       },
       {
         "teamLabel": "FC Mordovia Saransk",
@@ -100509,12 +100673,14 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2021-01-01",
-        "end": "2022-06-01"
+        "end": "2022-06-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2020-08-01",
-        "end": "2020-12-01"
+        "end": "2020-12-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Mito HollyHock",
@@ -101434,7 +101600,8 @@
       },
       {
         "teamLabel": "Karlsruher SC",
-        "start": "2012-01-01"
+        "start": "2012-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "Borussia Dortmund II",
@@ -102652,7 +102819,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2014-01-01",
-        "end": "2019-01-01"
+        "end": "2019-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Brighton & Hove Albion F.C.",
@@ -103590,7 +103758,8 @@
       },
       {
         "teamLabel": "AFC Bournemouth",
-        "start": "2023-01-01"
+        "start": "2023-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Bury F.C.",
@@ -103689,7 +103858,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2006-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Portsmouth F.C.",
@@ -104342,7 +104512,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2012-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Portsmouth F.C.",
@@ -104536,7 +104707,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2019-08-08",
-        "end": "2020-06-17"
+        "end": "2020-06-17",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Chelsea F.C.",
@@ -104860,7 +105032,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "1997-01-01",
-        "end": "1998-01-01"
+        "end": "1998-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "ES Troyes AC",
@@ -105027,7 +105200,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2014-07-27",
-        "end": "2019-07-04"
+        "end": "2019-07-04",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Atlético Nacional",
@@ -105301,7 +105475,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1999-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Sevilla FC",
@@ -105333,7 +105508,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1990-01-01",
-        "end": "2003-01-01"
+        "end": "2003-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Queens Park Rangers F.C.",
@@ -105676,7 +105852,8 @@
       },
       {
         "teamLabel": "Arsenal F.C.",
-        "start": "2023-01-01"
+        "start": "2023-01-01",
+        "teamQid": "Q9617"
       }
     ],
     "Q135625": [
@@ -105814,7 +105991,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2011-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "VfL Bochum",
@@ -106671,7 +106849,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1995-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "AFC Ajax",
@@ -108656,7 +108835,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "1987-01-01",
-        "end": "1992-01-01"
+        "end": "1992-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "SK Rapid Wien",
@@ -110969,7 +111149,8 @@
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2018-01-01",
-        "end": "2020-01-01"
+        "end": "2020-01-01",
+        "teamQid": "Q1192340"
       }
     ],
     "Q439930": [
@@ -112394,7 +112575,8 @@
       {
         "teamLabel": "Villarreal CF B",
         "start": "2012-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q1094113"
       },
       {
         "teamLabel": "D.C. United",
@@ -112651,7 +112833,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2007-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "NK Croatia Sesvete",
@@ -113250,7 +113433,8 @@
       {
         "teamLabel": "VV Noordwijk",
         "start": "2016-01-01",
-        "end": "2016-01-01"
+        "end": "2016-01-01",
+        "teamQid": "Q7907662"
       }
     ],
     "Q2762113": [
@@ -113422,7 +113606,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2004-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q854932"
       }
     ],
     "Q981578": [
@@ -113596,7 +113781,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2014-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Grasshopper Club Zürich",
@@ -113677,7 +113863,8 @@
       {
         "teamLabel": "Varzim S.C.",
         "start": "2005-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q1429473"
       }
     ],
     "Q370568": [
@@ -113859,7 +114046,8 @@
         "end": "2014-01-01"
       },
       {
-        "teamLabel": "FK Zvijezda 09"
+        "teamLabel": "FK Zvijezda 09",
+        "teamQid": "Q12760468"
       }
     ],
     "Q60574862": [
@@ -114279,7 +114467,8 @@
     ],
     "Q58413552": [
       {
-        "teamLabel": "Magesi F.C."
+        "teamLabel": "Magesi F.C.",
+        "teamQid": "Q28223143"
       }
     ],
     "Q342411": [
@@ -114628,7 +114817,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2005-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Sunderland A.F.C.",
@@ -115002,7 +115192,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1997-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Chelsea F.C.",
@@ -115863,7 +116054,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2000-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "AIK Fotboll",
@@ -116297,7 +116489,8 @@
       },
       {
         "teamLabel": "Karlsruher SC",
-        "start": "2015-01-01"
+        "start": "2015-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "Fortuna Düsseldorf",
@@ -116307,7 +116500,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2004-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q698702"
       }
     ],
     "Q2113669": [
@@ -121604,7 +121798,8 @@
       },
       {
         "teamLabel": "AFC Bournemouth",
-        "start": "2026-01-01"
+        "start": "2026-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Southampton F.C.",
@@ -121682,7 +121877,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1998-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Celtic F.C.",
@@ -122617,7 +122813,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2022-01-01",
-        "end": "2026-01-01"
+        "end": "2026-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Barcelona",
@@ -123328,7 +123525,8 @@
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2007-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q1192340"
       },
       {
         "teamLabel": "Bridge F.C.",
@@ -123353,7 +123551,8 @@
       {
         "teamLabel": "C.D. Santa Clara",
         "start": "2004-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q740637"
       }
     ],
     "Q5515888": [
@@ -123484,7 +123683,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2003-08-04",
-        "end": "2011-07-04"
+        "end": "2011-07-04",
+        "teamQid": "Q9617"
       }
     ],
     "Q47513958": [
@@ -123526,7 +123726,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2021-08-01",
-        "end": "2022-06-01"
+        "end": "2022-06-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Chelsea F.C.",
@@ -124807,7 +125008,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2011-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Hebei F.C.",
@@ -125802,7 +126004,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2002-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "América Futebol Clube",
@@ -126052,7 +126255,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2001-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Rangers F.C.",
@@ -126780,7 +126984,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2000-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "N.K. Zagreb",
@@ -126906,7 +127111,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2016-01-01",
-        "end": "2023-01-01"
+        "end": "2023-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Basel",
@@ -127005,7 +127211,8 @@
       {
         "teamLabel": "Wembley F.C.",
         "start": "2012-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q890769"
       }
     ],
     "Q705879": [
@@ -127722,7 +127929,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2000-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "West Ham United F.C.",
@@ -128005,7 +128213,8 @@
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2016-01-01",
-        "end": "2017-01-30"
+        "end": "2017-01-30",
+        "teamQid": "Q1192340"
       }
     ],
     "Q5616198": [
@@ -128100,7 +128309,8 @@
     "Q2623887": [
       {
         "teamLabel": "Arsenal F.C.",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "West Bromwich Albion F.C.",
@@ -128141,7 +128351,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2011-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "Bayer 04 Leverkusen",
@@ -128458,12 +128669,14 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1992-01-01",
-        "end": "1994-01-01"
+        "end": "1994-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1998-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Pas Tehran F.C.",
@@ -128692,7 +128905,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "1993-01-01",
-        "end": "1994-01-01"
+        "end": "1994-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "FC Bayern Munich II",
@@ -129011,7 +129225,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2011-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "FC Bayern Munich",
@@ -129123,7 +129338,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2019-08-06",
-        "end": "2020-07-01"
+        "end": "2020-07-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Crewe Alexandra F.C.",
@@ -129408,7 +129624,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2013-01-01",
-        "end": "2022-09-01"
+        "end": "2022-09-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Sporting CP",
@@ -130420,7 +130637,8 @@
       {
         "teamLabel": "Varzim S.C.",
         "start": "2001-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q1429473"
       },
       {
         "teamLabel": "C.D. Nacional",
@@ -130853,7 +131071,8 @@
       {
         "teamLabel": "Villarreal CF B",
         "start": "2009-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q1094113"
       }
     ],
     "Q922291": [
@@ -131721,7 +131940,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2020-01-01"
+        "end": "2020-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Malavan F.C.",
@@ -133474,7 +133694,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2015-01-01",
-        "end": "2017-08-21"
+        "end": "2017-08-21",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Empoli FC",
@@ -134361,12 +134582,14 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2001-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "Karlsruher SC",
         "start": "2002-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "1. FC Nürnberg",
@@ -134644,12 +134867,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2008-01-01",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2001-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Luton Town F.C.",
@@ -134674,12 +134899,14 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2016-01-01",
-        "end": "2017-01-01"
+        "end": "2017-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2021-01-01",
-        "end": "2021-01-01"
+        "end": "2021-01-01",
+        "teamQid": "Q19568"
       }
     ],
     "Q216917": [
@@ -134883,12 +135110,14 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2006-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2006-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Scunthorpe United F.C.",
@@ -135111,7 +135340,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "1993-01-01",
-        "end": "1993-01-01"
+        "end": "1993-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "FK Austria Wien",
@@ -136003,7 +136233,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Al Ahli SC",
@@ -137104,7 +137335,8 @@
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2014-01-01",
-        "end": "2017-01-01"
+        "end": "2017-01-01",
+        "teamQid": "Q1192340"
       },
       {
         "teamLabel": "Yonsei University",
@@ -138583,7 +138815,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2018-01-01",
-        "end": "2023-01-01"
+        "end": "2023-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Crystal Palace F.C.",
@@ -138634,12 +138867,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2011-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2003-07-26",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "AC Milan",
@@ -138806,7 +139041,8 @@
       {
         "teamLabel": "Villarreal CF B",
         "start": "2009-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q1094113"
       },
       {
         "teamLabel": "Dorados de Sinaloa",
@@ -139283,7 +139519,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2000-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Rangers F.C.",
@@ -139395,7 +139632,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2015-07-29",
-        "end": "2016-07-11"
+        "end": "2016-07-11",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Deportivo Saprissa",
@@ -140008,7 +140246,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "1991-01-01",
-        "end": "1992-01-01"
+        "end": "1992-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Wrexham A.F.C.",
@@ -140064,12 +140303,14 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2009-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2009-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Sheffield Wednesday F.C.",
@@ -140101,7 +140342,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1991-01-01",
-        "end": "1991-01-01"
+        "end": "1991-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Manchester United F.C.",
@@ -140895,7 +141137,8 @@
       },
       {
         "teamLabel": "Leyton Orient F.C.",
-        "start": "2014-01-01"
+        "start": "2014-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Crystal Palace F.C.",
@@ -140905,7 +141148,8 @@
       {
         "teamLabel": "Wimbledon F.C.",
         "start": "2001-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q19482"
       },
       {
         "teamLabel": "Tigres UANL"
@@ -140920,22 +141164,26 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2011-08-12",
-        "end": "2011-08-30"
+        "end": "2011-08-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2014-07-23",
-        "end": "2015-01-23"
+        "end": "2015-01-23",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2015-06-20",
-        "end": "2016-08-18"
+        "end": "2016-08-18",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2017-07-01",
-        "end": "2017-08-31"
+        "end": "2017-08-31",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Villarreal CF",
@@ -141523,7 +141771,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2003-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Nordsjælland",
@@ -142459,7 +142708,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2000-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Royal Antwerp F.C.",
@@ -144892,7 +145142,8 @@
       {
         "teamLabel": "C.D. Santa Clara",
         "start": "2000-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q740637"
       },
       {
         "teamLabel": "Atlético Clube de Portugal",
@@ -144901,7 +145152,8 @@
       {
         "teamLabel": "C.D. Santa Clara",
         "start": "2000-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q740637"
       },
       {
         "teamLabel": "Vitória S.C.",
@@ -144931,7 +145183,8 @@
       {
         "teamLabel": "Varzim S.C.",
         "start": "2002-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q1429473"
       },
       {
         "teamLabel": "S.L. Benfica B",
@@ -146895,7 +147148,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2008-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "Dynamo Dresden",
@@ -147849,7 +148103,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2015-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Aris Thessaloniki F.C.",
@@ -148040,7 +148295,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2006-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Cruzeiro E.C.",
@@ -148359,7 +148615,8 @@
       {
         "teamLabel": "Sertanense F.C.",
         "start": "2011-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q635326"
       }
     ],
     "Q315697": [
@@ -148544,7 +148801,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2001-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Stade Rennais F.C.",
@@ -148913,7 +149171,8 @@
       {
         "teamLabel": "SC Geislingen",
         "start": "1974-01-01",
-        "end": "1978-01-01"
+        "end": "1978-01-01",
+        "teamQid": "Q319826"
       },
       {
         "teamLabel": "VfB Stuttgart",
@@ -149088,7 +149347,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2013-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "AEK Athens F.C.",
@@ -149438,7 +149698,8 @@
       {
         "teamLabel": "Bloemfontein Young Tigers",
         "start": "2004-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q4927331"
       }
     ],
     "Q217095": [
@@ -149642,7 +149903,8 @@
       },
       {
         "teamLabel": "FK Poprad",
-        "start": "2017-01-01"
+        "start": "2017-01-01",
+        "teamQid": "Q5426336"
       },
       {
         "teamLabel": "ŠK Slovan Bratislava",
@@ -149884,7 +150146,8 @@
       {
         "teamLabel": "Syracuse Orange men's soccer",
         "start": "2015-01-01",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q9169796"
       },
       {
         "teamLabel": "Reading United AC",
@@ -150071,7 +150334,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Panionios F.C.",
@@ -150434,17 +150698,20 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2000-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2002-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1996-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Arminia Bielefeld",
@@ -150900,7 +151167,8 @@
       {
         "teamLabel": "Royal Eagles F.C.",
         "start": "2015-01-01",
-        "end": "2017-01-01"
+        "end": "2017-01-01",
+        "teamQid": "Q20981902"
       },
       {
         "teamLabel": "Jomo Cosmos F.C.",
@@ -151042,12 +151310,14 @@
       },
       {
         "teamLabel": "Arsenal F.C.",
-        "start": "2025-07-01"
+        "start": "2025-07-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2024-01-01",
-        "end": "2025-01-01"
+        "end": "2025-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "CD Baskonia",
@@ -151474,7 +151744,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2021-01-01",
-        "end": "2021-01-01"
+        "end": "2021-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "SK Rapid Wien",
@@ -151510,7 +151781,8 @@
       {
         "teamLabel": "Rot Weiss Ahlen",
         "start": "2006-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q170125"
       },
       {
         "teamLabel": "KFC Uerdingen 05",
@@ -152391,7 +152663,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1996-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Pas Tehran F.C.",
@@ -152411,7 +152684,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2005-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "Alshariqa",
@@ -152575,7 +152849,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2014-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Stade Rennais F.C.",
@@ -153425,7 +153700,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2019-02-01",
-        "end": "2019-08-01"
+        "end": "2019-08-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Kawasaki Frontale",
@@ -153618,7 +153894,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2002-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Manchester City F.C.",
@@ -153811,7 +154088,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2015-01-21",
-        "end": "2019-08-02"
+        "end": "2019-08-02",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Derby County F.C.",
@@ -154107,7 +154385,8 @@
         "teamLabel": "Vissel Kobe"
       },
       {
-        "teamLabel": "Yokohama F. Marinos"
+        "teamLabel": "Yokohama F. Marinos",
+        "teamQid": "Q854932"
       }
     ],
     "Q11365943": [
@@ -154563,12 +154842,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2007-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2007-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Chelsea F.C.",
@@ -155235,7 +155516,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2000-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Córdoba CF",
@@ -155262,7 +155544,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2010-07-07",
-        "end": "2019-08-06"
+        "end": "2019-08-06",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Girondins de Bordeaux",
@@ -157851,7 +158134,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2018-07-10",
-        "end": "2022-01-01"
+        "end": "2022-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Montevideo Wanderers Fútbol Club",
@@ -159048,7 +159332,8 @@
       {
         "teamLabel": "Varzim S.C.",
         "start": "2006-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q1429473"
       },
       {
         "teamLabel": "C.D. Nacional",
@@ -159515,7 +159800,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2012-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Górnik Zabrze",
@@ -160994,7 +161280,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2008-01-01",
-        "end": "2017-01-01"
+        "end": "2017-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Kawasaki Frontale",
@@ -161255,7 +161542,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1997-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "AFC Ajax",
@@ -161358,7 +161646,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2004-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "FC Red Bull Salzburg",
@@ -161649,7 +161938,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2010-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "FC Red Bull Salzburg",
@@ -162765,7 +163055,8 @@
       {
         "teamLabel": "Rot Weiss Ahlen",
         "start": "2007-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q170125"
       },
       {
         "teamLabel": "LA Galaxy",
@@ -163027,7 +163318,8 @@
       {
         "teamLabel": "Wimbledon F.C.",
         "start": "1994-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q19482"
       },
       {
         "teamLabel": "Brentford F.C.",
@@ -164094,7 +164386,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "2002-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "1. FC Union Berlin",
@@ -165977,12 +166270,14 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2013-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "Admira Wacker",
         "start": "2000-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "First Vienna FC",
@@ -166216,12 +166511,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1993-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1984-01-01",
-        "end": "1986-01-01"
+        "end": "1986-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Reading F.C.",
@@ -166246,7 +166543,8 @@
       {
         "teamLabel": "Wembley F.C.",
         "start": "2012-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q890769"
       }
     ],
     "Q60360": [
@@ -167266,7 +167564,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "1990-01-01",
-        "end": "1999-01-01"
+        "end": "1999-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Júbilo Iwata",
@@ -167283,7 +167582,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2021-01-01",
-        "end": "2021-01-01"
+        "end": "2021-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Real Sociedad",
@@ -167344,7 +167644,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2014-07-17",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Girondins de Bordeaux",
@@ -168246,7 +168547,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1997-01-01",
-        "end": "2003-01-01"
+        "end": "2003-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Leicester City F.C.",
@@ -168308,7 +168610,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2010-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Colchester United F.C.",
@@ -168538,7 +168841,8 @@
       {
         "teamLabel": "Wimbledon F.C.",
         "start": "2001-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q19482"
       },
       {
         "teamLabel": "FC Rostov",
@@ -168991,7 +169295,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "1983-01-01",
-        "end": "1983-01-01"
+        "end": "1983-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Newport County A.F.C."
@@ -169058,17 +169363,20 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2008-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2007-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2015-01-01",
-        "end": "2018-07-01"
+        "end": "2018-07-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Leicester City F.C.",
@@ -169787,7 +170095,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Eintracht Frankfurt",
@@ -169802,17 +170111,20 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1995-01-01",
-        "end": "1999-01-01"
+        "end": "1999-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "S.C. Damash Gilan",
         "start": "2011-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q620811"
       },
       {
         "teamLabel": "S.C. Damash Gilan",
         "start": "2011-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q620811"
       },
       {
         "teamLabel": "Steel Azin F.C.",
@@ -170179,7 +170491,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2014-01-01",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Al-Gharafa SC",
@@ -170263,7 +170576,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "1989-01-01",
-        "end": "1992-01-01"
+        "end": "1992-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "Karlsruher SC II",
@@ -170333,12 +170647,14 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2002-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1995-01-01",
-        "end": "1998-01-01"
+        "end": "1998-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Al Shabab Al Arabi Club",
@@ -170370,12 +170686,14 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Esteghlal F.C.",
@@ -170405,12 +170723,14 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2021-01-01",
-        "end": "2024-07-10"
+        "end": "2024-07-10",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2019-01-01",
-        "end": "2020-01-01"
+        "end": "2020-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Al-Arabi SC",
@@ -170452,7 +170772,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2005-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "SK Sturm Graz",
@@ -170599,7 +170920,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2013-01-01",
-        "end": "2021-01-24"
+        "end": "2021-01-24",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Schalke 04",
@@ -172039,7 +172361,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "1994-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "MSV Duisburg",
@@ -172150,7 +172473,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2014-08-11",
-        "end": "2016-06-30"
+        "end": "2016-06-30",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Comunicaciones F.C.",
@@ -173216,7 +173540,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2008-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "SV Werder Bremen",
@@ -173903,7 +174228,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2024-01-01",
-        "end": "2026-07-01"
+        "end": "2026-07-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "AEK Athens F.C.",
@@ -174201,7 +174527,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2017-01-01",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "FK TSC",
@@ -174998,7 +175325,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2016-01-01",
-        "end": "http://www"
+        "end": "http://www",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Al Jazira Club",
@@ -175376,7 +175704,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Al Ahli SC",
@@ -175466,7 +175795,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1990-01-01",
-        "end": "1995-01-01"
+        "end": "1995-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Pas Tehran F.C.",
@@ -175554,11 +175884,13 @@
       {
         "teamLabel": "USM Alger",
         "start": "2004-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q912225"
       },
       {
         "teamLabel": "USM Alger",
-        "start": "2011-01-01"
+        "start": "2011-01-01",
+        "teamQid": "Q912225"
       }
     ],
     "Q44748": [
@@ -175812,7 +176144,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2022-07-01",
-        "end": "2026-08-10"
+        "end": "2026-08-10",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Al Sadd Sports Club",
@@ -176027,7 +176360,8 @@
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2019-01-01",
-        "end": "2022-12-01"
+        "end": "2022-12-01",
+        "teamQid": "Q1192340"
       }
     ],
     "Q15087461": [
@@ -176345,7 +176679,8 @@
       {
         "teamLabel": "Villarreal CF B",
         "start": "2011-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q1094113"
       },
       {
         "teamLabel": "K.A.S. Eupen",
@@ -177031,7 +177366,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2013-01-01",
-        "end": "2019-01-01"
+        "end": "2019-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Real Sociedad",
@@ -177254,22 +177590,26 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1998-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1987-01-01",
-        "end": "1988-01-01"
+        "end": "1988-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1993-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1990-01-01",
-        "end": "1991-01-01"
+        "end": "1991-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Sanat Naft F.C.",
@@ -177296,7 +177636,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1997-01-01",
-        "end": "1999-01-01"
+        "end": "1999-01-01",
+        "teamQid": "Q242260"
       }
     ],
     "Q60706321": [
@@ -177389,12 +177730,14 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2016-01-01",
-        "end": "2017-01-01"
+        "end": "2017-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2017-01-01",
-        "end": "2020-01-01"
+        "end": "2020-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Manchester City F.C.",
@@ -177519,7 +177862,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2019-01-01",
-        "end": "2019-01-01"
+        "end": "2019-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Liverpool F.C.",
@@ -177704,7 +178048,8 @@
       {
         "teamLabel": "Wimbledon F.C.",
         "start": "1988-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q19482"
       },
       {
         "teamLabel": "Leeds United F.C.",
@@ -177815,7 +178160,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1998-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Club Atlético River Plate",
@@ -178081,7 +178427,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2022-01-01",
-        "end": "2025-01-01"
+        "end": "2025-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Juventus FC",
@@ -178105,7 +178452,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2024-08-01",
-        "end": "2025-06-30"
+        "end": "2025-06-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Valencia CF",
@@ -178570,7 +178918,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2005-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Sunderland A.F.C.",
@@ -178917,7 +179266,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1997-02-22",
-        "end": "1999-08-02"
+        "end": "1999-08-02",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Bolton Wanderers F.C.",
@@ -179194,7 +179544,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2019-01-01",
-        "end": "2023-01-01"
+        "end": "2023-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Lille OSC",
@@ -179539,7 +179890,8 @@
       },
       {
         "teamLabel": "Maccabi Petah Tikva F.C.",
-        "start": "2015-01-01"
+        "start": "2015-01-01",
+        "teamQid": "Q49711"
       }
     ],
     "Q201373": [
@@ -180098,12 +180450,14 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1994-01-01",
-        "end": "1996-01-01"
+        "end": "1996-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1997-01-01",
-        "end": "1999-01-01"
+        "end": "1999-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "A.O. Kavalas (association football)",
@@ -180277,7 +180631,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1999-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "West Bromwich Albion F.C.",
@@ -180642,7 +180997,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "1992-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Gainare Tottori",
@@ -180888,7 +181244,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2011-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "AZ Alkmaar"
@@ -181285,7 +181642,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "1990-01-01",
-        "end": "1993-01-01"
+        "end": "1993-01-01",
+        "teamQid": "Q698702"
       }
     ],
     "Q820143": [
@@ -181433,7 +181791,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2001-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Fylkir",
@@ -181526,7 +181885,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2007-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Yokohama FC",
@@ -181704,7 +182064,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2012-01-01",
-        "end": "2018-01-31"
+        "end": "2018-01-31",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Chelsea F.C.",
@@ -181759,7 +182120,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2022-07-22",
-        "end": "2026-01-01"
+        "end": "2026-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "PSV Eindhoven",
@@ -181961,7 +182323,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "1987-01-01",
-        "end": "1994-01-01"
+        "end": "1994-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "Karlsruher SC II",
@@ -182052,7 +182415,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2018-01-01",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "FC Iberia 1999",
@@ -184694,7 +185058,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2011-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Watford F.C.",
@@ -184925,7 +185290,8 @@
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2014-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q1192340"
       },
       {
         "teamLabel": "Nongbua Pitchaya F.C.",
@@ -185387,7 +185753,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1996-08-14",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Manchester City F.C.",
@@ -185479,7 +185846,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2010-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Tottenham Hotspur F.C.",
@@ -185812,7 +186180,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1985-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Tamworth F.C.",
@@ -187303,7 +187672,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2011-01-01",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "SV Werder Bremen",
@@ -187891,7 +188261,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2015-06-30",
-        "end": "2019-06-30"
+        "end": "2019-06-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Chelsea F.C.",
@@ -188134,7 +188505,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2000-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "SK Vorwärts Steyr",
@@ -188166,7 +188538,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2003-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Valencia CF",
@@ -188381,7 +188754,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2007-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "King's Lynn F.C.",
@@ -189063,7 +189437,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2003-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Al Sadd Sports Club",
@@ -190661,7 +191036,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2024-01-01",
-        "end": "2025-01-01"
+        "end": "2025-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Feyenoord Rotterdam",
@@ -190688,7 +191064,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2002-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Brighton & Hove Albion F.C.",
@@ -190801,7 +191178,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2010-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "F.C. Pars Jonoubi Jam",
@@ -190853,17 +191231,20 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2022-01-01",
-        "end": "2022-07-15"
+        "end": "2022-07-15",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2016-08-01",
-        "end": "2017-01-01"
+        "end": "2017-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2015-01-01",
-        "end": "2016-06-01"
+        "end": "2016-06-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Çaykur Rizespor",
@@ -191543,7 +191924,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1968-01-01",
-        "end": "1974-01-01"
+        "end": "1974-01-01",
+        "teamQid": "Q9617"
       }
     ],
     "Q562840": [
@@ -192773,17 +193155,20 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1997-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2001-01-01",
-        "end": "2003-01-01"
+        "end": "2003-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Persepolis F.C.",
         "start": "1992-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Altay S.K.",
@@ -192815,7 +193200,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Saba Qom F.C.",
@@ -193022,7 +193408,8 @@
       {
         "teamLabel": "C.D. Santa Clara",
         "start": "2000-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q740637"
       }
     ],
     "Q492484": [
@@ -193532,7 +193919,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2000-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Minnesota United FC",
@@ -193774,7 +194162,8 @@
       {
         "teamLabel": "Wimbledon F.C.",
         "start": "1991-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q19482"
       }
     ],
     "Q333793": [
@@ -193894,7 +194283,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "1996-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q19568"
       }
     ],
     "Q483577": [
@@ -194049,7 +194439,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2021-10-01",
-        "end": "2022-06-01"
+        "end": "2022-06-01",
+        "teamQid": "Q19568"
       }
     ],
     "Q215533": [
@@ -195010,7 +195401,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2000-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Olympique de Marseille",
@@ -195398,7 +195790,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2003-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Manchester United F.C.",
@@ -196154,7 +196547,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2003-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "DSV Leoben",
@@ -196217,7 +196611,8 @@
       {
         "teamLabel": "BKV Előre SC",
         "start": "2002-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q642801"
       }
     ],
     "Q18808532": [
@@ -196506,7 +196901,8 @@
       {
         "teamLabel": "FC Vidnoye",
         "start": "2004-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q4110666"
       },
       {
         "teamLabel": "FC Krasnodar",
@@ -197157,7 +197553,8 @@
       {
         "teamLabel": "Hannover 96 II",
         "start": "2010-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q16573990"
       }
     ],
     "Q270075": [
@@ -197477,7 +197874,8 @@
       },
       {
         "teamLabel": "Ashton United F.C.",
-        "start": "2014-01-01"
+        "start": "2014-01-01",
+        "teamQid": "Q18283"
       },
       {
         "teamLabel": "Manchester United F.C.",
@@ -198196,7 +198594,8 @@
       {
         "teamLabel": "Persepolis F.C.",
         "start": "2012-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Esteghlal F.C.",
@@ -198396,7 +198795,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2020-09-21",
-        "end": "2024-06-30"
+        "end": "2024-06-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Cardiff City F.C.",
@@ -198537,10 +198937,12 @@
     ],
     "Q28374244": [
       {
-        "teamLabel": "C.D. Cova da Piedade"
+        "teamLabel": "C.D. Cova da Piedade",
+        "teamQid": "Q17524289"
       },
       {
-        "teamLabel": "C.D. Pinhalnovense"
+        "teamLabel": "C.D. Pinhalnovense",
+        "teamQid": "Q2980334"
       },
       {
         "teamLabel": "Caldas S.C."
@@ -198694,12 +199096,14 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2006-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2007-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Reading F.C.",
@@ -198986,7 +199390,8 @@
       {
         "teamLabel": "GPS Portland Phoenix",
         "start": "2010-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q5514337"
       },
       {
         "teamLabel": "Tampa Bay Rowdies",
@@ -199576,7 +199981,8 @@
       {
         "teamLabel": "Atlético Madrid C",
         "start": "2014-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q2975407"
       }
     ],
     "Q350785": [
@@ -199925,7 +200331,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2006-01-01",
-        "end": "2008-01-01"
+        "end": "2008-01-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Wolverhampton Wanderers F.C.",
@@ -200343,7 +200750,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2008-01-01",
-        "end": "2011-01-01"
+        "end": "2011-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Sevilla FC",
@@ -200742,7 +201150,8 @@
       {
         "teamLabel": "Rot Weiss Ahlen",
         "start": "2002-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q170125"
       },
       {
         "teamLabel": "OGC Nice",
@@ -200752,7 +201161,8 @@
       {
         "teamLabel": "FC Wiltz 71",
         "start": "2005-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q1387887"
       }
     ],
     "Q13308": [
@@ -200937,7 +201347,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2010-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "UD Salamanca",
@@ -201252,12 +201663,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2012-08-08",
-        "end": "2018-05-30"
+        "end": "2018-05-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Villarreal CF B",
         "start": "2003-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q1094113"
       },
       {
         "teamLabel": "Recreativo de Huelva",
@@ -201524,7 +201937,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2017-01-01",
-        "end": "2022-01-18"
+        "end": "2022-01-18",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Schalke 04",
@@ -202317,7 +202731,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2004-01-01",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Birmingham City F.C.",
@@ -202538,7 +202953,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2010-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Sevilla FC",
@@ -202862,7 +203278,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2012-01-01",
-        "end": "2016-01-01"
+        "end": "2016-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Bayern Munich",
@@ -202903,7 +203320,8 @@
       },
       {
         "teamLabel": "Persepolis F.C.",
-        "start": "2025-07-01"
+        "start": "2025-07-01",
+        "teamQid": "Q242260"
       },
       {
         "teamLabel": "Paris Saint-Germain FC",
@@ -203988,7 +204406,8 @@
       {
         "teamLabel": "AFC Bournemouth",
         "start": "2021-02-01",
-        "end": "2021-06-01"
+        "end": "2021-06-01",
+        "teamQid": "Q19568"
       },
       {
         "teamLabel": "Cork City F.C.",
@@ -204599,7 +205018,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2016-01-01",
-        "end": "2021-02-01"
+        "end": "2021-02-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Valencia CF",
@@ -204636,7 +205056,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "1997-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Yokohama FC",
@@ -204658,12 +205079,14 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "1997-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2010-01-01",
-        "end": "2016-01-01"
+        "end": "2016-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Júbilo Iwata",
@@ -204971,7 +205394,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2008-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Aston Villa F.C.",
@@ -205120,7 +205544,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2009-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "Crewe Alexandra F.C.",
@@ -205782,7 +206207,8 @@
       {
         "teamLabel": "Bush Bucks F.C.",
         "start": "2000-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q2928709"
       }
     ],
     "Q20605983": [
@@ -206002,7 +206428,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "1993-01-01",
-        "end": "1996-01-01"
+        "end": "1996-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "NK Primorac 1929",
@@ -206185,12 +206612,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2010-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2001-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Notts County F.C.",
@@ -206397,7 +206826,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2018-07-02",
-        "end": "2021-01-20"
+        "end": "2021-01-20",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Borussia Dortmund",
@@ -206730,7 +207160,8 @@
       {
         "teamLabel": "Maccabi Petah Tikva F.C.",
         "start": "2017-01-01",
-        "end": "2018-01-01"
+        "end": "2018-01-01",
+        "teamQid": "Q49711"
       },
       {
         "teamLabel": "Parma Calcio 1913",
@@ -206960,14 +207391,16 @@
       },
       {
         "teamLabel": "FK Poprad",
-        "start": "2017-01-01"
+        "start": "2017-01-01",
+        "teamQid": "Q5426336"
       }
     ],
     "Q455291": [
       {
         "teamLabel": "Wimbledon F.C.",
         "start": "1997-01-01",
-        "end": "1998-01-01"
+        "end": "1998-01-01",
+        "teamQid": "Q19482"
       },
       {
         "teamLabel": "F.C. Copenhagen",
@@ -207454,7 +207887,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2018-06-05",
-        "end": "2019-06-30"
+        "end": "2019-06-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Augsburg",
@@ -209275,7 +209709,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2007-01-01",
-        "end": "2009-01-01"
+        "end": "2009-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "SD Eibar",
@@ -209405,7 +209840,8 @@
       {
         "teamLabel": "Leyton Orient F.C.",
         "start": "2012-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q19595"
       },
       {
         "teamLabel": "SC Bastia",
@@ -209485,7 +209921,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2006-01-01",
-        "end": "2006-01-01"
+        "end": "2006-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Júbilo Iwata",
@@ -209661,7 +210098,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2021-09-01",
-        "end": "2025-07-01"
+        "end": "2025-07-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Crystal Palace F.C.",
@@ -209697,7 +210135,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2016-07-16",
-        "end": "2019-08-04"
+        "end": "2019-08-04",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Hannover 96",
@@ -209767,7 +210206,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2018-08-15",
-        "end": "2019-01-31"
+        "end": "2019-01-31",
+        "teamQid": "Q854932"
       }
     ],
     "Q195689": [
@@ -210775,12 +211215,14 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2012-01-06",
-        "end": "2012-02-15"
+        "end": "2012-02-15",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1999-08-03",
-        "end": "2007-01-01"
+        "end": "2007-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "FC Barcelona",
@@ -211375,7 +211817,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "1994-01-01",
-        "end": "1998-01-01"
+        "end": "1998-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "TSV 1860 München",
@@ -211642,7 +212085,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2009-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "RKC Waalwijk",
@@ -211696,7 +212140,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2020-10-05",
-        "end": "2025-07-01"
+        "end": "2025-07-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Unión Deportiva Almería",
@@ -211773,7 +212218,8 @@
       {
         "teamLabel": "Karlsruher SC",
         "start": "1994-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q105853"
       },
       {
         "teamLabel": "SG Wattenscheid 09",
@@ -212885,7 +213331,8 @@
       {
         "teamLabel": "Maccabi Petah Tikva F.C.",
         "start": "2017-01-01",
-        "end": "2019-01-01"
+        "end": "2019-01-01",
+        "teamQid": "Q49711"
       }
     ],
     "Q221129": [
@@ -213181,7 +213628,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2006-01-01",
-        "end": "2016-01-01"
+        "end": "2016-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "AC Sparta Prague",
@@ -213405,7 +213853,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2021-01-01",
-        "end": "2023-07-01"
+        "end": "2023-07-01",
+        "teamQid": "Q854932"
       }
     ],
     "Q558869": [
@@ -213779,7 +214228,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "1983-01-01",
-        "end": "2002-01-01"
+        "end": "2002-01-01",
+        "teamQid": "Q9617"
       }
     ],
     "Q107076": [
@@ -214500,7 +214950,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2007-01-01",
-        "end": "2014-01-01"
+        "end": "2014-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Legia Warsaw",
@@ -216744,7 +217195,8 @@
       {
         "teamLabel": "Rot Weiss Ahlen",
         "start": "2004-01-01",
-        "end": "2005-01-01"
+        "end": "2005-01-01",
+        "teamQid": "Q170125"
       },
       {
         "teamLabel": "FK Crvena zvezda",
@@ -216759,7 +217211,8 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "2003-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "FK Rad",
@@ -217339,7 +217792,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "1987-01-01",
-        "end": "1990-01-01"
+        "end": "1990-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "FC Tokyo",
@@ -218578,7 +219032,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2006-01-01",
-        "end": "2010-01-01"
+        "end": "2010-01-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Tottenham Hotspur F.C.",
@@ -218820,7 +219275,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2020-08-14",
-        "end": "2021-08-30"
+        "end": "2021-08-30",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "S.C. Corinthians Paulista",
@@ -219168,7 +219624,8 @@
       {
         "teamLabel": "Arsenal F.C.",
         "start": "2006-01-01",
-        "end": "2017-07-01"
+        "end": "2017-07-01",
+        "teamQid": "Q9617"
       },
       {
         "teamLabel": "Brentford F.C.",
@@ -219481,17 +219938,20 @@
       {
         "teamLabel": "Admira Wacker",
         "start": "1990-01-01",
-        "end": "1996-01-01"
+        "end": "1996-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "Admira Wacker",
         "start": "1987-01-01",
-        "end": "1990-01-01"
+        "end": "1990-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "Admira Wacker",
         "start": "2002-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q698702"
       },
       {
         "teamLabel": "FK Austria Wien",
@@ -219573,7 +220033,8 @@
       {
         "teamLabel": "Guangzhou City F.C.",
         "start": "2012-01-01",
-        "end": "2013-01-01"
+        "end": "2013-01-01",
+        "teamQid": "Q1192340"
       }
     ],
     "Q252190": [
@@ -220650,12 +221111,14 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2003-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "1999-01-01",
-        "end": "2000-01-01"
+        "end": "2000-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "Kashiwa Reysol",
@@ -220750,7 +221213,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "1994-01-01",
-        "end": "2001-01-01"
+        "end": "2001-01-01",
+        "teamQid": "Q854932"
       },
       {
         "teamLabel": "FC Nordsjælland",
@@ -221072,7 +221536,8 @@
       {
         "teamLabel": "Wembley F.C.",
         "start": "2012-01-01",
-        "end": "2012-01-01"
+        "end": "2012-01-01",
+        "teamQid": "Q890769"
       },
       {
         "teamLabel": "Al-Arabi SC",
@@ -221172,7 +221637,8 @@
       {
         "teamLabel": "USM Alger",
         "start": "2014-01-01",
-        "end": "2015-01-01"
+        "end": "2015-01-01",
+        "teamQid": "Q912225"
       },
       {
         "teamLabel": "CA Bordj Bou Arréridj",
@@ -221461,7 +221927,8 @@
       {
         "teamLabel": "Yokohama F. Marinos",
         "start": "2002-01-01",
-        "end": "2019-01-08"
+        "end": "2019-01-08",
+        "teamQid": "Q854932"
       }
     ],
     "Q310596": [
@@ -221711,7 +222178,8 @@
       {
         "teamLabel": "Wimbledon F.C.",
         "start": "1994-01-01",
-        "end": "1997-01-01"
+        "end": "1997-01-01",
+        "teamQid": "Q19482"
       },
       {
         "teamLabel": "Rosenborg BK",
@@ -222687,7 +223155,8 @@
       {
         "teamLabel": "Rot Weiss Ahlen",
         "start": "2003-01-01",
-        "end": "2004-01-01"
+        "end": "2004-01-01",
+        "teamQid": "Q170125"
       },
       {
         "teamLabel": "GNK Dinamo Zagreb",
@@ -223086,5 +223555,183 @@
         "end": "2002-01-01"
       }
     ]
+  },
+  "clubSeasonQidByClubSeasonId": {
+    "afc-bournemouth-2015-16": "Q19568",
+    "afc-bournemouth-2018-19": "Q19568",
+    "afc-wimbledon-1998-99": "Q19482",
+    "arsenal-fc-1998-99": "Q9617",
+    "arsenal-fc-2008-09": "Q9617",
+    "arsenal-fc-2015-16": "Q9617",
+    "arsenal-fc-2018-19": "Q9617",
+    "aston-villa-1998-99": "Q18711",
+    "aston-villa-2008-09": "Q18711",
+    "aston-villa-2015-16": "Q18711",
+    "atalanta-2018-19": "Q190323",
+    "athletic-club-2014-15": "Q8687",
+    "atletico-madrid-2014-15": "Q8701",
+    "blackburn-rovers-1998-99": "Q19446",
+    "blackburn-rovers-2008-09": "Q19446",
+    "bologna-2018-19": "Q1891",
+    "bolton-wanderers-2008-09": "Q19451",
+    "brighton-hove-albion-2018-19": "Q19453",
+    "cagliari-2018-19": "Q1897",
+    "cardiff-city-2018-19": "Q18662",
+    "charlton-athletic-1998-99": "Q19462",
+    "chelsea-1998-99": "Q207346",
+    "chelsea-2008-09": "Q207346",
+    "chelsea-2015-16": "Q207346",
+    "chelsea-2018-19": "Q207346",
+    "coventry-city-1998-99": "Q19580",
+    "crystal-palace-2015-16": "Q19467",
+    "crystal-palace-2018-19": "Q19467",
+    "derby-county-1998-99": "Q19470",
+    "elche-cf-2014-15": "Q10512",
+    "empoli-2018-19": "Q6697",
+    "espanyol-2014-15": "Q8780",
+    "everton-1998-99": "Q235387",
+    "everton-2008-09": "Q235387",
+    "everton-2015-16": "Q235387",
+    "everton-2018-19": "Q235387",
+    "fc-barcelona-2014-15": "Q7156",
+    "frosinone-calcio-2018-19": "Q845043",
+    "fulham-2008-09": "Q3367868",
+    "fulham-2018-19": "Q3367868",
+    "genoa-2018-19": "Q1449",
+    "getafe-2014-15": "Q8806",
+    "granada-cf-2014-15": "Q8812",
+    "inter-2018-19": "Q236203",
+    "juventus-fc-2018-19": "Q1422",
+    "lazio-2018-19": "Q1282",
+    "leeds-united-1998-99": "Q1128631",
+    "leicester-city-1998-99": "Q19481",
+    "leicester-city-2015-16": "Q19481",
+    "leicester-city-2018-19": "Q19481",
+    "levante-ud-2014-15": "Q8823",
+    "liverpool-1998-99": "Q24826",
+    "liverpool-2008-09": "Q24826",
+    "liverpool-2015-16": "Q24826",
+    "liverpool-2018-19": "Q24826",
+    "malaga-cf-2014-15": "Q8857",
+    "manchester-city-2008-09": "Q50602",
+    "manchester-city-2015-16": "Q50602",
+    "manchester-city-2018-19": "Q50602",
+    "manchester-united-1998-99": "Q18656",
+    "manchester-united-2008-09": "Q18656",
+    "manchester-united-2015-16": "Q18656",
+    "manchester-united-2018-19": "Q18656",
+    "milan-2018-19": "Q490",
+    "newcastle-united-1998-99": "Q18716",
+    "newcastle-united-2008-09": "Q18716",
+    "newcastle-united-2015-16": "Q18716",
+    "newcastle-united-2018-19": "Q18716",
+    "norwich-city-2015-16": "Q18721",
+    "nottingham-forest-1998-99": "Q19490",
+    "parma-2018-19": "Q2683",
+    "rayo-vallecano-2014-15": "Q10300",
+    "real-sociedad-2014-15": "Q10315",
+    "roma-2018-19": "Q227814",
+    "sd-eibar-2014-15": "Q770740",
+    "sevilla-2014-15": "Q10329",
+    "sheffield-wednesday-1998-99": "Q19498",
+    "southampton-1998-99": "Q79848",
+    "southampton-2015-16": "Q79848",
+    "southampton-2018-19": "Q79848",
+    "stoke-city-2008-09": "Q18736",
+    "stoke-city-2015-16": "Q18736",
+    "sunderland-afc-2008-09": "Q18739",
+    "sunderland-afc-2015-16": "Q18739",
+    "torino-2018-19": "Q2768",
+    "tottenham-hotspur-1998-99": "Q18741",
+    "tottenham-hotspur-2008-09": "Q18741",
+    "tottenham-hotspur-2015-16": "Q18741",
+    "tottenham-hotspur-2018-19": "Q18741",
+    "ud-almeria-2014-15": "Q10407",
+    "valencia-2014-15": "Q8818",
+    "villarreal-2014-15": "Q12297",
+    "west-bromwich-albion-2008-09": "Q18744",
+    "west-bromwich-albion-2015-16": "Q18744",
+    "west-ham-united-1998-99": "Q18747",
+    "west-ham-united-2008-09": "Q18747",
+    "west-ham-united-2015-16": "Q18747",
+    "west-ham-united-2018-19": "Q18747",
+    "wigan-athletic-2008-09": "Q18750",
+    "wolverhampton-wanderers-2018-19": "Q19500"
+  },
+  "careerInternationalWikipediaByQid": {
+    "Q16234179": {
+      "caps": 30,
+      "goals": 1,
+      "pageUrl": "https://en.wikipedia.org/wiki/Abdoulaye_Gaye",
+      "lang": "en"
+    },
+    "Q51357180": {
+      "caps": 12,
+      "pageUrl": "https://en.wikipedia.org/wiki/Abdoulkader_Thiam",
+      "lang": "en"
+    },
+    "Q64843050": {
+      "caps": 60,
+      "goals": 7,
+      "pageUrl": "https://en.wikipedia.org/wiki/Absalom_Iimbondi",
+      "lang": "en"
+    },
+    "Q4680085": {
+      "caps": 8,
+      "pageUrl": "https://en.wikipedia.org/wiki/Adama_Mbengue",
+      "lang": "en"
+    },
+    "Q87400435": {
+      "caps": 2,
+      "pageUrl": "https://en.wikipedia.org/wiki/Agenor_B%C3%A1ez",
+      "lang": "en"
+    },
+    "Q42269475": {
+      "caps": 15,
+      "goals": 1,
+      "pageUrl": "https://en.wikipedia.org/wiki/Alassane_Diop_(footballer)",
+      "lang": "en"
+    },
+    "Q64987004": {
+      "caps": 4,
+      "pageUrl": "https://en.wikipedia.org/wiki/Alex_Murray_(footballer%2C_born_1992)",
+      "lang": "en"
+    },
+    "Q65030918": {
+      "caps": 3,
+      "pageUrl": "https://en.wikipedia.org/wiki/Ally_Mtoni",
+      "lang": "en"
+    },
+    "Q1656985": {
+      "caps": 9,
+      "pageUrl": "https://en.wikipedia.org/wiki/Andrey_Lunyov",
+      "lang": "en"
+    },
+    "Q10554954": {
+      "caps": 7,
+      "pageUrl": "https://en.wikipedia.org/wiki/Anthony_Jeffrey",
+      "lang": "en"
+    },
+    "Q56878248": {
+      "caps": 14,
+      "pageUrl": "https://en.wikipedia.org/wiki/Ayman_Ben_Mohamed",
+      "lang": "en"
+    },
+    "Q62653058": {
+      "caps": 6,
+      "pageUrl": "https://en.wikipedia.org/wiki/Bicou_Bissainthe",
+      "lang": "en"
+    },
+    "Q64413523": {
+      "caps": 6,
+      "pageUrl": "https://en.wikipedia.org/wiki/Bryan_Rodr%C3%ADguez_(footballer)",
+      "lang": "en"
+    },
+    "Q55956340": {
+      "caps": 41,
+      "goals": 2,
+      "pageUrl": "https://en.wikipedia.org/wiki/Bura_Nogueira",
+      "lang": "en"
+    }
   }
 }

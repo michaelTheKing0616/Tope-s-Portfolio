@@ -28,7 +28,7 @@ export async function fetchClubSpellsForQidsFromLive(
     const chunk = unique.slice(i, i + chunkSize);
     const values = chunk.map((q) => `wd:${q}`).join(" ");
     const query = `
-SELECT ?player ?teamLabel ?start ?end WHERE {
+SELECT ?player ?team ?teamLabel ?start ?end WHERE {
   VALUES ?player { ${values} }
   ?player p:P54 ?stmt .
   ?stmt ps:P54 ?team .
@@ -46,8 +46,11 @@ SELECT ?player ?teamLabel ?start ?end WHERE {
       const iri = b.player?.value;
       if (!iri || !b.teamLabel?.value) continue;
       const qid = iri.split("/").pop()!;
+      const teamIri = b.team?.value;
+      const teamQid = teamIri?.split("/").pop();
       const spell: WikidataClubSpell = {
         teamLabel: b.teamLabel.value,
+        teamQid,
         start: b.start?.value?.slice(0, 10),
         end: b.end?.value?.slice(0, 10),
       };

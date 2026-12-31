@@ -29,6 +29,14 @@
     "it-serie-a-2018-19": "uefa-champions-league-2018-19",
     "eng-premier-league-2018-19": "uefa-champions-league-2018-19"
   },
+  "uefaEuropaEditionByLeagueSeason": {
+    "esp-la-liga-2014-15": "uefa-europa-league-2014-15",
+    "eng-premier-league-2015-16": "uefa-europa-league-2015-16",
+    "eng-premier-league-1998-99": "uefa-cup-1998-99",
+    "eng-premier-league-2008-09": "uefa-cup-2008-09",
+    "it-serie-a-2018-19": "uefa-europa-league-2018-19",
+    "eng-premier-league-2018-19": "uefa-europa-league-2018-19"
+  },
   "awardWikipediaPages": [
     {
       "awardKind": "ballon-dor",
@@ -131,6 +139,12 @@
     {
       "competitionEditionId": "uefa-champions-league-1998-99",
       "seasonLabel": "1998–99",
+      "wikipediaTitle": "1998–99 UEFA Champions League",
+      "pinId": "ucl-1998-99-season"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
       "wikipediaTitle": "1998–99 UEFA Champions League group stage",
       "pinId": "ucl-1998-99-group"
     },
@@ -143,6 +157,12 @@
     {
       "competitionEditionId": "uefa-champions-league-2008-09",
       "seasonLabel": "2008–09",
+      "wikipediaTitle": "2008–09 UEFA Champions League",
+      "pinId": "ucl-2008-09-season"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
       "wikipediaTitle": "2008–09 UEFA Champions League group stage",
       "pinId": "ucl-2008-09-group"
     },
@@ -151,6 +171,56 @@
       "seasonLabel": "2008–09",
       "wikipediaTitle": "2008–09 UEFA Champions League knockout stage",
       "pinId": "ucl-2008-09-knockout"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-2014-15",
+      "seasonLabel": "2014–15",
+      "wikipediaTitle": "2014–15 UEFA Champions League",
+      "pinId": "ucl-2014-15-season"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-2015-16",
+      "seasonLabel": "2015–16",
+      "wikipediaTitle": "2015–16 UEFA Champions League",
+      "pinId": "ucl-2015-16-season"
+    },
+    {
+      "competitionEditionId": "uefa-champions-league-2018-19",
+      "seasonLabel": "2018–19",
+      "wikipediaTitle": "2018–19 UEFA Champions League",
+      "pinId": "ucl-2018-19-season"
+    }
+  ],
+  "uefaEuropaLeagueWikipediaPages": [
+    {
+      "competitionEditionId": "uefa-cup-1998-99",
+      "seasonLabel": "1998–99",
+      "wikipediaTitle": "1998–99 UEFA Cup",
+      "pinId": "uel-1998-99-season"
+    },
+    {
+      "competitionEditionId": "uefa-cup-2008-09",
+      "seasonLabel": "2008–09",
+      "wikipediaTitle": "2008–09 UEFA Cup",
+      "pinId": "uel-2008-09-season"
+    },
+    {
+      "competitionEditionId": "uefa-europa-league-2014-15",
+      "seasonLabel": "2014–15",
+      "wikipediaTitle": "2014–15 UEFA Europa League",
+      "pinId": "uel-2014-15-season"
+    },
+    {
+      "competitionEditionId": "uefa-europa-league-2015-16",
+      "seasonLabel": "2015–16",
+      "wikipediaTitle": "2015–16 UEFA Europa League",
+      "pinId": "uel-2015-16-season"
+    },
+    {
+      "competitionEditionId": "uefa-europa-league-2018-19",
+      "seasonLabel": "2018–19",
+      "wikipediaTitle": "2018–19 UEFA Europa League",
+      "pinId": "uel-2018-19-season"
     }
   ],
   "openfootballChampionsLeagueFolders": [

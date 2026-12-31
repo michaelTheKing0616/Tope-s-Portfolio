@@ -1,17 +1,149 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "uefa-champions-league",
   "edition": "2008–09",
-  "format": "group_stage_plus_knockout",
-  "groupSize": 4,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "awayGoalsRule": true,
-  "extraTimeInKnockout": true,
-  "penalties": true,
-  "substitutions": 3,
-  "var": false
+  "citedFields": {
+    "teams": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "3 Teams"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 8,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 2,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-2008-09-season",
+          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+          "revisionId": 1388590266,
+          "excerpt": "win points=2"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-2008-09-season",
+          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+          "revisionId": 1388590266,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "ucl-2008-09-season",
+          "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+          "revisionId": 1388590266,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "no away goals rule"
+      }
+    },
+    "var": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "no VAR"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "group_stage_plus_knockout",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "ucl-2008-09-season",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+        "revisionId": 1388590266,
+        "excerpt": "group stage plus knockout"
+      }
+    }
+  }
 }

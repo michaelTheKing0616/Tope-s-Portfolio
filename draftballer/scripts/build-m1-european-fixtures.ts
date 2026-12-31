@@ -77,6 +77,31 @@ for (const row of (
   console.log("wikipedia", row.pinId, fixtures.length);
 }
 
+for (const row of (
+  cfg as {
+    uefaEuropaLeagueWikipediaPages?: Array<{
+      pinId: string;
+      competitionEditionId: string;
+      seasonLabel: string;
+    }>;
+  }
+).uefaEuropaLeagueWikipediaPages ?? []) {
+  const pin = readPinnedWikipediaParse(row.pinId);
+  if (!pin) {
+    console.warn("missing pin", row.pinId);
+    continue;
+  }
+  const fixtures = extractUclSeasonFixturesFromWikipedia(pin.html, {
+    competitionEditionId: row.competitionEditionId,
+    seasonLabel: row.seasonLabel,
+    pinId: row.pinId,
+    pageUrl: pin.meta.pageUrl,
+    revisionId: pin.meta.revisionId,
+  });
+  all.push(...fixtures);
+  console.log("wikipedia-uel", row.pinId, fixtures.length);
+}
+
 const dest = path.join(root, "data/fixtures/european-club/m1-scope.json");
 fs.mkdirSync(path.dirname(dest), { recursive: true });
 fs.writeFileSync(dest, `${JSON.stringify({ schemaVersion: 1, fixtures: all }, null, 2)}\n`);

@@ -1,18 +1,159 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "fifa-world-cup",
   "edition": "2014",
-  "format": "group_stage_plus_knockout",
-  "teams": 32,
-  "groupSize": 4,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "awayGoalsRule": false,
-  "extraTimeInKnockout": true,
-  "penalties": true,
-  "substitutions": 3,
-  "var": false
+  "citedFields": {
+    "teams": {
+      "value": 26,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "026 Team"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "world-cup-2014",
+          "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+          "revisionId": 1386692994,
+          "excerpt": "win points=3"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "world-cup-2014",
+          "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+          "revisionId": 1386692994,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "world-cup-2014",
+          "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+          "revisionId": 1386692994,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "no away goals rule"
+      }
+    },
+    "var": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "no VAR"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "double_round_robin",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "league double round-robin"
+      }
+    },
+    "matchdays": {
+      "value": 50,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-2014",
+        "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+        "revisionId": 1386692994,
+        "excerpt": "matchdays"
+      }
+    }
+  }
 }

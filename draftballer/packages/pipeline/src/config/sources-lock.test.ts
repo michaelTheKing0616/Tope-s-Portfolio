@@ -31,6 +31,10 @@ function requiredLockIds(root: string): Set<string> {
       .uefaChampionsLeagueWikipediaPages ?? []) {
       ids.add(u.pinId);
     }
+    for (const u of (m1c2 as { uefaEuropaLeagueWikipediaPages?: Array<{ pinId: string }> })
+      .uefaEuropaLeagueWikipediaPages ?? []) {
+      ids.add(u.pinId);
+    }
   }
   const cupPath = path.join(root, "data/curated/m1-cup-finals.json");
   if (fs.existsSync(cupPath)) {

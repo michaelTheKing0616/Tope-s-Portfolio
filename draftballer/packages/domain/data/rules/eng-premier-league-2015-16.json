@@ -1,23 +1,159 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "eng-premier-league",
   "edition": "2015–16",
-  "format": "double_round_robin",
-  "teams": 20,
-  "matchdays": 38,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "tieBreakers": [
-    "points",
-    "goal_difference",
-    "goals_for"
-  ],
-  "substitutions": 3,
-  "extraTimeInLeague": false,
-  "awayGoalsRule": false,
-  "var": false,
-  "sourceNote": "Wikipedia league season pin (eng-premier-league-2015-16)."
+  "citedFields": {
+    "teams": {
+      "value": 2,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "2 Teams"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "eng-premier-league-2015-16",
+          "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+          "revisionId": 1391275729,
+          "excerpt": "win points=3"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "eng-premier-league-2015-16",
+          "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+          "revisionId": 1391275729,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "eng-premier-league-2015-16",
+          "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+          "revisionId": 1391275729,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "no away goals rule"
+      }
+    },
+    "var": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "no VAR"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "double_round_robin",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "league double round-robin"
+      }
+    },
+    "matchdays": {
+      "value": 2,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "eng-premier-league-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League",
+        "revisionId": 1391275729,
+        "excerpt": "matchdays"
+      }
+    }
+  }
 }

@@ -1,18 +1,159 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "fifa-world-cup",
   "edition": "1998",
-  "format": "group_stage_plus_knockout",
-  "teams": 32,
-  "groupSize": 4,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "awayGoalsRule": false,
-  "extraTimeInKnockout": true,
-  "penalties": true,
-  "substitutions": 3,
-  "var": false
+  "citedFields": {
+    "teams": {
+      "value": 32,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "32 teams"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "world-cup-1998",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+          "revisionId": 1392419586,
+          "excerpt": "win points=3"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "world-cup-1998",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+          "revisionId": 1392419586,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "world-cup-1998",
+          "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+          "revisionId": 1392419586,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "no away goals rule"
+      }
+    },
+    "var": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "no VAR"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "double_round_robin",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "league double round-robin"
+      }
+    },
+    "matchdays": {
+      "value": 62,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "world-cup-1998",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+        "revisionId": 1392419586,
+        "excerpt": "matchdays"
+      }
+    }
+  }
 }

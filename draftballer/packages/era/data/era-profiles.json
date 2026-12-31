@@ -43,7 +43,7 @@
     "label": "UCL 2014–15 environment",
     "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.92
+      "goalsPerGame": 3.87
     }
   },
   {
@@ -60,7 +60,7 @@
     "label": "UCL 2015–16 environment",
     "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.944
+      "goalsPerGame": 4.151
     }
   },
   {
@@ -77,7 +77,7 @@
     "label": "UCL 1998–99 environment",
     "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.846
+      "goalsPerGame": 4.083
     }
   },
   {
@@ -94,7 +94,7 @@
     "label": "UCL 2008–09 environment",
     "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.824
+      "goalsPerGame": 3.754
     }
   },
   {
@@ -111,7 +111,7 @@
     "label": "UCL 2018–19 environment",
     "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.928
+      "goalsPerGame": 4.441
     }
   },
   {
@@ -212,5 +212,45 @@
       "goalsPerGame": 2.55
     },
     "competitionEditionId": "gold-cup-2019"
+  },
+  {
+    "id": "uel-env-uefa-europa-league-2014-15",
+    "label": "UEL 2014–15 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 5.153
+    }
+  },
+  {
+    "id": "uel-env-uefa-europa-league-2015-16",
+    "label": "UEL 2015–16 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 5.095
+    }
+  },
+  {
+    "id": "uel-env-uefa-cup-1998-99",
+    "label": "UEL 1998–99 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 4.016
+    }
+  },
+  {
+    "id": "uel-env-uefa-cup-2008-09",
+    "label": "UEL 2008–09 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 5.291
+    }
+  },
+  {
+    "id": "uel-env-uefa-europa-league-2018-19",
+    "label": "UEL 2018–19 environment",
+    "editorial": false,
+    "scoringEnvironment": {
+      "goalsPerGame": 5.199
+    }
   }
 ]

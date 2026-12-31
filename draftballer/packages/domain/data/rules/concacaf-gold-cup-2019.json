@@ -1,16 +1,159 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "concacaf-gold-cup",
   "edition": "2019",
-  "format": "group_stage_plus_knockout",
-  "teams": 24,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "extraTimeInKnockout": true,
-  "penalties": true,
-  "substitutions": 3,
-  "var": true
+  "citedFields": {
+    "teams": {
+      "value": 20,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "teams=20"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "gold-cup-2019",
+          "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+          "revisionId": 1393602231,
+          "excerpt": "win points=3"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "gold-cup-2019",
+          "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+          "revisionId": 1393602231,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "gold-cup-2019",
+          "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+          "revisionId": 1393602231,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "no away goals rule"
+      }
+    },
+    "var": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "no VAR"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "double_round_robin",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "league double round-robin"
+      }
+    },
+    "matchdays": {
+      "value": 38,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "gold-cup-2019",
+        "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+        "revisionId": 1393602231,
+        "excerpt": "matchdays"
+      }
+    }
+  }
 }

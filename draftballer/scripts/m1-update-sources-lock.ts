@@ -102,6 +102,13 @@ if (m1c2) {
     activeIds.add(u.pinId);
     mergePinFile(u.pinId);
   }
+  const wikiUel = (
+    m1c2 as { uefaEuropaLeagueWikipediaPages?: Array<{ pinId: string }> }
+  ).uefaEuropaLeagueWikipediaPages;
+  for (const u of wikiUel ?? []) {
+    activeIds.add(u.pinId);
+    mergePinFile(u.pinId);
+  }
 }
 const cupPath = path.join(root, "data/curated/m1-cup-finals.json");
 if (fs.existsSync(cupPath)) {

@@ -1205,6 +1205,69 @@
       "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(2010s)",
       "licence": "CC-BY-SA-4.0"
     },
+    "ucl-1998-99-season": {
+      "title": "1998–99 UEFA Champions League",
+      "revisionId": 1388583108,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-1998-99-group": {
+      "title": "1998–99 UEFA Champions League group stage",
+      "revisionId": 1372870686,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-1998-99-knockout": {
+      "title": "1998–99 UEFA Champions League knockout stage",
+      "revisionId": 1333522146,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_knockout_stage",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2008-09-season": {
+      "title": "2008–09 UEFA Champions League",
+      "revisionId": 1388590266,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2008-09-group": {
+      "title": "2008–09 UEFA Champions League group stage",
+      "revisionId": 1372860311,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_group_stage",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2008-09-knockout": {
+      "title": "2008–09 UEFA Champions League knockout phase",
+      "revisionId": 1389434334,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_knockout_phase",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2014-15-season": {
+      "title": "2014–15 UEFA Champions League",
+      "revisionId": 1389000971,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2015-16-season": {
+      "title": "2015–16 UEFA Champions League",
+      "revisionId": 1388611276,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "ucl-2018-19-season": {
+      "title": "2018–19 UEFA Champions League",
+      "revisionId": 1390268721,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League",
+      "licence": "CC-BY-SA-4.0"
+    },
     "cup-fa-1999": {
       "title": "1999 FA Cup final",
       "revisionId": 1388204458,
@@ -1352,46 +1415,46 @@
       "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
       "licence": "CC-BY-SA-4.0"
     },
-    "cup-uel-2019-serie": {
-      "title": "2019 UEFA Europa League final",
-      "revisionId": 1359977417,
-      "wikiLanguage": "en",
-      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
-      "licence": "CC-BY-SA-4.0"
-    },
-    "ucl-1998-99-group": {
-      "title": "1998–99 UEFA Champions League group stage",
-      "revisionId": 1372870686,
-      "wikiLanguage": "en",
-      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
-      "licence": "CC-BY-SA-4.0"
-    },
-    "ucl-1998-99-knockout": {
-      "title": "1998–99 UEFA Champions League knockout stage",
-      "revisionId": 1333522146,
-      "wikiLanguage": "en",
-      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_knockout_stage",
-      "licence": "CC-BY-SA-4.0"
-    },
-    "ucl-2008-09-group": {
-      "title": "2008–09 UEFA Champions League group stage",
-      "revisionId": 1372860311,
-      "wikiLanguage": "en",
-      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_group_stage",
-      "licence": "CC-BY-SA-4.0"
-    },
-    "ucl-2008-09-knockout": {
-      "title": "2008–09 UEFA Champions League knockout phase",
-      "revisionId": 1389434334,
-      "wikiLanguage": "en",
-      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_knockout_phase",
-      "licence": "CC-BY-SA-4.0"
-    },
     "cup-uel-2019-it": {
       "title": "2019 UEFA Europa League final",
       "revisionId": 1359977417,
       "wikiLanguage": "en",
       "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-1998-99-season": {
+      "title": "1998–99 UEFA Cup",
+      "revisionId": 1390426074,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Cup",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-2008-09-season": {
+      "title": "2008–09 UEFA Cup",
+      "revisionId": 1388592014,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Cup",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-2014-15-season": {
+      "title": "2014–15 UEFA Europa League",
+      "revisionId": 1389015622,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Europa_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-2015-16-season": {
+      "title": "2015–16 UEFA Europa League",
+      "revisionId": 1388611289,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League",
+      "licence": "CC-BY-SA-4.0"
+    },
+    "uel-2018-19-season": {
+      "title": "2018–19 UEFA Europa League",
+      "revisionId": 1390523262,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Europa_League",
       "licence": "CC-BY-SA-4.0"
     }
   },
@@ -2157,6 +2220,438 @@
       "revisionId": 1388264950,
       "wikiLanguage": "en",
       "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Valencia_CF_season",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "world-cup-1998": {
+      "title": "1998 FIFA World Cup squads",
+      "revisionId": 1392419586,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "world-cup-2010": {
+      "title": "2010 FIFA World Cup squads",
+      "revisionId": 1387606012,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "world-cup-2014": {
+      "title": "2014 FIFA World Cup squads",
+      "revisionId": 1386692994,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "world-cup-2018": {
+      "title": "2018 FIFA World Cup squads",
+      "revisionId": 1378874460,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "euro-2008": {
+      "title": "UEFA Euro 2008 squads",
+      "revisionId": 1367792502,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "euro-2016": {
+      "title": "UEFA Euro 2016 squads",
+      "revisionId": 1383845064,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "copa-america-2015": {
+      "title": "2015 Copa América squads",
+      "revisionId": 1378720228,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "copa-america-2019": {
+      "title": "2019 Copa América squads",
+      "revisionId": 1394152337,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Copa_Am%C3%A9rica_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "afcon-2019": {
+      "title": "2019 Africa Cup of Nations squads",
+      "revisionId": 1393154516,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Africa_Cup_of_Nations_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "gold-cup-2019": {
+      "title": "2019 CONCACAF Gold Cup squads",
+      "revisionId": 1393602231,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_CONCACAF_Gold_Cup_squads",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-1998": {
+      "title": "1998 Ballon d'Or",
+      "revisionId": 1379270002,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2008": {
+      "title": "2008 Ballon d'Or",
+      "revisionId": 1392453891,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2009": {
+      "title": "2009 Ballon d'Or",
+      "revisionId": 1386199900,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2014": {
+      "title": "2014 FIFA Ballon d'Or",
+      "revisionId": 1386215256,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2014_FIFA_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2015": {
+      "title": "2015 FIFA Ballon d'Or",
+      "revisionId": 1386216678,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_FIFA_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2016": {
+      "title": "2016 Ballon d'Or",
+      "revisionId": 1382214414,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2018": {
+      "title": "2018 Ballon d'Or",
+      "revisionId": 1386423813,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2018_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-ballon-dor-2019": {
+      "title": "2019 Ballon d'Or",
+      "revisionId": 1354998057,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Ballon_d'Or",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-pfa-team-1990s": {
+      "title": "PFA Team of the Year (1990s)",
+      "revisionId": 1381415899,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(1990s)",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-pfa-team-2000s": {
+      "title": "PFA Team of the Year (2000s)",
+      "revisionId": 1381902702,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(2000s)",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "award-pfa-team-2010s": {
+      "title": "PFA Team of the Year (2010s)",
+      "revisionId": 1389989068,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/PFA_Team_of_the_Year_(2010s)",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-fa-1999": {
+      "title": "1999 FA Cup final",
+      "revisionId": 1388204458,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-efl-1999": {
+      "title": "1999 Football League Cup final",
+      "revisionId": 1382282924,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-1999": {
+      "title": "1999 UEFA Champions League final",
+      "revisionId": 1390236757,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uefa-cup-1999": {
+      "title": "1999 UEFA Cup final",
+      "revisionId": 1373890515,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1999_UEFA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-fa-2009": {
+      "title": "2009 FA Cup final",
+      "revisionId": 1379208093,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-efl-2009": {
+      "title": "2009 Football League Cup final",
+      "revisionId": 1382274768,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2009": {
+      "title": "2009 UEFA Champions League final",
+      "revisionId": 1390238080,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2009": {
+      "title": "2009 UEFA Cup final",
+      "revisionId": 1390306622,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-fa-2016": {
+      "title": "2016 FA Cup final",
+      "revisionId": 1387141450,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-efl-2016": {
+      "title": "2016 Football League Cup final",
+      "revisionId": 1382274189,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_Football_League_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2016": {
+      "title": "2016 UEFA Champions League final",
+      "revisionId": 1390239348,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2016": {
+      "title": "2016 UEFA Europa League final",
+      "revisionId": 1386418526,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2016_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-fa-2019": {
+      "title": "2019 FA Cup final",
+      "revisionId": 1383425458,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_FA_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-efl-2019": {
+      "title": "2019 EFL Cup final",
+      "revisionId": 1382274102,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_EFL_Cup_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2019": {
+      "title": "2019 UEFA Champions League final",
+      "revisionId": 1392276101,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2019": {
+      "title": "2019 UEFA Europa League final",
+      "revisionId": 1359977417,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-copa-2015": {
+      "title": "2015 Copa del Rey final",
+      "revisionId": 1390048013,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_Copa_del_Rey_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2015": {
+      "title": "2015 UEFA Champions League final",
+      "revisionId": 1386694115,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2015": {
+      "title": "2015 UEFA Europa League final",
+      "revisionId": 1390308534,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2015_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-coppa-2019": {
+      "title": "2019 Coppa Italia final",
+      "revisionId": 1367972324,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_Coppa_Italia_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-ucl-2019-it": {
+      "title": "2019 UEFA Champions League final",
+      "revisionId": 1392276101,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2019-serie": {
+      "title": "2019 UEFA Europa League final",
+      "revisionId": 1359977417,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ucl-1998-99-group": {
+      "title": "1998–99 UEFA Champions League group stage",
+      "revisionId": 1372870686,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_group_stage",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ucl-1998-99-knockout": {
+      "title": "1998–99 UEFA Champions League knockout stage",
+      "revisionId": 1333522146,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_UEFA_Champions_League_knockout_stage",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ucl-2008-09-group": {
+      "title": "2008–09 UEFA Champions League group stage",
+      "revisionId": 1372860311,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_group_stage",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "ucl-2008-09-knockout": {
+      "title": "2008–09 UEFA Champions League knockout phase",
+      "revisionId": 1389434334,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League_knockout_phase",
+      "licence": "CC-BY-SA-4.0",
+      "droppedFromM1": true,
+      "droppedReason": "Not in active pipeline lock set"
+    },
+    "cup-uel-2019-it": {
+      "title": "2019 UEFA Europa League final",
+      "revisionId": 1359977417,
+      "wikiLanguage": "en",
+      "pageUrl": "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final",
       "licence": "CC-BY-SA-4.0",
       "droppedFromM1": true,
       "droppedReason": "Not in active pipeline lock set"

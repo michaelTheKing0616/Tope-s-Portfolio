@@ -1,23 +1,159 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "it-serie-a",
   "edition": "2018–19",
-  "format": "double_round_robin",
-  "teams": 20,
-  "matchdays": 38,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "tieBreakers": [
-    "points",
-    "goal_difference",
-    "goals_for"
-  ],
-  "substitutions": 3,
-  "extraTimeInLeague": false,
-  "awayGoalsRule": false,
-  "var": false,
-  "sourceNote": "Wikipedia league season pin (it-serie-a-2018-19)."
+  "citedFields": {
+    "teams": {
+      "value": 2,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "2 Teams"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "it-serie-a-2018-19",
+          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+          "revisionId": 1391285796,
+          "excerpt": "win points=3"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "it-serie-a-2018-19",
+          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+          "revisionId": 1391285796,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "it-serie-a-2018-19",
+          "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+          "revisionId": 1391285796,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "no away goals rule"
+      }
+    },
+    "var": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "VAR mentioned"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "double_round_robin",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "league double round-robin"
+      }
+    },
+    "matchdays": {
+      "value": 2,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "it-serie-a-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A",
+        "revisionId": 1391285796,
+        "excerpt": "matchdays"
+      }
+    }
+  }
 }

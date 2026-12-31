@@ -1,16 +1,159 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "uefa-euro",
   "edition": "2008",
-  "format": "group_stage_plus_knockout",
-  "teams": 16,
-  "points": {
-    "win": 3,
-    "draw": 1,
-    "loss": 0
-  },
-  "extraTimeInKnockout": true,
-  "penalties": true,
-  "substitutions": 3,
-  "var": false
+  "citedFields": {
+    "teams": {
+      "value": 20,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "teams=20"
+      }
+    },
+    "groupSize": {
+      "value": 4,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "groupSize=4"
+      }
+    },
+    "groups": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "groups"
+      }
+    },
+    "points": {
+      "win": {
+        "value": 3,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "euro-2008",
+          "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+          "revisionId": 1367792502,
+          "excerpt": "win points=3"
+        }
+      },
+      "draw": {
+        "value": 1,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "euro-2008",
+          "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+          "revisionId": 1367792502,
+          "excerpt": "draw points=1"
+        }
+      },
+      "loss": {
+        "value": 0,
+        "citation": {
+          "sourceType": "wikipedia",
+          "pinId": "euro-2008",
+          "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+          "revisionId": 1367792502,
+          "excerpt": "loss points=0"
+        }
+      }
+    },
+    "substitutions": {
+      "value": 3,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "substitutions=3"
+      }
+    },
+    "awayGoalsRule": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "no away goals rule"
+      }
+    },
+    "var": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "no VAR"
+      }
+    },
+    "goldenGoal": {
+      "value": false,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "golden goal mention"
+      }
+    },
+    "bestThirdPlacedQualifiers": {
+      "value": 0,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "best third placed"
+      }
+    },
+    "extraTimeInKnockout": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "knockout extra time assumed for cups"
+      }
+    },
+    "penalties": {
+      "value": true,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "penalty shoot-out for cups"
+      }
+    },
+    "format": {
+      "value": "double_round_robin",
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "league double round-robin"
+      }
+    },
+    "matchdays": {
+      "value": 38,
+      "citation": {
+        "sourceType": "wikipedia",
+        "pinId": "euro-2008",
+        "pageUrl": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads",
+        "revisionId": 1367792502,
+        "excerpt": "matchdays"
+      }
+    }
+  }
 }

@@ -223,5 +223,50 @@
     "rulesFile": "concacaf-gold-cup-2019.json",
     "rulesVersion": "2019",
     "teamCount": 16
+  },
+  {
+    "id": "uefa-europa-league-2014-15",
+    "competitionKey": "uefa-europa-league",
+    "displayName": "UEFA Europa League 2014–15",
+    "seasonLabel": "2014–15",
+    "rulesFile": "uefa-europa-league-2014-15.json",
+    "rulesVersion": "2014–15",
+    "teamCount": 48
+  },
+  {
+    "id": "uefa-europa-league-2015-16",
+    "competitionKey": "uefa-europa-league",
+    "displayName": "UEFA Europa League 2015–16",
+    "seasonLabel": "2015–16",
+    "rulesFile": "uefa-europa-league-2015-16.json",
+    "rulesVersion": "2015–16",
+    "teamCount": 48
+  },
+  {
+    "id": "uefa-cup-1998-99",
+    "competitionKey": "uefa-cup",
+    "displayName": "UEFA Cup 1998–99",
+    "seasonLabel": "1998–99",
+    "rulesFile": "uefa-cup-1998-99.json",
+    "rulesVersion": "1998–99",
+    "teamCount": 48
+  },
+  {
+    "id": "uefa-cup-2008-09",
+    "competitionKey": "uefa-cup",
+    "displayName": "UEFA Cup 2008–09",
+    "seasonLabel": "2008–09",
+    "rulesFile": "uefa-cup-2008-09.json",
+    "rulesVersion": "2008–09",
+    "teamCount": 48
+  },
+  {
+    "id": "uefa-europa-league-2018-19",
+    "competitionKey": "uefa-europa-league",
+    "displayName": "UEFA Europa League 2018–19",
+    "seasonLabel": "2018–19",
+    "rulesFile": "uefa-europa-league-2018-19.json",
+    "rulesVersion": "2018–19",
+    "teamCount": 48
   }
 ]

@@ -5,6 +5,7 @@ import type { WikidataIdentity } from "./wikidata.js";
 
 export type WikidataClubSpell = {
   teamLabel: string;
+  teamQid?: string;
   start?: string;
   end?: string;
 };
@@ -16,6 +17,11 @@ export type WikidataFixtureBundle = {
   humanQids: string[];
   nonHumanQids: string[];
   careerInternationalByQid?: Record<string, { caps?: number; goals?: number }>;
+  careerInternationalWikipediaByQid?: Record<
+    string,
+    { caps?: number; goals?: number; pageUrl: string; revisionId?: number; lang: string }
+  >;
+  clubSeasonQidByClubSeasonId?: Record<string, string>;
   clubSpellsByQid?: Record<string, WikidataClubSpell[]>;
 };
 

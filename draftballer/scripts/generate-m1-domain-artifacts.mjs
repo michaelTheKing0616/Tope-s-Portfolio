@@ -203,10 +203,22 @@ for (const [id, meta] of Object.entries(leagueMeta)) {
     leagueSeasonId: id,
   });
   newEraMap.push({ competitionEditionId: id, eraProfileId: eraId });
+  const seasonParts = meta.season.match(/(\d{4})[–-](\d{2,4})/);
+  const startY = seasonParts ? parseInt(seasonParts[1], 10) : 2000;
+  let endYear = seasonParts
+    ? seasonParts[2].length === 4
+      ? parseInt(seasonParts[2], 10)
+      : startY + parseInt(seasonParts[2], 10)
+    : 2000;
+  if (seasonParts && seasonParts[2].length === 2) {
+    const yy = parseInt(seasonParts[2], 10);
+    const century = Math.floor(startY / 100) * 100;
+    endYear = century + yy;
+    if (endYear < startY) endYear += 100;
+  }
   const uefaId = m1c2.uefaClubEditionByLeagueSeason[id];
   if (uefaId) {
     const uefaRulesFile = `${uefaId}.json`;
-    const endYear = parseInt(meta.season.split("–")[1].replace(/^(\d{2})$/, "20$1"), 10);
     fs.writeFileSync(
       path.join(rulesDir, uefaRulesFile),
       `${JSON.stringify(
@@ -233,6 +245,42 @@ for (const [id, meta] of Object.entries(leagueMeta)) {
       scoringEnvironment: { goalsPerGame: uclGpg },
     });
     newEraMap.push({ competitionEditionId: uefaId, eraProfileId: uefaEra });
+  }
+  const uelId = m1c2.uefaEuropaEditionByLeagueSeason?.[id];
+  if (uelId) {
+    const uelRulesFile = `${uelId}.json`;
+    const endYearUel = endYear;
+    fs.writeFileSync(
+      path.join(rulesDir, uelRulesFile),
+      `${JSON.stringify(
+        { ...uefaRulesTemplate(meta.season, { awayGoals: endYearUel < 2021, varEnabled: endYearUel >= 2018 }), id: uelId.startsWith("uefa-cup") ? "uefa-cup" : "uefa-europa-league" },
+        null,
+        2,
+      )}\n`,
+    );
+    newEditions.push({
+      id: uelId,
+      competitionKey: uelId.startsWith("uefa-cup") ? "uefa-cup" : "uefa-europa-league",
+      displayName: `${uelId.startsWith("uefa-cup") ? "UEFA Cup" : "UEFA Europa League"} ${meta.season}`,
+      seasonLabel: meta.season,
+      rulesFile: uelRulesFile,
+      rulesVersion: meta.season,
+      teamCount: 48,
+    });
+    const uelEra = `uel-env-${uelId}`;
+    const uelGpg =
+      uclFixtures.filter((f) => f.competitionEditionId === uelId).reduce(
+        (acc, m) => acc + (m.homeGoals ?? 0) + (m.awayGoals ?? 0),
+        0,
+      ) /
+      Math.max(1, uclFixtures.filter((f) => f.competitionEditionId === uelId).length);
+    newEraProfiles.push({
+      id: uelEra,
+      label: `UEL ${meta.season} environment`,
+      editorial: false,
+      scoringEnvironment: { goalsPerGame: Math.round(uelGpg * 1000) / 1000 || 2.7 },
+    });
+    newEraMap.push({ competitionEditionId: uelId, eraProfileId: uelEra });
   }
 }
 

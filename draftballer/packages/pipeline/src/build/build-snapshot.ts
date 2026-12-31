@@ -102,6 +102,7 @@ import { fetchCareerInternationalForQids } from "../sources/wikidata-career-inte
 import { fetchClubSpellsForQids } from "../sources/wikidata-club-spells.js";
 import {
   buildCareerInternationalRecognition,
+  wikiCareerMapFromFixture,
   inferMovesFromWikidataP54,
   mergePlayerMoves,
 } from "./m1-wikidata-extensions.js";
@@ -1259,6 +1260,7 @@ export async function runPipeline(options?: {
         m1Leagues,
         qidByPlayerId,
         careerByQid,
+        wikiCareerMapFromFixture(),
       ),
     );
     recognitionRecords.sort((a, b) => a.recordId.localeCompare(b.recordId));

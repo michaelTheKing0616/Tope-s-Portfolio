@@ -94,5 +94,25 @@
   {
     "competitionEditionId": "gold-cup-2019",
     "eraProfileId": "intl-env-gold-cup-2019"
+  },
+  {
+    "competitionEditionId": "uefa-europa-league-2014-15",
+    "eraProfileId": "uel-env-uefa-europa-league-2014-15"
+  },
+  {
+    "competitionEditionId": "uefa-europa-league-2015-16",
+    "eraProfileId": "uel-env-uefa-europa-league-2015-16"
+  },
+  {
+    "competitionEditionId": "uefa-cup-1998-99",
+    "eraProfileId": "uel-env-uefa-cup-1998-99"
+  },
+  {
+    "competitionEditionId": "uefa-cup-2008-09",
+    "eraProfileId": "uel-env-uefa-cup-2008-09"
+  },
+  {
+    "competitionEditionId": "uefa-europa-league-2018-19",
+    "eraProfileId": "uel-env-uefa-europa-league-2018-19"
   }
 ]
