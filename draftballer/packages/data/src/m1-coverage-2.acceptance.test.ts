@@ -149,11 +149,58 @@ describe("M1 coverage part 2 — snapshot extensions", () => {
     }
   });
 
-  it("rating review set exists with ~300 entries", () => {
+  it("item 3 — career international caps on club-season rows (Wikidata)", () => {
+    const m1LeagueIds = new Set(Object.keys(m1c2.leagueSeasonCompetitionEditions));
+    const eligible = bundle.clubSeasonMembersCcBySa.filter((m) => {
+      const cat = bundle.clubSeasonCatalogue.find((c) => c.clubSeasonId === m.clubSeasonId);
+      return cat?.leagueSeasonId && m1LeagueIds.has(cat.leagueSeasonId) && m.appearances !== undefined;
+    });
+    const rec = bundle.recognitionRecords ?? [];
+    const careerCaps = rec.filter((r) => r.recordId.startsWith("career-intl-caps:"));
+    expect(careerCaps.length).toBeGreaterThanOrEqual(400);
+    expect(careerCaps.length / eligible.length).toBeGreaterThanOrEqual(0.3);
+  });
+
+  it("item 7 — player moves: Wikidata P54 merged, deduped", () => {
+    const moves = bundle.playerMoves ?? [];
+    const ids = moves.map((m) => m.moveId);
+    expect(new Set(ids).size).toBe(ids.length);
+    const p54 = moves.filter((m) => m.inferredFrom === "wikidata-p54");
+    expect(p54.length).toBeGreaterThanOrEqual(15);
+    expect(moves.length).toBeGreaterThanOrEqual(490);
+  });
+
+  it("item 8 — UCL era goals/game measured from fixture file (not editorial 2.85)", () => {
+    const editionId = "uefa-champions-league-2014-15";
+    const era = getEraProfileForCompetitionEdition(editionId);
+    expect(era?.editorial).toBe(false);
+    expect(era?.scoringEnvironment?.goalsPerGame).toBeGreaterThan(2.9);
+    expect(era?.scoringEnvironment?.goalsPerGame).toBeLessThan(3);
+  });
+
+  it("item 9 — rating review set ~300 with league and intl minima", () => {
     const p = path.join(root, "data/curated/m1-rating-review-set.json");
     expect(fs.existsSync(p)).toBe(true);
-    const raw = JSON.parse(fs.readFileSync(p, "utf8")) as { players: unknown[] };
-    expect(raw.players.length).toBeGreaterThanOrEqual(200);
-    expect(raw.players.length).toBeLessThanOrEqual(320);
+    const raw = JSON.parse(fs.readFileSync(p, "utf8")) as {
+      players: Array<{ leagueId: string; positionBucket: string; playerId: string }>;
+    };
+    expect(raw.players.length).toBeGreaterThanOrEqual(295);
+    expect(raw.players.length).toBeLessThanOrEqual(305);
+    const byLeague = new Map<string, number>();
+    const byPos = new Map<string, number>();
+    let withIntl = 0;
+    const intlPlayers = new Set(bundle.playerInternationalContext.map((i) => i.playerId));
+    for (const row of raw.players) {
+      byLeague.set(row.leagueId, (byLeague.get(row.leagueId) ?? 0) + 1);
+      byPos.set(row.positionBucket, (byPos.get(row.positionBucket) ?? 0) + 1);
+      if (intlPlayers.has(row.playerId)) withIntl++;
+    }
+    expect(byLeague.get("eng-premier-league") ?? 0).toBeGreaterThanOrEqual(35);
+    expect(byLeague.get("it-serie-a") ?? 0).toBeGreaterThanOrEqual(30);
+    expect(byLeague.get("esp-la-liga") ?? 0).toBeGreaterThanOrEqual(25);
+    for (const bucket of ["GK", "DEF", "MID", "FWD"]) {
+      expect(byPos.get(bucket) ?? 0).toBeGreaterThanOrEqual(40);
+    }
+    expect(withIntl).toBeGreaterThanOrEqual(45);
   });
 });

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "snapshotId": "v1-m1-coverage-1-2026-12-29",
-  "builtAt": "2026-12-31T09:23:50.377Z",
-  "pipelineGitSha": "68c87d969cc4ff617fa771b6347fb1f1fe2b6141",
+  "builtAt": "2026-12-31T09:52:48.048Z",
+  "pipelineGitSha": "e1b512437a792fdc6039b900777c8726fd6a363d",
   "curatedPoolId": "well-known-v1",
   "sources": [
     {
@@ -62,8 +62,8 @@
     "clubNationalityNullBeforeWikidata": 1352,
     "clubNationalityNullAfterWikidata": 950,
     "clubMembersMissingWikidataQid": 2841,
-    "recognitionRecords": 8472,
-    "playerMoves": 477,
+    "recognitionRecords": 11004,
+    "playerMoves": 495,
     "europeanClubFixtures": 860,
     "internationalTournamentResults": 2
   },

@@ -98,6 +98,13 @@ import {
   m1LeagueSeasonIdSet,
   m1TournamentIdSet,
 } from "./m1-coverage-2-assemble.js";
+import { fetchCareerInternationalForQids } from "../sources/wikidata-career-international.js";
+import { fetchClubSpellsForQids } from "../sources/wikidata-club-spells.js";
+import {
+  buildCareerInternationalRecognition,
+  inferMovesFromWikidataP54,
+  mergePlayerMoves,
+} from "./m1-wikidata-extensions.js";
 
 function fixtureTitleToQidMap(titles: string[]): Map<string, string> {
   const fixture = loadWikidataFixture();
@@ -1223,13 +1230,47 @@ export async function runPipeline(options?: {
   let europeanClubFixtures = undefined as ReturnType<typeof loadEuropeanClubFixturesFixture> | undefined;
   if (m1Config && m1Coverage2) {
     const m1Leagues = m1LeagueSeasonIdSet(root);
+    const m1LeagueMemberIds = new Set(
+      clubMembers
+        .filter((m) => {
+          const cat = catalogue.find((c) => c.clubSeasonId === m.clubSeasonId);
+          return cat?.leagueSeasonId && m1Leagues.has(cat.leagueSeasonId);
+        })
+        .map((m) => m.playerId),
+    );
+    const m1PlayerQids = [
+      ...new Set(
+        playersCc0
+          .filter((p) => p.wikidataQid && m1LeagueMemberIds.has(p.playerId))
+          .map((p) => p.wikidataQid!),
+      ),
+    ];
+    const careerByQid = await fetchCareerInternationalForQids(m1PlayerQids);
+    const spellsByQid = await fetchClubSpellsForQids(m1PlayerQids);
     recognitionRecords = attachInternationalRecognition(
       buildRecognitionRecords(clubMembers, catalogue, m1Leagues),
       internationalSquads,
       m1TournamentIdSet(root),
     );
+    recognitionRecords.push(
+      ...buildCareerInternationalRecognition(
+        clubMembers,
+        catalogue,
+        m1Leagues,
+        qidByPlayerId,
+        careerByQid,
+      ),
+    );
     recognitionRecords.sort((a, b) => a.recordId.localeCompare(b.recordId));
-    playerMoves = inferPlayerMoves(clubMembers, catalogue, m1Leagues);
+    const squadMoves = inferPlayerMoves(clubMembers, catalogue, m1Leagues);
+    const p54Moves = inferMovesFromWikidataP54(
+      clubMembers,
+      catalogue,
+      m1Leagues,
+      qidByPlayerId,
+      spellsByQid,
+    );
+    playerMoves = mergePlayerMoves(squadMoves, p54Moves);
     playerMoves.sort((a, b) => a.moveId.localeCompare(b.moveId));
     europeanClubFixtures = loadEuropeanClubFixturesFixture(root);
     europeanClubFixtures.sort((a, b) => a.fixtureId.localeCompare(b.fixtureId));

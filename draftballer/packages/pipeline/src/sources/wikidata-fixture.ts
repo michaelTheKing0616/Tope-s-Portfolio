@@ -3,12 +3,20 @@ import path from "node:path";
 import { draftballerRoot } from "../config/paths.js";
 import type { WikidataIdentity } from "./wikidata.js";
 
+export type WikidataClubSpell = {
+  teamLabel: string;
+  start?: string;
+  end?: string;
+};
+
 export type WikidataFixtureBundle = {
   schemaVersion: 1;
   titleToQid: Record<string, string>;
   identitiesByQid: Record<string, WikidataIdentity>;
   humanQids: string[];
   nonHumanQids: string[];
+  careerInternationalByQid?: Record<string, { caps?: number; goals?: number }>;
+  clubSpellsByQid?: Record<string, WikidataClubSpell[]>;
 };
 
 let cached: WikidataFixtureBundle | undefined;

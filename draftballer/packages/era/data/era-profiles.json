@@ -41,9 +41,9 @@
   {
     "id": "uefa-env-uefa-champions-league-2014-15",
     "label": "UCL 2014–15 environment",
-    "editorial": true,
+    "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.85
+      "goalsPerGame": 2.92
     }
   },
   {
@@ -58,9 +58,9 @@
   {
     "id": "uefa-env-uefa-champions-league-2015-16",
     "label": "UCL 2015–16 environment",
-    "editorial": true,
+    "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.85
+      "goalsPerGame": 2.944
     }
   },
   {
@@ -75,9 +75,9 @@
   {
     "id": "uefa-env-uefa-champions-league-1998-99",
     "label": "UCL 1998–99 environment",
-    "editorial": true,
+    "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.85
+      "goalsPerGame": 2.846
     }
   },
   {
@@ -92,9 +92,9 @@
   {
     "id": "uefa-env-uefa-champions-league-2008-09",
     "label": "UCL 2008–09 environment",
-    "editorial": true,
+    "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.85
+      "goalsPerGame": 2.824
     }
   },
   {
@@ -109,9 +109,9 @@
   {
     "id": "uefa-env-uefa-champions-league-2018-19",
     "label": "UCL 2018–19 environment",
-    "editorial": true,
+    "editorial": false,
     "scoringEnvironment": {
-      "goalsPerGame": 2.85
+      "goalsPerGame": 2.928
     }
   },
   {

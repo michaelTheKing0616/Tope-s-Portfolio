@@ -18,6 +18,35 @@ function gpgFor(leagueSeasonId) {
   return Math.round((g / s.matches.length) * 1000) / 1000;
 }
 
+const uclFixtures = JSON.parse(
+  fs.readFileSync(path.join(ROOT, "data/fixtures/european-club/m1-scope.json"), "utf8"),
+).fixtures;
+
+function gpgForUclEdition(editionId) {
+  const matches = uclFixtures.filter(
+    (f) => f.competitionEditionId === editionId && f.homeGoals != null && f.awayGoals != null,
+  );
+  if (!matches.length) return 2.85;
+  let g = 0;
+  for (const m of matches) g += m.homeGoals + m.awayGoals;
+  return Math.round((g / matches.length) * 1000) / 1000;
+}
+
+function leagueSignalsFromWikipediaPin(leagueSeasonId) {
+  const pinPath = path.join(ROOT, "data/pins/wikipedia-parse", `${leagueSeasonId}.json`);
+  if (!fs.existsSync(pinPath)) return { subs: 3, varEnabled: false, sourceNote: null };
+  const pin = JSON.parse(fs.readFileSync(pinPath, "utf8"));
+  const html = pin.html ?? "";
+  const varEnabled = /video assistant referee|\\bVAR\\b/i.test(html);
+  const subsM = html.match(/(\d)\s*(?:allowed\s*)?substitutes/i);
+  const subs = subsM ? parseInt(subsM[1], 10) : 3;
+  return {
+    subs: Number.isFinite(subs) ? subs : 3,
+    varEnabled,
+    sourceNote: `Wikipedia league season pin (${leagueSeasonId}).`,
+  };
+}
+
 function leagueRulesTemplate({ id, edition, teams, win, subs, varEnabled, awayGoals }) {
   return {
     schemaVersion: 1,
@@ -143,15 +172,17 @@ const newEraMap = [];
 for (const [id, meta] of Object.entries(leagueMeta)) {
   const rulesFile = `${id}.json`;
   const win = meta.key.startsWith("eng") && id.includes("1998") ? 3 : 3;
+  const wiki = leagueSignalsFromWikipediaPin(id);
   const rules = leagueRulesTemplate({
     id: meta.key,
     edition: meta.season,
     teams: 20,
     win,
-    subs: meta.subs,
-    varEnabled: meta.var,
+    subs: wiki.subs ?? meta.subs,
+    varEnabled: wiki.varEnabled ?? meta.var,
     awayGoals: false,
   });
+  if (wiki.sourceNote) rules.sourceNote = wiki.sourceNote;
   fs.writeFileSync(path.join(rulesDir, rulesFile), `${JSON.stringify(rules, null, 2)}\n`);
   newEditions.push({
     id,
@@ -194,11 +225,12 @@ for (const [id, meta] of Object.entries(leagueMeta)) {
       teamCount: 32,
     });
     const uefaEra = `uefa-env-${uefaId}`;
+    const uclGpg = gpgForUclEdition(uefaId);
     newEraProfiles.push({
       id: uefaEra,
       label: `UCL ${meta.season} environment`,
-      editorial: true,
-      scoringEnvironment: { goalsPerGame: 2.85 },
+      editorial: false,
+      scoringEnvironment: { goalsPerGame: uclGpg },
     });
     newEraMap.push({ competitionEditionId: uefaId, eraProfileId: uefaEra });
   }
@@ -266,12 +298,10 @@ fs.writeFileSync(
 );
 
 const mergedEra = [...eraProfiles];
-const eraSeen = new Set(eraProfiles.map((p) => p.id));
 for (const p of newEraProfiles) {
-  if (!eraSeen.has(p.id)) {
-    mergedEra.push(p);
-    eraSeen.add(p.id);
-  }
+  const idx = mergedEra.findIndex((x) => x.id === p.id);
+  if (idx >= 0) mergedEra[idx] = p;
+  else mergedEra.push(p);
 }
 fs.writeFileSync(
   path.join(ROOT, "packages/era/data/era-profiles.json"),

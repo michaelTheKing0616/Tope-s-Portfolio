@@ -7153,5 +7153,275 @@
       "sourceId": "m1-coverage-2:squad-membership-inference",
       "licence": "CC0"
     }
+  },
+  {
+    "moveId": "move:p54:p-cedric-soares:southampton-2018-19->inter-2018-19",
+    "playerId": "p-cedric-soares",
+    "fromClubSeasonId": "southampton-2018-19",
+    "toClubSeasonId": "inter-2018-19",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "it-serie-a",
+    "seasonLabel": "2018–19",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q481330:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-danny-higginbotham:sunderland-afc-2008-09->stoke-city-2008-09",
+    "playerId": "p-danny-higginbotham",
+    "fromClubSeasonId": "sunderland-afc-2008-09",
+    "toClubSeasonId": "stoke-city-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q437322:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-dimitar-berbatov:tottenham-hotspur-2008-09->manchester-united-2008-09",
+    "playerId": "p-dimitar-berbatov",
+    "fromClubSeasonId": "tottenham-hotspur-2008-09",
+    "toClubSeasonId": "manchester-united-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q170235:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-emil-hallfre-sson:udinese-2018-19->frosinone-calcio-2018-19",
+    "playerId": "p-emil-hallfre-sson",
+    "fromClubSeasonId": "udinese-2018-19",
+    "toClubSeasonId": "frosinone-calcio-2018-19",
+    "fromLeagueId": "it-serie-a",
+    "toLeagueId": "it-serie-a",
+    "seasonLabel": "2018–19",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q2715111:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-emile-heskey:wigan-athletic-2008-09->aston-villa-2008-09",
+    "playerId": "p-emile-heskey",
+    "fromClubSeasonId": "wigan-athletic-2008-09",
+    "toClubSeasonId": "aston-villa-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q191162:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-federico-fazio:tottenham-hotspur-2015-16->sevilla-2014-15",
+    "playerId": "p-federico-fazio",
+    "fromClubSeasonId": "tottenham-hotspur-2015-16",
+    "toClubSeasonId": "sevilla-2014-15",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "esp-la-liga",
+    "seasonLabel": "2014–15",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q342350:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-gonzalo-higuain:milan-2018-19->chelsea-2018-19",
+    "playerId": "p-gonzalo-higuain",
+    "fromClubSeasonId": "milan-2018-19",
+    "toClubSeasonId": "chelsea-2018-19",
+    "fromLeagueId": "it-serie-a",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2018–19",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q483846:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-james-milner:newcastle-united-2008-09->aston-villa-2008-09",
+    "playerId": "p-james-milner",
+    "fromClubSeasonId": "newcastle-united-2008-09",
+    "toClubSeasonId": "aston-villa-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q191136:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-javier-aquino:villarreal-2014-15->rayo-vallecano-2014-15",
+    "playerId": "p-javier-aquino",
+    "fromClubSeasonId": "villarreal-2014-15",
+    "toClubSeasonId": "rayo-vallecano-2014-15",
+    "fromLeagueId": "esp-la-liga",
+    "toLeagueId": "esp-la-liga",
+    "seasonLabel": "2014–15",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q2408770:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-jermain-defoe:tottenham-hotspur-2008-09->portsmouth-fc-2008-09",
+    "playerId": "p-jermain-defoe",
+    "fromClubSeasonId": "tottenham-hotspur-2008-09",
+    "toClubSeasonId": "portsmouth-fc-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q188746:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-lass-bangoura:rayo-vallecano-2014-15->granada-cf-2014-15",
+    "playerId": "p-lass-bangoura",
+    "fromClubSeasonId": "rayo-vallecano-2014-15",
+    "toClubSeasonId": "granada-cf-2014-15",
+    "fromLeagueId": "esp-la-liga",
+    "toLeagueId": "esp-la-liga",
+    "seasonLabel": "2014–15",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q2408067:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-louis-saha:manchester-united-2008-09->everton-2008-09",
+    "playerId": "p-louis-saha",
+    "fromClubSeasonId": "manchester-united-2008-09",
+    "toClubSeasonId": "everton-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q484968:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-mikael-silvestre:manchester-united-2008-09->arsenal-fc-2008-09",
+    "playerId": "p-mikael-silvestre",
+    "fromClubSeasonId": "manchester-united-2008-09",
+    "toClubSeasonId": "arsenal-fc-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q177343:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-nathaniel-clyne:liverpool-2018-19->afc-bournemouth-2018-19",
+    "playerId": "p-nathaniel-clyne",
+    "fromClubSeasonId": "liverpool-2018-19",
+    "toClubSeasonId": "afc-bournemouth-2018-19",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2018–19",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q714067:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-robbie-keane:tottenham-hotspur-2008-09->liverpool-2008-09",
+    "playerId": "p-robbie-keane",
+    "fromClubSeasonId": "tottenham-hotspur-2008-09",
+    "toClubSeasonId": "liverpool-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q184612:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-shay-given:newcastle-united-2008-09->manchester-city-2008-09",
+    "playerId": "p-shay-given",
+    "fromClubSeasonId": "newcastle-united-2008-09",
+    "toClubSeasonId": "manchester-city-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q215812:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-valter-birsa:chievo-verona-2018-19->cagliari-2018-19",
+    "playerId": "p-valter-birsa",
+    "fromClubSeasonId": "chievo-verona-2018-19",
+    "toClubSeasonId": "cagliari-2018-19",
+    "fromLeagueId": "it-serie-a",
+    "toLeagueId": "it-serie-a",
+    "seasonLabel": "2018–19",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q213112:club-P54",
+      "licence": "CC0"
+    }
+  },
+  {
+    "moveId": "move:p54:p-wilson-palacios:wigan-athletic-2008-09->tottenham-hotspur-2008-09",
+    "playerId": "p-wilson-palacios",
+    "fromClubSeasonId": "wigan-athletic-2008-09",
+    "toClubSeasonId": "tottenham-hotspur-2008-09",
+    "fromLeagueId": "eng-premier-league",
+    "toLeagueId": "eng-premier-league",
+    "seasonLabel": "2008–09",
+    "inferredFrom": "wikidata-p54",
+    "source": {
+      "sourceType": "wikidata",
+      "sourceId": "wikidata:Q299503:club-P54",
+      "licence": "CC0"
+    }
   }
 ]

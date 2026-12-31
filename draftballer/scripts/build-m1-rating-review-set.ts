@@ -80,22 +80,65 @@ for (const m of bundle.clubSeasonMembersCcBySa) {
 
 candidates.sort((a, b) => b.score - a.score);
 
+const MIN_BY_LEAGUE: Record<string, number> = {
+  "eng-premier-league": 35,
+  "it-serie-a": 30,
+  "esp-la-liga": 25,
+};
+const MIN_BY_POSITION = 40;
+const MIN_WITH_INTL = 45;
+
 function pickBalanced(max: number): typeof candidates {
   const picked: Candidate[] = [];
   const counts = new Map<string, number>();
   const key = (c: Candidate) => `${c.positionBucket}|${c.leagueId}|${c.eraBucket}`;
   const cap = Math.ceil(max / 12);
-  for (const c of candidates) {
-    if (picked.length >= max) break;
+  const hasPicked = (c: Candidate) =>
+    picked.some((p) => p.playerId === c.playerId && p.seasonLabel === c.seasonLabel);
+
+  const tryPick = (c: Candidate) => {
+    if (picked.length >= max) return false;
+    if (hasPicked(c)) return false;
     const k = key(c);
-    if ((counts.get(k) ?? 0) >= cap) continue;
-    if (picked.some((p) => p.playerId === c.playerId && p.seasonLabel === c.seasonLabel)) continue;
+    if ((counts.get(k) ?? 0) >= cap) return false;
     picked.push(c);
     counts.set(k, (counts.get(k) ?? 0) + 1);
+    return true;
+  };
+
+  const leagueCount = (leagueId: string) =>
+    picked.filter((p) => p.leagueId === leagueId).length;
+  const posCount = (bucket: string) =>
+    picked.filter((p) => p.positionBucket === bucket).length;
+  const intlCount = () =>
+    picked.filter((p) => intlByPlayer.has(p.playerId)).length;
+
+  for (const c of candidates) {
+    if (picked.length >= max) break;
+    for (const [leagueId, min] of Object.entries(MIN_BY_LEAGUE)) {
+      if (c.leagueId === leagueId && leagueCount(leagueId) < min) {
+        tryPick(c);
+        break;
+      }
+    }
+  }
+  for (const bucket of ["GK", "DEF", "MID", "FWD"]) {
+    for (const c of candidates) {
+      if (posCount(bucket) >= MIN_BY_POSITION) break;
+      if (c.positionBucket === bucket) tryPick(c);
+    }
+  }
+  for (const c of candidates) {
+    if (intlCount() >= MIN_WITH_INTL) break;
+    if (intlByPlayer.has(c.playerId)) tryPick(c);
   }
   for (const c of candidates) {
     if (picked.length >= max) break;
-    if (picked.some((p) => p.playerId === c.playerId && p.seasonLabel === c.seasonLabel)) continue;
+    tryPick(c);
+  }
+  for (const c of candidates) {
+    if (picked.length >= max) break;
+    if (hasPicked(c)) continue;
     picked.push(c);
   }
   return picked;

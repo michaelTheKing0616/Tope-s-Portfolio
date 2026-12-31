@@ -14,6 +14,16 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
+      "playerId": "p-martin-olsson",
+      "displayName": "Martin Olsson",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "DEF",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
       "playerId": "p-vince-grella",
       "displayName": "Vince Grella",
       "clubSeasonId": "blackburn-rovers-2008-09",
@@ -24,8 +34,148 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
     },
     {
+      "playerId": "p-german-pezzella",
+      "displayName": "Germán Pezzella",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-kevin-mirallas",
+      "displayName": "Kevin Mirallas",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-nikola-milenkovic",
+      "displayName": "Nikola Milenković",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-idrissa-gueye",
+      "displayName": "Idrissa Gueye",
+      "clubSeasonId": "aston-villa-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-jordan-ayew",
+      "displayName": "Jordan Ayew",
+      "clubSeasonId": "aston-villa-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-leandro-bacuna",
+      "displayName": "Leandro Bacuna",
+      "clubSeasonId": "aston-villa-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-duvan-zapata",
+      "displayName": "Duván Zapata",
+      "clubSeasonId": "atalanta-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-remo-freuler",
+      "displayName": "Remo Freuler",
+      "clubSeasonId": "atalanta-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-paul-robinson-footballer-born-1979",
+      "displayName": "Paul Robinson (footballer, born 1979)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "GK",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; high appearances"
+    },
+    {
+      "playerId": "p-blerim-dzemaili",
+      "displayName": "Blerim Džemaili",
+      "clubSeasonId": "bologna-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-erick-pulgar",
+      "displayName": "Erick Pulgar",
+      "clubSeasonId": "bologna-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-federico-santander",
+      "displayName": "Federico Santander",
+      "clubSeasonId": "bologna-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-rodrigo-palacio",
+      "displayName": "Rodrigo Palacio",
+      "clubSeasonId": "bologna-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
       "playerId": "p-branislav-ivanovic",
       "displayName": "Branislav Ivanović",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-cesar-azpilicueta",
+      "displayName": "César Azpilicueta",
       "clubSeasonId": "chelsea-2015-16",
       "leagueId": "eng-premier-league",
       "seasonLabel": "2015–16",
@@ -44,8 +194,38 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
+      "playerId": "p-diego-costa",
+      "displayName": "Diego Costa",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
       "playerId": "p-eden-hazard",
       "displayName": "Eden Hazard",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-gary-cahill",
+      "displayName": "Gary Cahill",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-john-obi-mikel",
+      "displayName": "John Obi Mikel",
       "clubSeasonId": "chelsea-2015-16",
       "leagueId": "eng-premier-league",
       "seasonLabel": "2015–16",
@@ -64,10 +244,180 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
+      "playerId": "p-nemanja-matic",
+      "displayName": "Nemanja Matić",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-oscar-footballer-born-1991",
+      "displayName": "Oscar (footballer, born 1991)",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-pedro-footballer-born-july-1987",
+      "displayName": "Pedro (footballer, born July 1987)",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-thibaut-courtois",
+      "displayName": "Thibaut Courtois",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-willian-footballer-born-1988",
+      "displayName": "Willian (footballer, born 1988)",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-antonio-rudiger",
+      "displayName": "Antonio Rüdiger",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-cesar-azpilicueta",
+      "displayName": "César Azpilicueta",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-david-luiz",
+      "displayName": "David Luiz",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
       "playerId": "p-eden-hazard",
       "displayName": "Eden Hazard",
       "clubSeasonId": "chelsea-2018-19",
       "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-kepa-arrizabalaga",
+      "displayName": "Kepa Arrizabalaga",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-mateo-kovacic",
+      "displayName": "Mateo Kovačić",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-n-golo-kante",
+      "displayName": "N'Golo Kanté",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-olivier-giroud",
+      "displayName": "Olivier Giroud",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-pedro-footballer-born-1987",
+      "displayName": "Pedro (footballer, born 1987)",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ross-barkley",
+      "displayName": "Ross Barkley",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ruben-loftus-cheek",
+      "displayName": "Ruben Loftus-Cheek",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-willian-footballer-born-1988",
+      "displayName": "Willian (footballer, born 1988)",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ismael-bennacer",
+      "displayName": "Ismaël Bennacer",
+      "clubSeasonId": "empoli-2018-19",
+      "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
@@ -94,12 +444,52 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
+      "playerId": "p-james-mccarthy-footballer",
+      "displayName": "James McCarthy (footballer)",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
       "playerId": "p-domenico-criscito",
       "displayName": "Domenico Criscito",
       "clubSeasonId": "genoa-2018-19",
       "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
       "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-allan-nyom",
+      "displayName": "Allan Nyom",
+      "clubSeasonId": "granada-cf-2014-15",
+      "leagueId": "esp-la-liga",
+      "seasonLabel": "2014–15",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-jean-sylvain-babin",
+      "displayName": "Jean-Sylvain Babin",
+      "clubSeasonId": "granada-cf-2014-15",
+      "leagueId": "esp-la-liga",
+      "seasonLabel": "2014–15",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ivan-perisic",
+      "displayName": "Ivan Perišić",
+      "clubSeasonId": "inter-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
       "eraBucket": "2010s-late",
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
@@ -114,6 +504,56 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
+      "playerId": "p-lautaro-martinez",
+      "displayName": "Lautaro Martínez",
+      "clubSeasonId": "inter-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-marcelo-brozovic",
+      "displayName": "Marcelo Brozović",
+      "clubSeasonId": "inter-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-matias-vecino",
+      "displayName": "Matías Vecino",
+      "clubSeasonId": "inter-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-milan-skriniar",
+      "displayName": "Milan Škriniar",
+      "clubSeasonId": "inter-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-radja-nainggolan",
+      "displayName": "Radja Nainggolan",
+      "clubSeasonId": "inter-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
       "playerId": "p-samir-handanovic",
       "displayName": "Samir Handanović",
       "clubSeasonId": "inter-2018-19",
@@ -124,9 +564,9 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-bruno-alves",
-      "displayName": "Bruno Alves",
-      "clubSeasonId": "parma-2018-19",
+      "playerId": "p-stefan-de-vrij",
+      "displayName": "Stefan de Vrij",
+      "clubSeasonId": "inter-2018-19",
       "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
       "positionBucket": "DEF",
@@ -134,9 +574,9 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-gervinho",
-      "displayName": "Gervinho",
-      "clubSeasonId": "parma-2018-19",
+      "playerId": "p-ciro-immobile",
+      "displayName": "Ciro Immobile",
+      "clubSeasonId": "lazio-2018-19",
       "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
       "positionBucket": "FWD",
@@ -144,9 +584,49 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-aleksandar-kolarov",
-      "displayName": "Aleksandar Kolarov",
-      "clubSeasonId": "roma-2018-19",
+      "playerId": "p-felipe-caicedo",
+      "displayName": "Felipe Caicedo",
+      "clubSeasonId": "lazio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-marco-parolo",
+      "displayName": "Marco Parolo",
+      "clubSeasonId": "lazio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-senad-lulic",
+      "displayName": "Senad Lulić",
+      "clubSeasonId": "lazio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-sergej-milinkovic-savic",
+      "displayName": "Sergej Milinković-Savić",
+      "clubSeasonId": "lazio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-stefan-radu",
+      "displayName": "Ștefan Radu",
+      "clubSeasonId": "lazio-2018-19",
       "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
       "positionBucket": "DEF",
@@ -154,9 +634,19 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-edin-dzeko",
-      "displayName": "Edin Džeko",
-      "clubSeasonId": "roma-2018-19",
+      "playerId": "p-allan-footballer-born-1991",
+      "displayName": "Allan (footballer, born 1991)",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-arkadiusz-milik",
+      "displayName": "Arkadiusz Milik",
+      "clubSeasonId": "napoli-2018-19",
       "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
       "positionBucket": "FWD",
@@ -164,9 +654,9 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-fabio-quagliarella",
-      "displayName": "Fabio Quagliarella",
-      "clubSeasonId": "sampdoria-2018-19",
+      "playerId": "p-dries-mertens",
+      "displayName": "Dries Mertens",
+      "clubSeasonId": "napoli-2018-19",
       "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
       "positionBucket": "FWD",
@@ -174,108 +664,8 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-jermain-defoe",
-      "displayName": "Jermain Defoe",
-      "clubSeasonId": "sunderland-afc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-christian-eriksen",
-      "displayName": "Christian Eriksen",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-hugo-lloris",
-      "displayName": "Hugo Lloris",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-christian-eriksen",
-      "displayName": "Christian Eriksen",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-fernando-llorente",
-      "displayName": "Fernando Llorente",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-hugo-lloris",
-      "displayName": "Hugo Lloris",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-adlene-guedioura",
-      "displayName": "Adlène Guedioura",
-      "clubSeasonId": "watford-fc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-winston-reid",
-      "displayName": "Winston Reid",
-      "clubSeasonId": "west-ham-united-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-valon-behrami",
-      "displayName": "Valon Behrami",
-      "clubSeasonId": "watford-fc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-javier-hernandez",
-      "displayName": "Javier Hernández",
-      "clubSeasonId": "west-ham-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-raul-albiol",
-      "displayName": "Raúl Albiol",
+      "playerId": "p-elseid-hysaj",
+      "displayName": "Elseid Hysaj",
       "clubSeasonId": "napoli-2018-19",
       "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
@@ -284,92 +674,12 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-tim-howard",
-      "displayName": "Tim Howard",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
-    },
-    {
-      "playerId": "p-daniele-de-rossi",
-      "displayName": "Daniele De Rossi",
-      "clubSeasonId": "roma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-miguel-veloso",
-      "displayName": "Miguel Veloso",
-      "clubSeasonId": "genoa-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-marek-hamsik",
-      "displayName": "Marek Hamšík",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-valon-behrami",
-      "displayName": "Valon Behrami",
-      "clubSeasonId": "udinese-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-gonzalo-higuain",
-      "displayName": "Gonzalo Higuaín",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-juraj-kucka",
-      "displayName": "Juraj Kucka",
-      "clubSeasonId": "parma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-javier-pastore",
-      "displayName": "Javier Pastore",
-      "clubSeasonId": "roma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-kevin-prince-boateng",
-      "displayName": "Kevin-Prince Boateng",
-      "clubSeasonId": "sassuolo-calcio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
+      "playerId": "p-jeison-murillo",
+      "displayName": "Jeison Murillo",
+      "clubSeasonId": "granada-cf-2014-15",
+      "leagueId": "esp-la-liga",
+      "seasonLabel": "2014–15",
+      "positionBucket": "DEF",
       "eraBucket": "2010s-late",
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
     },
@@ -384,1506 +694,6 @@
       "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
     },
     {
-      "playerId": "p-valter-birsa",
-      "displayName": "Valter Birsa",
-      "clubSeasonId": "cagliari-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-edgar-barreto",
-      "displayName": "Édgar Barreto",
-      "clubSeasonId": "sampdoria-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-martin-caceres",
-      "displayName": "Martín Cáceres",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-michel-vorm",
-      "displayName": "Michel Vorm",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-steven-pienaar",
-      "displayName": "Steven Pienaar",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-federico-marchetti",
-      "displayName": "Federico Marchetti",
-      "clubSeasonId": "genoa-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-michel-vorm",
-      "displayName": "Michel Vorm",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-brad-guzan",
-      "displayName": "Brad Guzan",
-      "clubSeasonId": "aston-villa-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-robert-green",
-      "displayName": "Robert Green",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-winston-reid",
-      "displayName": "Winston Reid",
-      "clubSeasonId": "west-ham-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-alex-song",
-      "displayName": "Alex Song",
-      "clubSeasonId": "west-ham-united-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
-    },
-    {
-      "playerId": "p-martin-olsson",
-      "displayName": "Martin Olsson",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "DEF",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-german-pezzella",
-      "displayName": "Germán Pezzella",
-      "clubSeasonId": "acf-fiorentina-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-kevin-mirallas",
-      "displayName": "Kevin Mirallas",
-      "clubSeasonId": "acf-fiorentina-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-nikola-milenkovic",
-      "displayName": "Nikola Milenković",
-      "clubSeasonId": "acf-fiorentina-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-idrissa-gueye",
-      "displayName": "Idrissa Gueye",
-      "clubSeasonId": "aston-villa-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-jordan-ayew",
-      "displayName": "Jordan Ayew",
-      "clubSeasonId": "aston-villa-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-leandro-bacuna",
-      "displayName": "Leandro Bacuna",
-      "clubSeasonId": "aston-villa-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-duvan-zapata",
-      "displayName": "Duván Zapata",
-      "clubSeasonId": "atalanta-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-remo-freuler",
-      "displayName": "Remo Freuler",
-      "clubSeasonId": "atalanta-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-keith-andrews-footballer",
-      "displayName": "Keith Andrews (footballer)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-paul-gallagher-footballer",
-      "displayName": "Paul Gallagher (footballer)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-paul-robinson-footballer-born-1979",
-      "displayName": "Paul Robinson (footballer, born 1979)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "GK",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-blerim-dzemaili",
-      "displayName": "Blerim Džemaili",
-      "clubSeasonId": "bologna-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-erick-pulgar",
-      "displayName": "Erick Pulgar",
-      "clubSeasonId": "bologna-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-federico-santander",
-      "displayName": "Federico Santander",
-      "clubSeasonId": "bologna-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-rodrigo-palacio",
-      "displayName": "Rodrigo Palacio",
-      "clubSeasonId": "bologna-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-cesar-azpilicueta",
-      "displayName": "César Azpilicueta",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-diego-costa",
-      "displayName": "Diego Costa",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-gary-cahill",
-      "displayName": "Gary Cahill",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-john-obi-mikel",
-      "displayName": "John Obi Mikel",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-nemanja-matic",
-      "displayName": "Nemanja Matić",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-oscar-footballer-born-1991",
-      "displayName": "Oscar (footballer, born 1991)",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-pedro-footballer-born-july-1987",
-      "displayName": "Pedro (footballer, born July 1987)",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-thibaut-courtois",
-      "displayName": "Thibaut Courtois",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-willian-footballer-born-1988",
-      "displayName": "Willian (footballer, born 1988)",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-antonio-rudiger",
-      "displayName": "Antonio Rüdiger",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-cesar-azpilicueta",
-      "displayName": "César Azpilicueta",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-david-luiz",
-      "displayName": "David Luiz",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-kepa-arrizabalaga",
-      "displayName": "Kepa Arrizabalaga",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-mateo-kovacic",
-      "displayName": "Mateo Kovačić",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-n-golo-kante",
-      "displayName": "N'Golo Kanté",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-olivier-giroud",
-      "displayName": "Olivier Giroud",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-pedro-footballer-born-1987",
-      "displayName": "Pedro (footballer, born 1987)",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ross-barkley",
-      "displayName": "Ross Barkley",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ruben-loftus-cheek",
-      "displayName": "Ruben Loftus-Cheek",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-willian-footballer-born-1988",
-      "displayName": "Willian (footballer, born 1988)",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ismael-bennacer",
-      "displayName": "Ismaël Bennacer",
-      "clubSeasonId": "empoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-james-mccarthy-footballer",
-      "displayName": "James McCarthy (footballer)",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-john-stones",
-      "displayName": "John Stones",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ramiro-funes-mori",
-      "displayName": "Ramiro Funes Mori",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-romelu-lukaku",
-      "displayName": "Romelu Lukaku",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-seamus-coleman",
-      "displayName": "Séamus Coleman",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-allan-nyom",
-      "displayName": "Allan Nyom",
-      "clubSeasonId": "granada-cf-2014-15",
-      "leagueId": "esp-la-liga",
-      "seasonLabel": "2014–15",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-jean-sylvain-babin",
-      "displayName": "Jean-Sylvain Babin",
-      "clubSeasonId": "granada-cf-2014-15",
-      "leagueId": "esp-la-liga",
-      "seasonLabel": "2014–15",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ivan-perisic",
-      "displayName": "Ivan Perišić",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-lautaro-martinez",
-      "displayName": "Lautaro Martínez",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-marcelo-brozovic",
-      "displayName": "Marcelo Brozović",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-matias-vecino",
-      "displayName": "Matías Vecino",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-milan-skriniar",
-      "displayName": "Milan Škriniar",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-radja-nainggolan",
-      "displayName": "Radja Nainggolan",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-stefan-de-vrij",
-      "displayName": "Stefan de Vrij",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ciro-immobile",
-      "displayName": "Ciro Immobile",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-felipe-caicedo",
-      "displayName": "Felipe Caicedo",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-marco-parolo",
-      "displayName": "Marco Parolo",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-senad-lulic",
-      "displayName": "Senad Lulić",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-sergej-milinkovic-savic",
-      "displayName": "Sergej Milinković-Savić",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-stefan-radu",
-      "displayName": "Ștefan Radu",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-allan-footballer-born-1991",
-      "displayName": "Allan (footballer, born 1991)",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-arkadiusz-milik",
-      "displayName": "Arkadiusz Milik",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-dries-mertens",
-      "displayName": "Dries Mertens",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-elseid-hysaj",
-      "displayName": "Elseid Hysaj",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-kalidou-koulibaly",
-      "displayName": "Kalidou Koulibaly",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-lorenzo-insigne",
-      "displayName": "Lorenzo Insigne",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-piotr-zielinski",
-      "displayName": "Piotr Zieliński",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-salomon-rondon",
-      "displayName": "Salomón Rondón",
-      "clubSeasonId": "newcastle-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-alessandro-florenzi",
-      "displayName": "Alessandro Florenzi",
-      "clubSeasonId": "roma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-federico-fazio",
-      "displayName": "Federico Fazio",
-      "clubSeasonId": "roma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-kostas-manolas",
-      "displayName": "Kostas Manolas",
-      "clubSeasonId": "roma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-robin-olsen",
-      "displayName": "Robin Olsen",
-      "clubSeasonId": "roma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-stephan-el-shaarawy",
-      "displayName": "Stephan El Shaarawy",
-      "clubSeasonId": "roma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-steven-nzonzi",
-      "displayName": "Steven Nzonzi",
-      "clubSeasonId": "roma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-albin-ekdal",
-      "displayName": "Albin Ekdal",
-      "clubSeasonId": "sampdoria-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-karol-linetty",
-      "displayName": "Karol Linetty",
-      "clubSeasonId": "sampdoria-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-mohamed-fares",
-      "displayName": "Mohamed Fares",
-      "clubSeasonId": "spal-ferrara-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-john-o-shea",
-      "displayName": "John O'Shea",
-      "clubSeasonId": "sunderland-afc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-nicolas-nkoulou",
-      "displayName": "Nicolas Nkoulou",
-      "clubSeasonId": "torino-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ola-aina",
-      "displayName": "Ola Aina",
-      "clubSeasonId": "torino-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-salvatore-sirigu",
-      "displayName": "Salvatore Sirigu",
-      "clubSeasonId": "torino-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-simone-zaza",
-      "displayName": "Simone Zaza",
-      "clubSeasonId": "torino-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ben-davies-footballer-born-1993",
-      "displayName": "Ben Davies (footballer, born 1993)",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-danny-rose-footballer-born-1990",
-      "displayName": "Danny Rose (footballer, born 1990)",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-eric-dier",
-      "displayName": "Eric Dier",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-harry-kane",
-      "displayName": "Harry Kane",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-jan-vertonghen",
-      "displayName": "Jan Vertonghen",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-kyle-walker",
-      "displayName": "Kyle Walker",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-son-heung-min",
-      "displayName": "Son Heung-min",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-toby-alderweireld",
-      "displayName": "Toby Alderweireld",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ben-davies-footballer-born-1993",
-      "displayName": "Ben Davies (footballer, born 1993)",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-danny-rose-footballer-born-1990",
-      "displayName": "Danny Rose (footballer, born 1990)",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-davinson-sanchez",
-      "displayName": "Davinson Sánchez",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-harry-kane",
-      "displayName": "Harry Kane",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-jan-vertonghen",
-      "displayName": "Jan Vertonghen",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-kieran-trippier",
-      "displayName": "Kieran Trippier",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-son-heung-min",
-      "displayName": "Son Heung-min",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-toby-alderweireld",
-      "displayName": "Toby Alderweireld",
-      "clubSeasonId": "tottenham-hotspur-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-jens-stryger-larsen",
-      "displayName": "Jens Stryger Larsen",
-      "clubSeasonId": "udinese-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-rodrigo-de-paul",
-      "displayName": "Rodrigo De Paul",
-      "clubSeasonId": "udinese-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-william-troost-ekong",
-      "displayName": "William Troost-Ekong",
-      "clubSeasonId": "udinese-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-odion-ighalo",
-      "displayName": "Odion Ighalo",
-      "clubSeasonId": "watford-fc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-enner-valencia",
-      "displayName": "Enner Valencia",
-      "clubSeasonId": "west-ham-united-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-marko-arnautovic",
-      "displayName": "Marko Arnautović",
-      "clubSeasonId": "west-ham-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-ukasz-fabianski",
-      "displayName": "Łukasz Fabiański",
-      "clubSeasonId": "west-ham-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-raul-jimenez",
-      "displayName": "Raúl Jiménez",
-      "clubSeasonId": "wolverhampton-wanderers-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-rui-patricio",
-      "displayName": "Rui Patrício",
-      "clubSeasonId": "wolverhampton-wanderers-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-kevin-mirallas",
-      "displayName": "Kevin Mirallas",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-keita-balde",
-      "displayName": "Keita Baldé",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-juan-musso",
-      "displayName": "Juan Musso",
-      "clubSeasonId": "udinese-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-darijo-srna",
-      "displayName": "Darijo Srna",
-      "clubSeasonId": "cagliari-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-mario-rui",
-      "displayName": "Mário Rui",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-bartosz-bereszynski",
-      "displayName": "Bartosz Bereszyński",
-      "clubSeasonId": "sampdoria-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-thiago-cionek",
-      "displayName": "Thiago Cionek",
-      "clubSeasonId": "spal-ferrara-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-diafra-sakho",
-      "displayName": "Diafra Sakho",
-      "clubSeasonId": "west-ham-united-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-bastos-angolan-footballer",
-      "displayName": "Bastos (Angolan footballer)",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-adam-ounas",
-      "displayName": "Adam Ounas",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-m-baye-niang",
-      "displayName": "M'Baye Niang",
-      "clubSeasonId": "torino-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-clinton-n-jie",
-      "displayName": "Clinton N'Jie",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-asmir-begovic",
-      "displayName": "Asmir Begović",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-emmanuel-emenike",
-      "displayName": "Emmanuel Emenike",
-      "clubSeasonId": "west-ham-united-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-david-ospina",
-      "displayName": "David Ospina",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-luis-muriel",
-      "displayName": "Luis Muriel",
-      "clubSeasonId": "acf-fiorentina-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-etrit-berisha",
-      "displayName": "Etrit Berisha",
-      "clubSeasonId": "atalanta-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-keith-treacy",
-      "displayName": "Keith Treacy",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-carlos-villanueva-chilean-footballer",
-      "displayName": "Carlos Villanueva (Chilean footballer)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-danny-simpson",
-      "displayName": "Danny Simpson",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "DEF",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-loic-remy",
-      "displayName": "Loïc Rémy",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-alfred-gomis",
-      "displayName": "Alfred Gomis",
-      "clubSeasonId": "spal-ferrara-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-marko-pjaca",
-      "displayName": "Marko Pjaca",
-      "clubSeasonId": "acf-fiorentina-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-jeison-murillo",
-      "displayName": "Jeison Murillo",
-      "clubSeasonId": "granada-cf-2014-15",
-      "leagueId": "esp-la-liga",
-      "seasonLabel": "2014–15",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-ladislav-krejci-footballer-born-1992",
-      "displayName": "Ladislav Krejčí (footballer, born 1992)",
-      "clubSeasonId": "bologna-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-joel-campbell",
-      "displayName": "Joel Campbell",
-      "clubSeasonId": "frosinone-calcio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-yoshinori-muto",
-      "displayName": "Yoshinori Mutō",
-      "clubSeasonId": "newcastle-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-gael-givet",
-      "displayName": "Gaël Givet",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "DEF",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-dawid-kownacki",
-      "displayName": "Dawid Kownacki",
-      "clubSeasonId": "sampdoria-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-el-hadji-diouf",
-      "displayName": "El Hadji Diouf",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-radamel-falcao",
-      "displayName": "Radamel Falcao",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-andriy-yarmolenko",
-      "displayName": "Andriy Yarmolenko",
-      "clubSeasonId": "west-ham-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "FWD",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-willy-caballero",
-      "displayName": "Willy Caballero",
-      "clubSeasonId": "chelsea-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-orestis-karnezis",
-      "displayName": "Orestis Karnezis",
-      "clubSeasonId": "napoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-jason-brown-footballer",
-      "displayName": "Jason Brown (footballer)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "GK",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
       "playerId": "p-darwin-machis",
       "displayName": "Darwin Machís",
       "clubSeasonId": "granada-cf-2014-15",
@@ -1891,77 +701,7 @@
       "seasonLabel": "2014–15",
       "positionBucket": "FWD",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-costel-pantilimon",
-      "displayName": "Costel Pantilimon",
-      "clubSeasonId": "watford-fc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-jordan-pickford",
-      "displayName": "Jordan Pickford",
-      "clubSeasonId": "sunderland-afc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-aaron-doran",
-      "displayName": "Aaron Doran",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-alan-judge-irish-footballer",
-      "displayName": "Alan Judge (Irish Footballer)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-andy-haworth",
-      "displayName": "Andy Haworth",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-marcus-marshall-footballer",
-      "displayName": "Marcus Marshall (footballer)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "FWD",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-mark-bunn-english-footballer",
-      "displayName": "Mark Bunn (English footballer)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "GK",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
     },
     {
       "playerId": "p-dany-nounkeu",
@@ -1971,147 +711,17 @@
       "seasonLabel": "2014–15",
       "positionBucket": "DEF",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
     },
     {
-      "playerId": "p-alban-lafont",
-      "displayName": "Alban Lafont",
-      "clubSeasonId": "acf-fiorentina-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
+      "playerId": "p-oier-olazabal",
+      "displayName": "Oier Olazábal",
+      "clubSeasonId": "granada-cf-2014-15",
+      "leagueId": "esp-la-liga",
+      "seasonLabel": "2014–15",
       "positionBucket": "GK",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-alex-marrow",
-      "displayName": "Alex Marrow",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-bryan-hodge",
-      "displayName": "Bryan Hodge",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "MID",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-frank-fielding",
-      "displayName": "Frank Fielding",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "GK",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-gavin-gunning",
-      "displayName": "Gavin Gunning",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "DEF",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-gunnar-nielsen-faroese-footballer",
-      "displayName": "Gunnar Nielsen (Faroese footballer)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "GK",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-jamie-clarke-footballer-born-1988",
-      "displayName": "Jamie Clarke (footballer, born 1988)",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "FWD",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-julio-santa-cruz",
-      "displayName": "Julio Santa Cruz",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "FWD",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-tony-kane",
-      "displayName": "Tony Kane",
-      "clubSeasonId": "blackburn-rovers-2008-09",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2008–09",
-      "positionBucket": "DEF",
-      "eraBucket": "2000s-early-2010s",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-ukasz-skorupski",
-      "displayName": "Łukasz Skorupski",
-      "clubSeasonId": "bologna-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-alessio-cragno",
-      "displayName": "Alessio Cragno",
-      "clubSeasonId": "cagliari-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-marco-amelia",
-      "displayName": "Marco Amelia",
-      "clubSeasonId": "chelsea-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
-    },
-    {
-      "playerId": "p-marco-sportiello",
-      "displayName": "Marco Sportiello",
-      "clubSeasonId": "frosinone-calcio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-ionut-radu",
-      "displayName": "Ionuț Radu",
-      "clubSeasonId": "genoa-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file"
     },
     {
       "playerId": "p-fran-rico",
@@ -2140,56 +750,6 @@
       "leagueId": "esp-la-liga",
       "seasonLabel": "2014–15",
       "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-thomas-strakosha",
-      "displayName": "Thomas Strakosha",
-      "clubSeasonId": "lazio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-martin-dubravka",
-      "displayName": "Martin Dúbravka",
-      "clubSeasonId": "newcastle-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-luigi-sepe",
-      "displayName": "Luigi Sepe",
-      "clubSeasonId": "parma-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-emil-audero",
-      "displayName": "Emil Audero",
-      "clubSeasonId": "sampdoria-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
-      "playerId": "p-andrea-consigli",
-      "displayName": "Andrea Consigli",
-      "clubSeasonId": "sassuolo-calcio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
       "eraBucket": "2010s-late",
       "reason": "Eligible club-season with apps, age, and position; high appearances"
     },
@@ -2284,16 +844,6 @@
       "reason": "Eligible club-season with apps, age, and position; high appearances"
     },
     {
-      "playerId": "p-heurelho-gomes",
-      "displayName": "Heurelho Gomes",
-      "clubSeasonId": "watford-fc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
       "playerId": "p-raul-navas-footballer-born-1988",
       "displayName": "Raúl Navas (footballer, born 1988)",
       "clubSeasonId": "sd-eibar-2014-15",
@@ -2334,16 +884,6 @@
       "reason": "Eligible club-season with apps, age, and position; high appearances"
     },
     {
-      "playerId": "p-pierluigi-gollini",
-      "displayName": "Pierluigi Gollini",
-      "clubSeasonId": "atalanta-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; high appearances"
-    },
-    {
       "playerId": "p-diego-mainz",
       "displayName": "Diego Mainz",
       "clubSeasonId": "granada-cf-2014-15",
@@ -2360,6 +900,1496 @@
       "leagueId": "esp-la-liga",
       "seasonLabel": "2014–15",
       "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-robin-olsen",
+      "displayName": "Robin Olsen",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-salvatore-sirigu",
+      "displayName": "Salvatore Sirigu",
+      "clubSeasonId": "torino-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-hugo-lloris",
+      "displayName": "Hugo Lloris",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-hugo-lloris",
+      "displayName": "Hugo Lloris",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-heurelho-gomes",
+      "displayName": "Heurelho Gomes",
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ukasz-fabianski",
+      "displayName": "Łukasz Fabiański",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-rui-patricio",
+      "displayName": "Rui Patrício",
+      "clubSeasonId": "wolverhampton-wanderers-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-juan-musso",
+      "displayName": "Juan Musso",
+      "clubSeasonId": "udinese-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-asmir-begovic",
+      "displayName": "Asmir Begović",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-tim-howard",
+      "displayName": "Tim Howard",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-david-ospina",
+      "displayName": "David Ospina",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-etrit-berisha",
+      "displayName": "Etrit Berisha",
+      "clubSeasonId": "atalanta-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-alfred-gomis",
+      "displayName": "Alfred Gomis",
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-willy-caballero",
+      "displayName": "Willy Caballero",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-orestis-karnezis",
+      "displayName": "Orestis Karnezis",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-michel-vorm",
+      "displayName": "Michel Vorm",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-federico-marchetti",
+      "displayName": "Federico Marchetti",
+      "clubSeasonId": "genoa-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-michel-vorm",
+      "displayName": "Michel Vorm",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-costel-pantilimon",
+      "displayName": "Costel Pantilimon",
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-jordan-pickford",
+      "displayName": "Jordan Pickford",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-brad-guzan",
+      "displayName": "Brad Guzan",
+      "clubSeasonId": "aston-villa-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-ukasz-skorupski",
+      "displayName": "Łukasz Skorupski",
+      "clubSeasonId": "bologna-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; high appearances"
+    },
+    {
+      "playerId": "p-marco-amelia",
+      "displayName": "Marco Amelia",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-robert-green",
+      "displayName": "Robert Green",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-darren-randolph",
+      "displayName": "Darren Randolph",
+      "clubSeasonId": "west-ham-united-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-vanja-milinkovic-savic",
+      "displayName": "Vanja Milinković-Savić",
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file"
+    },
+    {
+      "playerId": "p-jason-brown-footballer",
+      "displayName": "Jason Brown (footballer)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "GK",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-mark-bunn-english-footballer",
+      "displayName": "Mark Bunn (English footballer)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "GK",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-alban-lafont",
+      "displayName": "Alban Lafont",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-frank-fielding",
+      "displayName": "Frank Fielding",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "GK",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-gunnar-nielsen-faroese-footballer",
+      "displayName": "Gunnar Nielsen (Faroese footballer)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "GK",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-alessio-cragno",
+      "displayName": "Alessio Cragno",
+      "clubSeasonId": "cagliari-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-marco-sportiello",
+      "displayName": "Marco Sportiello",
+      "clubSeasonId": "frosinone-calcio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-ionut-radu",
+      "displayName": "Ionuț Radu",
+      "clubSeasonId": "genoa-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-john-stones",
+      "displayName": "John Stones",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ramiro-funes-mori",
+      "displayName": "Ramiro Funes Mori",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-seamus-coleman",
+      "displayName": "Séamus Coleman",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-kalidou-koulibaly",
+      "displayName": "Kalidou Koulibaly",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-bruno-alves",
+      "displayName": "Bruno Alves",
+      "clubSeasonId": "parma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-aleksandar-kolarov",
+      "displayName": "Aleksandar Kolarov",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-federico-fazio",
+      "displayName": "Federico Fazio",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-kostas-manolas",
+      "displayName": "Kostas Manolas",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-mohamed-fares",
+      "displayName": "Mohamed Fares",
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-john-o-shea",
+      "displayName": "John O'Shea",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-nicolas-nkoulou",
+      "displayName": "Nicolas Nkoulou",
+      "clubSeasonId": "torino-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ola-aina",
+      "displayName": "Ola Aina",
+      "clubSeasonId": "torino-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ben-davies-footballer-born-1993",
+      "displayName": "Ben Davies (footballer, born 1993)",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-danny-rose-footballer-born-1990",
+      "displayName": "Danny Rose (footballer, born 1990)",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-eric-dier",
+      "displayName": "Eric Dier",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ross-barkley",
+      "displayName": "Ross Barkley",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-piotr-zielinski",
+      "displayName": "Piotr Zieliński",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-romelu-lukaku",
+      "displayName": "Romelu Lukaku",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-lorenzo-insigne",
+      "displayName": "Lorenzo Insigne",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-salomon-rondon",
+      "displayName": "Salomón Rondón",
+      "clubSeasonId": "newcastle-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-gervinho",
+      "displayName": "Gervinho",
+      "clubSeasonId": "parma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-edin-dzeko",
+      "displayName": "Edin Džeko",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-stephan-el-shaarawy",
+      "displayName": "Stephan El Shaarawy",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-fabio-quagliarella",
+      "displayName": "Fabio Quagliarella",
+      "clubSeasonId": "sampdoria-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-jermain-defoe",
+      "displayName": "Jermain Defoe",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-simone-zaza",
+      "displayName": "Simone Zaza",
+      "clubSeasonId": "torino-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-harry-kane",
+      "displayName": "Harry Kane",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-son-heung-min",
+      "displayName": "Son Heung-min",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-fernando-llorente",
+      "displayName": "Fernando Llorente",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-harry-kane",
+      "displayName": "Harry Kane",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-son-heung-min",
+      "displayName": "Son Heung-min",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-rodrigo-de-paul",
+      "displayName": "Rodrigo De Paul",
+      "clubSeasonId": "udinese-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-odion-ighalo",
+      "displayName": "Odion Ighalo",
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-enner-valencia",
+      "displayName": "Enner Valencia",
+      "clubSeasonId": "west-ham-united-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-marko-arnautovic",
+      "displayName": "Marko Arnautović",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-raul-jimenez",
+      "displayName": "Raúl Jiménez",
+      "clubSeasonId": "wolverhampton-wanderers-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-christian-atsu",
+      "displayName": "Christian Atsu",
+      "clubSeasonId": "newcastle-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-alessandro-florenzi",
+      "displayName": "Alessandro Florenzi",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-steven-nzonzi",
+      "displayName": "Steven Nzonzi",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-albin-ekdal",
+      "displayName": "Albin Ekdal",
+      "clubSeasonId": "sampdoria-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-karol-linetty",
+      "displayName": "Karol Linetty",
+      "clubSeasonId": "sampdoria-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-mehdi-bourabia",
+      "displayName": "Mehdi Bourabia",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-tomas-rincon",
+      "displayName": "Tomás Rincón",
+      "clubSeasonId": "torino-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-christian-eriksen",
+      "displayName": "Christian Eriksen",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-dele-alli",
+      "displayName": "Dele Alli",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-erik-lamela",
+      "displayName": "Erik Lamela",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-jan-vertonghen",
+      "displayName": "Jan Vertonghen",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-kyle-walker",
+      "displayName": "Kyle Walker",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-mousa-dembele-belgian-footballer",
+      "displayName": "Mousa Dembélé (Belgian footballer)",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-toby-alderweireld",
+      "displayName": "Toby Alderweireld",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-ben-davies-footballer-born-1993",
+      "displayName": "Ben Davies (footballer, born 1993)",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-danny-rose-footballer-born-1990",
+      "displayName": "Danny Rose (footballer, born 1990)",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-davinson-sanchez",
+      "displayName": "Davinson Sánchez",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-jan-vertonghen",
+      "displayName": "Jan Vertonghen",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-kieran-trippier",
+      "displayName": "Kieran Trippier",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-toby-alderweireld",
+      "displayName": "Toby Alderweireld",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-emil-hallfre-sson",
+      "displayName": "Emil Hallfreðsson",
+      "clubSeasonId": "udinese-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-jens-stryger-larsen",
+      "displayName": "Jens Stryger Larsen",
+      "clubSeasonId": "udinese-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-william-troost-ekong",
+      "displayName": "William Troost-Ekong",
+      "clubSeasonId": "udinese-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-allan-nyom",
+      "displayName": "Allan Nyom",
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-craig-cathcart",
+      "displayName": "Craig Cathcart",
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-filip-bradaric",
+      "displayName": "Filip Bradarić",
+      "clubSeasonId": "cagliari-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-kevin-mirallas",
+      "displayName": "Kevin Mirallas",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-antonio-candreva",
+      "displayName": "Antonio Candreva",
+      "clubSeasonId": "inter-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-keita-balde",
+      "displayName": "Keita Baldé",
+      "clubSeasonId": "inter-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-gaston-ramirez",
+      "displayName": "Gastón Ramírez",
+      "clubSeasonId": "sampdoria-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-darijo-srna",
+      "displayName": "Darijo Srna",
+      "clubSeasonId": "cagliari-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-mario-rui",
+      "displayName": "Mário Rui",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-bartosz-bereszynski",
+      "displayName": "Bartosz Bereszyński",
+      "clubSeasonId": "sampdoria-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-thiago-cionek",
+      "displayName": "Thiago Cionek",
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-diafra-sakho",
+      "displayName": "Diafra Sakho",
+      "clubSeasonId": "west-ham-united-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-javier-hernandez",
+      "displayName": "Javier Hernández",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-bastos-angolan-footballer",
+      "displayName": "Bastos (Angolan footballer)",
+      "clubSeasonId": "lazio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-adam-ounas",
+      "displayName": "Adam Ounas",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-raul-albiol",
+      "displayName": "Raúl Albiol",
+      "clubSeasonId": "napoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-m-baye-niang",
+      "displayName": "M'Baye Niang",
+      "clubSeasonId": "torino-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-clinton-n-jie",
+      "displayName": "Clinton N'Jie",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-frederic-veseli",
+      "displayName": "Frédéric Veseli",
+      "clubSeasonId": "empoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-milan-badelj",
+      "displayName": "Milan Badelj",
+      "clubSeasonId": "lazio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-emmanuel-emenike",
+      "displayName": "Emmanuel Emenike",
+      "clubSeasonId": "west-ham-united-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-luis-muriel",
+      "displayName": "Luis Muriel",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-afriyie-acquah",
+      "displayName": "Afriyie Acquah",
+      "clubSeasonId": "empoli-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-daniele-de-rossi",
+      "displayName": "Daniele De Rossi",
+      "clubSeasonId": "roma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-danny-simpson",
+      "displayName": "Danny Simpson",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "DEF",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file"
+    },
+    {
+      "playerId": "p-loic-remy",
+      "displayName": "Loïc Rémy",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-marko-pjaca",
+      "displayName": "Marko Pjaca",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-ladislav-krejci-footballer-born-1992",
+      "displayName": "Ladislav Krejčí (footballer, born 1992)",
+      "clubSeasonId": "bologna-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-gonzalo-higuain",
+      "displayName": "Gonzalo Higuaín",
+      "clubSeasonId": "chelsea-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-joel-campbell",
+      "displayName": "Joel Campbell",
+      "clubSeasonId": "frosinone-calcio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-yoshinori-muto",
+      "displayName": "Yoshinori Mutō",
+      "clubSeasonId": "newcastle-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-dawid-kownacki",
+      "displayName": "Dawid Kownacki",
+      "clubSeasonId": "sampdoria-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-radamel-falcao",
+      "displayName": "Radamel Falcao",
+      "clubSeasonId": "chelsea-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-andriy-yarmolenko",
+      "displayName": "Andriy Yarmolenko",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "FWD",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context"
+    },
+    {
+      "playerId": "p-keith-andrews-footballer",
+      "displayName": "Keith Andrews (footballer)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-paul-gallagher-footballer",
+      "displayName": "Paul Gallagher (footballer)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-keith-treacy",
+      "displayName": "Keith Treacy",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-carlos-villanueva-chilean-footballer",
+      "displayName": "Carlos Villanueva (Chilean footballer)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-gael-givet",
+      "displayName": "Gaël Givet",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "DEF",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-el-hadji-diouf",
+      "displayName": "El Hadji Diouf",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-aaron-doran",
+      "displayName": "Aaron Doran",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-alan-judge-irish-footballer",
+      "displayName": "Alan Judge (Irish Footballer)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-andy-haworth",
+      "displayName": "Andy Haworth",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-marcus-marshall-footballer",
+      "displayName": "Marcus Marshall (footballer)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "FWD",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-alex-marrow",
+      "displayName": "Alex Marrow",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-bryan-hodge",
+      "displayName": "Bryan Hodge",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "MID",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-gavin-gunning",
+      "displayName": "Gavin Gunning",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "DEF",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-jamie-clarke-footballer-born-1988",
+      "displayName": "Jamie Clarke (footballer, born 1988)",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "FWD",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-julio-santa-cruz",
+      "displayName": "Julio Santa Cruz",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "FWD",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-tony-kane",
+      "displayName": "Tony Kane",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2008–09",
+      "positionBucket": "DEF",
+      "eraBucket": "2000s-early-2010s",
+      "reason": "Eligible club-season with apps, age, and position"
+    },
+    {
+      "playerId": "p-thomas-strakosha",
+      "displayName": "Thomas Strakosha",
+      "clubSeasonId": "lazio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-martin-dubravka",
+      "displayName": "Martin Dúbravka",
+      "clubSeasonId": "newcastle-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-luigi-sepe",
+      "displayName": "Luigi Sepe",
+      "clubSeasonId": "parma-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-emil-audero",
+      "displayName": "Emil Audero",
+      "clubSeasonId": "sampdoria-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-andrea-consigli",
+      "displayName": "Andrea Consigli",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; high appearances"
+    },
+    {
+      "playerId": "p-pierluigi-gollini",
+      "displayName": "Pierluigi Gollini",
+      "clubSeasonId": "atalanta-2018-19",
+      "leagueId": "it-serie-a",
+      "seasonLabel": "2018–19",
+      "positionBucket": "GK",
       "eraBucket": "2010s-late",
       "reason": "Eligible club-season with apps, age, and position; high appearances"
     },
@@ -2494,16 +2524,6 @@
       "reason": "Eligible club-season with apps, age, and position"
     },
     {
-      "playerId": "p-oier-olazabal",
-      "displayName": "Oier Olazábal",
-      "clubSeasonId": "granada-cf-2014-15",
-      "leagueId": "esp-la-liga",
-      "seasonLabel": "2014–15",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
       "playerId": "p-borja-fernandez-footballer-born-1981",
       "displayName": "Borja Fernández (footballer, born 1981)",
       "clubSeasonId": "sd-eibar-2014-15",
@@ -2532,16 +2552,6 @@
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
       "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-darren-randolph",
-      "displayName": "Darren Randolph",
-      "clubSeasonId": "west-ham-united-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context"
     },
     {
       "playerId": "p-abdoul-sissoko",
@@ -2637,16 +2647,6 @@
       "playerId": "p-pietro-terracciano",
       "displayName": "Pietro Terracciano",
       "clubSeasonId": "empoli-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "GK",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position"
-    },
-    {
-      "playerId": "p-simone-scuffet",
-      "displayName": "Simone Scuffet",
-      "clubSeasonId": "udinese-2018-19",
       "leagueId": "it-serie-a",
       "seasonLabel": "2018–19",
       "positionBucket": "GK",
@@ -2754,76 +2754,6 @@
       "reason": "Eligible club-season with apps, age, and position"
     },
     {
-      "playerId": "p-ross-barkley",
-      "displayName": "Ross Barkley",
-      "clubSeasonId": "everton-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-christian-atsu",
-      "displayName": "Christian Atsu",
-      "clubSeasonId": "newcastle-united-2018-19",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-mehdi-bourabia",
-      "displayName": "Mehdi Bourabia",
-      "clubSeasonId": "sassuolo-calcio-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-tomas-rincon",
-      "displayName": "Tomás Rincón",
-      "clubSeasonId": "torino-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-dele-alli",
-      "displayName": "Dele Alli",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-erik-lamela",
-      "displayName": "Erik Lamela",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-mousa-dembele-belgian-footballer",
-      "displayName": "Mousa Dembélé (Belgian footballer)",
-      "clubSeasonId": "tottenham-hotspur-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
       "playerId": "p-nacer-chadli",
       "displayName": "Nacer Chadli",
       "clubSeasonId": "tottenham-hotspur-2015-16",
@@ -2831,7 +2761,17 @@
       "seasonLabel": "2015–16",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-christian-eriksen",
+      "displayName": "Christian Eriksen",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-dele-alli",
@@ -2841,7 +2781,7 @@
       "seasonLabel": "2018–19",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-eric-dier",
@@ -2851,7 +2791,7 @@
       "seasonLabel": "2018–19",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-erik-lamela",
@@ -2861,7 +2801,7 @@
       "seasonLabel": "2018–19",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-moussa-sissoko",
@@ -2871,7 +2811,7 @@
       "seasonLabel": "2018–19",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-victor-wanyama",
@@ -2881,37 +2821,17 @@
       "seasonLabel": "2018–19",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-emil-hallfre-sson",
-      "displayName": "Emil Hallfreðsson",
-      "clubSeasonId": "udinese-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
+      "playerId": "p-adlene-guedioura",
+      "displayName": "Adlène Guedioura",
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-allan-nyom",
-      "displayName": "Allan Nyom",
-      "clubSeasonId": "watford-fc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-craig-cathcart",
-      "displayName": "Craig Cathcart",
-      "clubSeasonId": "watford-fc-2015-16",
-      "leagueId": "eng-premier-league",
-      "seasonLabel": "2015–16",
-      "positionBucket": "DEF",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-juan-carlos-paredes",
@@ -2921,7 +2841,7 @@
       "seasonLabel": "2015–16",
       "positionBucket": "DEF",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-angelo-ogbonna",
@@ -2931,7 +2851,7 @@
       "seasonLabel": "2015–16",
       "positionBucket": "DEF",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-cheikhou-kouyate",
@@ -2941,7 +2861,7 @@
       "seasonLabel": "2015–16",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-dimitri-payet",
@@ -2951,7 +2871,7 @@
       "seasonLabel": "2015–16",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-victor-moses",
@@ -2961,7 +2881,17 @@
       "seasonLabel": "2015–16",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-winston-reid",
+      "displayName": "Winston Reid",
+      "clubSeasonId": "west-ham-united-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-joao-moutinho",
@@ -2971,17 +2901,7 @@
       "seasonLabel": "2018–19",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
-    },
-    {
-      "playerId": "p-filip-bradaric",
-      "displayName": "Filip Bradarić",
-      "clubSeasonId": "cagliari-2018-19",
-      "leagueId": "it-serie-a",
-      "seasonLabel": "2018–19",
-      "positionBucket": "MID",
-      "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
       "playerId": "p-andreas-christensen",
@@ -2991,17 +2911,97 @@
       "seasonLabel": "2018–19",
       "positionBucket": "DEF",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     },
     {
-      "playerId": "p-antonio-candreva",
-      "displayName": "Antonio Candreva",
-      "clubSeasonId": "inter-2018-19",
-      "leagueId": "it-serie-a",
+      "playerId": "p-valon-behrami",
+      "displayName": "Valon Behrami",
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "MID",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-angelo-ogbonna",
+      "displayName": "Angelo Ogbonna",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-phil-jagielka",
+      "displayName": "Phil Jagielka",
+      "clubSeasonId": "everton-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-deandre-yedlin",
+      "displayName": "DeAndre Yedlin",
+      "clubSeasonId": "newcastle-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-fabian-schar",
+      "displayName": "Fabian Schär",
+      "clubSeasonId": "newcastle-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-arthur-masuaku",
+      "displayName": "Arthur Masuaku",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-pablo-zabaleta",
+      "displayName": "Pablo Zabaleta",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2018–19",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-sebastian-prodl",
+      "displayName": "Sebastian Prödl",
+      "clubSeasonId": "watford-fc-2015-16",
+      "leagueId": "eng-premier-league",
+      "seasonLabel": "2015–16",
+      "positionBucket": "DEF",
+      "eraBucket": "2010s-late",
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
+    },
+    {
+      "playerId": "p-leander-dendoncker",
+      "displayName": "Leander Dendoncker",
+      "clubSeasonId": "wolverhampton-wanderers-2018-19",
+      "leagueId": "eng-premier-league",
       "seasonLabel": "2018–19",
       "positionBucket": "MID",
       "eraBucket": "2010s-late",
-      "reason": "Eligible club-season with apps, age, and position; international context; high appearances"
+      "reason": "Eligible club-season with apps, age, and position; recognition on file; international context; high appearances"
     }
   ]
 }
