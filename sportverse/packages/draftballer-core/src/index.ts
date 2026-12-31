@@ -25,3 +25,4 @@ export * from "./rng.js";
 export * from "./team-identity.js";
 export { setLegendRatings } from "./pool.js";
 export { setExpertRatings, expertRatingCount } from "./expert-ratings.js";
+export { cameoBadgeLabel } from "./cameo-label.js";

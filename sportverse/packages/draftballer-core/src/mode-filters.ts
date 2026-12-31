@@ -11,8 +11,8 @@ export interface EligibilityFilter {
   nationality?: string;
   legendsOnly?: boolean;
   excludeFabricated?: boolean;
-  /** When true, cameo expert cards stay in the draft pool. Default draft pools exclude them. */
-  includeCameos?: boolean;
+  /** When true, cameo expert cards are removed from the draft pool. Off by default. */
+  excludeCameos?: boolean;
 }
 
 function seasonToDecade(seasonLabel: string): string {

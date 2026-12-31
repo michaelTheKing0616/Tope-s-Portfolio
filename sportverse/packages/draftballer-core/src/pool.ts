@@ -70,8 +70,8 @@ export function buildDraftPool(
 ): RatedPlayerCard[] {
   const inputs = buildFilteredPoolInputs(mode, eligibility).map(enrichInput);
   const rated = computePoolCached(inputs, mode).map((card) => applyExpertRating(card, mode));
-  if (eligibility.includeCameos) return rated;
-  return rated.filter((card) => card.cameo !== true);
+  if (eligibility.excludeCameos) return rated.filter((card) => card.cameo !== true);
+  return rated;
 }
 
 export function poolSummary(cards: RatedPlayerCard[]) {
