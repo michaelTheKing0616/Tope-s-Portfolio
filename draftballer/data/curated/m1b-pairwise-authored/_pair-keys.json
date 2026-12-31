@@ -1,0 +1,5202 @@
+[
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-alex-iwobi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-stefan-de-vrij",
+    "loCs": "inter-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-paulo-dybala",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-felipe-caicedo",
+    "loCs": "lazio-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-ashley-young",
+    "loCs": "aston-villa-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-alex-iwobi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-federico-bernardeschi",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-nicklas-bendtner",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-emile-heskey",
+    "hiCs": "leicester-city-1998-99",
+    "lo": "p-nicklas-bendtner",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-miralem-pjanic",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-thibaut-courtois",
+    "loCs": "chelsea-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-emre-can",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-federico-bernardeschi",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-kevin-mirallas",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-nigel-martyn",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-stefan-radu",
+    "loCs": "lazio-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-jamie-carragher",
+    "loCs": "liverpool-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-emmanuel-petit",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-naby-keita",
+    "loCs": "liverpool-2018-19",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-jonas-lossl",
+    "loCs": "huddersfield-town-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-ederson-footballer-born-1993",
+    "loCs": "manchester-city-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-joel-matip",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-rodrigo-bentancur",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-neymar",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-alexis-sanchez",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-fernando-navarro-spanish-footballer",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-frank-sinclair",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nigel-martyn",
+    "hiCs": "leeds-united-1998-99",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-aaron-ramsey",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-jefferson-lerma",
+    "loCs": "afc-bournemouth-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-bacary-sagna",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-senad-lulic",
+    "loCs": "lazio-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-james-milner",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-faycal-fajr",
+    "loCs": "elche-cf-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-dani-alves",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-piotr-zielinski",
+    "loCs": "napoli-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-didier-drogba",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-daniel-sturridge",
+    "loCs": "liverpool-2018-19",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-florent-malouda",
+    "loCs": "chelsea-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-sokratis-papastathopoulos",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alex-sandro",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-sokratis-papastathopoulos",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2015-16",
+    "lo": "p-nigel-martyn",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alex-sandro",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-kwadwo-asamoah",
+    "loCs": "inter-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-alex-sandro",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-karim-benzema",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-roque-santa-cruz",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-busquets",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-darryl-powell",
+    "loCs": "derby-county-1998-99",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-federico-bernardeschi",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-alfre-finnbogason",
+    "loCs": "real-sociedad-2014-15",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-thibaut-courtois",
+    "loCs": "chelsea-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-bacary-sagna",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-blaise-matuidi",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-per-mertesacker",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-kasper-schmeichel",
+    "loCs": "leicester-city-2018-19",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-laurent-koscielny",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-didier-drogba",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-johan-elmander",
+    "loCs": "bolton-wanderers-2008-09",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-augusto-fernandez",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-florent-malouda",
+    "loCs": "chelsea-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-alex-iwobi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-nicolas-anelka",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-robin-van-persie",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-ever-banega",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2015-16",
+    "lo": "p-alisson-becker",
+    "loCs": "liverpool-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-georginio-wijnaldum",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-lassana-diarra",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-sadio-mane",
+    "loCs": "liverpool-2018-19",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-felipe-caicedo",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-nwankwo-kanu",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-daniel-sturridge",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-william-gallas",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-ashley-cole",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-alex-song",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-mariusz-stepinski",
+    "loCs": "chievo-verona-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-german-pezzella",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-adam-lallana",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-blerim-dzemaili",
+    "loCs": "bologna-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-karim-benzema",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-nicklas-bendtner",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nicolas-anelka",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-lorenzo-insigne",
+    "loCs": "napoli-2018-19",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-diego-godin",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-bernd-leno",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-alisson-becker",
+    "loCs": "liverpool-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-blaise-matuidi",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-jose-bosingwa",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-ricardo-rodriguez-footballer",
+    "loCs": "milan-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-german-pezzella",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-alisson-becker",
+    "loCs": "liverpool-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-marcelo-footballer-born-1988",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-sol-campbell",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-federico-bernardeschi",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-sergio-rico",
+    "loCs": "sevilla-2014-15",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-jordan-pickford",
+    "loCs": "everton-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-xherdan-shaqiri",
+    "loCs": "liverpool-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-wojciech-szczesny",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-jose-bosingwa",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-allan-nyom",
+    "loCs": "granada-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-sergio-busquets",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-david-beckham",
+    "loCs": "manchester-united-1998-99",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-cesc-fabregas",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-celestine-babayaro",
+    "loCs": "chelsea-1998-99",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-federico-bernardeschi",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-john-utaka",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-angelos-basinas",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-stefan-de-vrij",
+    "loCs": "inter-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-nigel-martyn",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-olivier-giroud",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-jacob-laursen",
+    "loCs": "derby-county-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-mario-mandzukic",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-alvaro-arbeloa",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-alex-iwobi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-tiago-mendes",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-neymar",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-dries-mertens",
+    "loCs": "napoli-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-kasper-schmeichel",
+    "loCs": "leicester-city-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-marco-materazzi",
+    "loCs": "everton-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-wojciech-szczesny",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2015-16",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-granit-xhaka",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-emmanuel-eboue",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-nikola-milenkovic",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-ever-banega",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-dejan-lovren",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-alex-sandro",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-sead-kolasinac",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-georginio-wijnaldum",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-idrissa-gueye",
+    "loCs": "aston-villa-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-sergio-rico",
+    "loCs": "sevilla-2014-15",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-isco",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-adam-lallana",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-idrissa-gueye",
+    "loCs": "aston-villa-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-jordan-henderson",
+    "loCs": "liverpool-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-david-james-footballer-born-1970",
+    "loCs": "liverpool-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-naby-keita",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-lassana-diarra",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-laurent-koscielny",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-mohamed-salah",
+    "loCs": "liverpool-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-fabinho-footballer-born-1993",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-vince-grella",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-frank-sinclair",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-sergej-milinkovic-savic",
+    "loCs": "lazio-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-raphael-varane",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-iker-casillas",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-nigel-martyn",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-robbie-earle",
+    "loCs": "afc-wimbledon-1998-99",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-granit-xhaka",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-shkodran-mustafi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-albert-ferrer",
+    "loCs": "chelsea-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-gary-cahill",
+    "loCs": "bolton-wanderers-2008-09",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-mark-schwarzer",
+    "loCs": "middlesbrough-fc-1998-99",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-sol-campbell",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-florent-malouda",
+    "loCs": "chelsea-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-xavi-footballer-born-1980",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-sergio-rico",
+    "loCs": "fulham-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-deco",
+    "loCs": "chelsea-2008-09",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-diego-godin",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-diego-godin",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-claudio-bravo",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-juanfran-footballer-born-1985",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-alvaro-arbeloa",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-federico-bernardeschi",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-daniel-sturridge",
+    "loCs": "liverpool-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-bacary-sagna",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-deco",
+    "loCs": "chelsea-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-jamie-carragher",
+    "loCs": "liverpool-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-didier-drogba",
+    "loCs": "chelsea-2008-09",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-gary-cahill",
+    "loCs": "bolton-wanderers-2008-09",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-nigel-martyn",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-ed-de-goey",
+    "loCs": "chelsea-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-stefan-radu",
+    "loCs": "lazio-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-xherdan-shaqiri",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-ismael-bennacer",
+    "loCs": "empoli-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-marco-parolo",
+    "loCs": "lazio-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-fernando-navarro-spanish-footballer",
+    "loCs": "sevilla-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-rodrigo-bentancur",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-fabinho-footballer-born-1993",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-darryl-powell",
+    "loCs": "derby-county-1998-99",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nigel-martyn",
+    "hiCs": "leeds-united-1998-99",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-felipe-caicedo",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-marcus-gayle",
+    "loCs": "afc-wimbledon-1998-99",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-marcel-desailly",
+    "loCs": "chelsea-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-emmanuel-petit",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-marcel-desailly",
+    "loCs": "chelsea-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-shkodran-mustafi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-bruno-alves",
+    "loCs": "parma-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-grzegorz-krychowiak",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-elseid-hysaj",
+    "loCs": "napoli-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-david-de-gea",
+    "loCs": "manchester-united-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-paul-robinson-footballer-born-1979",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-peter-schmeichel",
+    "loCs": "manchester-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-nikola-milenkovic",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-paulo-dybala",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-james-rodriguez",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-leonardo-bonucci",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-busquets",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-naby-keita",
+    "loCs": "liverpool-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-grzegorz-krychowiak",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-carlos-kameni",
+    "loCs": "malaga-cf-2014-15",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-bacary-sagna",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-nicolas-anelka",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-cristhian-stuani",
+    "loCs": "espanyol-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-wayne-hennessey",
+    "loCs": "crystal-palace-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2018-19",
+    "lo": "p-jonas-lossl",
+    "loCs": "huddersfield-town-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-james-milner",
+    "loCs": "aston-villa-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-alex-sandro",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-naby-keita",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-michael-krohn-dehli",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-stefan-radu",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-sead-kolasinac",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-emre-can",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-marcel-desailly",
+    "loCs": "chelsea-1998-99",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-georginio-wijnaldum",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-blerim-dzemaili",
+    "loCs": "bologna-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joel-matip",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-jean-sylvain-babin",
+    "loCs": "granada-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-clint-dempsey",
+    "loCs": "fulham-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-ederson-footballer-born-1993",
+    "loCs": "manchester-city-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-stefan-radu",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-ricardo-rodriguez-footballer",
+    "loCs": "milan-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-fernando-navarro-spanish-footballer",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-marcelo-footballer-born-1988",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-mathew-ryan",
+    "loCs": "brighton-hove-albion-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-fabinho-footballer-born-1993",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-faycal-fajr",
+    "loCs": "elche-cf-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-javier-mascherano",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-gael-clichy",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-fernando-navarro-spanish-footballer",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-kwadwo-asamoah",
+    "loCs": "inter-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-rodrigo-bentancur",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-nikola-milenkovic",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-fabian-orellana",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-abou-diaby",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-jose-bosingwa",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-pepe-footballer-born-1983",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-ashley-cole",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-dejan-lovren",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-kepa-arrizabalaga",
+    "loCs": "chelsea-2018-19",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-alex-sandro",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-ismael-bennacer",
+    "loCs": "empoli-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-karim-benzema",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-arkadiusz-milik",
+    "loCs": "napoli-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-matias-vecino",
+    "loCs": "inter-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-hector-bellerin",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-frank-leboeuf",
+    "loCs": "chelsea-1998-99",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-mark-schwarzer",
+    "loCs": "fulham-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-daniel-sturridge",
+    "loCs": "liverpool-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-busquets",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-idrissa-gueye",
+    "loCs": "aston-villa-2015-16",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-aaron-ramsey",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-naby-keita",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-allan-footballer-born-1991",
+    "loCs": "napoli-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-james-milner",
+    "loCs": "liverpool-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-wayne-hennessey",
+    "loCs": "crystal-palace-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-lucas-torreira",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-frank-sinclair",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-sol-campbell",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-kolo-toure",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-lucas-vazquez",
+    "loCs": "espanyol-2014-15",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-stephane-mbia",
+    "loCs": "sevilla-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2015-16",
+    "lo": "p-ed-de-goey",
+    "loCs": "chelsea-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-alex-sandro",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-iker-casillas",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-david-james-footballer-born-1970",
+    "loCs": "liverpool-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordan-henderson",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-ismael-bennacer",
+    "loCs": "empoli-2018-19",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-stephane-mbia",
+    "loCs": "sevilla-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2015-16",
+    "lo": "p-mark-schwarzer",
+    "loCs": "fulham-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-ashley-cole",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-mikel-san-jose",
+    "loCs": "athletic-club-2014-15",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-alfre-finnbogason",
+    "loCs": "real-sociedad-2014-15",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-alisson-becker",
+    "loCs": "liverpool-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-kalidou-koulibaly",
+    "loCs": "napoli-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2018-19",
+    "lo": "p-kasper-schmeichel",
+    "loCs": "leicester-city-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-iker-casillas",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-mark-schwarzer",
+    "loCs": "fulham-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-tim-howard",
+    "loCs": "everton-2008-09",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-nigel-martyn",
+    "hiCs": "leeds-united-1998-99",
+    "lo": "p-tim-howard",
+    "loCs": "everton-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-ashley-young",
+    "loCs": "aston-villa-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-raheem-sterling",
+    "loCs": "manchester-city-2015-16",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-busquets",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-blerim-dzemaili",
+    "loCs": "bologna-2018-19",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-kepa-arrizabalaga",
+    "hiCs": "chelsea-2018-19",
+    "lo": "p-neil-sullivan",
+    "loCs": "afc-wimbledon-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-neil-sullivan",
+    "loCs": "afc-wimbledon-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordan-henderson",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-michael-krohn-dehli",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-neymar",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-stefan-radu",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-stig-inge-bj-rnebye",
+    "loCs": "liverpool-1998-99",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-gary-cahill",
+    "loCs": "bolton-wanderers-2008-09",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-albert-ferrer",
+    "loCs": "chelsea-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-federico-bernardeschi",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-hakan-calhanoglu",
+    "loCs": "milan-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2018-19",
+    "lo": "p-simon-mignolet",
+    "loCs": "liverpool-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-piotr-zielinski",
+    "loCs": "napoli-2018-19",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-kepa-arrizabalaga",
+    "hiCs": "chelsea-2018-19",
+    "lo": "p-paul-robinson-footballer-born-1979",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-frank-lampard",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-james-rodriguez",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-adam-lallana",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-faycal-fajr",
+    "loCs": "elche-cf-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joel-matip",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-allan-nyom",
+    "loCs": "granada-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-didier-drogba",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-joel-campbell",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-xherdan-shaqiri",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-darryl-powell",
+    "loCs": "derby-county-1998-99",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-blaise-matuidi",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-samir-nasri",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-jose-bosingwa",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-frank-lampard",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-nolito",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-joel-matip",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-laurent-koscielny",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-iker-casillas",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-paul-robinson-footballer-born-1979",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-mario-mandzukic",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-david-de-gea",
+    "loCs": "manchester-united-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-frank-leboeuf",
+    "loCs": "chelsea-1998-99",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-javier-mascherano",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-john-utaka",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xherdan-shaqiri",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-faycal-fajr",
+    "loCs": "elche-cf-2014-15",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-domenico-criscito",
+    "loCs": "genoa-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-aaron-ramsey",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-arda-turan",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-marco-parolo",
+    "loCs": "lazio-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-ashley-cole",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-martin-keown",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-thibaut-courtois",
+    "loCs": "chelsea-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-roberto-rosales",
+    "loCs": "malaga-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nicolas-anelka",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-sergio-garcia-footballer-born-1983",
+    "loCs": "espanyol-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-frank-sinclair",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-dan-petrescu",
+    "loCs": "chelsea-1998-99",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-simon-mignolet",
+    "loCs": "liverpool-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-kevin-mirallas",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-roberto-di-matteo",
+    "loCs": "chelsea-1998-99",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-sergio-busquets",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-allan-footballer-born-1991",
+    "loCs": "napoli-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-kasey-keller",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordan-henderson",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-idrissa-gueye",
+    "loCs": "aston-villa-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alex-iwobi",
+    "hiCs": "arsenal-fc-2018-19",
+    "lo": "p-rodrigo-palacio",
+    "loCs": "bologna-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-senad-lulic",
+    "loCs": "lazio-2018-19",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-david-seaman",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-karim-benzema",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-robin-van-persie",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-dejan-lovren",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-remo-freuler",
+    "loCs": "atalanta-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-roberto-firmino",
+    "loCs": "liverpool-2018-19",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-ivan-perisic",
+    "loCs": "inter-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-diego-godin",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-kasey-keller",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-grzegorz-krychowiak",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alex-sandro",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-matt-elliott-footballer",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-aaron-ramsey",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-lucas-radebe",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-mesut-ozil",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-mark-schwarzer",
+    "loCs": "fulham-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-elseid-hysaj",
+    "loCs": "napoli-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-neymar",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-carlos-vela",
+    "loCs": "real-sociedad-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-deco",
+    "loCs": "chelsea-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordan-henderson",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-lassana-diarra",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-bernd-leno",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-marcelo-footballer-born-1988",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-emmanuel-petit",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-pepe-reina",
+    "loCs": "liverpool-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-mark-schwarzer",
+    "loCs": "middlesbrough-fc-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-william-gallas",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-alisson-becker",
+    "loCs": "liverpool-2018-19",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-kasper-schmeichel",
+    "loCs": "leicester-city-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-michael-krohn-dehli",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-sergio-rico",
+    "loCs": "fulham-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xherdan-shaqiri",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-moussa-sissoko",
+    "loCs": "newcastle-united-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-felipe-caicedo",
+    "loCs": "espanyol-2014-15",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-emile-heskey",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-paul-robinson-footballer-born-1979",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-rodrigo-palacio",
+    "loCs": "bologna-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-alex-song",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-blaise-matuidi",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-raheem-sterling",
+    "loCs": "manchester-city-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-felipe-caicedo",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-ivan-perisic",
+    "loCs": "inter-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-peter-schmeichel",
+    "loCs": "manchester-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-blaise-matuidi",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-joel-matip",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-aaron-hughes",
+    "loCs": "fulham-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-tim-howard",
+    "loCs": "everton-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-diego-godin",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-jordi-alba",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-wojciech-szczesny",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-neil-sullivan",
+    "loCs": "afc-wimbledon-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-lorenzo-insigne",
+    "loCs": "napoli-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-divock-origi",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-nicolas-anelka",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-lautaro-martinez",
+    "loCs": "inter-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-busquets",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-fabinho-footballer-born-1993",
+    "loCs": "liverpool-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2015-16",
+    "lo": "p-samir-handanovic",
+    "loCs": "inter-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-arda-turan",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-1998-99",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-joel-matip",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-tim-howard",
+    "loCs": "everton-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-wojciech-szczesny",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ashley-cole",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-albert-ferrer",
+    "loCs": "chelsea-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-antoine-griezmann",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-wojciech-szczesny",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-marcelo-brozovic",
+    "loCs": "inter-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-felipe-caicedo",
+    "loCs": "lazio-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-stephane-mbia",
+    "loCs": "sevilla-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ashley-cole",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-tony-adams",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-samir-nasri",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-joel-campbell",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-john-utaka",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-james-milner",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-allan-footballer-born-1991",
+    "loCs": "napoli-2018-19",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-james-milner",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-ismael-bennacer",
+    "loCs": "empoli-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-busquets",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-moussa-sissoko",
+    "loCs": "newcastle-united-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-samir-handanovic",
+    "loCs": "inter-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-kolo-toure",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-kalidou-koulibaly",
+    "loCs": "napoli-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-nicolas-anelka",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-tore-andre-flo",
+    "loCs": "chelsea-1998-99",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-samir-handanovic",
+    "loCs": "inter-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-vegard-heggem",
+    "loCs": "liverpool-1998-99",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-jordan-pickford",
+    "loCs": "everton-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-stefan-radu",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-raphael-varane",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-martin-olsson",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-jose-bosingwa",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-graeme-le-saux",
+    "loCs": "chelsea-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-per-mertesacker",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-vegard-heggem",
+    "loCs": "liverpool-1998-99",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-iker-casillas",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-ederson-footballer-born-1993",
+    "loCs": "manchester-city-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-william-gallas",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-federico-santander",
+    "loCs": "bologna-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-martin-olsson",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-german-pezzella",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-joel-campbell",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kepa-arrizabalaga",
+    "hiCs": "chelsea-2018-19",
+    "lo": "p-kasey-keller",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-federico-bernardeschi",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-allan-nyom",
+    "loCs": "granada-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-michael-owen",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-martin-olsson",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2018-19",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-carlos-kameni",
+    "loCs": "malaga-cf-2014-15",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-per-mertesacker",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-joel-matip",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-fernando-navarro-spanish-footballer",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-gareth-southgate",
+    "loCs": "aston-villa-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-moussa-sissoko",
+    "loCs": "newcastle-united-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-fernando-navarro-spanish-footballer",
+    "loCs": "sevilla-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-nordin-amrabat",
+    "loCs": "malaga-cf-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-mark-schwarzer",
+    "loCs": "middlesbrough-fc-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-karim-benzema",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-lautaro-martinez",
+    "loCs": "inter-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nicolas-anelka",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-roque-santa-cruz",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-sergio-ramos",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-iker-casillas",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-samir-handanovic",
+    "loCs": "inter-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-raheem-sterling",
+    "loCs": "manchester-city-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-johan-elmander",
+    "loCs": "bolton-wanderers-2008-09",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-emile-heskey",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-stefan-radu",
+    "loCs": "lazio-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-kolo-toure",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-fabinho-footballer-born-1993",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-ismael-bennacer",
+    "loCs": "empoli-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-wojciech-szczesny",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-mark-schwarzer",
+    "loCs": "fulham-2008-09",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-xherdan-shaqiri",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-idrissa-gueye",
+    "loCs": "aston-villa-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-franck-kessie",
+    "loCs": "milan-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-sol-campbell",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-daniel-sturridge",
+    "loCs": "liverpool-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-dan-petrescu",
+    "loCs": "chelsea-1998-99",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-nigel-martyn",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-wojciech-szczesny",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-david-de-gea",
+    "loCs": "manchester-united-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-ashley-cole",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-thibaut-courtois",
+    "loCs": "chelsea-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-martin-olsson",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-martin-olsson",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-cesc-fabregas",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-didier-drogba",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-alfre-finnbogason",
+    "loCs": "real-sociedad-2014-15",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-shkodran-mustafi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jose-bosingwa",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-raphael-varane",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-martin-olsson",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-didier-drogba",
+    "loCs": "chelsea-2008-09",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-bacary-sagna",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alex-sandro",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-tony-adams",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-gael-clichy",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-samir-handanovic",
+    "loCs": "inter-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-alvaro-arbeloa",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-duvan-zapata",
+    "loCs": "atalanta-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-allan-nyom",
+    "loCs": "granada-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-divock-origi",
+    "loCs": "liverpool-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-david-seaman",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-patrick-vieira",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-jean-sylvain-babin",
+    "loCs": "granada-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-joel-matip",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-bruno-alves",
+    "loCs": "parma-2018-19",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-johan-elmander",
+    "loCs": "bolton-wanderers-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-nordin-amrabat",
+    "loCs": "malaga-cf-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-stephane-mbia",
+    "loCs": "sevilla-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-simon-mignolet",
+    "loCs": "liverpool-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-stefan-radu",
+    "loCs": "lazio-2018-19",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-marcelo-footballer-born-1988",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-felipe-caicedo",
+    "loCs": "espanyol-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-jordan-pickford",
+    "loCs": "everton-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-patrick-vieira",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-aaron-ramsey",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-hector-bellerin",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-sergej-milinkovic-savic",
+    "loCs": "lazio-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-didier-drogba",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-divock-origi",
+    "loCs": "liverpool-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-james-milner",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-vince-grella",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-senad-lulic",
+    "loCs": "lazio-2018-19",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-nikola-milenkovic",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-georginio-wijnaldum",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-moussa-sissoko",
+    "loCs": "newcastle-united-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-marco-materazzi",
+    "loCs": "everton-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-marc-overmars",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-wayne-hennessey",
+    "loCs": "crystal-palace-2015-16",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-sergio-busquets",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-faycal-fajr",
+    "loCs": "elche-cf-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-per-mertesacker",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-martin-olsson",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-celestine-babayaro",
+    "loCs": "chelsea-1998-99",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-karim-benzema",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-jermain-defoe",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-kwadwo-asamoah",
+    "loCs": "inter-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-pepe-reina",
+    "loCs": "liverpool-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordan-henderson",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-moussa-sissoko",
+    "loCs": "newcastle-united-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-adam-lallana",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-allan-footballer-born-1991",
+    "loCs": "napoli-2018-19",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-david-de-gea",
+    "loCs": "manchester-united-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-rodrigo-bentancur",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-bacary-sagna",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-kasper-schmeichel",
+    "loCs": "leicester-city-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-adam-lallana",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-michael-krohn-dehli",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-joel-matip",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-ricardo-rodriguez-footballer",
+    "loCs": "milan-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-thibaut-courtois",
+    "loCs": "chelsea-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-iker-casillas",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-wojciech-szczesny",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-aaron-hughes",
+    "loCs": "fulham-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-fernando-navarro-spanish-footballer",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-juanfran-footballer-born-1985",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-shkodran-mustafi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-sergio-rico",
+    "loCs": "sevilla-2014-15",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-laurent-koscielny",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-salomon-kalou",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-adam-lallana",
+    "loCs": "liverpool-2018-19",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-ashley-cole",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-hector-bellerin",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-ashley-young",
+    "loCs": "aston-villa-2008-09",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-gareth-barry",
+    "loCs": "aston-villa-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-hakan-calhanoglu",
+    "loCs": "milan-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-rodrigo-bentancur",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-gareth-barry",
+    "loCs": "aston-villa-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-paul-ince",
+    "loCs": "liverpool-1998-99",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-mesut-ozil",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-mark-schwarzer",
+    "loCs": "fulham-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jose-bosingwa",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-domenico-criscito",
+    "loCs": "genoa-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-koke-footballer-born-1992",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-alex-song",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-carlos-kameni",
+    "loCs": "malaga-cf-2014-15",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nigel-martyn",
+    "hiCs": "leeds-united-1998-99",
+    "lo": "p-david-seaman",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-gael-clichy",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-mesut-ozil",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-roberto-firmino",
+    "loCs": "liverpool-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-hakan-calhanoglu",
+    "loCs": "milan-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nicolas-anelka",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-olivier-giroud",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-stefan-de-vrij",
+    "loCs": "inter-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-emre-can",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-joel-campbell",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-stefan-radu",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-allan-nyom",
+    "loCs": "granada-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joel-matip",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-lucas-radebe",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-emile-heskey",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-ever-banega",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-miralem-pjanic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-sergej-milinkovic-savic",
+    "loCs": "lazio-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-rodrigo-bentancur",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alex-sandro",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-dani-carvajal",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nigel-martyn",
+    "hiCs": "leeds-united-1998-99",
+    "lo": "p-jordan-pickford",
+    "loCs": "everton-2018-19",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-blaise-matuidi",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-didier-drogba",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-salomon-kalou",
+    "loCs": "chelsea-2008-09",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-bacary-sagna",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-sadio-mane",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-ed-de-goey",
+    "loCs": "chelsea-1998-99",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-kalidou-koulibaly",
+    "hiCs": "napoli-2018-19",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2015-16",
+    "lo": "p-pepe-reina",
+    "loCs": "liverpool-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-peter-schmeichel",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-jordan-pickford",
+    "loCs": "everton-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-fernando-navarro-spanish-footballer",
+    "loCs": "sevilla-2014-15",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-carlos-vela",
+    "loCs": "real-sociedad-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-james-milner",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-darryl-powell",
+    "loCs": "derby-county-1998-99",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-wojciech-szczesny",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-wayne-hennessey",
+    "loCs": "crystal-palace-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-pepe-reina",
+    "loCs": "liverpool-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-tim-howard",
+    "loCs": "everton-2008-09",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-kwadwo-asamoah",
+    "loCs": "inter-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-iker-casillas",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-wayne-hennessey",
+    "loCs": "crystal-palace-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-ashley-young",
+    "loCs": "aston-villa-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-emile-heskey",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-alex-iwobi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "W",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-shkodran-mustafi",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-gareth-southgate",
+    "loCs": "aston-villa-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-mark-schwarzer",
+    "loCs": "fulham-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-marc-overmars",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-neymar",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-nwankwo-kanu",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-gareth-barry",
+    "loCs": "aston-villa-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordi-alba",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-raphael-varane",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-neymar",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-peter-crouch",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-emmanuel-eboue",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-fernando-navarro-spanish-footballer",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-martin-keown",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-pepe-footballer-born-1983",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-leonardo-bonucci",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2015-16",
+    "lo": "p-joe-hart",
+    "loCs": "manchester-city-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-andres-iniesta",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-cesc-fabregas",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-jean-sylvain-babin",
+    "loCs": "granada-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-stefan-radu",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-milan-skriniar",
+    "loCs": "inter-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-jimmy-floyd-hasselbaink",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-mark-schwarzer",
+    "loCs": "middlesbrough-fc-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-laurent-koscielny",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-jose-bosingwa",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-joel-matip",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jan-oblak",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-shay-given",
+    "loCs": "newcastle-united-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-david-de-gea",
+    "loCs": "manchester-united-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sergio-ramos",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-gary-cahill",
+    "loCs": "bolton-wanderers-2008-09",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-samir-handanovic",
+    "hiCs": "inter-2018-19",
+    "lo": "p-bernd-leno",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-milan-skriniar",
+    "loCs": "inter-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ashley-cole",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-sokratis-papastathopoulos",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-sadio-mane",
+    "loCs": "liverpool-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-marco-parolo",
+    "loCs": "lazio-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "inter-2018-19",
+    "lo": "p-hector-bellerin",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-tony-adams",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-georginio-wijnaldum",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-augusto-fernandez",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jordan-henderson",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-blerim-dzemaili",
+    "loCs": "bologna-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-alisson-becker",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-tim-howard",
+    "loCs": "everton-2008-09",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-dani-carvajal",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-patrick-vieira",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-javier-mascherano",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-nacho-monreal",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-sol-campbell",
+    "hiCs": "portsmouth-fc-2008-09",
+    "lo": "p-roberto-rosales",
+    "loCs": "malaga-cf-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-divock-origi",
+    "loCs": "liverpool-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-karim-benzema",
+    "hiCs": "real-madrid-2014-15",
+    "lo": "p-javier-hernandez",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-tim-howard",
+    "loCs": "everton-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dani-alves",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-kolo-toure",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-ivan-rakitic",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-mehdi-lacen",
+    "loCs": "getafe-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-stefan-radu",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-marco-materazzi",
+    "loCs": "everton-1998-99",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-mohamed-salah",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-kevin-mirallas",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-juanfran-footballer-born-1985",
+    "loCs": "atletico-madrid-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-wayne-hennessey",
+    "loCs": "crystal-palace-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-sergio-rico",
+    "loCs": "fulham-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-nigel-martyn",
+    "hiCs": "leeds-united-1998-99",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-sergio-rico",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-mark-schwarzer",
+    "loCs": "fulham-2008-09",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-kasper-schmeichel",
+    "hiCs": "leicester-city-2015-16",
+    "lo": "p-david-james-footballer-born-1970",
+    "loCs": "liverpool-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-patrick-vieira",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cristiano-ronaldo",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-luis-suarez-uruguayan-footballer",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-martin-keown",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-ciro-immobile",
+    "loCs": "lazio-2018-19",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xherdan-shaqiri",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-blerim-dzemaili",
+    "loCs": "bologna-2018-19",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-wojciech-szczesny",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-kasey-keller",
+    "loCs": "leicester-city-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-aaron-hughes",
+    "loCs": "fulham-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-radja-nainggolan",
+    "loCs": "inter-2018-19",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-kwadwo-asamoah",
+    "loCs": "inter-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-miralem-pjanic",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-grzegorz-krychowiak",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-joe-hart",
+    "hiCs": "manchester-city-2015-16",
+    "lo": "p-petr-cech",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-de-gea",
+    "hiCs": "manchester-united-2018-19",
+    "lo": "p-tim-howard",
+    "loCs": "everton-2008-09",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-federico-bernardeschi",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-divock-origi",
+    "loCs": "liverpool-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-trent-alexander-arnold",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-nelson-vivas",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-federico-bernardeschi",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-joel-campbell",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-deco",
+    "loCs": "chelsea-2008-09",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-james-milner",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-moussa-sissoko",
+    "loCs": "newcastle-united-2015-16",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-ederson-footballer-born-1993",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-sergio-rico",
+    "loCs": "fulham-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-toni-kroos",
+    "loCs": "real-madrid-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-angelos-basinas",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-claudio-bravo",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-nigel-martyn",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-raheem-sterling",
+    "hiCs": "manchester-city-2018-19",
+    "lo": "p-hakan-calhanoglu",
+    "loCs": "milan-2018-19",
+    "bucket": "AM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-wojciech-szczesny",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-bernd-leno",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "GK",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-gerard-pique",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-german-pezzella",
+    "loCs": "acf-fiorentina-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-david-beckham",
+    "hiCs": "manchester-united-1998-99",
+    "lo": "p-erick-pulgar",
+    "loCs": "bologna-2018-19",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-ever-banega",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-edwin-van-der-sar",
+    "hiCs": "manchester-united-2008-09",
+    "lo": "p-mark-schwarzer",
+    "loCs": "middlesbrough-fc-1998-99",
+    "bucket": "GK",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-jose-bosingwa",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-jamie-carragher",
+    "loCs": "liverpool-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-harry-kewell",
+    "loCs": "leeds-united-1998-99",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-mikel-san-jose",
+    "loCs": "athletic-club-2014-15",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-jose-bosingwa",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-nelson-vivas",
+    "loCs": "arsenal-fc-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xherdan-shaqiri",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-vince-grella",
+    "loCs": "blackburn-rovers-2008-09",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-marcel-desailly",
+    "hiCs": "chelsea-1998-99",
+    "lo": "p-ashley-cole",
+    "loCs": "chelsea-2008-09",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-michael-ballack",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-lassana-diarra",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-miranda-footballer-born-1984",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-leonardo-bonucci",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "FB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xavi-footballer-born-1980",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-lucas-vazquez",
+    "loCs": "espanyol-2014-15",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-felipe-caicedo",
+    "hiCs": "lazio-2018-19",
+    "lo": "p-peter-crouch",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "ST",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-grzegorz-krychowiak",
+    "hiCs": "sevilla-2014-15",
+    "lo": "p-mesut-ozil",
+    "loCs": "arsenal-fc-2015-16",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-grzegorz-krychowiak",
+    "loCs": "sevilla-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-lionel-messi",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-raheem-sterling",
+    "loCs": "manchester-city-2015-16",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-alex-sandro",
+    "loCs": "juventus-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-leonardo-bonucci",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-bruno-alves",
+    "loCs": "parma-2018-19",
+    "bucket": "FB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-javier-mascherano",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-didier-drogba",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-rodrigo-palacio",
+    "loCs": "bologna-2018-19",
+    "bucket": "W",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-adam-lallana",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-augusto-fernandez",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "atletico-madrid-2014-15",
+    "lo": "p-peter-crouch",
+    "loCs": "portsmouth-fc-2008-09",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-xherdan-shaqiri",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-allan-footballer-born-1991",
+    "loCs": "napoli-2018-19",
+    "bucket": "DM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-adam-lallana",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-moussa-sissoko",
+    "loCs": "newcastle-united-2015-16",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-mario-mandzukic",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-pedro-footballer-born-1987",
+    "loCs": "fc-barcelona-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-neymar",
+    "hiCs": "fc-barcelona-2014-15",
+    "lo": "p-aritz-aduriz",
+    "loCs": "athletic-club-2014-15",
+    "bucket": "ST",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-sokratis-papastathopoulos",
+    "loCs": "arsenal-fc-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-emmanuel-petit",
+    "hiCs": "arsenal-fc-1998-99",
+    "lo": "p-jefferson-lerma",
+    "loCs": "afc-bournemouth-2018-19",
+    "bucket": "CM",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-dejan-lovren",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-jacob-laursen",
+    "loCs": "derby-county-1998-99",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-paulo-dybala",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-nolito",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "AM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-georginio-wijnaldum",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-michael-krohn-dehli",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-fabinho-footballer-born-1993",
+    "hiCs": "liverpool-2018-19",
+    "lo": "p-michael-krohn-dehli",
+    "loCs": "celta-de-vigo-2014-15",
+    "bucket": "DM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-giorgio-chiellini",
+    "hiCs": "juventus-fc-2018-19",
+    "lo": "p-fernando-navarro-spanish-footballer",
+    "loCs": "sevilla-2014-15",
+    "bucket": "CB",
+    "conf": "moderate"
+  },
+  {
+    "hi": "p-cesc-fabregas",
+    "hiCs": "arsenal-fc-2008-09",
+    "lo": "p-alex-song",
+    "loCs": "arsenal-fc-2008-09",
+    "bucket": "CM",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-john-terry",
+    "hiCs": "chelsea-2008-09",
+    "lo": "p-dejan-lovren",
+    "loCs": "liverpool-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  },
+  {
+    "hi": "p-hector-bellerin",
+    "hiCs": "arsenal-fc-2015-16",
+    "lo": "p-kwadwo-asamoah",
+    "loCs": "inter-2018-19",
+    "bucket": "CB",
+    "conf": "strong"
+  }
+]
