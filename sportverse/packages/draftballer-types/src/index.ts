@@ -133,6 +133,14 @@ export interface RatedPlayerCard {
     historicalSource?: string;
   };
   gkAttributes?: GKAttributes;
+  /** Hand expert rating for this player-season, when the M1B card is in the pool. */
+  expertReason?: string;
+  expertConfidence?: "high" | "medium" | "low";
+  expertClubSeasonId?: string;
+  /** True when the expert card is a cameo or early exit. Shown in historical squads, excluded from the default draft pool. */
+  cameo?: boolean;
+  /** Engine output kept for the card's stats-check section after an expert overlay. */
+  statsCheckOvr?: number;
 }
 
 export interface DraftPick {

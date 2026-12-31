@@ -6,6 +6,8 @@ import type { PositionBucket8 } from "./types.js";
 import { splitMixStats } from "./pairwise-split.js";
 import {
   isContestableReasonText,
+  isTemplateReasonText,
+  reasonSkeleton,
   validateReasonNamesForPair,
 } from "./pairwise-reason-names.js";
 
@@ -83,6 +85,10 @@ export function validateAuthoredReasonAlignment(
       failures.push({ pairKey, missing: ["contestable-text"] });
       continue;
     }
+    if (isTemplateReasonText(p.reason)) {
+      failures.push({ pairKey, missing: ["template-reason"] });
+      continue;
+    }
     const check = validateReasonNamesForPair(
       p.reason,
       p.higherPlayerId,
@@ -91,6 +97,23 @@ export function validateAuthoredReasonAlignment(
     );
     if (check.ok) aligned += 1;
     else failures.push({ pairKey, missing: check.missing });
+  }
+  const skeletons = new Map<string, string[]>();
+  for (const p of pairs) {
+    if (p.contested) continue;
+    const pairKey = [p.higherPlayerId, p.higherClubSeasonId, p.lowerPlayerId, p.lowerClubSeasonId].join(
+      "|",
+    );
+    const sk = reasonSkeleton(p.reason, p.higherPlayerId, p.lowerPlayerId, namesByPlayerId);
+    const arr = skeletons.get(sk) ?? [];
+    arr.push(pairKey);
+    skeletons.set(sk, arr);
+  }
+  for (const [sk, keys] of skeletons) {
+    if (sk && keys.length > 1) {
+      for (const pairKey of keys) failures.push({ pairKey, missing: ["repeated-reason"] });
+      aligned = Math.max(0, aligned - keys.length);
+    }
   }
   const scored = pairs.filter((p) => !p.contested).length;
   return { aligned, total: scored, contestedExcluded, failures };
@@ -132,6 +155,9 @@ export function validateAuthoredPairwise(
     if (isContestableReasonText(p.reason) && !p.contested) {
       errors.push(`contestable reason text requires drop or contested=true: ${k}`);
     }
+    if (isTemplateReasonText(p.reason)) {
+      errors.push(`template reason: ${k}`);
+    }
     if (namesByPlayerId && !p.contested) {
       const check = validateReasonNamesForPair(
         p.reason,
@@ -165,6 +191,18 @@ export function validateAuthoredPairwise(
       errors.push(`league ${lg} has ${leagueCounts.get(lg) ?? 0} < ${MIN_PER_LEAGUE}`);
     }
   }
+  if (namesByPlayerId) {
+    const skeletons = new Map<string, number>();
+    for (const p of pairs) {
+      if (p.contested) continue;
+      const sk = reasonSkeleton(p.reason, p.higherPlayerId, p.lowerPlayerId, namesByPlayerId);
+      skeletons.set(sk, (skeletons.get(sk) ?? 0) + 1);
+    }
+    for (const [sk, n] of skeletons) {
+      if (sk && n > 1) errors.push(`reason repeated across ${n} pairs beyond player names`);
+    }
+  }
+
   const mix = splitMixStats(splitRows);
   const heldRatio = mix.heldOut / Math.max(pairs.length, 1);
   if (heldRatio < MIN_HELD_OUT_RATIO || heldRatio > MAX_HELD_OUT_RATIO) {

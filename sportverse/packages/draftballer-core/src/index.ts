@@ -24,3 +24,4 @@ export * from "./chemistry.js";
 export * from "./rng.js";
 export * from "./team-identity.js";
 export { setLegendRatings } from "./pool.js";
+export { setExpertRatings, expertRatingCount } from "./expert-ratings.js";

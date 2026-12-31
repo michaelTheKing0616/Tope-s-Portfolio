@@ -1,0 +1,3641 @@
+{
+  "schemaVersion": 2,
+  "resolutions": [
+    {
+      "kind": "engine-gap",
+      "playerId": "p-efan-ekoku",
+      "clubSeasonId": "afc-wimbledon-1998-99",
+      "resolution": "kept because Ekoku scored six league goals in 22 Wimbledon games, a useful return behind Marcus Gayle and Jason Euell while the club finished 16th. That is starter-level work for a survival forward, and 71 matches it."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-carl-cort",
+      "clubSeasonId": "afc-wimbledon-1998-99",
+      "resolution": "kept because Cort, still 20, scored three league goals in 16 Wimbledon appearances and stayed behind Euell, Gayle and Ekoku in the pecking order. A 67 grade fits a developing squad striker rather than a first-choice nine."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mark-kennedy-footballer-born-1976",
+      "clubSeasonId": "afc-wimbledon-1998-99",
+      "resolution": "kept because Kennedy rotated on Wimbledon's left across 17 league games without a league goal, offering delivery rather than end product beside Neal Ardley. Squad-attacker quality at 67 is the right band for that season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ceri-hughes",
+      "clubSeasonId": "afc-wimbledon-1998-99",
+      "resolution": "kept because Hughes made 14 goalless league appearances and never locked down a Wimbledon midfield place ahead of Robbie Earle or Michael Hughes. A 66 rating is fair for a squad central midfielder in a 16th-place side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gareth-ainsworth",
+      "clubSeasonId": "afc-wimbledon-1998-99",
+      "resolution": "kept because Ainsworth's eight goalless Wimbledon league games showed a willing wide runner who still sat behind Kennedy and Ardley. At 25 he was squad depth, and 64 is a sensible grade for that role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-duncan-jupp",
+      "clubSeasonId": "afc-wimbledon-1998-99",
+      "resolution": "kept because Jupp covered Wimbledon's full-back spots in only six league games while Ben Thatcher and Alan Kimble held the regular shirts. A 63 overall is appropriate for a young cover defender, not a starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-peter-fear",
+      "clubSeasonId": "afc-wimbledon-1998-99",
+      "resolution": "kept because Fear's two Wimbledon league cameos produced no goals and no senior foothold behind Earle and Hughes. Fringe midfield quality at 58 matches a player who barely featured for the survival side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nwankwo-kanu",
+      "clubSeasonId": "arsenal-fc-1998-99",
+      "resolution": "kept because Kanu scored six league goals in 12 Arsenal games after arriving mid-season, including the famous Chelsea burst, yet Anelka, Bergkamp and Overmars remained the first-choice attack. A 76 grade captures that high quality without treating him as a full-season starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stephen-hughes-footballer-born-1976",
+      "clubSeasonId": "arsenal-fc-1998-99",
+      "resolution": "kept because Hughes, aged 21, scored once in 14 Arsenal league games and rarely displaced Vieira, Petit or Parlour in a runners-up midfield. Rotation quality at 69 is right for a developing academy midfielder."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ugo-ehiogu",
+      "clubSeasonId": "aston-villa-1998-99",
+      "resolution": "kept because Ehiogu started 27 Villa league games beside Gareth Southgate, scored twice, and was the more physical of the two centre-backs in a sixth-place season. First-choice defending at 78 is the correct level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gary-charles",
+      "clubSeasonId": "aston-villa-1998-99",
+      "resolution": "kept because Charles managed 12 Villa league games and one goal when fit, while Alan Wright remained the regular left-back. Injury cut his minutes, not his established Premier League squad-defender level, so 70 still holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-colin-calderwood",
+      "clubSeasonId": "aston-villa-1998-99",
+      "resolution": "kept because Calderwood played eight Villa league games before the Tottenham move and never threatened Southgate or Ehiogu. Experienced cover at 68 is close to his later Spurs grade of 70 and is not clearly wrong."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tim-sherwood",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Sherwood captained Blackburn, scored three league goals in 19 games, and remained a first-choice midfielder until the Tottenham move. Even in a 19th-place collapse, 74 matches that captain's level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tim-flowers",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Flowers started 12 Blackburn league games while John Filan took 26 as the season unravelled toward relegation. The former England keeper was still capable, but losing the shirt supports 73 rather than a first-choice grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kevin-gallacher",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Gallacher still scored five league goals in 19 Blackburn appearances when injuries allowed him to start. Pace and finishing remained starter quality for a relegated side, and 72 reflects that interrupted but still dangerous season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ashley-ward",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Ward scored five league goals in 17 Blackburn starts, a modest return shared with Gallacher, Sutton and Davies in a relegation year. Rotation-striker quality at 71 is fair; he was useful without leading the line."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jason-mcateer",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because McAteer scored once in 13 Blackburn league games before joining Liverpool, offering energy without lifting a side that finished 19th. A 70 grade is a reasonable reading of that short Rovers spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-keith-gillespie",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Gillespie used his pace on Blackburn's right across 19 league games and scored once before returning to Newcastle. Squad wide-attacker quality at 70 fits a player who beat full-backs without becoming a star of the relegated side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nathan-blake",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Blake scored three league goals in 13 Blackburn appearances and stayed behind Sutton, Gallacher and Ward in a side that finished 19th. Squad-striker quality at 68 matches that occasional contribution."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-dario-marcolin",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Marcolin started 15 Blackburn league games and scored once, offering passing in a midfield that also used Sherwood, McAteer and Dunn. Squad-starter quality at 67 is right; his technique never rescued the relegation season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-matt-jansen",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Jansen, aged 20, scored three league goals in 12 Blackburn games while the club went down. That is promising squad-striker output, and 66 is a fair grade below the senior forwards."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-garry-flitcroft",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Flitcroft scored twice in only eight Blackburn league games, a decent return from a midfielder who still could not hold a regular shirt. Squad-band quality at 64 matches those occasional starts."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sebastien-perez",
+      "clubSeasonId": "blackburn-rovers-1998-99",
+      "resolution": "kept because Pérez scored once in six Blackburn league games and remained a fringe creator behind Duff, Wilcox and Gillespie. A 63 overall fits a squad attacker who never became a regular in the relegation season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-clive-mendonca",
+      "clubSeasonId": "charlton-athletic-1998-99",
+      "resolution": "kept because Mendonca started regularly and scored eight goals in 34 Charlton appearances as the club finished 18th, just clear of the drop. First-choice striker quality at 74 matches that survival-season threat beside Andy Hunt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-graham-stuart-footballer",
+      "clubSeasonId": "charlton-athletic-1998-99",
+      "resolution": "kept because Stuart scored three goals in nine Charlton appearances, a sharp return from a wide player who still could not displace the regular attackers. Squad quality at 65 is fair given the limited run of games."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-simon-royce",
+      "clubSeasonId": "charlton-athletic-1998-99",
+      "resolution": "kept because Royce made eight Charlton appearances as cover while Saša Ilić and Andy Petterson shared more of the goalkeeping. Backup-keeper quality at 63 is the right grade for that rotation season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-anthony-barness",
+      "clubSeasonId": "charlton-athletic-1998-99",
+      "resolution": "kept because Barness made only six Charlton appearances and never threatened Chris Powell or Danny Mills at full-back. A 62 rating is appropriate for a squad defender at the bottom of that pecking order."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-dmitri-kharine",
+      "clubSeasonId": "chelsea-1998-99",
+      "resolution": "kept because Kharine made one Chelsea league appearance behind Ed de Goey in a third-place season. Former first-choice status does not lift a reserve keeper who barely played, and 66 is a fair backup grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-darren-huckerby",
+      "clubSeasonId": "coventry-city-1998-99",
+      "resolution": "kept because Huckerby scored nine league goals in 37 Coventry games and was the side's most dangerous attacker in a 15th-place season. Pace, dribbling and end product at 78 correctly mark him as the Sky Blues' star."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-dion-dublin",
+      "clubSeasonId": "coventry-city-1998-99",
+      "resolution": "kept because Dublin was Coventry's established centre-forward before the move to Villa. The short spell is a cameo; 77 is the ability, with low confidence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-dion-dublin",
+      "clubSeasonId": "coventry-city-1998-99",
+      "resolution": "kept because Dublin's Coventry spell was short after the Villa move, but the striker level was still first-choice quality. The engine follows the short sample."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-john-aloisi",
+      "clubSeasonId": "coventry-city-1998-99",
+      "resolution": "kept because Aloisi scored five league goals in 25 Coventry appearances and shared the line with Noel Whelan after Dublin left. Squad-striker quality at 70 is fair; he was useful without becoming the clear first choice."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-muhamed-konjic",
+      "clubSeasonId": "coventry-city-1998-99",
+      "resolution": "kept because Konjić made only five Coventry league appearances and never broke the Shaw, Breen and Nilsson defensive group. Fringe centre-back quality at 61 matches a season that never became a regular role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-francesco-baiano",
+      "clubSeasonId": "derby-county-1998-99",
+      "resolution": "kept because Baiano scored six goals in 33 Derby appearances as a supporting forward behind Paulo Wanchope and Deon Burton in an eighth-place season. Starter-level contribution at 72 is the right grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonathan-hunt-footballer",
+      "clubSeasonId": "derby-county-1998-99",
+      "resolution": "kept because Hunt made 18 Derby appearances and scored once, filling midfield minutes without displacing Bohinen, Carsley or Powell. Squad quality at 68 fits a useful but secondary player in a top-half side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kevin-campbell-footballer",
+      "clubSeasonId": "everton-1998-99",
+      "resolution": "kept because Campbell scored nine goals in eight Everton appearances after arriving late from Trabzonspor and helped the club climb clear of trouble. Proven Premier League striker quality at 76 matches that explosive short spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-duncan-ferguson",
+      "clubSeasonId": "everton-1998-99",
+      "resolution": "kept because Ferguson scored five goals in 17 Everton appearances and remained the side's most feared aerial striker when fit, before the Newcastle move. Injury and the transfer cut minutes, not the 74 ability grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ibrahima-bakayoko",
+      "clubSeasonId": "everton-1998-99",
+      "resolution": "kept because Bakayoko scored seven goals in 36 Everton appearances as a supporting forward beside Ferguson, Cadamarteri and later Campbell. Regular squad-starter quality at 72 matches that workload and return."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-slaven-bilic",
+      "clubSeasonId": "everton-1998-99",
+      "resolution": "adjusted 66->74 because Bilić was a Croatia World Cup centre-back whose Everton year was wrecked by injury after only five appearances. Materazzi at 73 and Dave Watson at 72 show the club's starter band; injury should cut confidence, not drop Bilić to 66."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-scot-gemmill",
+      "clubSeasonId": "everton-1998-99",
+      "resolution": "kept because Gemmill scored once in seven Everton appearances before the Forest move and never settled in Dacourt and Hutchison's midfield. A 64 squad grade is close enough to his later Forest 68 that it is not clearly wrong."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-carl-tiler",
+      "clubSeasonId": "everton-1998-99",
+      "resolution": "adjusted 61->68 because Tiler had already been a Charlton centre-back at 70 that same season and joined Everton only late, making three appearances. The short Goodison spell should lower confidence, not recast a senior defender as a 61 fringe player."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonathan-woodgate",
+      "clubSeasonId": "leeds-united-1998-99",
+      "resolution": "kept because Woodgate, aged 18, scored twice in ten Leeds appearances and already looked composed, yet Radebe, Wetherall and Molenaar remained the established centre-backs in a fourth-place season. A 70 grade fits that emerging talent."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-brad-friedel",
+      "clubSeasonId": "liverpool-1998-99",
+      "resolution": "kept because Friedel started 12 Liverpool league games while David James remained the more regular keeper in a seventh-place season. Capable Premier League shot-stopping at 72 is right for a shared shirt, short of undisputed number one."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-yvind-leonhardsen",
+      "clubSeasonId": "liverpool-1998-99",
+      "resolution": "kept because Leonhardsen scored once in 11 Liverpool league games and stayed behind Ince, Redknapp and McManaman. Tidy squad-midfielder quality at 70 matches a season that never became a regular starting role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-danny-murphy-footballer-born-1977",
+      "clubSeasonId": "liverpool-1998-99",
+      "resolution": "kept because Murphy, aged 21, made two goalless Liverpool league appearances and had not yet become a first-team midfielder. A 60 fringe grade is fair for that early Anfield look, years before his later peak."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-teddy-sheringham",
+      "clubSeasonId": "manchester-united-1998-99",
+      "resolution": "kept because Sheringham scored five league goals in 27 United appearances, rotated with Cole, Yorke and Solskjaer, and still scored the Champions League final equaliser. Link play and finishing at 80 match starter quality in a treble-winning attack."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vladimir-kinder",
+      "clubSeasonId": "middlesbrough-fc-1998-99",
+      "resolution": "kept because Kinder scored twice in 11 Middlesbrough appearances and remained behind Pallister, Cooper and Vickers in a ninth-place defence. Squad centre-back quality at 67 is the right band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marlon-beresford",
+      "clubSeasonId": "middlesbrough-fc-1998-99",
+      "resolution": "kept because Beresford made seven Middlesbrough appearances behind Mark Schwarzer in a mid-table season. Backup-keeper quality at 66 is fair; he never threatened the first-choice shirt."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-paul-merson",
+      "clubSeasonId": "middlesbrough-fc-1998-99",
+      "resolution": "adjusted 61->76 because Merson joined Middlesbrough for three games after creating for Villa through most of 1998-99. The Boro card is a cameo, and 76 follows that creator level with low confidence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-paul-merson",
+      "clubSeasonId": "middlesbrough-fc-1998-99",
+      "resolution": "adjusted 61->76 because Merson was Villa's chief creator at 76 for most of 1998-99 and joined Middlesbrough only for a three-game cameo. The late move should lower confidence on this Boro card, not drop a first-choice Premier League creator to 61."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-duncan-ferguson",
+      "clubSeasonId": "newcastle-united-1998-99",
+      "resolution": "kept because Ferguson remained a feared aerial striker when fit after the Everton move, even with a partial Newcastle season. The grade follows that level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-philippe-albert",
+      "clubSeasonId": "newcastle-united-1998-99",
+      "resolution": "kept because Albert made 11 Newcastle appearances as Dabizas, Howey and Charvet took the regular centre-back shirts in a 13th-place season. Senior backup quality at 67 fits a winding-down spell at the club."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steve-watson",
+      "clubSeasonId": "newcastle-united-1998-99",
+      "resolution": "adjusted 66->73 because Watson had already started a substantial share of Villa's games at 73 before the late Newcastle move and eight Magpies appearances. The transfer should lower confidence, not cut an established full-back to 66."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alessandro-pistone",
+      "clubSeasonId": "newcastle-united-1998-99",
+      "resolution": "kept because Pistone made only four Newcastle appearances and never displaced the regular full-backs in a 13th-place season. A 61 fringe grade matches that small look at a 23-year-old defender."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pierre-van-hooijdonk",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because van Hooijdonk scored six goals in 25 Forest appearances after the hold-out and remained the club's highest-quality finisher even as the side finished bottom. Disrupted minutes do not erase 74-level striking."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alan-rogers-footballer-born-1977",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Rogers, aged 21, started 38 Forest appearances and scored four times, offering pace at full-back through a relegation season. First-team regular quality at 72 is the right grade beside Steve Chettle."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mark-crossley",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Crossley made 15 Forest appearances while Dave Beasant also started regularly in a relegated side. Rotation-keeper quality at 68 is fair; neither man was an undisputed number one."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-christian-edwards",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Edwards made 17 goalless Forest appearances as a squad centre-back in the relegation season, behind Chettle in the pecking order. A 66 grade matches that secondary defensive role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-des-lyttle",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Lyttle made 19 Forest appearances without a goal and shared full-back minutes with Alan Rogers. Squad-defender quality at 65 is appropriate for a relegated side's rotation full-back."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-hugo-porfirio",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Porfírio scored once in 15 Forest appearances and showed technique in flashes without becoming a regular creator beside Bart-Williams. Squad quality at 64 fits that inconsistent attacking role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-richard-gough",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Gough, aged 36, made seven goalless Forest appearances near the end of his career and served as veteran cover in a relegated defence. A 64 rating matches that backup role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stale-stensaas",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Stensaas made eight goalless Forest appearances and never claimed a regular full-back shirt from Rogers or Lyttle. Squad quality at 63 is fair for that limited defensive contribution."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jesper-mattsson-footballer",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Mattsson made seven goalless Forest appearances as fringe defensive cover during the relegation campaign. A 62 overall matches a squad defender who never became a regular."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-glyn-hodges",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Hodges, aged 35, scored once in seven Forest appearances and was a veteran wide option rather than a regular starter. Squad quality at 62 fits that late-career role in a relegated side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-geoff-thomas-footballer-born-1964",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Thomas, aged 33, scored once in five Forest appearances and no longer had the legs to hold a midfield place. A 61 grade is fair for a veteran squad player in the relegation season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ian-woan",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Woan made four goalless Forest appearances and had slipped from regular wide starter to fringe cover. A 60 rating matches that reduced 1998-99 role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-john-harkes",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Harkes made three goalless Forest midfield cameos at 31 and never reclaimed a senior starting role. Fringe quality at 59 is the right grade for that tiny contribution."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-chris-doig",
+      "clubSeasonId": "nottingham-forest-1998-99",
+      "resolution": "kept because Doig, aged 17, made three Forest defensive cameos and carried almost no senior responsibility in the relegation season. Prospect quality at 57 is appropriate."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-benito-carbone",
+      "clubSeasonId": "sheffield-wednesday-1998-99",
+      "resolution": "kept because Carbone scored eight league goals in 31 Wednesday games and was the side's most inventive attacker in a 12th-place campaign. First-choice creator quality at 76 matches that season beside Wim Jonk."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-paolo-di-canio",
+      "clubSeasonId": "sheffield-wednesday-1998-99",
+      "resolution": "kept because Di Canio was Wednesday's most talented forward before the West Ham move. Seven league games make this a cameo, not a lower ability grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-paolo-di-canio",
+      "clubSeasonId": "sheffield-wednesday-1998-99",
+      "resolution": "kept because Di Canio's Wednesday spell was short, but he was still a star forward before West Ham. The engine gap is the short sample."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-francesco-sanetti",
+      "clubSeasonId": "sheffield-wednesday-1998-99",
+      "resolution": "kept because Sanetti, still 19, made six goalless Wednesday appearances and stayed well behind Carbone, Booth and Di Canio. Fringe teenage-striker quality at 62 is fair."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-philip-scott",
+      "clubSeasonId": "sheffield-wednesday-1998-99",
+      "resolution": "kept because Scott scored once in eight Wednesday appearances and never threatened Alexandersson or Rudi on the flanks. A 61 fringe grade matches that limited wide role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-guy-whittingham",
+      "clubSeasonId": "sheffield-wednesday-1998-99",
+      "resolution": "kept because Whittingham, aged 33, made three goalless Wednesday cameos and was no longer a Premier League starter. A 59 rating matches that late, peripheral season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-matt-le-tissier",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Le Tissier scored six goals in 33 Southampton appearances and remained the Saints' match-winner in a 17th-place survival season. Clear best-player quality at 80 is the right grade, ahead of Østenstad and Beattie."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-egil-stenstad",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Østenstad scored eight goals in 38 Southampton appearances and started regularly up front in the 17th-place season. First-choice striker quality at 74 matches that workload beside Le Tissier."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marians-pahars",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Pahars, aged 21, scored three goals in six late Southampton appearances and immediately looked sharp, yet Østenstad and Beattie still owned the regular shirts. A 68 grade is fair for that bright but short first look."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-chris-marsden",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Marsden scored twice in 14 Southampton appearances and remained a squad midfielder behind Oakley and Palmer in the relegation scrap. A 67 rating matches that secondary role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-howells",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Howells scored once in 11 Southampton appearances and never became a regular starter in the survival midfield. Squad quality at 66 is fair for that modest run of games."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-neil-moss-footballer",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Moss made seven Southampton appearances behind Paul Jones in the survival season. Backup-keeper quality at 65 is the right grade for a deputy who never took the shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-garry-monk",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Monk, aged 19, made five goalless Southampton appearances and remained a young squad centre-back behind Lundekvam and Monkou. A 63 rating matches that developmental role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-phil-warner",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Warner, still a teenager, made six goalless Southampton appearances and never threatened Dodd or Benali at full-back. Fringe squad-defender quality at 62 is fair."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-john-beresford-footballer",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Beresford, aged 31, made four goalless Southampton appearances and was a veteran full-back past his Newcastle peak. A 61 fringe grade matches that reduced season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-richard-dryden",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Dryden made four goalless Southampton defensive cameos and never entered the regular centre-back pairing. A 60 rating is appropriate for that fringe season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-shayne-bradley",
+      "clubSeasonId": "southampton-1998-99",
+      "resolution": "kept because Bradley, aged 18, made three goalless Southampton forward cameos and was nowhere near Østenstad or Beattie. A 57 prospect grade matches that tiny senior look."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-les-ferdinand",
+      "clubSeasonId": "tottenham-hotspur-1998-99",
+      "resolution": "kept because Ferdinand, aged 31, scored five league goals in 26 Tottenham games and still offered aerial hold-up play beside Iversen and Armstrong. Solid starter quality at 76 is fair, below Ginola and Iversen in an 11th-place side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tim-sherwood",
+      "clubSeasonId": "tottenham-hotspur-1998-99",
+      "resolution": "kept because Sherwood scored twice in 16 Tottenham league games after leaving Blackburn and added experience plus passing in the centre. Capable starter quality at 75 matches that second-half Spurs spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ramon-vega",
+      "clubSeasonId": "tottenham-hotspur-1998-99",
+      "resolution": "kept because Vega scored twice in 19 Tottenham league games and started a fair share beside Sol Campbell. Regular centre-back quality at 74 is right for a mid-table defence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-john-scales",
+      "clubSeasonId": "tottenham-hotspur-1998-99",
+      "resolution": "kept because Scales made seven Tottenham league appearances behind Campbell and Vega, with one goal across cups and league. Senior backup quality at 67 matches a season spent mostly as cover."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-paolo-tramezzani",
+      "clubSeasonId": "tottenham-hotspur-1998-99",
+      "resolution": "kept because Tramezzani made six goalless Tottenham appearances and never settled as a starter behind Campbell, Vega and Calderwood. Backup quality at 63 fits that unsettled defensive spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-julian-dicks",
+      "clubSeasonId": "west-ham-united-1998-99",
+      "resolution": "kept because Dicks made 12 West Ham appearances, still offering left-sided power and set pieces, while injuries and age cut his starts in a fifth-place season. Known-starter quality at 70 remains fair despite the reduced minutes."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joe-cole",
+      "clubSeasonId": "west-ham-united-1998-99",
+      "resolution": "kept because Cole, only 16, made 16 West Ham appearances and showed close control beyond his years without scoring. Prodigy quality at 68 is right: minutes arrived, but he was not yet a finished starter beside Berkovic and Lampard."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-emmanuel-omoyinmi",
+      "clubSeasonId": "west-ham-united-1998-99",
+      "resolution": "kept because Omoyinmi, aged 20, made 11 goalless West Ham appearances as a young wide attacker behind Sinclair and Lazaridis. Squad quality at 64 matches that developmental season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-craig-forrest",
+      "clubSeasonId": "west-ham-united-1998-99",
+      "resolution": "kept because Forrest made three West Ham appearances behind Shaka Hislop in a fifth-place season. Veteran backup-keeper quality at 60 is fair; he never threatened the first-choice shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-andrey-arshavin",
+      "clubSeasonId": "arsenal-fc-2008-09",
+      "resolution": "kept because Arshavin arrived from Zenit in February and scored six Premier League goals in twelve Arsenal games, including four in the 4-4 draw at Anfield, which is elite creator-finisher form even in a short spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gabriel-agbonlahor",
+      "clubSeasonId": "aston-villa-2008-09",
+      "resolution": "kept because Agbonlahor started 35 of Villa's 36 league games and scored 12 times, matching Carew's return and giving Martin O'Neill a first-choice runner beside Ashley Young."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stiliyan-petrov",
+      "clubSeasonId": "aston-villa-2008-09",
+      "resolution": "kept because Petrov captained Villa and set the midfield tempo in the sixth-place season. The snapshot appearance count of 4 is an undercount, so the 78 stays."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steve-sidwell",
+      "clubSeasonId": "aston-villa-2008-09",
+      "resolution": "kept because Sidwell, a £5m arrival from Chelsea, made 16 Villa league appearances with 11 starts and three goals, useful rotation behind Petrov and Barry rather than a first-choice midfielder."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-emile-heskey",
+      "clubSeasonId": "aston-villa-2008-09",
+      "resolution": "adjusted 58->73 because Heskey joined Villa from Wigan in January and started regularly in the second half, scoring on debut at Portsmouth. The snapshot count of 3 understates that spell, and 73 matches a proven Premier League striker."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-paul-robinson-footballer-born-1979",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Robinson arrived from Tottenham and started 35 Blackburn league games as first choice, a reliable mid-table keeper whose long kicking still suited Rovers even in a 15th-place year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-keith-andrews-footballer",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Andrews was a regular Blackburn midfielder in the relegation season, combative and involved. A 73 matches that starter role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gael-givet",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Givet was an experienced Blackburn centre-back in the relegation year. The grade follows that established defensive role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-danny-simpson",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Simpson spent the year on loan from Manchester United and became a regular Blackburn right-back option, still developing but already trusted in a fair share of league games."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-martin-olsson",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Olsson, then 20, featured as Blackburn's young left-back and scored in the League Cup against Everton, a squad defender rather than a locked-in Premier League starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-carlos-villanueva-chilean-footballer",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Villanueva offered Blackburn a creative midfield option in the relegation season. A 70 matches that squad-starter role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-keith-treacy",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Treacy was a Blackburn wide option with a modest role in the relegation year. A 68 stays in the squad band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vince-grella",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Grella joined from Torino for £4m and made 17 Blackburn appearances as an experienced holder, sharing the screening role with Andrews and Mokoena rather than owning it."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-el-hadji-diouf",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Diouf's Blackburn spell was short and disruptive, and 67 reflects a limited wide role. The engine gap does not change that reading."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jason-brown-footballer",
+      "clubSeasonId": "blackburn-rovers-2008-09",
+      "resolution": "kept because Jason Brown covered when Paul Robinson was unavailable and made a handful of Blackburn starts, a competent deputy whose season never threatened the first-choice shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kevin-nolan",
+      "clubSeasonId": "bolton-wanderers-2008-09",
+      "resolution": "kept because Nolan captained Bolton through the first half, starting 20 league games, then moved to Newcastle in January; his late box runs still marked him as a proven Premier League midfielder."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-chris-basham",
+      "clubSeasonId": "bolton-wanderers-2008-09",
+      "resolution": "kept because Basham, still young, made 11 Bolton appearances including a late goal in the 3-2 defeat at Chelsea, cover behind Andy O'Brien and Cahill rather than a settled starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joey-o-brien",
+      "clubSeasonId": "bolton-wanderers-2008-09",
+      "resolution": "kept because Joey O'Brien scored in Bolton's opening 3-1 win over Stoke but finished with only about seven league games, a versatile squad defender rather than a regular in Megson's back four."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sebastien-puygrenier",
+      "clubSeasonId": "bolton-wanderers-2008-09",
+      "resolution": "kept because Puygrenier arrived on loan from Zenit in January, started seven Bolton games and scored against Tottenham, a short centre-back spell that never became a regular partnership with Cahill."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ricardo-carvalho",
+      "clubSeasonId": "chelsea-2008-09",
+      "resolution": "kept because Carvalho's Chelsea starts were cut by injury, yet when he played beside Terry his reading of the game stayed at the top of the league, including a headed goal in the FA Cup win at Watford."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-michael-essien",
+      "clubSeasonId": "chelsea-2008-09",
+      "resolution": "adjusted 80->83 because Essien remained a high-level Chelsea midfielder when injuries allowed him to play, winning the ball and driving forward. The interrupted season lowers confidence, and 83 follows that ability."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-yakubu-footballer",
+      "clubSeasonId": "everton-2008-09",
+      "resolution": "kept because Yakubu scored four league goals in 14 Everton appearances, including the opener against Blackburn, while Saha and later competition limited his starts without wiping out a proven finisher's level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-diomansy-kamara",
+      "clubSeasonId": "fulham-2008-09",
+      "resolution": "kept because Kamara scored four Fulham league goals, including a brace against Aston Villa and the winner at Newcastle on the final day, a pacey squad striker behind Zamora and Andrew Johnson."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-seol-ki-hyeon",
+      "clubSeasonId": "fulham-2008-09",
+      "resolution": "kept because Seol scored Fulham's early goal at Hull on the opening day but made only a handful of league appearances and later went out on loan, a fringe wide player that season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-dean-windass",
+      "clubSeasonId": "hull-city-2008-09",
+      "resolution": "kept because Windass, then 39, scored Hull's late equaliser at Portsmouth but made only five league appearances before a January loan to Oldham, a veteran squad striker past his promotion peak."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-anthony-gardner-footballer",
+      "clubSeasonId": "hull-city-2008-09",
+      "resolution": "kept because Gardner joined Hull from Tottenham for a club-record fee yet started only six league games, a backup centre-back behind Turner and the more trusted defensive pairing."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-dietmar-hamann",
+      "clubSeasonId": "manchester-city-2008-09",
+      "resolution": "kept because Hamann, with fading mobility, still made nine City league appearances as a holding midfielder and scored in the UEFA Cup, an experienced squad holder rather than a weekly starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kelvin-etuhu",
+      "clubSeasonId": "manchester-city-2008-09",
+      "resolution": "kept because Kelvin Etuhu scored in City's 3-1 win over Fulham but made only four league starts, a young midfielder outside the Ireland-Kompany-De Jong group that ran the side."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-owen-hargreaves",
+      "clubSeasonId": "manchester-united-2008-09",
+      "resolution": "adjusted 70->76 because repeated injuries had already reduced the level Hargreaves could sustain. The cameo flag stays, and confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tuncay-sanl",
+      "clubSeasonId": "middlesbrough-fc-2008-09",
+      "resolution": "kept because Tuncay scored seven league goals, more than Alves or Mido, including a brace at Villa and an overhead kick against the same side, and even captained Boro on the final day."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mido-footballer",
+      "clubSeasonId": "middlesbrough-fc-2008-09",
+      "resolution": "kept because Mido scored four league goals for Middlesbrough, often off the bench, then left on loan to Wigan in January; a partial Boro campaign rather than a full starter's year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-shay-given",
+      "clubSeasonId": "newcastle-united-2008-09",
+      "resolution": "kept because Given remained Newcastle's first-choice keeper and one of the league's better shot-stoppers in a relegation fight. Reputation and role support the 80."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steve-harper",
+      "clubSeasonId": "newcastle-united-2008-09",
+      "resolution": "kept because Harper took the gloves after Given left and started 16 Newcastle league games, a capable long-serving deputy who was never quite at Given's shot-stopping level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-peter-l-venkrands",
+      "clubSeasonId": "newcastle-united-2008-09",
+      "resolution": "kept because Lovenkrands joined Newcastle in January, scored three league goals including the winner in Shearer's first victory at Middlesbrough, and remained a squad attacker rather than a regular starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joey-barton",
+      "clubSeasonId": "newcastle-united-2008-09",
+      "resolution": "adjusted 64->73 because Barton's nine Newcastle league games were cut by the aftermath of prison and later a red card at Anfield, yet he still scored and started as a first-team midfielder; 64 prices the absence rather than his ability."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-james-milner",
+      "clubSeasonId": "newcastle-united-2008-09",
+      "resolution": "adjusted 66->76 because Milner started twice for Newcastle in August before becoming a regular Villa creator. The Newcastle card is a cameo, and 76 follows that midfield level with low confidence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-james-milner",
+      "clubSeasonId": "newcastle-united-2008-09",
+      "resolution": "adjusted 66->76 because Milner was not a January loanee at Newcastle; he started two August games, then moved to Aston Villa for £12m and made 36 league appearances with eight assists, so 66 badly understates his 2008-09 level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-glen-johnson-english-footballer",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Glen Johnson started 29 Portsmouth games, scored three times including a strike at Everton, and was the attacking right-back who stood out even as Pompey finished 14th."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-peter-crouch",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Crouch started all 38 Portsmouth league games after the £11m move from Liverpool and scored 11 times, the club's top league scorer in a mid-table survival year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sylvain-distin",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Distin started every Portsmouth league match beside Sol Campbell, a mobile centre-back who held the defence together across a full 38-game campaign."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sol-campbell",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Campbell captained Portsmouth and started 32 league games next to Distin, a veteran whose positioning still organised the back line in the 14th-place season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nadir-belhadj",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Belhadj arrived from Lens, started regularly at left-back, and scored twice in the league including against Sunderland, giving Portsmouth width and delivery from the left."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-hermann-hrei-arsson",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Hreiðarsson was a regular Portsmouth defender and a known Premier League full-back or centre-back. The engine sits well below that established role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-niko-kranjcar",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Kranjčar was Portsmouth's most creative midfielder when available, even with injuries limiting the minutes. The grade follows the creator level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-younes-kaboul",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Kaboul joined from Tottenham and shared centre-back minutes with Campbell and Distin, scoring against West Brom, a young defender still rotating rather than displacing the veterans."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-richard-hughes-footballer",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Richard Hughes made a fair run of Portsmouth midfield appearances and helped move the ball when Diarra or Mullins were unavailable, a squad starter rather than the side's main creator."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-papa-bouba-diop",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Diop made 15 Portsmouth league appearances as a physical holder, useful cover after Diarra left for Madrid but no longer an automatic starter in the middle."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-hayden-mullins",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Mullins joined Portsmouth from West Ham in January and made 15 league appearances as a holding midfielder, a useful second-half spell rather than a full Pompey season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-lassana-diarra",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "adjusted 70->80 because Diarra started 11 Portsmouth games as a high-level holding midfielder before Real Madrid bought him in January. The short spell lowers confidence, and the grade follows that ball-winning level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-nugent",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Nugent scored three Portsmouth league goals, including against Tottenham and Fulham, while working behind Crouch and, before January, Defoe as a squad striker."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-noe-pamarot",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Pamarot made 11 Portsmouth league starts as utility cover, including the night Windass equalised at Fratton Park, without displacing Distin or Campbell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jermaine-pennant",
+      "clubSeasonId": "portsmouth-fc-2008-09",
+      "resolution": "kept because Pennant arrived on loan from Liverpool in January and made nine Portsmouth starts, a wide option who never settled ahead of the established attackers."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-danny-pugh",
+      "clubSeasonId": "stoke-city-2008-09",
+      "resolution": "kept because Pugh featured often on Stoke's left, crossed for Beattie's header against Portsmouth, and scored in the League Cup against Rotherham without becoming a locked-in starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-craig-gordon",
+      "clubSeasonId": "sunderland-afc-2008-09",
+      "resolution": "kept because Gordon began as Sunderland's first-choice keeper, then injury handed the shirt to Fulop for 26 league games; the injury cut his starts, not the level he had shown as Scotland's number one."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-michael-chopra",
+      "clubSeasonId": "sunderland-afc-2008-09",
+      "resolution": "kept because Chopra scored twice in the 2-0 win over Middlesbrough, then spent much of the year on loan at Cardiff, a fringe Sunderland striker behind Jones and Cisse."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tal-ben-haim",
+      "clubSeasonId": "sunderland-afc-2008-09",
+      "resolution": "kept because Ben Haim joined Sunderland on loan from Manchester City in February and made five league appearances, a short defensive spell that never displaced the regular centre-backs."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jamie-o-hara-footballer",
+      "clubSeasonId": "tottenham-hotspur-2008-09",
+      "resolution": "kept because O'Hara made 15 Tottenham league appearances with six starts and scored once, a squad midfielder who featured through a turbulent Spurs year before a late knee injury."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-robbie-keane",
+      "clubSeasonId": "tottenham-hotspur-2008-09",
+      "resolution": "kept because Keane returned from Liverpool in February, started all 14 remaining Tottenham league games and scored five times, restoring a proven finisher after a difficult Anfield spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jermain-defoe",
+      "clubSeasonId": "tottenham-hotspur-2008-09",
+      "resolution": "kept because Defoe rejoined Tottenham from Portsmouth in January, scored on his return against his old club, then missed weeks with a broken metatarsal; the finishing level stayed high despite the short Spurs run."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adel-taarabt",
+      "clubSeasonId": "tottenham-hotspur-2008-09",
+      "resolution": "kept because Taarabt made a single Tottenham league substitute appearance before a loan to QPR, a young attacker whose Spurs year never became a first-team role."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-dimitar-berbatov",
+      "clubSeasonId": "tottenham-hotspur-2008-09",
+      "resolution": "adjusted 70->84 because two Spurs appearances before the United move do not erase an elite link-striker level. Confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonas-olsson-footballer-born-1983",
+      "clubSeasonId": "west-bromwich-albion-2008-09",
+      "resolution": "kept because Olsson joined West Brom from NEC and started 28 league games, scoring twice including against Sunderland, a physical centre-back in a side that still went down."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-craig-bellamy",
+      "clubSeasonId": "west-ham-united-2008-09",
+      "resolution": "kept because Bellamy scored five West Ham league goals, including a brace in the 4-1 win at Portsmouth, then forced a January move to Manchester City after asking to leave; the first-half Hammers form still supports a 74."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-matthew-etherington",
+      "clubSeasonId": "west-ham-united-2008-09",
+      "resolution": "kept because Etherington scored twice for West Ham, including against Fulham, before the January move to Stoke; a quality left-sided supplier whose Hammers spell was only the first half."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-calum-davenport",
+      "clubSeasonId": "west-ham-united-2008-09",
+      "resolution": "kept because Davenport scored for West Ham in the 4-1 win over Blackburn in August, made seven league starts, then went on loan to Sunderland in February as Zola pushed him down the pecking order."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-charles-n-zogbia",
+      "clubSeasonId": "wigan-athletic-2008-09",
+      "resolution": "adjusted 68->73 because N'Zogbia started 14 Newcastle games, then moved to Wigan in February and started all 13 remaining league matches, scoring against Sunderland; 68 is too low for a regular Premier League wide midfielder."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ryan-taylor-footballer-born-1984",
+      "clubSeasonId": "wigan-athletic-2008-09",
+      "resolution": "kept because Ryan Taylor moved from Newcastle to Wigan in the February swap and scored twice, including long-range free kicks against his old club, a versatile squad full-back rather than a star."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-harry-arter",
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "resolution": "kept because Arter remained Howe's first-choice central midfielder at Bournemouth, covering the ground that let Surman and Gosling play, and a 75 still matches that newly promoted heartbeat even with injury weeks mixed in."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-callum-wilson-footballer-born-1992",
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "resolution": "kept because Wilson scored five league goals in thirteen Bournemouth appearances before the November cruciate injury, a first-choice striker's rate that a 72 already treats as interrupted rather than diminished."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-benik-afobe",
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "resolution": "kept because Afobe arrived from Wolves in January and scored four Premier League goals, including the equaliser at Crystal Palace, which is honest 71-level finishing for a striker still learning the division."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-max-gradel",
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "resolution": "kept because Gradel's January switch from Saint-Étienne gave Bournemouth a left-sided dribbler who scored once in fourteen league games; the pace was real, the end product ordinary, and 69 fits that mix."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sylvain-distin",
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "resolution": "kept because Distin, at 37, started Bournemouth's early Premier League games beside Francis before Cook took the shirt, and a 68 is the right veteran centre-back grade once recovery pace had gone."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tommy-elphick",
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "resolution": "kept because Elphick captained Bournemouth yet started only twelve league matches as Cook and Francis became the pairing, so 67 correctly prices a leader whose defending had slipped behind the first-choice centre-backs."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adam-federici",
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "resolution": "kept because Federici started six Bournemouth league games behind Artur Boruc and looked a tidy deputy rather than a challenger, which is exactly what a 66 backup-keeper rating is for."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-shaun-macdonald-footballer-born-1988",
+      "clubSeasonId": "afc-bournemouth-2015-16",
+      "resolution": "kept because MacDonald made only three Bournemouth league appearances after the Championship promotion and never threatened Arter or Surman, so a fringe 61 is the honest midfield grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alex-oxlade-chamberlain",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "kept because Oxlade-Chamberlain started a fair share of Arsenal's runner-up campaign from the right or the middle, scored once in twenty-two league games, and 76 matches a powerful carrier whose end product still trailed Sánchez and Özil."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kieran-gibbs",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "kept because Gibbs split Arsenal's left-back minutes with Nacho Monreal, scored once in fifteen league games, and remained a quick, tidy defender whose 75 is fair for a strong Premier League full-back who was no longer automatic."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-danny-welbeck",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "kept because Welbeck scored four league goals in eleven Arsenal appearances before injury again cut the run, a finishing rate that supports 75 even though Giroud kept the starting shirt when both were fit."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-ospina",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "kept because Ospina lost Arsenal's league shirt to Petr Čech and started mainly in cups, yet his shot-stopping remained Premier League quality, so 74 is a credible deputy grade rather than a starter's number."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-calum-chambers",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "kept because Chambers covered right-back and centre-back across twelve Arsenal league games without shifting Bellerín or the Koscielny-Mertesacker axis, and 72 is a fair young squad-defender mark."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mikel-arteta",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "kept because Arteta captained Arsenal but started only nine league matches as age and injuries caught him, with the passing range still visible in flashes, so 71 is a twilight holding-midfielder grade rather than a collapse."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-jack-wilshere",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "adjusted 70->80 because injury wiped the season, while the creator level when fit was still high. Three appearances keep confidence low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jack-wilshere",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "adjusted 70->80 because Wilshere's Arsenal level when fit was still that of a high-level creator. The engine punishes three appearances; the expert grade does not."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mathieu-debuchy",
+      "clubSeasonId": "arsenal-fc-2015-16",
+      "resolution": "kept because Debuchy made two Arsenal league appearances with Bellerín locked in at right-back, and a former France full-back used as cup cover is fairly held at 68 rather than pushed toward a starter's grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jordan-ayew",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Ayew scored seven league goals in thirty games, Villa's best return in a 17-point season, pressing centre-backs every week, and 74 is the right mark for the one attacker who kept competing."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-micah-richards",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Richards started twenty-three Villa league games and still had the physical power to compete, even as the side shipped goals freely, so 73 is a fair mid-level centre-back rating on a relegated team."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joleon-lescott",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Lescott started thirty Villa matches at centre-back, scored once, and organised a defence that still leaked, which is experienced 72-level work well below his Manchester City peak."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ashley-westwood-footballer-born-1990",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Westwood started thirty-one Villa league games and scored twice, trying to keep possession in a side that rarely controlled matches, and 72 fits a regular midfielder who could not lift a bottom club."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alan-hutton",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Hutton started twenty-six Villa games at right-back and still offered overlapping energy while the defence leaked, a familiar Premier League full-back whose 71 is appropriate on a side that could not protect him."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mark-bunn-english-footballer",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Bunn took ten Villa league starts once Guzan's hold on the shirt faded, looking a decent deputy without the authority to steady a sinking back line, which is a fair 69."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-aly-cissokho",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Cissokho started eighteen Villa matches at left-back, athletic enough but repeatedly exposed by the team's lack of structure, and 69 is the right rotation full-back grade on a relegated club."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-carles-gil",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Gil scored twice in twenty-three Villa appearances and slipped passes that Gestede and Ayew seldom finished, technical quality that stands out at 69 without turning a 17-point side into a mid-table one."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-carlos-sanchez-footballer-born-1986",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Sánchez won duels in twenty Villa league games as a physical holder, offering little progression beside Gueye and Westwood, and 68 matches a squad midfielder on the bottom club."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ciaran-clark",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Clark rotated through eighteen Villa defensive appearances and scored once, committed but never locking down a first-choice place beside Lescott or Richards, so 68 is honest."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jack-grealish",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Grealish, still 19, made sixteen Villa league appearances with nine starts and one goal, close control that hinted at more without yet making him a Premier League starter of note, so 67 holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jordan-amavi",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Amavi started nine of his ten Villa league games at left-back before the season unravelled, showing attacking traits in a short spell that a 66 correctly treats as unfinished rather than first-choice."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jores-okore",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Okore had the athleticism for twelve Villa league appearances but never looked fully trusted ahead of Lescott, Richards or Clark, and 65 is the right squad centre-back mark."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jed-steer",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Steer appeared only four times as Villa's goalkeeping situation churned between Guzan and Bunn, a young backup whose 62 matches deputy work rather than a starter's claim."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-callum-robinson",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Robinson made a handful of Villa forward appearances without scoring or claiming a role ahead of Ayew or Gestede, and 61 is the right young-squad grade on a relegated side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-libor-kozak",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Kozák managed only four Villa appearances after long injury trouble and never recovered the penalty-box presence of his earlier years, so 60 is a fair cameo-level striker rating."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kevin-toner",
+      "clubSeasonId": "aston-villa-2015-16",
+      "resolution": "kept because Toner, 19, made four Villa defensive appearances in a collapsing season and was nowhere near Lescott or Richards, so a 58 fringe centre-back mark is the right call."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-oscar-footballer-born-1991",
+      "clubSeasonId": "chelsea-2015-16",
+      "resolution": "kept because Oscar started twenty-seven Chelsea league games, scored three times, and still linked midfield to Hazard and Costa during a tenth-place year, solid rather than spectacular 78-level work."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ramires",
+      "clubSeasonId": "chelsea-2015-16",
+      "resolution": "kept because Ramires scored twice in twelve Chelsea league games, still carrying the ball with old energy, then left for Jiangsu before the season ended, and 74 is fair for that partial campaign below his earlier peak."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-loic-remy",
+      "clubSeasonId": "chelsea-2015-16",
+      "resolution": "kept because Rémy remained Chelsea's backup to Diego Costa, scoring once in thirteen league games, with pace that still troubled tired full-backs, so 73 matches a rotation striker rather than a first choice."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-radamel-falcao",
+      "clubSeasonId": "chelsea-2015-16",
+      "resolution": "kept because Falcao's Chelsea loan was a poor season of few starts and almost no goals, a clear drop from his Atlético peak. A 72 already marks that decline without treating the missing starts as the whole story."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kenedy-footballer",
+      "clubSeasonId": "chelsea-2015-16",
+      "resolution": "kept because Kenedy was a young Chelsea wide option with limited starts, and 71 is a squad-attacker grade. The engine sits lower; the card stays."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ruben-loftus-cheek",
+      "clubSeasonId": "chelsea-2015-16",
+      "resolution": "kept because Loftus-Cheek was a young Chelsea midfielder breaking through, promising without a settled starting role. A 71 matches that stage."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-bertrand-traore",
+      "clubSeasonId": "chelsea-2015-16",
+      "resolution": "kept because Traoré was a young Chelsea attacker with a small sample, and 70 stays in the development band. The engine gap does not justify a cut."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-connor-wickham",
+      "clubSeasonId": "crystal-palace-2015-16",
+      "resolution": "kept because Wickham found the net five times across twenty-one Palace appearances, physical and willing up front, a useful mid-table striker whose 73 matches that return without claiming prolific status."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alex-mccarthy",
+      "clubSeasonId": "crystal-palace-2015-16",
+      "resolution": "kept because McCarthy started seven Palace league games while Wayne Hennessey kept the gloves, a tidy deputy whose 68 matches backup work rather than a claim on the first-choice shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-brede-hangeland",
+      "clubSeasonId": "crystal-palace-2015-16",
+      "resolution": "kept because Hangeland, 34, started only seven Palace matches as Dann and Delaney held the centre-back places, a veteran whose recovery pace had gone, and 66 prices that dressing-room presence correctly."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adrian-mariappa",
+      "clubSeasonId": "crystal-palace-2015-16",
+      "resolution": "kept because Mariappa made three Palace league appearances as defensive cover behind Dann, Delaney and Ward, a backup centre-back whose 64 matches that limited role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-glenn-murray",
+      "clubSeasonId": "crystal-palace-2015-16",
+      "resolution": "adjusted 63->70 because Murray made two Palace appearances before joining Bournemouth, where he remained a target-man striker. The Palace card is a cameo, and 70 matches that forward level with low confidence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steven-naismith",
+      "clubSeasonId": "everton-2015-16",
+      "resolution": "kept because Naismith scored a share of his four combined league goals during sixteen Everton appearances before the Norwich move, rotation support behind Lukaku and Kone that a 70 still describes."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tyias-browning",
+      "clubSeasonId": "everton-2015-16",
+      "resolution": "kept because Browning made seven Everton appearances as a young centre-back without claiming a role ahead of Stones, Jagielka or Funes Mori, and 64 is the right depth grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-matthew-pennington",
+      "clubSeasonId": "everton-2015-16",
+      "resolution": "kept because Pennington made four Everton appearances as a young defender behind the established centre-backs, and 62 correctly holds him in the backup band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-daniel-sturridge",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Sturridge scored eight league goals in fourteen Liverpool appearances when injuries allowed, still the sharpest finisher at Anfield, and 80 tracks that ability rather than the missed weeks."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joe-allen-footballer-born-1990",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Allen was a useful Liverpool midfielder in rotation, tidy in possession without being a star. A 74 matches that starter-squad level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jordon-ibe",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Ibe, 19, started often across twenty-seven Liverpool league games and scored once, pace and dribbling ahead of a consistent final ball, so 73 is a developing-starter grade rather than a finished winger."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-divock-origi",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Origi scored five league goals in sixteen Liverpool appearances, including important finishes off the bench, without a settled starting role ahead of Benteke or Sturridge, and 72 matches that promising squad striker."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-danny-ings",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "adjusted 70->78 because Ings started brightly before the knee injury ended the season. The bright start, not the missing months, sets the ability grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sheyi-ojo",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Ojo, still a teenager, made eight Liverpool appearances flashing pace without a senior role ahead of Ibe or Lallana, and 66 is the right prospect grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joe-gomez",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Gomez, 18, made five Liverpool appearances before the same knee injury that ended Ings's season, too little senior defending to rate him as a regular full-back, so 67 holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adam-bogdan",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Bogdán made two Liverpool league appearances behind Mignolet and looked shaky when exposed, a third-choice keeper whose 64 matches that uneasy deputy work."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steven-caulker",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Caulker's Liverpool loan produced three league outings before he moved on, never settling into the centre-back rotation with Skrtel or Lovren, and 64 is a fair backup mark."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cameron-brannagan",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Brannagan made three Liverpool league appearances as a teenager, still an academy midfielder rather than competition for Henderson or Milner, so 60 stays in the youth band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jordan-rossiter",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Rossiter, 18, made a single Liverpool league appearance and remained an academy midfielder, so 58 is the right youth-fringe number."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pedro-chirivella",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Chirivella, also 18, made one Liverpool league appearance as a holding midfielder and was nowhere near a squad starter, so 57 is appropriate."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joao-carlos-teixeira",
+      "clubSeasonId": "liverpool-2015-16",
+      "resolution": "kept because Teixeira made one Liverpool league appearance without claiming a first-team role behind Coutinho or Lallana, and 58 matches that fringe attacking-midfield year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vincent-kompany",
+      "clubSeasonId": "manchester-city-2015-16",
+      "resolution": "adjusted 80->84 because Kompany remained City's elite organiser at centre-back whenever he was fit. Injuries cut the starts, and 84 follows that defensive level with medium confidence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-willy-caballero",
+      "clubSeasonId": "manchester-city-2015-16",
+      "resolution": "kept because Caballero started four City league games behind Joe Hart and spent most of the year in cup ties, a reliable deputy whose 72 never amounted to a challenge for the league gloves."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luke-shaw",
+      "clubSeasonId": "manchester-united-2015-16",
+      "resolution": "kept because Shaw started United's opening league games at left-back until the double fracture against PSV in September, a high-level young full-back whose 80 follows pre-injury ability rather than the six-month absence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-andreas-pereira",
+      "clubSeasonId": "manchester-united-2015-16",
+      "resolution": "kept because Pereira made four United league appearances as a young creator, technique without a regular role behind Mata or Herrera, and 66 is the right fringe-prospect mark."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adnan-januzaj",
+      "clubSeasonId": "manchester-united-2015-16",
+      "resolution": "kept because Januzaj scored once in five United league games as his role shrank after the earlier promise, limited wide minutes that a 67 backup grade already reflects."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-javier-hernandez",
+      "clubSeasonId": "manchester-united-2015-16",
+      "resolution": "adjusted 68->78 because three United appearances before the loan do not erase a sharp penalty-box finishing level. Confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-javier-hernandez",
+      "clubSeasonId": "manchester-united-2015-16",
+      "resolution": "adjusted 68->78 because Hernández remained a sharp finisher in the short United spell before the loan. The engine gap comes from the cameo sample."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-moussa-sissoko",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Sissoko started thirty-seven Newcastle matches and carried the midfield with driving runs while the team collapsed toward relegation, high-level starter work that 77 correctly holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonjo-shelvey",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Shelvey arrived from Swansea in January and immediately offered a longer passing range than Newcastle had shown, a partial season of quality mid-table starting that 74 matches even though relegation still came."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-siem-de-jong",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because de Jong was used across Newcastle's season as a linking attacker, and the snapshot records a substantial league run. A 70 matches modest end product from a regular squad forward."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-andros-townsend",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Townsend joined from Tottenham in January and scored four league goals from wide areas, useful end product in a short spell that 72 fairly rates without pretending it saved the club."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tim-krul",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "adjusted 73->80 because Krul opened as Newcastle's keeper and the injury cut appearances, not the established level. Confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-karl-darlow",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Darlow started nine Newcastle games as goalkeeping cover during a chaotic relegation season, a young backup rather than a settled number one, and 68 fits that deputy work."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steven-taylor-footballer",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Taylor started only ten Newcastle matches as Coloccini, Mbemba and Lascelles took the centre-back minutes, a veteran whose role had shrunk to squad cover, so 68 holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-rolando-aarons",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Aarons scored once in ten Newcastle league appearances as a young winger, pace without a settled start ahead of Wijnaldum or Townsend, and 66 is fair squad depth."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-massadio-haidara",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Haïdara made seven Newcastle appearances at left-back, still short of a regular role beside Dummett, and 65 matches squad cover in a poor season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gabriel-obertan",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Obertan made five Newcastle league appearances and never threatened the wide starters, leftover squad cover that a 63 still prices correctly."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-henri-saivet",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Saivet arrived in January and made four Newcastle league appearances, looking unready to change a relegation fight, so 62 stays in the backup band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-seydou-doumbia",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Doumbia joined on loan and made three Newcastle league appearances without scoring, a disappointing cameo behind Mitrovic and Cissé that 63 correctly refuses to inflate."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-emmanuel-riviere",
+      "clubSeasonId": "newcastle-united-2015-16",
+      "resolution": "kept because Rivière made three Newcastle league appearances and never claimed a striker's role ahead of Mitrovic, a leftover forward whose 62 fits a relegated squad."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-martin-olsson",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Olsson started twenty-four Norwich games at left-back, scored once, and offered overlapping runs during the relegation season, a squad starter whose 71 is fair."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ryan-bennett-footballer",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Bennett started twenty-two Norwich league games as a no-nonsense centre-back beside Bassong or Klose, squad-starter defending that 70 matches rather than a first-choice organiser's grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-declan-rudd",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Rudd started eleven Norwich league games while John Ruddy remained first choice, solid deputy keeping that a 68 captures without promoting him to a starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-graham-dorrans",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Dorrans made twenty-one Norwich appearances as a creative midfielder without a regular start beside Howson or Tettey, a good passing range at squad level that 68 fits."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steven-naismith",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Naismith joined Norwich in January, scored once in the second half of a four-goal combined season, and never transformed an attack led by Mbokani, so 69 is a fair squad-forward mark."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-matt-jarvis",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Jarvis made a limited number of Norwich wide appearances and was no longer a regular Premier League starter beside Redmond or Hoolahan, squad cover that 67 reflects."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-timm-klose",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Klose scored once in ten Norwich games as a strong aerial centre-back, with injuries limiting the year, squad cover rather than a regular starter, and 68 is fair."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-andre-wisdom",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Wisdom made ten Norwich appearances on loan from Liverpool, covering full-back without a settled role ahead of Martin or Olsson, and 67 matches that depth."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ivo-pinto",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Pinto arrived mid-season and made ten Norwich appearances at right-back, a rotation full-back rather than a starter, so 66 is the right grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steven-whittaker",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Whittaker scored once in eight Norwich appearances as a veteran full-back, experienced cover whose 65 matches a relegated club's rotation."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-youssouf-mulumbu",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Mulumbu made seven Norwich appearances after joining and never settled into the midfield beside Tettey or Howson, a short spell that 64 keeps in the backup band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vadis-odjidja-ofoe",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Odjidja-Ofoe made ten Norwich league appearances without claiming a midfield place, fringe cover whose 62 matches a year that never became a regular role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-lewis-grabban",
+      "clubSeasonId": "norwich-city-2015-16",
+      "resolution": "kept because Grabban scored once for Norwich, against Arsenal, in six league games before the January return to Bournemouth, a disrupted Canaries spell that 63 fairly treats as incomplete rather than a starter's year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-charlie-austin",
+      "clubSeasonId": "southampton-2015-16",
+      "resolution": "adjusted 74->77 because Austin's January Southampton spell still showed strong Premier League finishing. The handful of appearances lowers confidence, and the grade follows that finishing level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gaston-ramirez",
+      "clubSeasonId": "southampton-2015-16",
+      "resolution": "kept because Ramírez made three Southampton league appearances before leaving, a skilful attacker whose role had faded behind Tadić and Mané, and 66 is the right backup grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-harrison-reed-footballer",
+      "clubSeasonId": "southampton-2015-16",
+      "resolution": "kept because Reed made a single Southampton league appearance as a young midfielder behind Wanyama and Davis, and 60 is the honest academy-to-fringe rating."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonathan-walters",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Walters hit five league goals across twenty-seven Stoke games, occupying centre-backs and working the channels for a ninth-place side, reliable mid-table starting that 75 matches."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mame-biram-diouf",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Diouf scored five times in twenty-six Stoke appearances, using pace in behind Walters and Arnautovic, a regular mid-table forward whose 73 is fair."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-charlie-adam",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Adam started twenty-two Stoke matches as the long-range passer and set-piece taker, mobility sometimes exposed, and 72 fits a useful squad starter in a ninth-place year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joselu",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Joselu scored four league goals in twenty-two Stoke games as a target striker without owning the first-choice role ahead of Walters, and 71 matches that squad-forward return."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-giannelli-imbula",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Imbula arrived for a large fee, scored twice in fourteen Stoke games, and looked powerful without settling quickly beside Whelan, a partial season that 70 correctly holds below the fee's expectation."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stephen-ireland",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Ireland started only a handful of his thirteen Stoke appearances, a skilful midfielder whose role had shrunk behind Bojan and Shaqiri, so 68 is fair squad cover."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-peter-crouch",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Crouch, 34, started eleven Stoke matches and remained a useful aerial option off the bench, a veteran squad striker whose 69 is right rather than a regular's grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marc-wilson-irish-footballer",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Wilson made four Stoke appearances as defensive cover behind Shawcross and Wollscheid, a squad centre-back whose 65 matches that limited role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-peter-odemwingie",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Odemwingie, 34, made five Stoke appearances as a veteran forward on the fringe behind Walters and Diouf, and 63 is the right backup grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-shay-given",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Given, 39, made three Stoke appearances as third-choice keeper behind Butland and Haugaard, a veteran backup whose 64 matches that late-career role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steve-sidwell",
+      "clubSeasonId": "stoke-city-2015-16",
+      "resolution": "kept because Sidwell made a single Stoke league appearance as a veteran midfielder, fringe cover that 60 correctly refuses to lift toward a squad starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-lamine-kone",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "resolution": "kept because Koné joined in January, scored twice in fifteen Sunderland league games, and became a powerful centre-back in the survival run, a partial season strong enough for 73."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steven-fletcher-footballer",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "resolution": "kept because Fletcher scored four league goals in sixteen Sunderland games as a target striker behind Defoe, second-choice centre-forward work that a 70 still describes."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jan-kirchhoff",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "resolution": "kept because Kirchhoff started fifteen Sunderland matches, covering centre-back and holding midfield with composure on the ball, squad-player work in a survival year that 69 matches."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-wahbi-khazri",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "resolution": "kept because Khazri joined in January and scored twice in fourteen Sunderland league games, adding a spark beside Defoe without becoming a full-campaign starter, so 70 holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jordi-gomez",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "resolution": "kept because Gómez made six Sunderland appearances as a set-piece midfielder, spare parts behind M'Vila and Cattermole, and 64 is the right mark for that fringe year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-wes-brown",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "resolution": "kept because Brown, 35, made six Sunderland appearances as defensive cover behind Kaboul and Koné, a veteran fringe centre-back whose 63 is honest."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jordan-pickford",
+      "clubSeasonId": "sunderland-afc-2015-16",
+      "resolution": "kept because Pickford made two Sunderland league appearances as a young keeper years before the England career, too little senior work to rate him as a starter, so 64 holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonjo-shelvey",
+      "clubSeasonId": "swansea-city-2015-16",
+      "resolution": "kept because Shelvey started fourteen of sixteen Swansea league games before the Newcastle move, offering the long passing range that fed Ayew and Sigurdsson, and 74 matches a quality mid-table starter's first half."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jordi-amat-footballer",
+      "clubSeasonId": "swansea-city-2015-16",
+      "resolution": "kept because Amat made eight Swansea appearances as centre-back cover behind Williams and Fernández, a squad defender whose 67 is fair for 2015-16."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kyle-bartley",
+      "clubSeasonId": "swansea-city-2015-16",
+      "resolution": "kept because Bartley made five Swansea appearances as defensive cover, a backup centre-back whose 66 matches that limited role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alberto-paloschi",
+      "clubSeasonId": "swansea-city-2015-16",
+      "resolution": "kept because Paloschi scored twice in ten Swansea appearances, a squad striker without a regular role ahead of Gomis or Ayew, and 68 is the right limited-minutes forward grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kristoffer-nordfeldt",
+      "clubSeasonId": "swansea-city-2015-16",
+      "resolution": "kept because Nordfeldt made a single Swansea league appearance as Fabiański's backup, a deputy whose 64 matches that unused-shirt year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stephen-kingsley",
+      "clubSeasonId": "swansea-city-2015-16",
+      "resolution": "kept because Kingsley made four Swansea appearances as a young left-back behind Neil Taylor, fringe cover that 62 prices correctly."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-franck-tabanou",
+      "clubSeasonId": "swansea-city-2015-16",
+      "resolution": "kept because Tabanou was named on Swansea benches without a league start that stuck, three cameo-level involvements that leave 61 as the honest full-back rating."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-eder-portuguese-footballer",
+      "clubSeasonId": "swansea-city-2015-16",
+      "resolution": "kept because Éder made thirteen Swansea league appearances, almost all as a substitute, without scoring before the Lille loan, a quiet first half that 62 refuses to inflate on later Portugal fame."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nabil-bentaleb",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "resolution": "kept because Bentaleb started only five Tottenham league matches as Dier, Alli and Dembélé took the midfield, a capable squad player whose 70 matches the shrunk role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-michel-vorm",
+      "clubSeasonId": "tottenham-hotspur-2015-16",
+      "resolution": "kept because Vorm started one Tottenham league game while Hugo Lloris played almost every week, cup-and-bench keeping that a 72 still rates as a high-quality deputy."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alessandro-diamanti",
+      "clubSeasonId": "watford-fc-2015-16",
+      "resolution": "kept because Diamanti made three Watford league appearances, still a skilful set-piece taker but no longer a regular beside Abdi or Jurado, and 66 is fair squad cover."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-miguel-layun",
+      "clubSeasonId": "watford-fc-2015-16",
+      "resolution": "kept because Layún scored once in three Watford league appearances as full-back cover behind Nyom and Holebas, fringe depth that 64 matches."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-costel-pantilimon",
+      "clubSeasonId": "watford-fc-2015-16",
+      "resolution": "kept because Pantilimon joined Watford in January and played only FA Cup ties behind Gomes, a backup keeper whose 66 follows deputy ability rather than a league shirt he never took."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alex-pritchard",
+      "clubSeasonId": "west-bromwich-albion-2015-16",
+      "resolution": "kept because Pritchard's West Brom loan yielded three league outings without a regular role behind Morrison or McManaman, and 64 keeps that short spell in the backup band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-serge-gnabry",
+      "clubSeasonId": "west-bromwich-albion-2015-16",
+      "resolution": "kept because Gnabry made a single West Brom league appearance on loan from Arsenal, years before the Bayern peak, and 63 correctly refuses to rate the later player into this cameo."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cristian-gamboa",
+      "clubSeasonId": "west-bromwich-albion-2015-16",
+      "resolution": "kept because Gamboa made one West Brom league appearance as full-back cover behind Dawson and Brunt, unused depth that a 61 still describes."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sebastien-pocognoli",
+      "clubSeasonId": "west-bromwich-albion-2015-16",
+      "resolution": "kept because Pocognoli featured once in the West Brom league campaign as left-back cover, a spare full-back whose 62 matches that unused-shirt season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sam-byram",
+      "clubSeasonId": "west-ham-united-2015-16",
+      "resolution": "kept because Byram joined from Leeds in January and made four West Ham league appearances, covering full-back without shifting Antonio or Cresswell, so 66 stays in the backup band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-modibo-maiga",
+      "clubSeasonId": "west-ham-united-2015-16",
+      "resolution": "kept because Maiga scored once in three West Ham league appearances, a cameo striker behind Sakho and Valencia whose 60 matches that tiny role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-brooks-footballer",
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "resolution": "kept because Brooks became a weekly Bournemouth starter at 21, scoring seven times and combining with Fraser from the right, which is established Premier League quality."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-artur-boruc",
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "resolution": "kept because Boruc opened Howe’s campaign in goal at 38 and made 12 league starts before Begovic claimed the shirt; those weeks still showed a competent Premier League keeper."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-diego-rico",
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "resolution": "kept because Rico arrived from Leganes and split Bournemouth left-back with Daniels, offering a more attacking full-back in rotation without taking the shirt outright."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nathaniel-clyne",
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "resolution": "kept because Clyne’s Liverpool loan restored a reliable Bournemouth right-back after a long injury layoff, and 13 league starts showed recovered defensive timing."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-chris-mepham",
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "resolution": "kept because Mepham, still 20, earned ten Bournemouth league starts beside Ake and Cook and looked a developing centre-back rather than a finished Premier League defender."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jack-simpson-footballer",
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "resolution": "kept because Simpson’s six Bournemouth league outings were cover minutes for a young centre-back still queued behind Ake, Cook and Mepham."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tyrone-mings",
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "resolution": "kept because Mings played only a short Bournemouth spell before the January move to Aston Villa; those few centre-back minutes do not erase the physical defending he showed when used."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marc-pugh",
+      "clubSeasonId": "afc-bournemouth-2018-19",
+      "resolution": "kept because Pugh was named on the Bournemouth bench without a league appearance, a long-serving winger whose senior role had collapsed to unused squad cover."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alexandre-lacazette",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Lacazette scored 13 times and supplied seven assists for Arsenal, linking Aubameyang’s runs and remaining Emery’s cleverest centre-forward."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-lucas-torreira",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Torreira started 24 Arsenal league games in his first English season, winning tackles in front of a leaky back four and giving the midfield a proper holder."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-aaron-ramsey",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Ramsey’s last Arsenal campaign still produced four league goals and six assists, with the late box arrivals intact even after a Juventus free transfer was agreed."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-henrikh-mkhitaryan",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Mkhitaryan scored six Arsenal league goals before the January loan to Roma, creating with movement even when shuffled between the ten and the flank."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-laurent-koscielny",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "adjusted 75->82 because Koscielny captained Arsenal when fit and remained a high-level centre-back through a strained exit. The disrupted season lowers confidence, and 82 follows that ability."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ainsley-maitland-niles",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Maitland-Niles covered right-back and midfield across 16 Arsenal league games, scoring once and giving Emery energy when Bellerin needed rest."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-petr-cech",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Cech started Arsenal’s opening seven league games in his final season, still commanding his box, before Leno took the shirt and retirement followed."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-danny-welbeck",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Welbeck’s eight Arsenal league appearances included one goal, a running alternative to Lacazette on the rare weeks fitness allowed a start."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-eddie-nketiah",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Nketiah came off the Arsenal bench in five league games and scored once, showing box instincts without yet taking minutes from Lacazette or Aubameyang."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joe-willock",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Willock, still a teenager, made two Arsenal league appearances including one start, energetic in those cameos but not ready to displace Xhaka or Torreira."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-denis-suarez",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Denis Suarez arrived on loan from Barcelona and made four goalless Arsenal league cameos, never winning Emery’s trust in a crowded attacking midfield."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-bukayo-saka",
+      "clubSeasonId": "arsenal-fc-2018-19",
+      "resolution": "kept because Saka was 16 when he made a single Arsenal league cameo, a debut glimpse of a wide attacker rather than a first-team season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-leon-balogun",
+      "clubSeasonId": "brighton-hove-albion-2018-19",
+      "resolution": "kept because Balogun covered Brighton centre-back when Dunk or Duffy needed rest, useful in the air without threatening the first-choice pair."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-button",
+      "clubSeasonId": "brighton-hove-albion-2018-19",
+      "resolution": "kept because Button started a handful of Brighton games when Ryan was unavailable, a deputy keeper whose handling was tidy enough for those stand-in weeks."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-viktor-gyokeres",
+      "clubSeasonId": "brighton-hove-albion-2018-19",
+      "resolution": "kept because Gyokeres, still 20, had no Brighton league appearance and only developmental minutes, showing a strong frame without a senior scoring role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-dan-burn",
+      "clubSeasonId": "brighton-hove-albion-2018-19",
+      "resolution": "kept because Burn made no Brighton league appearance that season, a tall squad centre-back whose minutes came outside the Premier League XI."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joe-hart",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Hart started Burnley’s first 19 league games after Pope’s shoulder injury and remained a capable Premier League keeper even after Heaton later took over."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tom-heaton",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Heaton returned from his own shoulder layoff, took Burnley’s gloves after New Year and looked the more assured senior keeper as the club climbed clear of the bottom three."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-robbie-brady",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Brady’s Burnley season was interrupted by injury, yet when fit he still delivered from the left and remained a useful wide option for Dyche."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-matej-vydra",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Vydra scored once in 13 Burnley league games, mostly from the bench, and never pushed Wood or Barnes for the starting striker shirts."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kevin-long-footballer",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Long covered Burnley centre-back when Mee or Tarkowski needed a rest, a no-frills deputy whose limited starts match a squad-defender grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stephen-ward-footballer",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Ward deputised at Burnley left-back behind Taylor, making a handful of starts as a veteran full-back without reclaiming a regular place."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steven-defour",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Defour’s Burnley minutes were cut by fitness, though the Belgian still showed a neat passing range in the league games he could manage."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ben-gibson",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Gibson started only once for Burnley after the Middlesbrough move and even scored in that outing, but he never broke Mee and Tarkowski’s pairing."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-nick-pope-footballer",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "adjusted 70->80 because the shoulder injury cut the sample, not the keeper level Pope showed when available. Confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nick-pope-footballer",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "adjusted 70->80 because Pope was a high-level Burnley keeper before the shoulder injury. The engine follows the tiny appearance count; the expert grade follows ability."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-peter-crouch",
+      "clubSeasonId": "burnley-fc-2018-19",
+      "resolution": "kept because Crouch, in his last Premier League season, made a handful of Burnley appearances as a target man and still offered aerial nuisance in those cameos."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sol-bamba",
+      "clubSeasonId": "cardiff-city-2018-19",
+      "resolution": "kept because Bamba started regularly beside Morrison, scored four times, and gave Cardiff a physical centre-back presence even as the club went down."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jazz-richards",
+      "clubSeasonId": "cardiff-city-2018-19",
+      "resolution": "kept because Jazz Richards was a Cardiff squad full-back with eight league outings, too few starts to rate him alongside the regular back line."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-greg-cunningham",
+      "clubSeasonId": "cardiff-city-2018-19",
+      "resolution": "kept because Cunningham’s seven Cardiff league outings at left-back never threatened the starting place in a relegated defence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pedro-footballer-born-1987",
+      "clubSeasonId": "chelsea-2018-19",
+      "resolution": "kept because Pedro scored eight times in 31 Chelsea league games, timing near-post runs while Hazard occupied markers on the other flank."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ruben-loftus-cheek",
+      "clubSeasonId": "chelsea-2018-19",
+      "resolution": "kept because Loftus-Cheek's 2018-19 Chelsea season was his most productive, driving through midfield before the serious injury. The grade follows that level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alvaro-morata",
+      "clubSeasonId": "chelsea-2018-19",
+      "resolution": "kept because Morata scored in patches for Chelsea before losing the shirt and leaving in January. A 74 is a useful first-half striker grade, short of a settled starter season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gonzalo-higuain",
+      "clubSeasonId": "chelsea-2018-19",
+      "resolution": "kept because Higuain arrived on loan and scored five times in 14 Chelsea league games, showing box craft even if the Premier League tempo exposed his lack of recovery pace."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cesc-fabregas",
+      "clubSeasonId": "chelsea-2018-19",
+      "resolution": "kept because Fàbregas rarely started for Chelsea in 2018-19, yet his passing range was still well above a fringe midfielder. Confidence stays low, and 78 follows that remaining ability after a real decline from his peak."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-davide-zappacosta",
+      "clubSeasonId": "chelsea-2018-19",
+      "resolution": "kept because Zappacosta’s four Chelsea league appearances came behind Azpilicueta, with more cup use, leaving him a pacey backup right-back rather than a starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gary-cahill",
+      "clubSeasonId": "chelsea-2018-19",
+      "resolution": "kept because Cahill’s two Chelsea league cameos closed a final season at the club, a former captain whose pace had gone and whose place had gone to Luiz and Rudiger."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-victor-moses",
+      "clubSeasonId": "chelsea-2018-19",
+      "resolution": "kept because Moses made two Chelsea league cameos before the Fenerbahce loan, a former wing-back whose Stamford Bridge involvement that year was minimal."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-wilfried-zaha",
+      "clubSeasonId": "crystal-palace-2018-19",
+      "resolution": "kept because Zaha carried Palace from the left, scoring ten times in the league and beating full-backs often enough to remain Hodgson’s match-winner."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-michy-batshuayi",
+      "clubSeasonId": "crystal-palace-2018-19",
+      "resolution": "kept because Batshuayi scored five times in 11 Palace league games after the January loan, a sharp box finisher who lifted the attack in the second half."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joel-ward-footballer",
+      "clubSeasonId": "crystal-palace-2018-19",
+      "resolution": "kept because Joel Ward slipped behind Wan-Bissaka at Palace right-back and made eight league appearances, still a solid deputy without reclaiming the shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pape-souare",
+      "clubSeasonId": "crystal-palace-2018-19",
+      "resolution": "kept because Souare’s two Palace league appearances closed a fringe season, a former left-back kept out by injuries and by Van Aanholt and Schlupp."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-dominic-calvert-lewin",
+      "clubSeasonId": "everton-2018-19",
+      "resolution": "kept because Calvert-Lewin played 35 Everton league games and scored six times as the main centre-forward, using aerial presence even while Richarlison and Sigurdsson carried more of the scoring."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-yerry-mina",
+      "clubSeasonId": "everton-2018-19",
+      "resolution": "kept because Mina scored at Stamford Bridge and started ten Everton league games, strong in the air, though fitness and Zouma’s form limited how often Silva trusted him."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-leighton-baines",
+      "clubSeasonId": "everton-2018-19",
+      "resolution": "kept because Baines made six Everton league appearances after Digne took left-back, still a quality dead-ball taker whose weekly role had gone."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-phil-jagielka",
+      "clubSeasonId": "everton-2018-19",
+      "resolution": "kept because Jagielka, at 35, scored once in seven Everton league games and still read play well, even as recovery pace became a clearer limit."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mason-holgate",
+      "clubSeasonId": "everton-2018-19",
+      "resolution": "kept because Holgate’s five Everton league appearances across the back line left him a young defender still waiting behind Keane, Zouma and Coleman."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-aleksandar-mitrovic-footballer",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Mitrovic scored 11 times in 37 games for relegated Fulham, holding the ball up and remaining the Cottagers’ main threat."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-andre-schurrle",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Schürrle was a Fulham wide attacker on loan, useful without recapturing his earlier peak. A 72 matches that season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tim-ream",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Ream started regularly at Fulham centre-back, reading play calmly, and even scored in the 2-0 win over Everton in a defence that leaked 81 goals."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-calum-chambers",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Chambers started 29 Fulham league games on loan from Arsenal, covering centre-back and full-back and scoring twice in a struggling defence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joe-bryan",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Bryan started 27 Fulham league games at left-back, delivering crosses and sharing the flank with Sessegnon across a relegation season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-maxime-le-marchand",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Le Marchand rotated through Fulham’s centre-back group and scored in the Everton win, a regular starter in a defence that conceded 81."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alfie-mawson",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Mawson started 13 Fulham league games after the Swansea move, a centre-back whose season was interrupted and who never fully settled the back line."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ryan-babel",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Babel joined Fulham in January, started 15 league games and scored five times, a late wide addition who outscored several teammates in the relegation fight."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marcus-bettinelli",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Bettinelli started seven Fulham league games when Rico was out, a deputy keeper who never took the shirt for a full stretch."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-timothy-fosu-mensah",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Fosu-Mensah’s 14 Fulham league appearances on loan from Manchester United were those of a squad full-back, not a regular starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-havard-nordtveit",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Nordtveit’s six Fulham league appearances at centre-back left him a squad defender with little influence on the relegation season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ibrahima-cisse-footballer-born-1994",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Ibrahima Cisse never settled as Fulham’s holding midfielder, with five league outings that did not become a Premier League role at Craven Cottage."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-harvey-elliott",
+      "clubSeasonId": "fulham-2018-19",
+      "resolution": "kept because Elliott was 15 when he made four Fulham league appearances, a remarkable teenage cameo rather than a senior attacking role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-aaron-mooy",
+      "clubSeasonId": "huddersfield-town-2018-19",
+      "resolution": "kept because Mooy scored three league goals for Huddersfield and remained the Terriers’ most inventive midfielder in a 16-point relegation season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mathias-j-rgensen",
+      "clubSeasonId": "huddersfield-town-2018-19",
+      "resolution": "kept because Jorgensen started 24 Huddersfield league games, won aerial duels and scored three times, sharing the club’s modest scoring lead with Mooy."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-karlan-grant",
+      "clubSeasonId": "huddersfield-town-2018-19",
+      "resolution": "kept because Karlan Grant’s 17 Huddersfield appearances as a young striker included a few useful goals without making him the regular centre-forward."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jon-gorenc-stankovic",
+      "clubSeasonId": "huddersfield-town-2018-19",
+      "resolution": "kept because Gorenc Stankovic’s 15 Huddersfield league appearances at centre-back were squad-defender minutes in a side that conceded 76."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ben-hamer",
+      "clubSeasonId": "huddersfield-town-2018-19",
+      "resolution": "kept because Hamer started eight Huddersfield league games when Lossl was unavailable, a deputy keeper whose stand-in weeks were competent rather than transformative."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-youri-tielemans",
+      "clubSeasonId": "leicester-city-2018-19",
+      "resolution": "kept because Tielemans arrived in January and quickly improved Leicester's midfield, scoring important goals. A short second half still showed a high starter level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-christian-fuchs",
+      "clubSeasonId": "leicester-city-2018-19",
+      "resolution": "kept because Fuchs’s four Leicester league appearances came behind Chilwell, a veteran left-back used as deputy rather than starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adrien-silva",
+      "clubSeasonId": "leicester-city-2018-19",
+      "resolution": "kept because Adrien Silva’s three Leicester league appearances showed a technically tidy midfielder who never forced his way past Ndidi, Mendy or the January arrivals."
+    },
+    {
+      "kind": "elite-without-honours",
+      "playerId": "p-mohamed-salah",
+      "clubSeasonId": "liverpool-2018-19",
+      "resolution": "kept because Salah shared the Golden Boot, started almost every league match, and scored in the Champions League final. The snapshot honour list misses that season; the 90 stays."
+    },
+    {
+      "kind": "elite-without-honours",
+      "playerId": "p-kevin-de-bruyne",
+      "clubSeasonId": "manchester-city-2018-19",
+      "resolution": "kept because De Bruyne was City's chief creator in the domestic-treble season, even with injuries trimming his starts. Missing snapshot honours do not pull a 91 down."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-phil-foden",
+      "clubSeasonId": "manchester-city-2018-19",
+      "resolution": "kept because Foden, still 18, made 13 City league appearances and scored once, showing close control beyond his years even with only three league starts."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marcus-rashford",
+      "clubSeasonId": "manchester-united-2018-19",
+      "resolution": "kept because Rashford led United’s attack from the left and through the middle, finishing with ten league goals and six assists in a sixth-place season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-anthony-martial",
+      "clubSeasonId": "manchester-united-2018-19",
+      "resolution": "kept because Martial scored ten times in 27 United league games, finishing cleanly as a left-sided forward and occasional striker."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-andreas-pereira",
+      "clubSeasonId": "manchester-united-2018-19",
+      "resolution": "kept because Andreas Pereira rotated through United’s attacking midfield, scored once in the league and offered set-piece quality without becoming a weekly starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sergio-romero",
+      "clubSeasonId": "manchester-united-2018-19",
+      "resolution": "kept because Romero was United’s cup goalkeeper, starting domestic ties while de Gea played every league minute, a capable deputy without a Premier League shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marcos-rojo",
+      "clubSeasonId": "manchester-united-2018-19",
+      "resolution": "kept because Rojo’s six United league appearances left him a fringe centre-back, kept behind Lindelof, Smalling and Jones by fitness and form."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mason-greenwood",
+      "clubSeasonId": "manchester-united-2018-19",
+      "resolution": "kept because Greenwood was 16 when he made four United league appearances, showing finishing promise in those cameos without a senior role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tahith-chong",
+      "clubSeasonId": "manchester-united-2018-19",
+      "resolution": "kept because Chong’s four United league outings as a young winger were a developmental season on the flank rather than a first-team campaign."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-salomon-rondon",
+      "clubSeasonId": "newcastle-united-2018-19",
+      "resolution": "kept because Rondon scored 11 times and supplied seven assists on loan at Newcastle, holding the ball up and giving Benitez a focal point."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sean-longstaff",
+      "clubSeasonId": "newcastle-united-2018-19",
+      "resolution": "kept because Longstaff, still 20, made nine Newcastle league appearances and scored once, showing composure in a handful of midfield starts."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-james-ward-prowse",
+      "clubSeasonId": "southampton-2018-19",
+      "resolution": "kept because Ward-Prowse scored seven Southampton league goals, almost all from free-kicks, and remained the Saints’ main dead-ball threat."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-danny-ings",
+      "clubSeasonId": "southampton-2018-19",
+      "resolution": "kept because Ings scored seven times in 24 Southampton league games when fit, a sharp box striker whose campaign was still interrupted by fitness."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-wesley-hoedt",
+      "clubSeasonId": "southampton-2018-19",
+      "resolution": "kept because Hoedt scored on the opening day at Everton and made 13 Southampton league appearances at centre-back, never locking down a regular place."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-manolo-gabbiadini",
+      "clubSeasonId": "southampton-2018-19",
+      "resolution": "kept because Gabbiadini spent 15 Southampton league games as a backup forward before leaving, never close to displacing Ings or Austin."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-steven-davis",
+      "clubSeasonId": "southampton-2018-19",
+      "resolution": "kept because Steven Davis’s six Southampton league appearances marked a former regular whose midfield role had collapsed to fringe cover."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sam-gallagher-footballer-born-1995",
+      "clubSeasonId": "southampton-2018-19",
+      "resolution": "kept because Sam Gallagher was a Southampton backup striker with six league outings and no realistic claim on a regular starting place."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-paulo-gazzaniga",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "resolution": "kept because Gazzaniga started Tottenham’s domestic cup ties and made three league appearances, a cup keeper who remained clearly behind Lloris."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-michel-vorm",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "resolution": "kept because Vorm’s two Tottenham league appearances closed a veteran deputy season, with almost no Premier League role behind Lloris and Gazzaniga."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-georges-kevin-nkoudou",
+      "clubSeasonId": "tottenham-hotspur-2018-19",
+      "resolution": "kept because Nkoudou remained a pacey Tottenham wide option with only two league outings, still outside Pochettino’s first-team picture."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gerard-deulofeu",
+      "clubSeasonId": "watford-fc-2018-19",
+      "resolution": "kept because Deulofeu was Watford’s most inventive attacker, scoring ten league goals, beating full-backs, and helping the side reach the FA Cup final."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-troy-deeney",
+      "clubSeasonId": "watford-fc-2018-19",
+      "resolution": "kept because Deeney captained Watford as the focal striker, scoring nine league goals, holding the ball up, and leading the cup run that ended at Wembley."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-andre-gray",
+      "clubSeasonId": "watford-fc-2018-19",
+      "resolution": "kept because Andre Gray scored seven times in 29 Watford league games, using pace to run in behind without fully displacing Deeney as the focal striker."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-domingos-quina",
+      "clubSeasonId": "watford-fc-2018-19",
+      "resolution": "kept because Quina, still a teenager, showed close control in 13 Watford league games in attacking midfield without winning a regular role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ben-wilmot",
+      "clubSeasonId": "watford-fc-2018-19",
+      "resolution": "kept because Wilmot used four Watford league outings to learn centre-back play behind Cathcart and Mariappa, still a young defender rather than a starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-miguel-britos",
+      "clubSeasonId": "watford-fc-2018-19",
+      "resolution": "kept because Britos’s four Watford league appearances closed a veteran centre-back season spent as fringe squad cover."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marc-navarro",
+      "clubSeasonId": "watford-fc-2018-19",
+      "resolution": "kept because Navarro’s three Watford league outings at full-back never brought him close to a regular starting place."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stefano-okaka",
+      "clubSeasonId": "watford-fc-2018-19",
+      "resolution": "kept because Okaka was Watford’s physical backup striker for four league outings before leaving the club."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-marko-arnautovic",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "resolution": "kept because Arnautovic scored ten times in the league before the January move to China, remaining West Ham’s most dangerous attacker through the first half."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-felipe-anderson",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "resolution": "kept because Felipe Anderson scored nine times in 36 West Ham league games, dribbling from the right through a debut Premier League season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-javier-hernandez",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "resolution": "kept because Hernandez scored seven times in 25 West Ham league games, finishing chances in the box even when the build-up was inconsistent."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adrian-footballer",
+      "clubSeasonId": "west-ham-united-2018-19",
+      "resolution": "kept because Adrian made no West Ham league appearance, starting cup ties as Fabianski’s deputy and remaining a capable backup keeper."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-diogo-jota",
+      "clubSeasonId": "wolverhampton-wanderers-2018-19",
+      "resolution": "kept because Jota scored nine league goals from Wolves’ left and pressed aggressively through a seventh-place season, a wide forward rather than a passenger."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ager-aketxe",
+      "clubSeasonId": "athletic-club-2014-15",
+      "resolution": "kept because Aketxe was a young Athletic attacker with a fringe role and one memorable late goal. A 69 stays in the development band for a seventh-place squad player."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gaizka-toquero",
+      "clubSeasonId": "athletic-club-2014-15",
+      "resolution": "kept because Toquero's five Athletic outings sat behind Aduriz's 18 league goals and Viguera, yet the veteran still offered the physical forward work that had long defined him at San Mamés."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-enrique-sola",
+      "clubSeasonId": "athletic-club-2014-15",
+      "resolution": "kept because Sola remained Athletic's third-choice striker, a handful of cameos behind Aduriz and the rest of the Basque forward group, and 64 matches that backup finishing level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cristian-rodriguez",
+      "clubSeasonId": "atletico-madrid-2014-15",
+      "resolution": "kept because Cristian Rodríguez made only six Atlético league appearances, all from the bench, before the January loans to Parma and Grêmio, but the Uruguay wide man who had played 33 league games two years earlier was still a 71-level squad attacker."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-santi-mina",
+      "clubSeasonId": "celta-de-vigo-2014-15",
+      "resolution": "kept because Mina, still 18, scored seven league goals in 20 Celta matches, a better rate than many older forwards, even with Larrivey on 11 and Nolito on 13 ahead of him in the eighth-place attack."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-theo-bongonda",
+      "clubSeasonId": "celta-de-vigo-2014-15",
+      "resolution": "kept because Bongonda's 16 Celta appearances were a teenage wide spell built on pace rather than end product, and 69 is a fair developmental grade beside Nolito and Orellana."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ruben-blanco-veiga",
+      "clubSeasonId": "celta-de-vigo-2014-15",
+      "resolution": "kept because Rubén Blanco started only twice in the league behind Sergio Álvarez, a young Celta deputy whose shot-stopping tools were visible without a starter's body of work."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nabil-ghilas",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because Ghilas scored seven league goals for Córdoba, the club's best return in a 20-point relegation, including the opener in the 2-0 win over Granada, which supports 70 for the main attacker on a doomed side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-florin-andone",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because Andone, 21, scored five league goals for Córdoba, among them a brace against Getafe, and looked one of the few forwards on the bottom club who could play higher."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-patrick-ekeng",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because Ekeng rotated through Córdoba's midfield for 20 league games and scored once, a Cameroonian box-to-box option on a side that won only three matches all year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luso-footballer",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because Luso started and came off the bench across 20 Córdoba midfield games and scored once, including a goal against Rayo in May, which fits a 64 squad grade on the relegated side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-edimar-footballer-born-1986",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because Edimar covered left-back for Córdoba in 17 league games and was part of the January win at Rayo, a Brazilian full-back whose delivery helped a side that still went down."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-edu-campabadal",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because Campabadal scored Córdoba's late winner against Granada and added further goals in the 1-1 with Eibar, a young centre-back whose set-piece threat stood out even as the club finished bottom."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mikel-saizar",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because Saizar started six Córdoba league games while Juan Carlos kept the other 32, a deputy keeper whose 60 rating matches that backup brief on the bottom club."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-aritz-lopez-garai",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because López Garai, a veteran holder, made only seven Córdoba appearances as younger midfielders took the starts, and 60 reflects a fringe holding role rather than a decline in his known game."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mike-havenaar",
+      "clubSeasonId": "cordoba-cf-2014-15",
+      "resolution": "kept because Havenaar played six Córdoba league games without scoring, a physical target man who never displaced Ghilas or Andone, so 59 is a fair squad-striker mark."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-lucas-perez",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Lucas Pérez scored six league goals and added three assists in 21 Deportivo games, the most dangerous attacker on a side that survived in 16th, even if Oriol Riera and Toché also chipped in."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alberto-lopo",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Lopo started 30 Deportivo league matches at 34 and scored twice, the aerial organiser beside Sidnei while the club clung on with 35 points."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-haris-medunjanin",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Medunjanin scored twice for Deportivo, including a penalty in the 1-1 at Córdoba, and his left-footed range remained the side's main set-piece outlet in the survival fight."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-toche-footballer",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Toché scored in Deportivo's survival season and shared the forward line with Lucas Pérez. A 71 matches a useful starter-level attacker on a seventeenth-place side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-celso-borges",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Borges started all 17 of his Deportivo league games and scored three times, including against Córdoba, a Costa Rica midfielder whose late runs mattered in the 16th-place scrap."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-roberto-canella",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Canella was a Deportivo full-back deputy behind Luisinho and Laure, used when the first-choice flanks needed cover, and 67 matches that experienced squad defender."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-german-lux",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Lux started seven Deportivo league games while Fabricio played 31, a capable Argentine deputy whose 66 rating stays below the first-choice keeper."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-manuel-pablo",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Manuel Pablo, 38, started five Deportivo matches at right-back, still trusted for positioning even as Juanfran and Laure took most of the flank work."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-juan-carlos-real",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Juan Carlos Real barely featured for Deportivo, a young midfielder used from the bench while Bergantiños and Domínguez held the centre, so 60 fits a fringe academy product."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-modibo-diakite",
+      "clubSeasonId": "deportivo-la-coruna-2014-15",
+      "resolution": "kept because Diakité started only two Deportivo league games as cover for Lopo and Sidnei, a squad centre-back whose 58 grade matches that brief defensive cameo."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-lomban",
+      "clubSeasonId": "elche-cf-2014-15",
+      "resolution": "kept because Lombán scored five league goals for Elche, an unusual return for a centre-back, and started almost every week in the pairing that helped the club finish 13th on the pitch."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-edu-albacar",
+      "clubSeasonId": "elche-cf-2014-15",
+      "resolution": "kept because Albácar's left-footed free-kicks and corners remained Elche's set-piece weapon even as his starting role shrank, and 70 still fits that specialist left-back."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sergio-pelegrin",
+      "clubSeasonId": "elche-cf-2014-15",
+      "resolution": "kept because Pelegrín, 35, made a dozen Elche centre-back appearances as Lombán and the younger defenders took more of the starts, yet the veteran still read the game at a 67 level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-manu-herrera",
+      "clubSeasonId": "elche-cf-2014-15",
+      "resolution": "kept because Manu Herrera played eight Elche league games behind Tytoń, a deputy keeper whose 66 rating matches cover work rather than a first-choice season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-rafa-galvez",
+      "clubSeasonId": "elche-cf-2014-15",
+      "resolution": "kept because Gálvez, a young Elche midfielder, saw only a handful of league minutes while the senior centre held the side together, and 63 is a fair fringe grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-franco-fragapane",
+      "clubSeasonId": "elche-cf-2014-15",
+      "resolution": "kept because Fragapane's Elche involvement was a couple of wide cameos as a young attacker, too little to rate him above 60 beside Jonathas and the established forwards."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pau-lopez",
+      "clubSeasonId": "espanyol-2014-15",
+      "resolution": "kept because Pau López was a 19-year-old Espanyol deputy who appeared in the cup run and a few league games. A 68 is a developing backup grade, and the cameo keeps confidence low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-eric-bailly",
+      "clubSeasonId": "espanyol-2014-15",
+      "resolution": "kept because Bailly made five Espanyol league appearances, four of them starts, before the January move to Villarreal, and the raw pace and strength already justified a 70 developmental centre-back grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jairo-morillas",
+      "clubSeasonId": "espanyol-2014-15",
+      "resolution": "kept because Jairo saw only a few Espanyol wide cameos behind Sergio García, Stuani and Caicedo, a young forward whose 64 rating matches that fringe attacking role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-joan-jordan",
+      "clubSeasonId": "espanyol-2014-15",
+      "resolution": "kept because Joan Jordán, 20, made five Espanyol midfield appearances while the senior centre ran the side, and 63 is a fair mark for a prospect still waiting on a regular shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-raul-rodriguez-footballer",
+      "clubSeasonId": "espanyol-2014-15",
+      "resolution": "kept because Raúl Rodríguez was Espanyol squad cover at centre-back, used only a couple of times, and 61 matches a defender who never threatened the first-choice pairing."
+    },
+    {
+      "kind": "elite-without-honours",
+      "playerId": "p-luis-suarez-uruguayan-footballer",
+      "clubSeasonId": "fc-barcelona-2014-15",
+      "resolution": "kept because Suárez became Barcelona's first-choice striker in the treble and scored in the Copa del Rey final. The honour list omission is a snapshot gap, not a rating error."
+    },
+    {
+      "kind": "elite-without-honours",
+      "playerId": "p-neymar",
+      "clubSeasonId": "fc-barcelona-2014-15",
+      "resolution": "kept because Neymar's second Barcelona season was a peak, including a Champions League final goal from the left. A 91 stands without a snapshot Team of the Season row."
+    },
+    {
+      "kind": "elite-without-honours",
+      "playerId": "p-andres-iniesta",
+      "clubSeasonId": "fc-barcelona-2014-15",
+      "resolution": "kept because Iniesta controlled Barcelona's treble midfield and started the Champions League final. The missing honour row does not change a 90."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-marc-andre-ter-stegen",
+      "clubSeasonId": "fc-barcelona-2014-15",
+      "resolution": "adjusted 80->84 because the cup and Champions League campaign showed first-team goalkeeping standard. Zero league appearances keep this a low-confidence cameo."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-thomas-vermaelen",
+      "clubSeasonId": "fc-barcelona-2014-15",
+      "resolution": "adjusted 74->82 because a single appearance does not erase an established centre-back level. Confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pedro-leon",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Pedro León could not be registered until late November under Getafe's salary cap, then still led the squad with five league assists and scored against Sevilla and Granada, so 74 holds for the set-piece specialist."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mehdi-lacen",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Lacen started almost every week in Getafe's holding role, scored twice including against Granada, and was the screen that let Sarabia and Pedro León play further forward."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alvaro-vazquez",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Álvaro Vázquez was Getafe's top league scorer with seven goals, including a brace against Málaga, the reference forward on a side that finished 15th."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-karim-yoda",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Yoda scored three league goals in 18 Getafe appearances, direct running from the wing that made him a useful rotation attacker beside Sarabia and Hinestroza."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-angel-lafita",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Lafita scored twice in 15 Getafe league games, a reduced wide role compared with earlier years, yet the experienced runner still offered a 69-level threat when selected."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-carlos-vigaray",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Vigaray, still 19, made a modest run of Getafe full-back appearances, a development spell rather than a locked starter, and 68 fits that young defender."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-miguel-alfonso-herrero",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Michel Herrero rotated through Getafe's midfield without becoming a regular beside Lacen and Juan Rodríguez, and 68 matches a tidy squad passer."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alvaro-arroyo",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Arroyo covered Getafe's defence in a limited number of starts behind Alexis, Naldo and Velázquez, a squad centre-back whose 67 grade matches that depth role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-juan-valera-footballer",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Juan Valera made a dozen Getafe full-back appearances as cover, never displacing the regular flanks, and 66 is a fair backup grade for the 15th-place side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jordi-codina",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Codina played five Getafe league games as a backup keeper, used when the first choice was unavailable, and 64 matches that deputy brief."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonathan-lopez-spanish-footballer",
+      "clubSeasonId": "getafe-2014-15",
+      "resolution": "kept because Jonathan López made four Getafe league appearances, including the win over Sevilla in February, a reserve keeper whose 63 rating stays below starter level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-youssef-el-arabi",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because El-Arabi scored eight league goals for Granada, four from the penalty spot, and remained the main threat as the club survived in 17th on 35 points."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-diego-mainz",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Mainz started regularly in Granada's defence and scored from set pieces, including the late winner against Getafe in May, aerial work that justified 70."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-robert-ibanez",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Ibáñez was a young Granada winger with limited starts, and 69 is a development grade. The engine is lower; the card stays."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-emanuel-insua",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Insúa covered Granada's full-back spots in a dozen league games, a squad defender rather than a locked starter, and 66 matches that rotation role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-hector-yuste",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Yuste received only a handful of Granada midfield appearances while the senior centre carried the survival fight, and 64 fits a fringe passer."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cala-footballer-born-1989",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Cala made a small number of Granada centre-back appearances and scored against Getafe in May, squad depth whose 64 grade matches that limited defensive role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luis-martins-footballer-born-1992",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Luís Martins, a young full-back, made five Granada appearances and never settled as a regular, so 61 is a fair fringe mark."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adrian-colunga",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Colunga played only five Granada league games as a squad striker behind El-Arabi, and 60 matches a forward who no longer owned a starting place."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-darwin-machis",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Machís, a young wide attacker, made four Granada appearances and had not yet shown the end product that later defined him, so 59 is a fair developmental grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-daniel-larsson-footballer",
+      "clubSeasonId": "granada-cf-2014-15",
+      "resolution": "kept because Larsson's Granada involvement was a couple of wide cameos, a squad attacker who never threatened El-Arabi or Ibáñez, and 57 matches that fringe role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-barral",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Barral scored 11 league goals in 35 Levante games, the club's main finisher as they survived in 14th, a penalty-box season that fully supports 76."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-victor-casadesus",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Casadesús scored eight league goals in 35 Levante appearances, a key second striker beside Barral in the survival campaign."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-victor-camarasa",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Camarasa, only 20, started regularly in Levante's midfield and already looked a real La Liga starter on a side that finished 14th."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-kalu-uche",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Kalu Uche arrived from Al Rayyan in January and scored five league goals in 16 Levante games, including against Sevilla and Atlético, a sharp second-half return that supports 71."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-andreas-ivanschitz",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Ivanschitz offered Levante set pieces and experienced passing in a moderate run of starts, a rotation creator whose 70 grade matches that role beside Barral."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-juanfran-footballer-born-1976",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Juanfran, 38, still made 18 Levante full-back appearances in the survival season, experience over pace, and 69 is a fair veteran grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nikolaos-karabelas",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Karabelas covered Levante's full-back spots in a limited run of starts, a Greek deputy whose 68 rating matches squad cover rather than a locked flank."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ivan-ramis",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Ramis made 13 Levante centre-back appearances, squad depth rather than a regular starter, and 68 fits an experienced defender used in rotation."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pedro-lopez-munoz",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Pedro López made ten Levante full-back appearances, a deputy whose 67 grade matches cover work in the 14th-place campaign."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-hector-rodas",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Rodas received only a handful of Levante defensive appearances, a fringe centre-back whose 66 rating stays below the regular pairing."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jesus-fernandez-collado",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Jesús Fernández played six Levante league games behind Mariño, who started 32, a deputy keeper whose 65 rating matches that backup brief."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-victor-perez-alonso",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Víctor Pérez made eight Levante midfield appearances, a fringe squad player while Camarasa and the senior centre took the starts, so 64 holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-issam-el-adoua",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because El Adoua made five Levante defensive appearances, a squad centre-back whose 63 grade matches limited minutes rather than a drop in a known level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jaime-gavilan",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Gavilán, a veteran wide player, made only three Levante appearances and no longer threatened a starting place, so 62 fits that late-career fringe role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jason-spanish-footballer",
+      "clubSeasonId": "levante-ud-2014-15",
+      "resolution": "kept because Jason, 20, made four Levante midfield appearances and was nowhere near Camarasa's regular role, a prospect whose 58 rating matches that cameo load."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-juanmi-footballer-born-1993",
+      "clubSeasonId": "malaga-cf-2014-15",
+      "resolution": "kept because Juanmi was Málaga's main scoring threat at 21, using pace in behind as the club finished ninth. A 77 matches the most dangerous attacker on that mid-table side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ignacio-camacho",
+      "clubSeasonId": "malaga-cf-2014-15",
+      "resolution": "kept because Camacho screened Málaga's midfield in 25 league games, scored twice including a brace at Espanyol, and let Darder and the wide players attack."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-javi-guerra-footballer-born-1982",
+      "clubSeasonId": "malaga-cf-2014-15",
+      "resolution": "kept because Javi Guerra arrived on loan from Cardiff in January and scored five league goals in 13 Málaga appearances, a sharp penalty-box return that supports 73 even in a short spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vitorino-antunes",
+      "clubSeasonId": "malaga-cf-2014-15",
+      "resolution": "kept because Antunes joined Málaga and played 15 league games at left-back, scoring once, an established Portuguese full-back whose 70 grade follows that ability rather than a full season of starts."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-roque-santa-cruz",
+      "clubSeasonId": "malaga-cf-2014-15",
+      "resolution": "kept because Santa Cruz remained a known Málaga striker, even in a quieter season. The grade follows that established forward level."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-guillermo-ochoa",
+      "clubSeasonId": "malaga-cf-2014-15",
+      "resolution": "adjusted 74->80 because the limited Málaga sample does not erase an established international keeper level. Confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-guillermo-ochoa",
+      "clubSeasonId": "malaga-cf-2014-15",
+      "resolution": "adjusted 74->80 because Ochoa was an established international keeper even with almost no Málaga league minutes. The engine gap is the missing sample."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-leo-baptistao",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Baptistão scored seven league goals for Rayo, a mobile starter beside Bueno, whose 17 goals led the side, and 75 fits that regular wide-forward threat."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-raul-baena",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Baena screened Rayo's midfield across 28 league games and scored against Córdoba in May, the holding piece that let Trashorras and Bueno play freely."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-antonio-amaya",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Amaya rotated through Rayo's centre-back group in 19 league games, a physical squad defender whose 71 grade matches that shared starting role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adri-embarba",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Embarba scored from wide areas for Rayo, including against Córdoba in May, a rotational winger whose finish still justified 71 beside Bueno and Baptistão."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jorge-morcillo",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Morcillo made 19 Rayo defensive appearances, squad depth in a back line that conceded 68 league goals, and 70 is a fair rotation centre-back mark."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alex-moreno-footballer",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Álex Moreno, 21, made 18 Rayo full-back appearances, pace down the flank in a development spell that already looked like a 69-level squad defender."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nacho-footballer-born-1989",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Nacho covered Rayo's full-back spots in 15 league games, a deputy rather than a regular, and 68 matches that rotation defender."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mohammed-fatau",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Fatau received 11 Rayo midfield appearances, a fringe squad player while Baena and Trashorras held the centre, so 66 holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonathan-pereira-footballer",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Pereira made five Rayo appearances as a backup striker behind Bueno, Baptistão and Manucho, and 64 matches that fringe forward role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-cobeno",
+      "clubSeasonId": "rayo-vallecano-2014-15",
+      "resolution": "kept because Cobeño was Rayo's third goalkeeper and played only four league games, backup minutes that keep him at 63 rather than a starter grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luka-modric",
+      "clubSeasonId": "real-madrid-2014-15",
+      "resolution": "kept because Modrić was already a high-level Madrid midfielder in the second-place season, even before his later peak. The engine underrates that role."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-angel-di-maria",
+      "clubSeasonId": "real-madrid-2014-15",
+      "resolution": "adjusted 66->86 because one Madrid appearance before United does not erase an elite wide-attacker level. Confidence stays low."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-xabi-alonso",
+      "clubSeasonId": "real-madrid-2014-15",
+      "resolution": "adjusted 65->85 because two Madrid appearances before Bayern do not erase an elite controlling-midfield level. Confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-keylor-navas",
+      "clubSeasonId": "real-madrid-2014-15",
+      "resolution": "adjusted 77->81 because Navas arrived after a strong World Cup and showed high-level shot-stopping in a handful of Madrid games behind Casillas. The deputy role lowers confidence, and the grade follows that keeper level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-carlos-vela",
+      "clubSeasonId": "real-sociedad-2014-15",
+      "resolution": "kept because Vela scored nine league goals in 29 Real Sociedad games, the club's most dangerous attacker in a 12th-place season that never recaptured the earlier European years."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-inigo-martinez",
+      "clubSeasonId": "real-sociedad-2014-15",
+      "resolution": "kept because Iñigo Martínez started 34 league games as Real Sociedad's best centre-back, left-footed and aggressive, the organiser of a mid-table back line."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-imanol-agirretxe",
+      "clubSeasonId": "real-sociedad-2014-15",
+      "resolution": "kept because Agirretxe scored seven league goals in 31 Real Sociedad games, penalty-box instinct that kept him a regular starter beside Vela."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-zurutuza",
+      "clubSeasonId": "real-sociedad-2014-15",
+      "resolution": "kept because Zurutuza rotated through Real Sociedad's midfield and scored a few goals, a useful starter-level runner whose 73 grade matches that role beside Prieto and Pardo."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jon-gaztanaga",
+      "clubSeasonId": "real-sociedad-2014-15",
+      "resolution": "kept because Gaztañaga made five Real Sociedad appearances as a young midfielder, Zubieta product minutes that keep him at 66 rather than a starter grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-aritz-elustondo",
+      "clubSeasonId": "real-sociedad-2014-15",
+      "resolution": "kept because Elustondo, 20, made four Real Sociedad defensive appearances and scored once, a promising centre-back whose 65 rating stays below Iñigo Martínez and the regulars."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-eneko-capilla",
+      "clubSeasonId": "real-sociedad-2014-15",
+      "resolution": "kept because Capilla, a teenage midfielder, received only a few Real Sociedad cameos and had not yet earned a senior role, so 61 is a fair academy grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mikel-arruabarrena",
+      "clubSeasonId": "sd-eibar-2014-15",
+      "resolution": "kept because Arruabarrena scored nine league goals in 34 Eibar games, the main threat in the club's first top-flight season, which ended 18th before Elche's administrative drop kept them up."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-federico-piovaccari",
+      "clubSeasonId": "sd-eibar-2014-15",
+      "resolution": "kept because Piovaccari scored six league goals for Eibar, including against Córdoba, a physical starter beside Arruabarrena in the survival campaign."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-raul-navas-footballer-born-1988",
+      "clubSeasonId": "sd-eibar-2014-15",
+      "resolution": "kept because Raúl Navas started 30 Eibar league games and scored against Córdoba, aerial defending that anchored a newly promoted back line."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-raul-albentosa",
+      "clubSeasonId": "sd-eibar-2014-15",
+      "resolution": "kept because Albentosa rotated in Eibar's centre-back group and scored a couple of set-piece goals, a squad defender whose 69 grade matches that shared role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-borja-fernandez-footballer-born-1981",
+      "clubSeasonId": "sd-eibar-2014-15",
+      "resolution": "kept because Borja Fernández, 33, still offered Eibar holding experience in 18 league games, a rotational veteran whose 69 rating matches that survival-season role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jaime-jimenez-merlo",
+      "clubSeasonId": "sd-eibar-2014-15",
+      "resolution": "kept because Jaime Jiménez, 37, played five Eibar league games as the backup keeper, deputy minutes that keep him at 62 rather than a starter grade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vicente-iborra",
+      "clubSeasonId": "sevilla-2014-15",
+      "resolution": "kept because Iborra scored seven league goals from midfield, arriving late in the box, as Sevilla finished fifth and won the Europa League, aerial timing that supports 81."
+    },
+    {
+      "kind": "cameo-or-thin-minutes",
+      "playerId": "p-federico-fazio",
+      "clubSeasonId": "sevilla-2014-15",
+      "resolution": "adjusted 75->79 because one Sevilla appearance before Tottenham does not erase an established centre-back level. Confidence stays low."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mariano-barbosa",
+      "clubSeasonId": "sevilla-2014-15",
+      "resolution": "kept because Barbosa played three Sevilla league games while Beto and Rico shared the serious minutes, a reserve keeper whose 68 rating matches experienced cover rather than a starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-tomer-hemed",
+      "clubSeasonId": "ud-almeria-2014-15",
+      "resolution": "kept because Hemed scored eight league goals in 35 Almería games, the club's main threat as they finished 19th and went down after a three-point deduction."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-thomas-partey",
+      "clubSeasonId": "ud-almeria-2014-15",
+      "resolution": "kept because Partey, 21, started regularly in Almería's midfield and already won the ball with a physicality above a typical relegated-side starter, which supports 73."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-javier-espinosa",
+      "clubSeasonId": "ud-almeria-2014-15",
+      "resolution": "kept because Espinosa made 22 Almería midfield appearances before the later move, a young squad player whose 67 grade matches that relegation-season role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-michel-macedo-footballer",
+      "clubSeasonId": "ud-almeria-2014-15",
+      "resolution": "kept because Macedo covered Almería's full-back spots and scored a couple of goals in limited starts, a rotation defender whose 67 rating fits that brief."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jose-manuel-casado",
+      "clubSeasonId": "ud-almeria-2014-15",
+      "resolution": "kept because Casado arrived from Málaga and made 11 Almería centre-back appearances, a mid-season addition whose 65 grade matches backup minutes rather than a drop in ability."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jose-manuel-jimenez-ortiz",
+      "clubSeasonId": "ud-almeria-2014-15",
+      "resolution": "kept because Jiménez Ortiz made seven Almería defensive appearances, a fringe centre-back in the relegation season, and 62 matches that squad role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-enrique-gonzalez-casin",
+      "clubSeasonId": "ud-almeria-2014-15",
+      "resolution": "kept because González Casín made six Almería midfield appearances, a squad player who never threatened Partey or the regular centre, so 60 holds."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-antonio-marin-molina",
+      "clubSeasonId": "ud-almeria-2014-15",
+      "resolution": "kept because Antonio Marín, still 18, made only a few Almería defensive appearances, a young full-back whose 57 rating matches that cameo introduction."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-carles-gil",
+      "clubSeasonId": "valencia-2014-15",
+      "resolution": "kept because Carles Gil scored once for Valencia, the equaliser at Real Sociedad in September, then left for Aston Villa in January after eight league games, technique that still supports 73."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luciano-vietto",
+      "clubSeasonId": "villarreal-2014-15",
+      "resolution": "kept because Vietto, 20, scored 12 league goals for Villarreal, level with Mandžukić and Stuani, the breakout striker in Marcelino's sixth-place side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mateo-musacchio",
+      "clubSeasonId": "villarreal-2014-15",
+      "resolution": "kept because Musacchio scored three league goals and was a Marcelino regular until the broken fibula and dislocated ankle at Getafe in April ended his season, defensive quality that still supports 80."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ikechukwu-uche",
+      "clubSeasonId": "villarreal-2014-15",
+      "resolution": "kept because Uche remained a useful Villarreal striker in the sixth-place season, sharing the line with Vietto rather than owning it. A 76 matches that starter level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jonathan-dos-santos",
+      "clubSeasonId": "villarreal-2014-15",
+      "resolution": "kept because dos Santos was a useful Villarreal midfielder in the sixth-place season, involved without dominating. A 73 matches that role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-bojan-jokic",
+      "clubSeasonId": "villarreal-2014-15",
+      "resolution": "kept because Jokić was Villarreal's backup full-back with seven league starts, experienced Slovenian cover whose 70 rating matches a squad defender on a sixth-place side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-javier-espinosa",
+      "clubSeasonId": "villarreal-2014-15",
+      "resolution": "kept because Espinosa made eight Villarreal appearances after arriving from Almería, a young midfielder still behind Bruno, Trigueros and dos Santos, so 67 fits that fringe spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-federico-chiesa",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "resolution": "kept because the 20-year-old carried Fiorentina's attack, scoring 12 times across competitions while Simeone and Muriel could not match his dribbling threat in a 14th-place year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-giovanni-simeone",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "resolution": "kept because the Argentine centre-forward started regularly for Fiorentina and scored six league goals, a useful return that still left Chiesa as the Viola's more decisive attacker."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luis-muriel",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "resolution": "kept because the Colombian scored six league goals in 22 Fiorentina appearances, a sharp enough rate for a second striker without taking the shirt from Simeone."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-david-hancko",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "resolution": "kept because the 20-year-old Slovak filled in seven times across Fiorentina's back line, showing promise without yet looking like Biraghi or Milenkovic."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-riccardo-sottil",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "resolution": "kept because the 19-year-old winger collected four Fiorentina league outings and never forced his way past Chiesa or Pjaca for a wide role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cyril-thereau",
+      "clubSeasonId": "acf-fiorentina-2018-19",
+      "resolution": "kept because the 35-year-old French forward made four goalless Fiorentina appearances before the move to Cagliari, a veteran cameo rather than a scoring season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-papu-gomez",
+      "clubSeasonId": "atalanta-2018-19",
+      "resolution": "kept because Atalanta's captain scored seven league goals and fed Zapata through the third-place campaign, remaining the side's chief creator even with Ilicic in the same attack."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-arkadiusz-reca",
+      "clubSeasonId": "atalanta-2018-19",
+      "resolution": "kept because the Polish wing-back covered only six Atalanta league matches behind Hateboer and Gosens, a reserve spell rather than a starter's year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luca-valzania",
+      "clubSeasonId": "atalanta-2018-19",
+      "resolution": "kept because the young midfielder barely appeared for Atalanta, three league games, before later finding goals at Frosinone; the Nerazzurri season itself was a cameo."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-riccardo-orsolini",
+      "clubSeasonId": "bologna-2018-19",
+      "resolution": "kept because Bologna's right winger scored eight league goals, matching Santander as the club's leading marksman in a 10th-place finish."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-federico-santander",
+      "clubSeasonId": "bologna-2018-19",
+      "resolution": "kept because the Paraguayan centre-forward scored eight league goals for Bologna, a solid starter's return beside Orsolini without becoming a star of the division."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-lyanco",
+      "clubSeasonId": "bologna-2018-19",
+      "resolution": "kept because the Brazilian centre-back made 13 Bologna appearances and scored once before the Torino move, useful cover rather than a first-choice partner for Danilo."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-sebastian-de-maio",
+      "clubSeasonId": "bologna-2018-19",
+      "resolution": "kept because the French centre-back played only six Bologna league matches before joining Udinese, a short opening spell that never displaced Danilo or Helander."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nehuen-paz",
+      "clubSeasonId": "bologna-2018-19",
+      "resolution": "kept because the Argentine centre-back made three Bologna appearances and stayed behind Danilo, Helander and Lyanco in the pecking order."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-adrian-semper",
+      "clubSeasonId": "chievo-verona-2018-19",
+      "resolution": "kept because the 20-year-old Croatian keeper started six Chievo matches behind Sorrentino during a last-place campaign, a young deputy rather than a first choice."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-giovanni-di-lorenzo",
+      "clubSeasonId": "empoli-2018-19",
+      "resolution": "kept because Empoli's right-back started 30 league matches and scored three times, already showing the two-way game that later took him to Napoli."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-domenico-maietta",
+      "clubSeasonId": "empoli-2018-19",
+      "resolution": "kept because the 35-year-old centre-back started 18 Empoli matches as experienced cover beside Silvestre, still useful but no longer a week-in week-out starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luca-antonelli",
+      "clubSeasonId": "empoli-2018-19",
+      "resolution": "kept because the left-back covered 15 Empoli league games behind Pasqual, squad depth on a relegated side rather than the first-choice flank defender."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-diego-farias",
+      "clubSeasonId": "empoli-2018-19",
+      "resolution": "kept because the Brazilian joined Empoli later and scored twice in ten league games, a useful second-half attacker while Caputo remained the main goal threat."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-bart-omiej-dragowski",
+      "clubSeasonId": "empoli-2018-19",
+      "resolution": "kept because the 20-year-old arrived from Fiorentina and started seven Empoli matches in a three-way rotation with Provedel and Terracciano."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pietro-terracciano",
+      "clubSeasonId": "empoli-2018-19",
+      "resolution": "kept because the keeper left Fiorentina and started eight Empoli matches, sharing the gloves with Provedel and Dragowski rather than owning the shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-jacob-rasmussen",
+      "clubSeasonId": "empoli-2018-19",
+      "resolution": "kept because the 21-year-old Dane made 13 Empoli centre-back appearances as depth behind Silvestre and Maietta during the relegation season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cristian-dell-orco",
+      "clubSeasonId": "empoli-2018-19",
+      "resolution": "kept because the left-back made seven Empoli appearances and scored once, a short spell that never displaced Pasqual before the later Sassuolo move."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-camillo-ciano",
+      "clubSeasonId": "frosinone-calcio-2018-19",
+      "resolution": "kept because Frosinone's wide forward scored seven league goals, the club's best attacking return, even as the side went down in 19th."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cristian-molinaro",
+      "clubSeasonId": "frosinone-calcio-2018-19",
+      "resolution": "kept because the 35-year-old left-back started 15 Frosinone matches as veteran cover, experienced but no longer the club's first-choice flank defender."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-lorenzo-ariaudo",
+      "clubSeasonId": "frosinone-calcio-2018-19",
+      "resolution": "kept because the centre-back made 12 Frosinone appearances as cover for Goldaniga and Salamon, a backup year on a relegated defence."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-paolo-ghiglione",
+      "clubSeasonId": "frosinone-calcio-2018-19",
+      "resolution": "kept because the 21-year-old full-back made 11 Frosinone appearances and scored once, a developing squad defender rather than a regular starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luka-krajnc",
+      "clubSeasonId": "frosinone-calcio-2018-19",
+      "resolution": "kept because the Slovenian centre-back made nine Frosinone appearances as cover, never settling ahead of Goldaniga in a defence that conceded freely."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-federico-marchetti",
+      "clubSeasonId": "genoa-2018-19",
+      "resolution": "kept because the 35-year-old keeper started four Genoa matches behind Radu, a veteran deputy whose reflexes were still useful in a short backup spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-nicolas-spolli",
+      "clubSeasonId": "genoa-2018-19",
+      "resolution": "kept because the 35-year-old Argentine centre-back made seven Genoa appearances as veteran cover behind Romero and Zukanovic."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stefano-sturaro",
+      "clubSeasonId": "genoa-2018-19",
+      "resolution": "kept because the midfielder joined from Juventus and made six Genoa appearances, scoring once, a short second-half spell rather than a regular Grifone starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-ivan-perisic",
+      "clubSeasonId": "inter-2018-19",
+      "resolution": "kept because the Croatian started all 38 Inter league matches and scored eight times from the left, a two-way wide starter in the fourth-place side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-lautaro-martinez",
+      "clubSeasonId": "inter-2018-19",
+      "resolution": "kept because the 20-year-old Argentine scored six league goals and nine in all competitions in his first Inter season, already sharing the line with Icardi."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cedric-soares",
+      "clubSeasonId": "inter-2018-19",
+      "resolution": "kept because the Portugal right-back arrived in January and made five Inter appearances as cover for D'Ambrosio, a short spell that does not erase his established level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-moise-kean",
+      "clubSeasonId": "juventus-fc-2018-19",
+      "resolution": "kept because the 18-year-old scored six league goals in 19 Juventus appearances, including the Ajax home leg, a champion-squad striker still behind Ronaldo and Mandzukic."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-felipe-caicedo",
+      "clubSeasonId": "lazio-2018-19",
+      "resolution": "kept because Lazio's second striker scored eight league goals beside Immobile and helped the Coppa Italia win, a physical starter rather than the headline scorer."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-martin-caceres",
+      "clubSeasonId": "lazio-2018-19",
+      "resolution": "kept because the Uruguayan joined Lazio from Juventus and made five defensive appearances, a late arrival whose established centre-back level is clearer than the short Rome spell."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-silvio-proto",
+      "clubSeasonId": "lazio-2018-19",
+      "resolution": "kept because the 35-year-old Belgian started two Lazio league matches behind Strakosha, experienced cover in a Coppa Italia-winning squad."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-suso-footballer",
+      "clubSeasonId": "milan-2018-19",
+      "resolution": "kept because Milan's right-sided creator scored seven league goals and remained the side's main dribbler as the club finished fifth, even after the late fade."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gonzalo-higuain",
+      "clubSeasonId": "milan-2018-19",
+      "resolution": "kept because the Argentine scored six league goals in 15 Milan matches before the Chelsea loan, finishing still sharp even though the spell never became a full starter's year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-pepe-reina",
+      "clubSeasonId": "milan-2018-19",
+      "resolution": "kept because the 35-year-old Spaniard started six Milan matches as Donnarumma's deputy, a capable veteran keeper whose distribution remained a backup asset."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-giacomo-bonaventura",
+      "clubSeasonId": "milan-2018-19",
+      "resolution": "adjusted 70->78 because Bonaventura remained a high-level Milan wide midfielder and still scored when injury allowed him to play. The short sample lowers confidence, and the grade follows that ability."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alen-halilovic",
+      "clubSeasonId": "milan-2018-19",
+      "resolution": "kept because the Croatian playmaker made no Serie A appearances for Milan and only three cup outings, a fringe attacker behind Suso and Calhanoglu."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vlad-chiriches",
+      "clubSeasonId": "napoli-2018-19",
+      "resolution": "kept because the Romanian centre-back made three Napoli appearances behind Koulibaly, Albiol and Maksimovic, a squad defender whose few minutes do not rewrite his established level."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gervinho",
+      "clubSeasonId": "parma-2018-19",
+      "resolution": "kept because the Ivorian scored 11 league goals for Parma, more than Inglese, and remained the newly promoted side's main threat in a 16th-place finish."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-roberto-inglese",
+      "clubSeasonId": "parma-2018-19",
+      "resolution": "kept because Parma's centre-forward scored nine league goals in 27 appearances, a solid starter's return even if Gervinho was the more dangerous attacker."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-federico-dimarco",
+      "clubSeasonId": "parma-2018-19",
+      "resolution": "kept because the 20-year-old left-back made 16 Parma appearances and scored once, a developing squad defender behind Gagliolo rather than a regular starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alessio-da-cruz",
+      "clubSeasonId": "parma-2018-19",
+      "resolution": "kept because the 21-year-old Dutch winger made five Parma appearances and never forced his way past Gervinho or Siligardi for a wide role."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-edin-dzeko",
+      "clubSeasonId": "roma-2018-19",
+      "resolution": "kept because Roma's target striker started all 38 league matches and scored nine times, plus 14 in all competitions, remaining the focal point through a turbulent coaching year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-diego-perotti",
+      "clubSeasonId": "roma-2018-19",
+      "resolution": "kept because the Argentine scored five league goals in 20 Roma appearances when fit, injuries interrupting a wide creator who still looked sharper than Schick in flashes."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-luca-pellegrini-footballer-born-1999",
+      "clubSeasonId": "roma-2018-19",
+      "resolution": "kept because the 19-year-old left-back made six Roma appearances after Cagliari, a young squad defender still behind Kolarov on the left."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gianluca-caprari",
+      "clubSeasonId": "sampdoria-2018-19",
+      "resolution": "kept because Sampdoria's wide forward scored six league goals in 30 appearances, a useful starter beside Quagliarella's 26-goal year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-rafael-cabral",
+      "clubSeasonId": "sampdoria-2018-19",
+      "resolution": "kept because Audero's deputy started two Sampdoria league matches, a backup keeper whose few outings never threatened the young Brazilian's shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-alex-ferrari-footballer",
+      "clubSeasonId": "sampdoria-2018-19",
+      "resolution": "kept because the Sampdoria centre-back made six appearances as cover behind Andersen and Colley, a squad defender rather than a regular in the ninth-place side."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-junior-tavares",
+      "clubSeasonId": "sampdoria-2018-19",
+      "resolution": "kept because the 21-year-old full-back made four Sampdoria appearances and stayed behind Murru and Bereszynski in the defensive rotation."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-domenico-berardi",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "resolution": "kept because Berardi was Sassuolo's main attacking threat, scoring and creating from the right. A 79 matches that star-of-the-side season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-khouma-babacar",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "resolution": "kept because the Senegalese striker scored seven league goals for Sassuolo, a solid mid-table return behind Berardi as the main goal threat."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-merih-demiral",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "resolution": "kept because the 20-year-old Turkish centre-back made 14 Sassuolo appearances and scored twice, already looking sturdier than Lemos without yet displacing Ferrari."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-claud-adjapong",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "resolution": "kept because the 20-year-old Italian full-back made seven Sassuolo appearances and scored once, cover for Lirola rather than a regular starter."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-gianluca-pegolo",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "resolution": "kept because the 37-year-old keeper started four Sassuolo matches behind Consigli, a veteran deputy whose few starts stayed in the backup band."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-cristian-dell-orco",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "resolution": "kept because the left-back returned from Empoli and made five Sassuolo appearances, still behind Rogerio and Peluso in De Zerbi's full-back group."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-mauricio-lemos",
+      "clubSeasonId": "sassuolo-calcio-2018-19",
+      "resolution": "kept because the Uruguayan centre-back made three Sassuolo appearances as cover, never threatening Ferrari or Demiral for a regular shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-emiliano-viviano",
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "resolution": "kept because the experienced keeper started 12 SPAL league matches in rotation with Gomis, still a solid Serie A goalkeeper even without owning the shirt all year."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-johan-djourou",
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "resolution": "kept because the 31-year-old Swiss centre-back made seven SPAL appearances as veteran cover behind Cionek and Vicari."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vasco-regini",
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "resolution": "kept because the Italian defender made five SPAL appearances as cover, a short spell that never displaced Cionek or Felipe in the back line."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-vanja-milinkovic-savic",
+      "clubSeasonId": "spal-ferrara-2018-19",
+      "resolution": "kept because the 21-year-old keeper made two SPAL appearances behind Gomis and Viviano, a young deputy still years from a regular Serie A shirt."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-iago-falque",
+      "clubSeasonId": "torino-2018-19",
+      "resolution": "kept because Torino's attacking midfielder scored six league goals in 33 appearances, a useful creator behind Belotti in the seventh-place campaign."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-rodrigo-de-paul",
+      "clubSeasonId": "udinese-2018-19",
+      "resolution": "kept because Udinese's Argentine scored nine league goals in 36 appearances, the club's leading marksman and chief carrier in a 12th-place season."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-stefano-okaka",
+      "clubSeasonId": "udinese-2018-19",
+      "resolution": "kept because the physical forward scored six league goals in 21 Udinese appearances, a useful squad striker beside Lasagna rather than De Paul's equal as the side's best player."
+    },
+    {
+      "kind": "engine-gap",
+      "playerId": "p-giuseppe-pezzella",
+      "clubSeasonId": "udinese-2018-19",
+      "resolution": "kept because the 20-year-old full-back made six Udinese appearances after Genoa, a young squad defender still behind Stryger Larsen and Zeegelaar."
+    }
+  ]
+}
