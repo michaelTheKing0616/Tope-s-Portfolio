@@ -115,6 +115,7 @@ const cards = poolCards();
 const ratings = loadRatings();
 const byKey = new Map();
 const reasons = new Map();
+const vectors = new Map();
 
 for (const row of ratings) {
   if (row._parseError) {
@@ -154,11 +155,38 @@ for (const row of ratings) {
 
   const attrs = row.attributes ?? {};
   const keys = row.primaryPosition === "GK" ? GK : OUTFIELD;
+  const expectedKeys = new Set(keys);
+  const actualKeys = Object.keys(attrs);
+  if (actualKeys.length !== keys.length || actualKeys.some((keyName) => !expectedKeys.has(keyName))) {
+    errors.push(`${row.playerId} ${row.clubSeasonId}: attribute keys do not match ${row.primaryPosition}`);
+  }
   for (const keyName of keys) {
     const value = attrs[keyName];
     if (!Number.isInteger(value) || value < 1 || value > 99) {
       errors.push(`${row.playerId} ${row.clubSeasonId}: attribute ${keyName}`);
     }
+  }
+  if (row.primaryPosition === "CB" && Number.isInteger(attrs.def) && Number.isInteger(attrs.pas) && attrs.def < attrs.pas - 15) {
+    errors.push(`${row.playerId} ${row.clubSeasonId}: centre-back DEF is more than 15 below PAS`);
+  }
+  if (row.primaryPosition === "W" && Number.isInteger(attrs.pac) && Number.isInteger(attrs.dri)) {
+    const ranked = Object.values(attrs).filter((value) => Number.isInteger(value)).sort((a, b) => b - a);
+    const second = ranked[1];
+    if (attrs.pac < second && attrs.dri < second) {
+      errors.push(`${row.playerId} ${row.clubSeasonId}: winger PAC or DRI must be a top-two attribute`);
+    }
+  }
+  if (typeof row.cameo !== "boolean") {
+    errors.push(`${row.playerId} ${row.clubSeasonId}: cameo must be true or false`);
+  }
+  if (row.cameo === true && row.confidence !== "low") {
+    errors.push(`${row.playerId} ${row.clubSeasonId}: cameo cards must be low confidence`);
+  }
+  const vector = JSON.stringify(keys.map((keyName) => attrs[keyName]));
+  if (vectors.has(vector)) {
+    errors.push(`${row.playerId} ${row.clubSeasonId}: identical attribute vector also used by ${vectors.get(vector)}`);
+  } else {
+    vectors.set(vector, `${row.playerId} ${row.clubSeasonId}`);
   }
 }
 
@@ -210,6 +238,59 @@ for (const [clubSeasonId, overalls] of bySquad) {
   );
   if (bands.size < 3 || sorted[0] - sorted[sorted.length - 1] < 8) {
     errors.push(`${clubSeasonId}: squad lacks clear star/starter/backup bands`);
+  }
+}
+
+if (!allowPartial) {
+  const members = readJson(
+    path.join(root, "data/snapshots/v1-m1-coverage-1-2026-12-29/cc-by-sa/club-season-members.json"),
+  );
+  const memberByKey = new Map(members.map((member) => [`${member.playerId}\0${member.clubSeasonId}`, member]));
+  const appearanceDoc = readJson(path.join(root, "data/curated/m1b-appearance-resolutions.json"));
+  const appearanceByKey = new Map(
+    appearanceDoc.conflicts.map((row) => [`${row.playerId}\0${row.clubSeasonId}`, row]),
+  );
+  const leftEarly = new Set(
+    readJson(path.join(root, "data/curated/m1b-cameo-left-early.json")).cards.map(
+      (row) => `${row.playerId}\0${row.clubSeasonId}`,
+    ),
+  );
+  const poolKeys = new Set(cards.map((card) => `${card.playerId}\0${card.clubSeasonId}`));
+  for (const member of members) {
+    const key = `${member.playerId}\0${member.clubSeasonId}`;
+    if (!poolKeys.has(key)) continue;
+    const appearances = member.appearances ?? 0;
+    const league = member.leagueAppearances;
+    if (typeof league === "number" && league > appearances && !appearanceByKey.has(key)) {
+      errors.push(`${member.playerId} ${member.clubSeasonId}: unresolved appearance conflict`);
+    }
+  }
+
+  function resolvedLeagueApps(member, key) {
+    const recorded = appearanceByKey.get(key);
+    if (recorded?.regularSeasonUndercount) return 99;
+    if (recorded && typeof recorded.resolvedLeagueAppearances === "number") {
+      return recorded.resolvedLeagueAppearances;
+    }
+    const appearances = member?.appearances ?? 0;
+    const league = member?.leagueAppearances;
+    if (typeof league === "number") return league;
+    return appearances;
+  }
+
+  const positiveClaim = /\b((was|were|remained) (the |a )?(regular|first-choice|first choice)|started regularly|regular starter)\b/i;
+  const negatedClaim = /\b(not|never|without|rather than|below|more than a regular)\b/i;
+  for (const row of rated) {
+    const key = `${row.playerId}\0${row.clubSeasonId}`;
+    const member = memberByKey.get(key);
+    const apps = resolvedLeagueApps(member, key);
+    const expectCameo = apps < 5 || leftEarly.has(key);
+    if (Boolean(row.cameo) !== expectCameo) {
+      errors.push(`${row.playerId} ${row.clubSeasonId}: cameo flag should be ${expectCameo}`);
+    }
+    if (apps < 10 && positiveClaim.test(row.reason) && !negatedClaim.test(row.reason)) {
+      errors.push(`${row.playerId} ${row.clubSeasonId}: reason claims a regular or first-choice role with ${apps} league apps`);
+    }
   }
 }
 

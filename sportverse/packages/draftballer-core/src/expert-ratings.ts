@@ -18,6 +18,7 @@ export type ExpertGameCard = {
   primaryPosition: Position;
   overall: number;
   confidence: "high" | "medium" | "low";
+  cameo?: boolean;
   reason: string;
   attributes: RatedPlayerCard["attributes"];
   gkAttributes?: RatedPlayerCard["gkAttributes"];
@@ -116,6 +117,7 @@ export function applyExpertRating(
     expertReason: expert.reason,
     expertConfidence: expert.confidence,
     expertClubSeasonId: expert.clubSeasonId,
+    cameo: expert.cameo === true,
     statsCheckOvr: card.ovr,
     contextLine: card.contextLine ?? `${expert.name} · ${expert.clubName}`,
   };

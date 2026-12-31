@@ -1,14 +1,14 @@
 {
   "pairCount": 885,
-  "agree": 853,
-  "agreementPct": 0.9638418079096045,
+  "agree": 858,
+  "agreementPct": 0.9694915254237289,
   "missing": 0,
   "byPosition": {
     "GK": {
-      "agree": 167,
+      "agree": 171,
       "total": 175,
       "missing": 0,
-      "agreementPct": 0.9542857142857143
+      "agreementPct": 0.9771428571428571
     },
     "CB": {
       "agree": 201,
@@ -29,10 +29,10 @@
       "agreementPct": 0.9666666666666667
     },
     "CM": {
-      "agree": 101,
+      "agree": 102,
       "total": 105,
       "missing": 0,
-      "agreementPct": 0.9619047619047619
+      "agreementPct": 0.9714285714285714
     },
     "AM": {
       "agree": 71,
@@ -56,47 +56,14 @@
   "disagreements": [
     {
       "positionGroup": "GK",
-      "higherPlayerId": "p-edwin-van-der-sar",
-      "higherClubSeasonId": "manchester-united-2008-09",
-      "higherOverall": 86,
-      "lowerPlayerId": "p-claudio-bravo",
-      "lowerClubSeasonId": "fc-barcelona-2014-15",
-      "lowerOverall": 86,
-      "pairReason": "Van der Sar made 49 appearances as United retained the title; Bravo won a treble with Barcelona but shared a shorter La Liga campaign of 37 appearances.",
-      "resolution": "Kept as a tie at 86. Van der Sar and Bravo were both high-level title-winning keepers; appearance counts and the treble do not separate the season level."
-    },
-    {
-      "positionGroup": "GK",
-      "higherPlayerId": "p-edwin-van-der-sar",
-      "higherClubSeasonId": "manchester-united-2008-09",
-      "higherOverall": 86,
-      "lowerPlayerId": "p-ederson-footballer-born-1993",
-      "lowerClubSeasonId": "manchester-city-2018-19",
-      "lowerOverall": 86,
-      "pairReason": "Van der Sar’s 2008–09 season combined a league title with a Team of the Season place; Ederson’s domestic treble with City was excellent without matching that individual recognition.",
-      "resolution": "Kept as a tie at 86. Van der Sar's Team of the Season year and Ederson's treble season are the same goalkeeping band."
-    },
-    {
-      "positionGroup": "GK",
-      "higherPlayerId": "p-edwin-van-der-sar",
-      "higherClubSeasonId": "manchester-united-2008-09",
-      "higherOverall": 86,
-      "lowerPlayerId": "p-samir-handanovic",
-      "lowerClubSeasonId": "inter-2018-19",
-      "lowerOverall": 86,
-      "pairReason": "Van der Sar was the champion club’s keeper; Handanović made Serie A’s Team of the Season for a fourth-placed Inter side.",
-      "resolution": "Kept as a tie at 86. Handanovic was Serie A's standout keeper and Van der Sar was United's title-winning starter; neither season is clearly higher."
-    },
-    {
-      "positionGroup": "GK",
       "higherPlayerId": "p-peter-schmeichel",
       "higherClubSeasonId": "manchester-united-1998-99",
-      "higherOverall": 87,
+      "higherOverall": 88,
       "lowerPlayerId": "p-david-de-gea",
       "lowerClubSeasonId": "manchester-united-2015-16",
-      "lowerOverall": 87,
+      "lowerOverall": 89,
       "pairReason": "Schmeichel was the treble-winning United keeper; De Gea’s 2015–16 Team of the Season place came in a year United finished fifth and won only the FA Cup.",
-      "resolution": "Kept as a tie at 87. Schmeichel's treble year and De Gea's outstanding 2015-16 shot-stopping season are the same elite band."
+      "resolution": "De Gea stays at 89 and Schmeichel at 88. De Gea's 2015-16 shot-stopping was the higher individual keeper season, even though Schmeichel won the treble."
     },
     {
       "positionGroup": "GK",
@@ -105,9 +72,9 @@
       "higherOverall": 86,
       "lowerPlayerId": "p-samir-handanovic",
       "lowerClubSeasonId": "inter-2018-19",
-      "lowerOverall": 86,
+      "lowerOverall": 87,
       "pairReason": "Ederson won the league, FA Cup and League Cup; Handanović made Serie A’s Team of the Season for fourth-placed Inter.",
-      "resolution": "Kept as a tie at 86. Ederson's treble season and Handanovic's Team of the Season year are the same goalkeeping level."
+      "resolution": "Handanović stays at 87 and Ederson at 86. Handanović won Serie A Best Goalkeeper; Ederson's treble season was excellent distribution behind a dominant side."
     },
     {
       "positionGroup": "GK",
@@ -116,9 +83,9 @@
       "higherOverall": 86,
       "lowerPlayerId": "p-samir-handanovic",
       "lowerClubSeasonId": "inter-2018-19",
-      "lowerOverall": 86,
+      "lowerOverall": 87,
       "pairReason": "Bravo kept through Barcelona’s treble; Handanović made Serie A’s Team of the Season for fourth-placed Inter.",
-      "resolution": "Kept as a tie at 86. Bravo's treble season and Handanovic's standout Inter year are not separated by team trophies."
+      "resolution": "Handanović stays at 87 and Bravo at 86. Handanović's award-winning Inter season edges Bravo's Zamora year in Barcelona's treble."
     },
     {
       "positionGroup": "GK",
@@ -132,48 +99,48 @@
       "resolution": "Kept as a tie at 83. Szczesny won Serie A and De Gea had a weaker United year, but both were reliable starters rather than clearly separated seasons."
     },
     {
-      "positionGroup": "GK",
-      "higherPlayerId": "p-joe-hart",
-      "higherClubSeasonId": "manchester-city-2015-16",
-      "higherOverall": 82,
-      "lowerPlayerId": "p-thibaut-courtois",
-      "lowerClubSeasonId": "chelsea-2015-16",
-      "lowerOverall": 82,
-      "pairReason": "Hart made 35 appearances as City finished fourth; Courtois made 23 as Chelsea finished tenth.",
-      "resolution": "Kept as a tie at 82. Hart played more games, but Courtois remained a high-level keeper in a poor Chelsea season; the minutes gap does not change the band."
+      "positionGroup": "CB",
+      "higherPlayerId": "p-sergio-ramos",
+      "higherClubSeasonId": "real-madrid-2014-15",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-john-terry",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "lowerOverall": 88,
+      "pairReason": "Ramos captained Madrid and remained a decisive centre-back even in a second-place season; Terry’s FA Cup year with Chelsea was excellent without matching Ramos’s standing.",
+      "resolution": "Kept as a tie at 88. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
     },
     {
       "positionGroup": "CB",
-      "higherPlayerId": "p-giorgio-chiellini",
-      "higherClubSeasonId": "juventus-fc-2018-19",
-      "higherOverall": 85,
-      "lowerPlayerId": "p-kalidou-koulibaly",
-      "lowerClubSeasonId": "napoli-2018-19",
-      "lowerOverall": 85,
-      "pairReason": "Chiellini won Serie A and made the Team of the Season; Koulibaly also made that XI for second-placed Napoli.",
-      "resolution": "Kept as a tie at 85. Both made the Serie A Team of the Season; the title does not put Chiellini above Koulibaly."
+      "higherPlayerId": "p-diego-godin",
+      "higherClubSeasonId": "atletico-madrid-2014-15",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-john-terry",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "lowerOverall": 88,
+      "pairReason": "Godín captained Atlético’s mean defence through a third-place La Liga season; Terry’s Chelsea FA Cup campaign was strong, but Godín was the more dominant centre-back that year.",
+      "resolution": "Kept as a tie at 88. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
     },
     {
       "positionGroup": "CB",
-      "higherPlayerId": "p-giorgio-chiellini",
-      "higherClubSeasonId": "juventus-fc-2018-19",
-      "higherOverall": 85,
-      "lowerPlayerId": "p-raphael-varane",
-      "lowerClubSeasonId": "real-madrid-2014-15",
-      "lowerOverall": 85,
-      "pairReason": "Chiellini’s title-winning Team of the Season year outranks Varane’s 33-game Madrid season.",
-      "resolution": "Kept as a tie at 85. Chiellini's title year and Varane's Madrid season are the same centre-back band."
+      "higherPlayerId": "p-gerard-pique",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-john-terry",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "lowerOverall": 88,
+      "pairReason": "Piqué won a treble with Barcelona and made La Liga’s Team of the Season; Terry captained Chelsea to an FA Cup and a third-place finish.",
+      "resolution": "Kept as a tie at 88. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
     },
     {
       "positionGroup": "CB",
-      "higherPlayerId": "p-kalidou-koulibaly",
-      "higherClubSeasonId": "napoli-2018-19",
-      "higherOverall": 85,
-      "lowerPlayerId": "p-raphael-varane",
-      "lowerClubSeasonId": "real-madrid-2014-15",
-      "lowerOverall": 85,
-      "pairReason": "Koulibaly’s Team of the Season year outranks Varane’s 33-game Madrid season.",
-      "resolution": "Kept as a tie at 85. Koulibaly's Team of the Season year and Varane's Madrid season are the same level. Terry remains above Koulibaly."
+      "higherPlayerId": "p-rio-ferdinand",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "higherOverall": 88,
+      "lowerPlayerId": "p-john-terry",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "lowerOverall": 88,
+      "pairReason": "In the same season Ferdinand won the league with United while Terry captained Chelsea to the FA Cup and a third-place finish.",
+      "resolution": "Kept as a tie at 88. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
     },
     {
       "positionGroup": "CB",
@@ -196,17 +163,6 @@
       "lowerOverall": 88,
       "pairReason": "Piqué won the treble; Godín made 48 appearances as Atlético finished third.",
       "resolution": "Kept as a tie at 88. Pique's treble and Godin's dominant Atletico season are the same elite centre-back band."
-    },
-    {
-      "positionGroup": "CB",
-      "higherPlayerId": "p-leonardo-bonucci",
-      "higherClubSeasonId": "juventus-fc-2018-19",
-      "higherOverall": 84,
-      "lowerPlayerId": "p-miranda-footballer-born-1984",
-      "lowerClubSeasonId": "atletico-madrid-2014-15",
-      "lowerOverall": 84,
-      "pairReason": "Bonucci won Serie A with Juventus; Miranda made 36 appearances as Atlético finished third.",
-      "resolution": "Kept as a tie at 84. Bonucci's title year and Miranda's Atletico season are the same starter band."
     },
     {
       "positionGroup": "CB",
@@ -309,25 +265,14 @@
     },
     {
       "positionGroup": "CM",
-      "higherPlayerId": "p-paul-scholes",
-      "higherClubSeasonId": "manchester-united-1998-99",
-      "higherOverall": 86,
-      "lowerPlayerId": "p-paul-pogba",
-      "lowerClubSeasonId": "manchester-united-2018-19",
-      "lowerOverall": 86,
-      "pairReason": "Scholes won three major trophies with United; Pogba started for sixth-placed United twenty years later.",
-      "resolution": "Kept as a tie at 86. Scholes's treble year and Pogba's high-level United season are the same midfield band."
-    },
-    {
-      "positionGroup": "CM",
-      "higherPlayerId": "p-paul-scholes",
-      "higherClubSeasonId": "manchester-united-1998-99",
-      "higherOverall": 86,
-      "lowerPlayerId": "p-koke-footballer-born-1992",
-      "lowerClubSeasonId": "atletico-madrid-2014-15",
-      "lowerOverall": 86,
-      "pairReason": "Scholes scored and created through United’s treble; Koke started as Atlético finished third.",
-      "resolution": "Kept as a tie at 86. Scholes and Koke were both high-level starters; trophies do not separate the season level."
+      "higherPlayerId": "p-xavi-footballer-born-1980",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "higherOverall": 87,
+      "lowerPlayerId": "p-paul-scholes",
+      "lowerClubSeasonId": "manchester-united-1998-99",
+      "lowerOverall": 87,
+      "pairReason": "Xavi controlled Barcelona’s treble; Scholes was United’s central midfielder through the same treble haul a generation earlier.",
+      "resolution": "Kept as a tie at 87. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
     },
     {
       "positionGroup": "CM",

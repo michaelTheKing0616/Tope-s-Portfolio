@@ -42,26 +42,39 @@ for (const position of positions) {
   for (const card of group) out.push(line(card));
   out.push("");
 }
-out.push("## Sanity flags kept after review");
+out.push("## Top 50 sanity flags");
 out.push("");
-const kept = resolutions.kept ?? [];
-if (!kept.length) {
-  out.push("No kept flags recorded yet.");
-} else {
-  for (const item of kept) {
-    const card = byKey.get(`${item.playerId}\0${item.clubSeasonId}`);
-    if (!card) {
-      out.push(`- Missing card for ${item.playerId} ${item.clubSeasonId}`);
-      continue;
-    }
-    out.push(
-      `- **${card.overall}** ${card.name} · ${card.clubSeasonId} · flag ${item.kind}: ${item.resolution} Rating reason: ${card.reason}`,
-    );
+const resolutionRows = resolutions.resolutions ?? resolutions.kept ?? [];
+const resolutionByKey = new Map(
+  resolutionRows.map((row) => [`${row.kind}\0${row.playerId}\0${row.clubSeasonId}`, row.resolution]),
+);
+const tierRank = { a: 0, b: 1, d: 2, c: 3 };
+const rankedFlags = [...flags].sort((a, b) => {
+  const tier = (tierRank[a.tier] ?? 9) - (tierRank[b.tier] ?? 9);
+  if (tier) return tier;
+  return Math.abs(b.gap ?? 0) - Math.abs(a.gap ?? 0);
+});
+for (const flag of rankedFlags.slice(0, 50)) {
+  const card = byKey.get(`${flag.playerId}\0${flag.clubSeasonId}`);
+  const resolution = resolutionByKey.get(`${flag.kind}\0${flag.playerId}\0${flag.clubSeasonId}`) ?? "missing resolution";
+  if (!card) {
+    out.push(`- Missing card for ${flag.playerId} ${flag.clubSeasonId}`);
+    continue;
   }
+  out.push(
+    `- **${card.overall}** ${card.name} · ${card.clubSeasonId} · ${flag.kind}: ${resolution} Rating reason: ${card.reason}`,
+  );
 }
 out.push("");
 out.push(`Flag rows in the sanity report: ${flags.length}.`);
 out.push("");
+out.push("## Calibration notes");
+out.push("");
+const notesPath = path.join(root, "data/curated/m1b-expert-calibration-notes.md");
+if (fs.existsSync(notesPath)) {
+  out.push(fs.readFileSync(notesPath, "utf8").trim());
+  out.push("");
+}
 
 const dest = path.join(root, "data/curated/m1b-expert-review-pack.md");
 fs.writeFileSync(dest, out.join("\n"));

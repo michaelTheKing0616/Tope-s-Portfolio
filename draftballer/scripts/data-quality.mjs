@@ -21,3 +21,7 @@ execSync("node scripts/validate-m1b-expert-ratings.mjs", {
   cwd: root,
   stdio: "inherit",
 });
+execSync("node scripts/validate-m1b-expert-sanity.mjs", {
+  cwd: root,
+  stdio: "inherit",
+});

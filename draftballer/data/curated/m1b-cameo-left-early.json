@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "note": "Short spells that ended with an early exit. Cards with fewer than 5 resolved league appearances are cameos even when they are not listed here.",
+  "cards": [
+    {"playerId": "p-paolo-di-canio", "clubSeasonId": "sheffield-wednesday-1998-99"},
+    {"playerId": "p-dion-dublin", "clubSeasonId": "coventry-city-1998-99"},
+    {"playerId": "p-colin-calderwood", "clubSeasonId": "aston-villa-1998-99"},
+    {"playerId": "p-scot-gemmill", "clubSeasonId": "everton-1998-99"},
+    {"playerId": "p-mikkel-beck", "clubSeasonId": "derby-county-1998-99"},
+    {"playerId": "p-fabrizio-cacciatore", "clubSeasonId": "cagliari-2018-19"},
+    {"playerId": "p-christian-n-rgaard", "clubSeasonId": "acf-fiorentina-2018-19"},
+    {"playerId": "p-emil-hallfre-sson", "clubSeasonId": "frosinone-calcio-2018-19"},
+    {"playerId": "p-cristian-dell-orco", "clubSeasonId": "empoli-2018-19"},
+    {"playerId": "p-pascal-chimbonda", "clubSeasonId": "tottenham-hotspur-2008-09"},
+    {"playerId": "p-seydou-doumbia", "clubSeasonId": "newcastle-united-2015-16"},
+    {"playerId": "p-vincent-janssen", "clubSeasonId": "tottenham-hotspur-2018-19"},
+    {"playerId": "p-matteo-darmian", "clubSeasonId": "manchester-united-2018-19"},
+    {"playerId": "p-craig-bellamy", "clubSeasonId": "manchester-city-2008-09"},
+    {"playerId": "p-andros-townsend", "clubSeasonId": "tottenham-hotspur-2015-16"},
+    {"playerId": "p-medhi-benatia", "clubSeasonId": "juventus-fc-2018-19"},
+    {"playerId": "p-tyrone-mings", "clubSeasonId": "afc-bournemouth-2018-19"},
+    {"playerId": "p-angel-di-maria", "clubSeasonId": "real-madrid-2014-15"},
+    {"playerId": "p-xabi-alonso", "clubSeasonId": "real-madrid-2014-15"},
+    {"playerId": "p-federico-fazio", "clubSeasonId": "sevilla-2014-15"},
+    {"playerId": "p-dimitar-berbatov", "clubSeasonId": "tottenham-hotspur-2008-09"},
+    {"playerId": "p-javier-hernandez", "clubSeasonId": "manchester-united-2015-16"}
+  ]
+}

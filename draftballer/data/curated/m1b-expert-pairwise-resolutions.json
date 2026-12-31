@@ -27,21 +27,21 @@
       "higherClubSeasonId": "manchester-united-1998-99",
       "lowerPlayerId": "p-david-de-gea",
       "lowerClubSeasonId": "manchester-united-2015-16",
-      "resolution": "Kept as a tie at 87. Schmeichel's treble year and De Gea's outstanding 2015-16 shot-stopping season are the same elite band."
+      "resolution": "De Gea stays at 89 and Schmeichel at 88. De Gea's 2015-16 shot-stopping was the higher individual keeper season, even though Schmeichel won the treble."
     },
     {
       "higherPlayerId": "p-ederson-footballer-born-1993",
       "higherClubSeasonId": "manchester-city-2018-19",
       "lowerPlayerId": "p-samir-handanovic",
       "lowerClubSeasonId": "inter-2018-19",
-      "resolution": "Kept as a tie at 86. Ederson's treble season and Handanovic's Team of the Season year are the same goalkeeping level."
+      "resolution": "Handanović stays at 87 and Ederson at 86. Handanović won Serie A Best Goalkeeper; Ederson's treble season was excellent distribution behind a dominant side."
     },
     {
       "higherPlayerId": "p-claudio-bravo",
       "higherClubSeasonId": "fc-barcelona-2014-15",
       "lowerPlayerId": "p-samir-handanovic",
       "lowerClubSeasonId": "inter-2018-19",
-      "resolution": "Kept as a tie at 86. Bravo's treble season and Handanovic's standout Inter year are not separated by team trophies."
+      "resolution": "Handanović stays at 87 and Bravo at 86. Handanović's award-winning Inter season edges Bravo's Zamora year in Barcelona's treble."
     },
     {
       "higherPlayerId": "p-wojciech-szczesny",
@@ -224,6 +224,41 @@
       "lowerPlayerId": "p-felipe-caicedo",
       "lowerClubSeasonId": "lazio-2018-19",
       "resolution": "Kept as a tie at 77. Deeney and Caicedo were both solid starting strikers at a similar level."
+    },
+    {
+      "higherPlayerId": "p-sergio-ramos",
+      "higherClubSeasonId": "real-madrid-2014-15",
+      "lowerPlayerId": "p-john-terry",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "resolution": "Kept as a tie at 88. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
+    },
+    {
+      "higherPlayerId": "p-diego-godin",
+      "higherClubSeasonId": "atletico-madrid-2014-15",
+      "lowerPlayerId": "p-john-terry",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "resolution": "Kept as a tie at 88. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
+    },
+    {
+      "higherPlayerId": "p-gerard-pique",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "lowerPlayerId": "p-john-terry",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "resolution": "Kept as a tie at 88. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
+    },
+    {
+      "higherPlayerId": "p-rio-ferdinand",
+      "higherClubSeasonId": "manchester-united-2008-09",
+      "lowerPlayerId": "p-john-terry",
+      "lowerClubSeasonId": "chelsea-2008-09",
+      "resolution": "Kept as a tie at 88. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
+    },
+    {
+      "higherPlayerId": "p-xavi-footballer-born-1980",
+      "higherClubSeasonId": "fc-barcelona-2014-15",
+      "lowerPlayerId": "p-paul-scholes",
+      "lowerClubSeasonId": "manchester-united-1998-99",
+      "resolution": "Kept as a tie at 87. The two seasons sit in the same band, and the authored pair order is not separated by the expert overalls."
     }
   ]
 }
