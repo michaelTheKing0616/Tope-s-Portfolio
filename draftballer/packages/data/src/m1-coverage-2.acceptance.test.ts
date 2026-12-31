@@ -62,7 +62,7 @@ describe("M1 coverage part 2 — snapshot extensions", () => {
 
   it("sampled club-season returns squad, age, apps and goals where eligible", () => {
     const m1LeagueIds = new Set(Object.keys(m1c2.leagueSeasonCompetitionEditions));
-    let eligible = bundle.clubSeasonCatalogue.find((c) => {
+    const eligible = bundle.clubSeasonCatalogue.find((c) => {
       if (!c.leagueSeasonId || !m1LeagueIds.has(c.leagueSeasonId)) return false;
       const squad = membersForClubSeason(bundle, c.clubSeasonId);
       return squad.some((m) => m.appearances !== undefined && m.ageAtSeasonStart !== undefined);
