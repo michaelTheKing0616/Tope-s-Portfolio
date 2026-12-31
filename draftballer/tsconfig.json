@@ -4,6 +4,7 @@
     { "path": "./packages/data" },
     { "path": "./packages/domain" },
     { "path": "./packages/era" },
-    { "path": "./packages/pipeline" }
+    { "path": "./packages/pipeline" },
+    { "path": "./packages/rating" }
   ]
 }

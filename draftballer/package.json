@@ -18,6 +18,7 @@
     "pipeline:run": "tsx packages/pipeline/src/cli/run-pipeline.ts",
     "pipeline:clean": "rm -rf data/cache/raw data/snapshots/building && mkdir -p data/snapshots/building",
     "data-quality": "npm run build && node scripts/data-quality.mjs",
+    "build:m1b-phase-a": "npm run build && tsx scripts/build-m1b-phase-a.ts",
     "snapshot-drift": "npm run build && node scripts/snapshot-drift.mjs",
     "test:snapshot-drift": "node --test scripts/snapshot-drift.test.mjs"
   },
