@@ -82,7 +82,7 @@ describe("Milestone 1 acceptance — shipped snapshot", () => {
       (i) => i.playerId === messiClub!.playerId,
     );
     if (intl) {
-      expect(intl.tournamentId).toMatch(/world-cup|euro/);
+      expect(bundle.draftPool.tournamentIds).toContain(intl.tournamentId);
     }
   });
 

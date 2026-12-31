@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "internationalTournaments": [
+    {
+      "tournamentId": "world-cup-1998",
+      "displayName": "1998 FIFA World Cup",
+      "openfootballEdition": "1998",
+      "nationCodes": ["*"]
+    },
+    {
+      "tournamentId": "world-cup-2010",
+      "displayName": "2010 FIFA World Cup",
+      "openfootballEdition": "2010",
+      "nationCodes": ["*"]
+    }
+  ],
+  "wikipediaInternationalPages": [
+    { "tournamentId": "world-cup-2014", "wikipediaTitle": "2014 FIFA World Cup squads" },
+    { "tournamentId": "world-cup-2018", "wikipediaTitle": "2018 FIFA World Cup squads" },
+    { "tournamentId": "euro-2008", "wikipediaTitle": "UEFA Euro 2008 squads" },
+    { "tournamentId": "euro-2016", "wikipediaTitle": "UEFA Euro 2016 squads" },
+    { "tournamentId": "copa-america-2015", "wikipediaTitle": "2015 Copa América squads" },
+    { "tournamentId": "copa-america-2019", "wikipediaTitle": "2019 Copa América squads" },
+    { "tournamentId": "afcon-2019", "wikipediaTitle": "2019 Africa Cup of Nations squads" },
+    { "tournamentId": "gold-cup-2019", "wikipediaTitle": "2019 CONCACAF Gold Cup squads" }
+  ],
+  "leagueSeasonCompetitionEditions": {
+    "esp-la-liga-2014-15": "esp-la-liga-2014-15",
+    "eng-premier-league-2015-16": "eng-premier-league-2015-16",
+    "eng-premier-league-1998-99": "eng-premier-league-1998-99",
+    "eng-premier-league-2008-09": "eng-premier-league-2008-09",
+    "it-serie-a-2018-19": "it-serie-a-2018-19",
+    "eng-premier-league-2018-19": "eng-premier-league-2018-19"
+  },
+  "uefaClubEditionByLeagueSeason": {
+    "esp-la-liga-2014-15": "uefa-champions-league-2014-15",
+    "eng-premier-league-2015-16": "uefa-champions-league-2015-16",
+    "eng-premier-league-1998-99": "uefa-champions-league-1998-99",
+    "eng-premier-league-2008-09": "uefa-champions-league-2008-09",
+    "it-serie-a-2018-19": "uefa-champions-league-2018-19",
+    "eng-premier-league-2018-19": "uefa-champions-league-2018-19"
+  },
+  "awardWikipediaPages": [
+    {
+      "awardKind": "ballon-dor",
+      "seasonEndYear": 1999,
+      "wikipediaTitle": "1999 Ballon d'Or",
+      "pinId": "award-ballon-dor-1999"
+    },
+    {
+      "awardKind": "ballon-dor",
+      "seasonEndYear": 2009,
+      "wikipediaTitle": "2009 Ballon d'Or",
+      "pinId": "award-ballon-dor-2009"
+    },
+    {
+      "awardKind": "ballon-dor",
+      "seasonEndYear": 2015,
+      "wikipediaTitle": "2015 Ballon d'Or",
+      "pinId": "award-ballon-dor-2015"
+    },
+    {
+      "awardKind": "ballon-dor",
+      "seasonEndYear": 2016,
+      "wikipediaTitle": "2016 Ballon d'Or",
+      "pinId": "award-ballon-dor-2016"
+    },
+    {
+      "awardKind": "ballon-dor",
+      "seasonEndYear": 2019,
+      "wikipediaTitle": "2019 Ballon d'Or",
+      "pinId": "award-ballon-dor-2019"
+    },
+    {
+      "awardKind": "team-of-season",
+      "leagueId": "eng-premier-league",
+      "seasonEndYear": 1999,
+      "wikipediaTitle": "PFA Team of the Year (1990s)",
+      "pinId": "award-pfa-team-1990s"
+    },
+    {
+      "awardKind": "team-of-season",
+      "leagueId": "eng-premier-league",
+      "seasonEndYear": 2009,
+      "wikipediaTitle": "PFA Team of the Year",
+      "pinId": "award-pfa-team"
+    },
+    {
+      "awardKind": "team-of-season",
+      "leagueId": "eng-premier-league",
+      "seasonEndYear": 2016,
+      "wikipediaTitle": "PFA Team of the Year",
+      "pinId": "award-pfa-team"
+    },
+    {
+      "awardKind": "team-of-season",
+      "leagueId": "eng-premier-league",
+      "seasonEndYear": 2019,
+      "wikipediaTitle": "PFA Team of the Year",
+      "pinId": "award-pfa-team"
+    }
+  ]
+}

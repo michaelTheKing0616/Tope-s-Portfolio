@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "uefa-champions-league",
+  "edition": "2014–15",
+  "format": "group_stage_plus_knockout",
+  "groupSize": 4,
+  "points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+  },
+  "awayGoalsRule": true,
+  "extraTimeInKnockout": true,
+  "penalties": true,
+  "substitutions": 3,
+  "var": false
+}

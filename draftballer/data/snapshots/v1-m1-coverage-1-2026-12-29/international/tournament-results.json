@@ -1,0 +1,38 @@
+[
+  {
+    "tournamentId": "world-cup-1998",
+    "notes": "12 July   Brazil       0-3    France   @ Stade de France, Saint-Denis",
+    "source": {
+      "sourceType": "openfootball",
+      "sourceId": "openfootball:worldcup:1998:cup-finals",
+      "licence": "CC0"
+    }
+  },
+  {
+    "tournamentId": "world-cup-1998",
+    "notes": "12 July   Brazil       0-3    France   @ Stade de France, Saint-Denis",
+    "source": {
+      "sourceType": "openfootball",
+      "sourceId": "openfootball:worldcup:1998:cup.txt",
+      "licence": "CC0"
+    }
+  },
+  {
+    "tournamentId": "world-cup-2010",
+    "notes": "Sun Jul 11 20:30  Netherlands  0-1 a.e.t. (0-0)  Spain     @ Soccer City, Johannesburg",
+    "source": {
+      "sourceType": "openfootball",
+      "sourceId": "openfootball:worldcup:2010:cup-finals",
+      "licence": "CC0"
+    }
+  },
+  {
+    "tournamentId": "world-cup-2010",
+    "notes": "Sun Jul 11 20:30  Netherlands  0-1 a.e.t. (0-0)  Spain     @ Soccer City, Johannesburg",
+    "source": {
+      "sourceType": "openfootball",
+      "sourceId": "openfootball:worldcup:2010:cup.txt",
+      "licence": "CC0"
+    }
+  }
+]

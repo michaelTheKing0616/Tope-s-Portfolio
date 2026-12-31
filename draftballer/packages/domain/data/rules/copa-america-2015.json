@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "copa-america",
+  "edition": "2015",
+  "format": "group_stage_plus_knockout",
+  "teams": 16,
+  "points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+  },
+  "extraTimeInKnockout": true,
+  "penalties": true,
+  "substitutions": 3,
+  "var": false
+}

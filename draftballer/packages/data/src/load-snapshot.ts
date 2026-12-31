@@ -67,6 +67,18 @@ export function loadSnapshotFromDir(dir: string): SnapshotBundle {
     attributionCcBySa: read("attribution/cc-by-sa.json") as SnapshotBundle["attributionCcBySa"],
     attributionOdcBy: read("attribution/odc-by.json") as SnapshotBundle["attributionOdcBy"],
   };
+  const optional = (rel: string) => {
+    const p = path.join(dir, rel);
+    return fs.existsSync(p) ? read(rel) : undefined;
+  };
+  bundle.recognitionRecords = optional("extensions/recognition.json") as SnapshotBundle["recognitionRecords"];
+  bundle.playerMoves = optional("extensions/player-moves.json") as SnapshotBundle["playerMoves"];
+  bundle.europeanClubFixtures = optional(
+    "fixtures/european-club.json",
+  ) as SnapshotBundle["europeanClubFixtures"];
+  bundle.internationalTournamentResults = optional(
+    "international/tournament-results.json",
+  ) as SnapshotBundle["internationalTournamentResults"];
   migrateSnapshotForSchema(bundle);
   return SnapshotBundleSchema.parse(bundle);
 }

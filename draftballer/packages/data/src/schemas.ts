@@ -177,6 +177,68 @@ export const DraftPoolSchema = z.object({
   playerIds: z.array(z.string()),
 });
 
+export const SnapshotSourceAttributionSchema = z.object({
+  sourceType: z.enum(["wikidata", "wikipedia", "openfootball", "curated", "schochastics"]),
+  sourceId: z.string(),
+  pageUrl: z.string().url().optional(),
+  licence: LicenceKind,
+  revisionId: z.number().optional(),
+});
+
+export const RecognitionRecordSchema = z.object({
+  recordId: z.string(),
+  playerId: z.string().optional(),
+  clubSeasonId: z.string().optional(),
+  context: z.enum(["club", "international"]),
+  seasonLabel: z.string().optional(),
+  kind: z.enum([
+    "ballon-dor",
+    "team-of-season",
+    "trophy",
+    "international-caps",
+    "international-goals",
+  ]),
+  detail: z.string(),
+  numericValue: z.number().optional(),
+  outcome: z.enum(["known", "unknown"]),
+  source: SnapshotSourceAttributionSchema,
+});
+
+export const PlayerMoveRecordSchema = z.object({
+  moveId: z.string(),
+  playerId: z.string(),
+  fromClubSeasonId: z.string().optional(),
+  toClubSeasonId: z.string().optional(),
+  fromLeagueId: z.string().optional(),
+  toLeagueId: z.string().optional(),
+  seasonLabel: z.string(),
+  inferredFrom: z.enum(["squad-membership", "wikidata-p54"]),
+  source: SnapshotSourceAttributionSchema,
+});
+
+export const EuropeanClubFixtureSchema = z.object({
+  fixtureId: z.string(),
+  competitionEditionId: z.string(),
+  seasonLabel: z.string(),
+  round: z.string().optional(),
+  date: z.string().optional(),
+  homeClubIdent: z.string(),
+  awayClubIdent: z.string(),
+  homeLeagueId: z.string().optional(),
+  awayLeagueId: z.string().optional(),
+  homeGoals: z.number().optional(),
+  awayGoals: z.number().optional(),
+  source: SnapshotSourceAttributionSchema,
+});
+
+export const InternationalTournamentResultSchema = z.object({
+  tournamentId: z.string(),
+  winnerNationCode: z.string().optional(),
+  runnerUpNationCode: z.string().optional(),
+  notes: z.string().optional(),
+  source: SnapshotSourceAttributionSchema,
+});
+
 export const SnapshotBundleSchema = z.object({
   manifest: SnapshotManifestSchema,
   playersCc0: z.array(PlayerIdentityCc0Schema),
@@ -201,6 +263,10 @@ export const SnapshotBundleSchema = z.object({
       licence: z.literal("ODC-BY"),
     }),
   ),
+  recognitionRecords: z.array(RecognitionRecordSchema).optional(),
+  playerMoves: z.array(PlayerMoveRecordSchema).optional(),
+  europeanClubFixtures: z.array(EuropeanClubFixtureSchema).optional(),
+  internationalTournamentResults: z.array(InternationalTournamentResultSchema).optional(),
 });
 
 export type SnapshotBundle = z.infer<typeof SnapshotBundleSchema>;
@@ -236,3 +302,7 @@ export type InternationalSquadMember =
     };
 export type PlayerClubContext = z.infer<typeof PlayerClubContextSchema>;
 export type PlayerInternationalContext = z.infer<typeof PlayerInternationalContextSchema>;
+export type RecognitionRecord = z.infer<typeof RecognitionRecordSchema>;
+export type PlayerMoveRecord = z.infer<typeof PlayerMoveRecordSchema>;
+export type EuropeanClubFixture = z.infer<typeof EuropeanClubFixtureSchema>;
+export type InternationalTournamentResult = z.infer<typeof InternationalTournamentResultSchema>;

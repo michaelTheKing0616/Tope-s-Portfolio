@@ -40,7 +40,12 @@ export function parseWorldCupSquadsTxt(
   text: string,
   nationCodes: string[],
 ): WorldCupSquadRow[] {
-  const wanted = new Set(nationCodes.map((c) => c.toUpperCase()));
+  const allNations =
+    nationCodes.length === 0 ||
+    (nationCodes.length === 1 && nationCodes[0] === "*");
+  const wanted = allNations
+    ? null
+    : new Set(nationCodes.map((c) => c.toUpperCase()));
   const out: WorldCupSquadRow[] = [];
   let currentCode: string | undefined;
   for (const line of text.split(/\n/)) {
@@ -49,7 +54,7 @@ export function parseWorldCupSquadsTxt(
       currentCode = section[1]!.toUpperCase();
       continue;
     }
-    if (!currentCode || !wanted.has(currentCode)) continue;
+    if (!currentCode || (wanted && !wanted.has(currentCode))) continue;
     const m = line.match(PLAYER_RE);
     if (!m) continue;
     const name = m[3]!.trim();
@@ -78,6 +83,89 @@ export function loadWorldCupSquads(
     throw new Error(`Missing openfootball squads.txt for ${editionYear} at ${squadsTxt}`);
   }
   return parseWorldCupSquadsTxt(fs.readFileSync(squadsTxt, "utf8"), nationCodes);
+}
+
+export type WorldCupFinalResult = {
+  winnerCode?: string;
+  runnerUpCode?: string;
+  rawFinalLine?: string;
+};
+
+/** Best-effort parse of openfootball cup.txt final. */
+export function parseWorldCupFinalFromCupTxt(text: string): WorldCupFinalResult {
+  const lines = text.split(/\n/);
+  let finalLine: string | undefined;
+  for (const line of lines) {
+    if (/Final/i.test(line) && /\d+\s*[-–]\s*\d+/.test(line)) {
+      finalLine = line.trim();
+    }
+  }
+  if (!finalLine) return {};
+  const m = finalLine.match(/\((\w{3})\)\s+.+\s+(\d+)\s*[-–]\s*(\d+)\s+.+?\((\w{3})\)/);
+  if (m) {
+    return {
+      winnerCode: m[1]!.toLowerCase(),
+      runnerUpCode: m[4]!.toLowerCase(),
+      rawFinalLine: finalLine,
+    };
+  }
+  return { rawFinalLine: finalLine };
+}
+
+export function parseWorldCupFinalFromCupFinalsTxt(text: string): WorldCupFinalResult {
+  const lines = text.split(/\n/);
+  let inFinal = false;
+  for (const line of lines) {
+    if (/^▪\s*Final/i.test(line.trim())) {
+      inFinal = true;
+      continue;
+    }
+    if (inFinal && /^\s+\d{1,2}:\d{2}/.test(line)) continue;
+    if (inFinal && /\d+\s*[-–]\s*\d+/.test(line)) {
+      const codes = [...line.matchAll(/\((\w{3})\)/g)].map((m) => m[1]!.toLowerCase());
+      const score = line.match(/(\d+)\s*[-–]\s*(\d+)/);
+      const namePair = line.match(
+        /UTC[^A-Za-z]*([A-Za-z][A-Za-z\s'.-]+?)\s+\d+\s*[-–]\s*\d+[^A-Za-z]+([A-Za-z][A-Za-z\s'.-]+?)\s+@/,
+      );
+      if (codes.length >= 2 && score) {
+        return {
+          winnerCode: codes[0],
+          runnerUpCode: codes[1],
+          rawFinalLine: line.trim(),
+        };
+      }
+      if (namePair) {
+        return {
+          winnerCode: namePair[1]!.trim().toLowerCase().replace(/\s+/g, "-").slice(0, 24),
+          runnerUpCode: namePair[2]!.trim().toLowerCase().replace(/\s+/g, "-").slice(0, 24),
+          rawFinalLine: line.trim(),
+        };
+      }
+      return { rawFinalLine: line.trim() };
+    }
+    if (inFinal && line.trim() === "") continue;
+    if (inFinal && /^▪/.test(line)) break;
+  }
+  return {};
+}
+
+export function loadWorldCupFinalResult(
+  repoDir: string,
+  editionYear: string,
+): WorldCupFinalResult {
+  try {
+    const editionDir = resolveWorldCupEditionDir(repoDir, editionYear);
+    const cupFinals = path.join(editionDir, "cup_finals.txt");
+    if (fs.existsSync(cupFinals)) {
+      const fromFinals = parseWorldCupFinalFromCupFinalsTxt(fs.readFileSync(cupFinals, "utf8"));
+      if (fromFinals.rawFinalLine || fromFinals.winnerCode) return fromFinals;
+    }
+    const cupTxt = path.join(editionDir, "cup.txt");
+    if (!fs.existsSync(cupTxt)) return {};
+    return parseWorldCupFinalFromCupTxt(fs.readFileSync(cupTxt, "utf8"));
+  } catch {
+    return {};
+  }
 }
 
 export function worldCupResultsCoverage(

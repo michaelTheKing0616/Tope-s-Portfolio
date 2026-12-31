@@ -9,19 +9,17 @@ export {
   type InternationalTournamentMeta,
 } from "./international-tournaments.js";
 
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { getCompetitionEdition } from "./competition-editions.js";
-import engPremRules from "../data/rules/eng-premier-league.json" with { type: "json" };
-import uefaRules from "../data/rules/uefa-club-cup.json" with { type: "json" };
-import wcRules from "../data/rules/fifa-world-cup.json" with { type: "json" };
 
-const RULES_BY_FILE: Record<string, unknown> = {
-  "eng-premier-league.json": engPremRules,
-  "uefa-club-cup.json": uefaRules,
-  "fifa-world-cup.json": wcRules,
-};
+const rulesDir = path.join(path.dirname(fileURLToPath(import.meta.url)), "../data/rules");
 
 export function loadRulesForEdition(editionId: string): unknown {
   const edition = getCompetitionEdition(editionId);
   if (!edition) return undefined;
-  return RULES_BY_FILE[edition.rulesFile];
+  const p = path.join(rulesDir, edition.rulesFile);
+  if (!fs.existsSync(p)) return undefined;
+  return JSON.parse(fs.readFileSync(p, "utf8")) as unknown;
 }

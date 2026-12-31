@@ -1,5 +1,35 @@
 [
   {
+    "tournamentId": "world-cup-1998",
+    "displayName": "1998 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "world-cup-2010",
+    "displayName": "2010 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "world-cup-2014",
+    "displayName": "2014 FIFA World Cup",
+    "teamCount": 32
+  },
+  {
+    "tournamentId": "euro-2008",
+    "displayName": "UEFA Euro 2008",
+    "teamCount": 16
+  },
+  {
+    "tournamentId": "copa-america-2015",
+    "displayName": "2015 Copa América",
+    "teamCount": 12
+  },
+  {
+    "tournamentId": "afcon-2019",
+    "displayName": "2019 Africa Cup of Nations",
+    "teamCount": 24
+  },
+  {
     "tournamentId": "euro-2004",
     "displayName": "UEFA Euro 2004",
     "teamCount": 16

@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "fixtures": [
+    {
+      "fixtureId": "eu:uefa-champions-league-2015-16:manchester-united-2015-16:15-September-2015:PSV",
+      "competitionEditionId": "uefa-champions-league-2015-16",
+      "seasonLabel": "2015–16",
+      "date": "15 September 2015",
+      "homeClubIdent": "PSV",
+      "awayClubIdent": "manchester-united-2015-16",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388306250
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2015-16:manchester-united-2015-16:30-September-2015:VfL-Wolfsburg",
+      "competitionEditionId": "uefa-champions-league-2015-16",
+      "seasonLabel": "2015–16",
+      "date": "30 September 2015",
+      "homeClubIdent": "manchester-united-2015-16",
+      "awayClubIdent": "VfL Wolfsburg",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388306250
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2015-16:manchester-united-2015-16:21-October-2015:CSKA-Moscow",
+      "competitionEditionId": "uefa-champions-league-2015-16",
+      "seasonLabel": "2015–16",
+      "date": "21 October 2015",
+      "homeClubIdent": "CSKA Moscow",
+      "awayClubIdent": "manchester-united-2015-16",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388306250
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2015-16:manchester-united-2015-16:3-November-2015:CSKA-Moscow",
+      "competitionEditionId": "uefa-champions-league-2015-16",
+      "seasonLabel": "2015–16",
+      "date": "3 November 2015",
+      "homeClubIdent": "manchester-united-2015-16",
+      "awayClubIdent": "CSKA Moscow",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388306250
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2015-16:manchester-united-2015-16:25-November-2015:PSV",
+      "competitionEditionId": "uefa-champions-league-2015-16",
+      "seasonLabel": "2015–16",
+      "date": "25 November 2015",
+      "homeClubIdent": "manchester-united-2015-16",
+      "awayClubIdent": "PSV",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388306250
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2015-16:manchester-united-2015-16:8-December-2015:VfL-Wolfsburg",
+      "competitionEditionId": "uefa-champions-league-2015-16",
+      "seasonLabel": "2015–16",
+      "date": "8 December 2015",
+      "homeClubIdent": "VfL Wolfsburg",
+      "awayClubIdent": "manchester-united-2015-16",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2015-16",
+        "pageUrl": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388306250
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-1998-99:manchester-united-1998-99:16-September-1998:Barcelona",
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
+      "date": "16 September 1998",
+      "homeClubIdent": "manchester-united-1998-99",
+      "awayClubIdent": "Barcelona",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388239828
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-1998-99:manchester-united-1998-99:30-September-1998:Bayern-Munich",
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
+      "date": "30 September 1998",
+      "homeClubIdent": "Bayern Munich",
+      "awayClubIdent": "manchester-united-1998-99",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388239828
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-1998-99:manchester-united-1998-99:21-October-1998:Brøndby",
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
+      "date": "21 October 1998",
+      "homeClubIdent": "Brøndby",
+      "awayClubIdent": "manchester-united-1998-99",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 6,
+      "awayGoals": 2,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388239828
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-1998-99:manchester-united-1998-99:4-November-1998:Brøndby",
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
+      "date": "4 November 1998",
+      "homeClubIdent": "manchester-united-1998-99",
+      "awayClubIdent": "Brøndby",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 5,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388239828
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-1998-99:manchester-united-1998-99:25-November-1998:Barcelona",
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
+      "date": "25 November 1998",
+      "homeClubIdent": "Barcelona",
+      "awayClubIdent": "manchester-united-1998-99",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388239828
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-1998-99:manchester-united-1998-99:9-December-1998:Bayern-Munich",
+      "competitionEditionId": "uefa-champions-league-1998-99",
+      "seasonLabel": "1998–99",
+      "date": "9 December 1998",
+      "homeClubIdent": "manchester-united-1998-99",
+      "awayClubIdent": "Bayern Munich",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-1998-99",
+        "pageUrl": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388239828
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2008-09:manchester-united-2008-09:17-September-2008:Villarreal",
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
+      "date": "17 September 2008",
+      "homeClubIdent": "manchester-united-2008-09",
+      "awayClubIdent": "Villarreal",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2008-09",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388244203
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2008-09:manchester-united-2008-09:30-September-2008:Aalborg-BK",
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
+      "date": "30 September 2008",
+      "homeClubIdent": "Aalborg BK",
+      "awayClubIdent": "manchester-united-2008-09",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2008-09",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388244203
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2008-09:manchester-united-2008-09:21-October-2008:Celtic",
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
+      "date": "21 October 2008",
+      "homeClubIdent": "manchester-united-2008-09",
+      "awayClubIdent": "Celtic",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2008-09",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388244203
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2008-09:manchester-united-2008-09:5-November-2008:Celtic",
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
+      "date": "5 November 2008",
+      "homeClubIdent": "Celtic",
+      "awayClubIdent": "manchester-united-2008-09",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2008-09",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388244203
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2008-09:manchester-united-2008-09:25-November-2008:Villarreal",
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
+      "date": "25 November 2008",
+      "homeClubIdent": "Villarreal",
+      "awayClubIdent": "manchester-united-2008-09",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2008-09",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388244203
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2008-09:manchester-united-2008-09:10-December-2008:Aalborg-BK",
+      "competitionEditionId": "uefa-champions-league-2008-09",
+      "seasonLabel": "2008–09",
+      "date": "10 December 2008",
+      "homeClubIdent": "manchester-united-2008-09",
+      "awayClubIdent": "Aalborg BK",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2008-09",
+        "pageUrl": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388244203
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2018-19:manchester-united-2018-19:19-September-2018:Young-Boys",
+      "competitionEditionId": "uefa-champions-league-2018-19",
+      "seasonLabel": "2018–19",
+      "date": "19 September 2018",
+      "homeClubIdent": "Young Boys",
+      "awayClubIdent": "manchester-united-2018-19",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388457163
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2018-19:manchester-united-2018-19:2-October-2018:Valencia",
+      "competitionEditionId": "uefa-champions-league-2018-19",
+      "seasonLabel": "2018–19",
+      "date": "2 October 2018",
+      "homeClubIdent": "manchester-united-2018-19",
+      "awayClubIdent": "Valencia",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388457163
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2018-19:manchester-united-2018-19:23-October-2018:Juventus",
+      "competitionEditionId": "uefa-champions-league-2018-19",
+      "seasonLabel": "2018–19",
+      "date": "23 October 2018",
+      "homeClubIdent": "manchester-united-2018-19",
+      "awayClubIdent": "Juventus",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388457163
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2018-19:manchester-united-2018-19:7-November-2018:Juventus",
+      "competitionEditionId": "uefa-champions-league-2018-19",
+      "seasonLabel": "2018–19",
+      "date": "7 November 2018",
+      "homeClubIdent": "Juventus",
+      "awayClubIdent": "manchester-united-2018-19",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388457163
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2018-19:manchester-united-2018-19:27-November-2018:Young-Boys",
+      "competitionEditionId": "uefa-champions-league-2018-19",
+      "seasonLabel": "2018–19",
+      "date": "27 November 2018",
+      "homeClubIdent": "manchester-united-2018-19",
+      "awayClubIdent": "Young Boys",
+      "homeLeagueId": "eng-premier-league",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388457163
+      }
+    },
+    {
+      "fixtureId": "eu:uefa-champions-league-2018-19:manchester-united-2018-19:12-December-2018:Valencia",
+      "competitionEditionId": "uefa-champions-league-2018-19",
+      "seasonLabel": "2018–19",
+      "date": "12 December 2018",
+      "homeClubIdent": "Valencia",
+      "awayClubIdent": "manchester-united-2018-19",
+      "awayLeagueId": "eng-premier-league",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "source": {
+        "sourceType": "wikipedia",
+        "sourceId": "wikipedia:manchester-united-2018-19",
+        "pageUrl": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Manchester_United_F.C._season",
+        "licence": "CC-BY-SA-4.0",
+        "revisionId": 1388457163
+      }
+    }
+  ]
+}

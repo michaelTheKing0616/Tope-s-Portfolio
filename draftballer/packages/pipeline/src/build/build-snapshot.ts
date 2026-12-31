@@ -21,6 +21,7 @@ import {
   isClubSeasonCoverageEligible,
 } from "@draftballer/data";
 import { playerIdFromWikiTitle } from "../util/player-id.js";
+import { countryLabelFromInternationalNationCode } from "../util/international-nation-label.js";
 import { draftballerOffline } from "../util/offline.js";
 import { getInternationalTournament } from "@draftballer/domain";
 import {
@@ -39,6 +40,7 @@ import {
 } from "../sources/wikidata.js";
 import {
   ensureWorldCupRepo,
+  loadWorldCupFinalResult,
   loadWorldCupSquads,
   worldCupResultsCoverage,
 } from "../sources/openfootball.js";
@@ -87,6 +89,15 @@ import {
 } from "../sources/wikipedia-locale.js";
 import { loadWikidataFixture, titleToQidFromFixture } from "../sources/wikidata-fixture.js";
 import { readPinSquadCache, writePinSquadCache } from "../sources/pin-squad-cache.js";
+import { loadM1Coverage2Config } from "../config/m1-coverage-2.js";
+import {
+  attachInternationalRecognition,
+  buildRecognitionRecords,
+  inferPlayerMoves,
+  loadEuropeanClubFixturesFixture,
+  m1LeagueSeasonIdSet,
+  m1TournamentIdSet,
+} from "./m1-coverage-2-assemble.js";
 
 function fixtureTitleToQidMap(titles: string[]): Map<string, string> {
   const fixture = loadWikidataFixture();
@@ -171,6 +182,7 @@ export async function runPipeline(options?: {
   const curated: CuratedPool = JSON.parse(
     fs.readFileSync(curatedPoolPath(root), "utf8"),
   ) as CuratedPool;
+  const m1ConfigEarly = m1CoverageEnabled(root, options?.snapshotId);
   const outDir = buildingSnapshotDir(root);
   const cache = cacheDir(root);
   fs.rmSync(outDir, { recursive: true, force: true });
@@ -193,7 +205,20 @@ export async function runPipeline(options?: {
   const snapshotId =
     options?.snapshotId ??
     `v1-${new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19)}Z`;
-  const m1Config = m1CoverageEnabled(root, snapshotId) ? loadM1CoverageConfig(root) : null;
+  const m1Config = m1ConfigEarly ? loadM1CoverageConfig(root) : null;
+  const m1Coverage2 = m1Config ? loadM1Coverage2Config(root) : null;
+  if (m1Coverage2) {
+    curated.internationalTournaments = m1Coverage2.internationalTournaments.map((t) => ({
+      tournamentId: t.tournamentId,
+      displayName: t.displayName,
+      openfootballEdition: t.openfootballEdition,
+      nationCodes: t.nationCodes,
+    }));
+    curated.wikipediaInternationalPages = m1Coverage2.wikipediaInternationalPages.map((p) => ({
+      tournamentId: p.tournamentId,
+      wikipediaTitle: p.wikipediaTitle,
+    }));
+  }
   const m1ResultsClubMapPath = path.join(root, "data/curated/m1-results-club-map.json");
   const m1ResultsClubMap = (() => {
     if (!m1Config || !fs.existsSync(m1ResultsClubMapPath)) return null;
@@ -603,17 +628,77 @@ export async function runPipeline(options?: {
 
   const internationalSquads: InternationalSquadMember[] = [];
   const playerIntlContext: PlayerInternationalContext[] = [];
+  const internationalTournamentResults: Array<{
+    tournamentId: string;
+    winnerNationCode?: string;
+    runnerUpNationCode?: string;
+    notes?: string;
+    source: {
+      sourceType: "openfootball" | "wikipedia";
+      sourceId: string;
+      licence: "CC0" | "CC-BY-SA-4.0";
+      pageUrl?: string;
+    };
+  }> = [];
+
+  if (m1Coverage2) {
+    for (const year of ["1998", "2010", "2014"]) {
+      const final = loadWorldCupFinalResult(wcRepo, year);
+      if (!final.winnerCode && !final.runnerUpCode && !final.rawFinalLine) continue;
+      const tournamentId =
+        year === "1998"
+          ? "world-cup-1998"
+          : year === "2010"
+            ? "world-cup-2010"
+            : "world-cup-2014";
+      if (internationalTournamentResults.some((r) => r.tournamentId === tournamentId)) continue;
+      internationalTournamentResults.push({
+        tournamentId,
+        winnerNationCode: final.winnerCode,
+        runnerUpNationCode: final.runnerUpCode,
+        notes: final.rawFinalLine,
+        source: {
+          sourceType: "openfootball",
+          sourceId: `openfootball:worldcup:${year}:cup-finals`,
+          licence: "CC0",
+        },
+      } as (typeof internationalTournamentResults)[number]);
+    }
+  }
 
   for (const t of curated.internationalTournaments) {
     const players = loadWorldCupSquads(wcRepo, t.openfootballEdition, t.nationCodes);
     void worldCupResultsCoverage(wcRepo, t.openfootballEdition);
+  const final = loadWorldCupFinalResult(wcRepo, t.openfootballEdition);
+  if (final.winnerCode || final.runnerUpCode || final.rawFinalLine) {
+    internationalTournamentResults.push({
+      tournamentId: t.tournamentId,
+      winnerNationCode: final.winnerCode,
+      runnerUpNationCode: final.runnerUpCode,
+      notes: final.rawFinalLine,
+      source: {
+        sourceType: "openfootball",
+        sourceId: `openfootball:worldcup:${t.openfootballEdition}:cup.txt`,
+        licence: "CC0",
+      },
+    });
+  }
+    const namesPerNation = new Map<string, Map<string, number>>();
     for (const p of players) {
-      const playerId = playerIdFromWikiTitle(undefined, p.name);
+      const bucket = namesPerNation.get(p.nationCode) ?? new Map<string, number>();
+      bucket.set(p.name, (bucket.get(p.name) ?? 0) + 1);
+      namesPerNation.set(p.nationCode, bucket);
+    }
+    for (const p of players) {
+      const dup = (namesPerNation.get(p.nationCode)?.get(p.name) ?? 0) > 1;
+      const displayName =
+        dup && p.number !== undefined ? `${p.name} (#${p.number})` : p.name;
+      const playerId = playerIdFromWikiTitle(undefined, displayName);
       internationalSquads.push({
         playerId,
         tournamentId: t.tournamentId,
         nationCode: p.nationCode,
-        displayName: p.name,
+        displayName,
         position: p.position,
         birthDate: p.birthDate,
         clubAtTournament: p.club,
@@ -744,7 +829,9 @@ export async function runPipeline(options?: {
   for (const s of internationalSquads) {
     if (seenPlayers.has(s.playerId)) continue;
     seenPlayers.add(s.playerId);
-    const nationality = s.nationCode ? s.nationCode.toUpperCase() : undefined;
+    const nationality = s.nationCode
+      ? countryLabelFromInternationalNationCode(s.nationCode)
+      : undefined;
     if (!nationality) {
       throw new Error(`International squad member ${s.playerId} missing nation code`);
     }
@@ -1085,6 +1172,27 @@ export async function runPipeline(options?: {
   draftPool.playerIds.sort();
   draftPool.tournamentIds.sort();
 
+  let recognitionRecords = undefined as ReturnType<typeof buildRecognitionRecords> | undefined;
+  let playerMoves = undefined as ReturnType<typeof inferPlayerMoves> | undefined;
+  let europeanClubFixtures = undefined as ReturnType<typeof loadEuropeanClubFixturesFixture> | undefined;
+  if (m1Config && m1Coverage2) {
+    const m1Leagues = m1LeagueSeasonIdSet(root);
+    recognitionRecords = attachInternationalRecognition(
+      buildRecognitionRecords(clubMembers, catalogue, m1Leagues),
+      internationalSquads,
+      m1TournamentIdSet(root),
+    );
+    recognitionRecords.sort((a, b) => a.recordId.localeCompare(b.recordId));
+    playerMoves = inferPlayerMoves(clubMembers, catalogue, m1Leagues);
+    playerMoves.sort((a, b) => a.moveId.localeCompare(b.moveId));
+    europeanClubFixtures = loadEuropeanClubFixturesFixture(root);
+    europeanClubFixtures.sort((a, b) => a.fixtureId.localeCompare(b.fixtureId));
+    manifest.rowCounts.recognitionRecords = recognitionRecords.length;
+    manifest.rowCounts.playerMoves = playerMoves.length;
+    manifest.rowCounts.europeanClubFixtures = europeanClubFixtures.length;
+    manifest.rowCounts.internationalTournamentResults = internationalTournamentResults.length;
+  }
+
   writeJson(path.join(outDir, "manifest.json"), manifest);
   writeJson(path.join(outDir, "cc0/players.json"), playersCc0);
   writeJson(path.join(outDir, "cc-by-sa/club-season-members.json"), clubMembers);
@@ -1093,6 +1201,22 @@ export async function runPipeline(options?: {
     writeJson(path.join(outDir, "catalogue/league-seasons.json"), leagueSeasonCatalogue);
   }
   writeJson(path.join(outDir, "international/squads.json"), internationalSquads);
+  if (internationalTournamentResults.length) {
+    internationalTournamentResults.sort((a, b) => a.tournamentId.localeCompare(b.tournamentId));
+    writeJson(
+      path.join(outDir, "international/tournament-results.json"),
+      internationalTournamentResults,
+    );
+  }
+  if (recognitionRecords?.length) {
+    writeJson(path.join(outDir, "extensions/recognition.json"), recognitionRecords);
+  }
+  if (playerMoves?.length) {
+    writeJson(path.join(outDir, "extensions/player-moves.json"), playerMoves);
+  }
+  if (europeanClubFixtures?.length) {
+    writeJson(path.join(outDir, "fixtures/european-club.json"), europeanClubFixtures);
+  }
   writeJson(path.join(outDir, "context/club.json"), playerClubContext);
   writeJson(path.join(outDir, "context/international.json"), playerIntlContext);
   writeJson(path.join(outDir, "draft-pool.json"), draftPool);
