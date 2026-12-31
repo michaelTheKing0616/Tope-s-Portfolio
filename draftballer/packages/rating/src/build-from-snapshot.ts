@@ -21,6 +21,9 @@ import {
 import { computeLeagueStrengthIndices, loadEuropeanM1Fixtures } from "./lsi.js";
 import { coarseFromMemberPositions, positionBucket8 } from "./position-bucket.js";
 import { rawContributionScore } from "./position-models.js";
+import { memberLeagueStats } from "./member-league-stats.js";
+import { inferPlayingTime } from "./playing-time.js";
+import { declusterSquadOvrs } from "./squad-spread.js";
 import {
   applyRecognitionToOvr,
   recognitionBonusForClubSeason,
@@ -214,7 +217,15 @@ export function buildRatingsFromSnapshot(
     if (!cat?.leagueSeasonId || !cat.schochasticsIdent) continue;
     const coarse = coarseFromMemberPositions(m.positions);
     const assists = "assists" in m ? (m as { assists?: number }).assists : undefined;
-    const bucket = positionBucket8(coarse, m.appearances ?? 0, m.goals ?? 0, assists);
+    const league = memberLeagueStats(m, m.playerId, m.clubSeasonId);
+    if (league.appearances <= 0 && (m.appearances ?? 0) <= 0) continue;
+    const playing = inferPlayingTime(m, { playerId: m.playerId, clubSeasonId: m.clubSeasonId });
+    const bucket = positionBucket8(
+      coarse,
+      playing.appearances ?? 0,
+      league.goals ?? 0,
+      assists,
+    );
     const teamKey = `${cat.leagueSeasonId}\0${cat.schochasticsIdent}`;
     const teamGa = gaPerGameByTeam.get(teamKey);
     const teamGf = gfPerGameByTeam.get(teamKey);
@@ -222,9 +233,9 @@ export function buildRatingsFromSnapshot(
     const medElo = leagueMedianElo(leagueTeams);
     const teamElo = teamEloByLeagueTeam.get(teamKey) ?? medElo;
     const { score } = rawContributionScore(bucket, {
-      appearances: m.appearances,
-      starts: m.starts,
-      goals: m.goals,
+      appearances: playing.appearances,
+      starts: playing.starts,
+      goals: league.goals,
       assists,
       teamGoalsAgainstPerGame: teamGa,
       leagueMedianGaPerGame: teamGa != null ? teamGa + 0.15 : undefined,
@@ -268,14 +279,22 @@ export function buildRatingsFromSnapshot(
       let ovr = applyRecognitionToOvr(adjustedOvr, rec.total, "club");
       ovr = Math.max(1, Math.min(99, ovr));
       const band = bandFromOvr(ovr, squadWithinOvrs);
-      const conf = playerConfidence({
-        appearances: row.member.appearances,
-        starts: row.member.starts,
-        goals: row.member.goals,
+      const leagueRow = memberLeagueStats(row.member, row.member.playerId, row.member.clubSeasonId);
+      const playingRow = inferPlayingTime(row.member, {
+        playerId: row.member.playerId,
+        clubSeasonId: row.member.clubSeasonId,
+      });
+      let conf = playerConfidence({
+        appearances: playingRow.appearances,
+        starts: playingRow.starts,
+        goals: leagueRow.goals,
         ageAtSeasonStart: row.member.ageAtSeasonStart,
         appearanceCoverageRate: row.cat.coverage?.appearanceCoverageRate,
         lsi: lsiRow,
       });
+      if (playingRow.startsInferred || playingRow.minutesInferred || leagueRow.goalsEstimated) {
+        conf = Math.round(Math.min(conf, 0.55) * 1000) / 1000;
+      }
       const memberAssists = "assists" in row.member ? (row.member as { assists?: number }).assists : undefined;
       const estPas = memberAssists == null;
       const estDri = true;
@@ -300,18 +319,15 @@ export function buildRatingsFromSnapshot(
             source: RESULTS_SOURCE,
           },
           playingTime: {
-            appearances: row.member.appearances,
-            starts: row.member.starts,
-            estimatedMinutes:
-              row.member.appearances != null
-                ? row.member.appearances * (row.member.starts != null ? 78 : 25)
-                : undefined,
-            minutesEstimated: true,
+            appearances: playingRow.appearances,
+            starts: playingRow.starts,
+            estimatedMinutes: playingRow.estimatedMinutes,
+            minutesEstimated: playingRow.minutesInferred,
           },
           output: rawContributionScore(row.bucket, {
-            appearances: row.member.appearances,
-            starts: row.member.starts,
-            goals: row.member.goals,
+            appearances: playingRow.appearances,
+            starts: playingRow.starts,
+            goals: leagueRow.goals,
             assists: memberAssists,
           }).output,
           age: {
@@ -336,7 +352,7 @@ export function buildRatingsFromSnapshot(
             lines: rec.lines,
           },
           attributes: {
-            sho: Math.round(40 + Math.min(1, (row.member.goals ?? 0) / 25) * 45),
+            sho: Math.round(40 + Math.min(1, (leagueRow.goals ?? 0) / 25) * 45),
             pas: estPas ? undefined : Math.round(45 + (memberAssists ?? 0) * 3),
             dri: estDri ? Math.round(50 + leagueZ * 4) : undefined,
             pasEstimate: estPas,
@@ -346,6 +362,18 @@ export function buildRatingsFromSnapshot(
         },
       });
     });
+  }
+
+  const decluster = declusterSquadOvrs(
+    ratings.map((r) => ({ clubSeasonId: r.clubSeasonId, ovr: r.ovr, ratingId: r.ratingId })),
+  );
+  for (const r of ratings) {
+    const next = decluster.get(r.ratingId);
+    if (next != null && next !== r.ovr) {
+      const delta = next - r.ovr;
+      r.ovr = next;
+      r.explanation.withinLeagueValue = Math.max(1, r.explanation.withinLeagueValue + delta);
+    }
   }
 
   const pct90 = ratings.filter((r) => r.ovr >= 90).length / Math.max(ratings.length, 1);

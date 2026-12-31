@@ -86,6 +86,7 @@ export function computeSpreadReport(
 export function spreadConstraintsMet(report: SpreadReport): boolean {
   return (
     report.pctAt90Plus <= MAX_PCT_AT_90_PLUS + 0.005 &&
-    report.pctSquadsWithDistinctBands >= 0.9 - 0.02
+    report.pctSquadsWithDistinctBands >= 0.9 - 0.02 &&
+    report.pctSquadsClumpedInteger <= 0
   );
 }

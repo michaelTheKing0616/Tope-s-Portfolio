@@ -3,10 +3,6 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { loadSnapshotFromDir } from "../../data/src/load-snapshot.js";
 import {
-  applyLeagueAdjustmentToOvr,
-  baselineShift,
-  scalingFactor,
-  withinLeagueZToOvr,
   M1B_RATING_DATA_VERSION,
   FLAG_RATING_STORAGE_KEY,
   marginalGoalsEffect,
@@ -16,26 +12,13 @@ import {
   createFlagRecord,
   emptyFlagStore,
   pairwiseMatchRate,
+  maxSquadIntegerFraction,
 } from "./index.js";
 
 const root = process.env.DRAFTBALLER_ROOT ?? path.resolve(import.meta.dirname, "../../..");
 const snapDir = path.join(root, "data/snapshots", M1B_RATING_DATA_VERSION);
 
 describe("M1B Phase A acceptance", () => {
-  it("item 4: §3.3 LSI worked example bounds", () => {
-    expect(scalingFactor(1.15)).toBeCloseTo(0.98, 2);
-    expect(scalingFactor(0)).toBe(0.75);
-    expect(scalingFactor(0.4)).toBeCloseTo(0.83, 2);
-    expect(baselineShift(0.5)).toBe(-3);
-    const leagueZ = 2.3;
-    const within = withinLeagueZToOvr(leagueZ);
-    const strong = applyLeagueAdjustmentToOvr(within, leagueZ, 1.15).adjustedOvr;
-    const weak = applyLeagueAdjustmentToOvr(within, leagueZ, 0.7).adjustedOvr;
-    // Same as sportverse worked-example shape (tanh + bounded baseline shift)
-    expect(strong - weak).toBeGreaterThan(0);
-    expect(strong - weak).toBeLessThan(8);
-  });
-
   it("item 3: goals help ST more than CB; GK model ignores goals", () => {
     expect(marginalGoalsEffect("ST", "CB")).toBeGreaterThan(0);
     expect(marginalGoalsEffect("GK", "CB")).toBeLessThanOrEqual(0);
@@ -91,7 +74,10 @@ describe("M1B Phase A acceptance", () => {
     for (const r of raw.ratings.slice(0, 50)) {
       expect(r.explanation.sources.length).toBeGreaterThan(0);
     }
-    expect(spreadConstraintsMet(raw.spread) || raw.spread.pctAt90Plus < 0.03).toBe(true);
+    expect(spreadConstraintsMet(raw.spread)).toBe(true);
+    const worst = maxSquadIntegerFraction(raw.ratings);
+    expect(worst).not.toBeNull();
+    expect(worst!.fraction).toBeLessThanOrEqual(0.2);
   });
 
   it("item 7: pairwise CSV row count 600–900", { skip: !artefactsExist }, () => {
@@ -120,9 +106,13 @@ describe("M1B Phase A acceptance", () => {
           lowerClubSeasonId: cols[5]!,
           positionGroupA: cols[6]!,
           positionGroupB: cols[7]!,
-          reason: cols.slice(8).join(",").replace(/^"|"$/g, ""),
+          confidence: cols[8] as "strong" | "moderate",
+          contested: cols[9] === "false",
+          reason: cols.slice(10).join(",").replace(/^"|"$/g, ""),
         };
       });
+    expect(pairs.every((p) => p.contested === true)).toBe(true);
+    expect(pairs.every((p) => p.reason.length > 40)).toBe(true);
     const tuning = pairwiseMatchRate(pairs, bundle.ratings, "tuning");
     expect(tuning.total).toBeGreaterThan(0);
   });

@@ -14,9 +14,13 @@ const draftballerRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)
 const repoRoot = path.resolve(draftballerRoot, "..");
 const draftballerRel = path.relative(repoRoot, draftballerRoot).replace(/\\/g, "/");
 const SNAPSHOT_ID = process.env.DRAFTBALLER_SNAPSHOT_ID?.trim() || DEFAULT_SNAPSHOT_ID;
+/** Derived from snapshot id unless explicitly overridden (0/1). */
 const m1Coverage =
   process.env.DRAFTBALLER_M1_COVERAGE?.trim() ??
   (SNAPSHOT_ID.startsWith("v1-m1-coverage") ? "1" : "0");
+console.error(
+  `snapshot-drift: snapshotId=${SNAPSHOT_ID} DRAFTBALLER_M1_COVERAGE=${m1Coverage} (auto-derived unless env set)`,
+);
 const tmpParent = fs.mkdtempSync(path.join(os.tmpdir(), "draftballer-snapshot-drift-"));
 const rebuiltParent = path.join(tmpParent, "out");
 

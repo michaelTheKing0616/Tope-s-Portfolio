@@ -287,8 +287,16 @@ describe("M1 coverage part 2 — snapshot extensions", () => {
     expect(raw.players.filter((r) => r.leagueId === "esp-la-liga").length).toBeGreaterThanOrEqual(60);
     expect(raw.players.filter((r) => r.leagueId === "it-serie-a").length).toBeGreaterThanOrEqual(50);
     expect(raw.players.filter((r) => r.internationalOnly).length).toBeGreaterThanOrEqual(40);
+    const coarse = (b: string) => {
+      if (b === "GK") return "GK";
+      if (b === "CB" || b === "FB") return "DEF";
+      if (b === "DM" || b === "CM" || b === "AM") return "MID";
+      return "FWD";
+    };
     for (const bucket of ["GK", "DEF", "MID", "FWD"]) {
-      expect(raw.players.filter((r) => r.positionBucket === bucket).length).toBeGreaterThanOrEqual(40);
+      expect(raw.players.filter((r) => coarse(r.positionBucket) === bucket).length).toBeGreaterThanOrEqual(
+        40,
+      );
     }
   });
 
@@ -339,8 +347,15 @@ describe("M1 coverage part 2 — snapshot extensions", () => {
     expect(byLeague.get("eng-premier-league") ?? 0).toBeGreaterThanOrEqual(35);
     expect(byLeague.get("it-serie-a") ?? 0).toBeGreaterThanOrEqual(30);
     expect(byLeague.get("esp-la-liga") ?? 0).toBeGreaterThanOrEqual(25);
+    const coarse = (b: string) => {
+      if (b === "GK") return "GK";
+      if (b === "CB" || b === "FB") return "DEF";
+      if (b === "DM" || b === "CM" || b === "AM") return "MID";
+      return "FWD";
+    };
     for (const bucket of ["GK", "DEF", "MID", "FWD"]) {
-      expect(byPos.get(bucket) ?? 0).toBeGreaterThanOrEqual(40);
+      const n = raw.players.filter((r) => coarse(r.positionBucket) === bucket).length;
+      expect(n).toBeGreaterThanOrEqual(40);
     }
     expect(withIntl).toBeGreaterThanOrEqual(45);
   });

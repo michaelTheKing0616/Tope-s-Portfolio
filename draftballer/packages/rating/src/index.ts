@@ -11,5 +11,12 @@ export * from "./spread-bands.js";
 export * from "./confidence.js";
 export * from "./flag-rating.js";
 export * from "./expert-prior.js";
-export * from "./pairwise-orderings.js";
+export * from "./football-pairwise-author.js";
+export * from "./playing-time.js";
+export * from "./squad-spread.js";
+export {
+  assignReviewSplit,
+  pairwiseMatchRate,
+  enrichReviewSetWithAnchors,
+} from "./pairwise-orderings.js";
 export * from "./build-from-snapshot.js";
