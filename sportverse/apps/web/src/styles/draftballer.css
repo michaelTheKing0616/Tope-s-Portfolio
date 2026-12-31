@@ -219,20 +219,6 @@ body:has(.db-root) {
 .db-player-card[data-tier="silver"] { border-color: rgba(132, 149, 129, 0.25); }
 .db-player-card[data-tier="bronze"] { border-color: rgba(255, 216, 146, 0.28); }
 
-.db-cameo-tag {
-  display: inline-block;
-  margin-top: 4px;
-  padding: 2px 6px;
-  border-radius: 4px;
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #ffd892;
-  background: rgba(255, 216, 146, 0.12);
-  border: 1px solid rgba(255, 216, 146, 0.35);
-}
-
 .db-player-card--data .db-card-top {
   display: flex;
   justify-content: space-between;

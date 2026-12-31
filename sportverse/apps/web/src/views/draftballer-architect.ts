@@ -95,7 +95,6 @@ export function renderDraftballerArchitect(root: HTMLElement, navigate: Navigate
   let nationality = "";
   let legendsOnly = false;
   let deepCuts = mode.deepCuts ?? false;
-  let hideCameos = false;
   let primeYearsOnly = false;
   let positionLocked = false;
   let yearFrom = 1990;
@@ -108,7 +107,6 @@ export function renderDraftballerArchitect(root: HTMLElement, navigate: Navigate
       minAppearances: minApps,
       nationality: nationality || undefined,
       legendsOnly,
-      excludeCameos: hideCameos,
     }),
   );
 
@@ -345,10 +343,6 @@ export function renderDraftballerArchitect(root: HTMLElement, navigate: Navigate
                   <input type="checkbox" id="deep-cuts" ${deepCuts ? "checked" : ""} />
                   Deep cuts (include fabricated / low-confidence players)
                 </label>
-                <label style="margin-top:8px;display:flex;align-items:center;gap:8px;cursor:pointer">
-                  <input type="checkbox" id="hide-cameos" ${hideCameos ? "checked" : ""} />
-                  Hide cameo seasons (short spells and early exits)
-                </label>
                 ${
                   preview.top[0]
                     ? (() => {
@@ -419,7 +413,6 @@ export function renderDraftballerArchitect(root: HTMLElement, navigate: Navigate
           minAppearances: minApps,
           nationality: nationality || undefined,
           legendsOnly,
-          excludeCameos: hideCameos,
         }),
       );
       draw();
@@ -477,10 +470,6 @@ export function renderDraftballerArchitect(root: HTMLElement, navigate: Navigate
     });
     root.querySelector("#deep-cuts")?.addEventListener("change", (e) => {
       deepCuts = (e.target as HTMLInputElement).checked;
-      update();
-    });
-    root.querySelector("#hide-cameos")?.addEventListener("change", (e) => {
-      hideCameos = (e.target as HTMLInputElement).checked;
       update();
     });
     root.querySelector("#era")?.addEventListener("change", (e) => {

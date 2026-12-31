@@ -10,7 +10,6 @@ import {
   playerCardDetailHtml,
   playerCardFaceHtml,
 } from "../lib/player-card.js";
-import { cameoBadgeLabel } from "@sportverse/draftballer-core";
 
 let overlayEl: HTMLElement | null = null;
 let flipOverlayEl: HTMLElement | null = null;
@@ -180,7 +179,7 @@ export function showDraftPickInspect(card: RatedPlayerCard, opts: DraftPickInspe
         <h2 class="db-card-flip-name">${esc(card.name)}</h2>
         <p class="db-card-flip-meta">${esc(card.position)} · OVR <strong>${card.ovr}</strong>${
           card.contextLine ? ` · ${esc(card.contextLine)}` : ""
-        }${card.cameo ? ` · <span class="db-cameo-tag">${esc(cameoBadgeLabel(card))}</span>` : ""}</p>
+        }</p>
         <div class="db-card-flip-scroll">
           ${playerCardDetailHtml(card)}
         </div>
@@ -289,7 +288,7 @@ export function showRatingBreakdown(card: RatedPlayerCard, onClose?: () => void,
       <h2 class="db-modal-name">${card.name}</h2>
       <p class="db-modal-meta">${card.position} · OVR <strong style="color:var(--db-gold)" data-live-ovr>${card.ovr}</strong> · ${
         card.expertConfidence ? `Confidence ${card.expertConfidence}` : confidenceLabel(card.confidence)
-      }${card.cameo ? ` · <span class="db-cameo-tag">${escapeHtml(cameoBadgeLabel(card))}</span>` : ""}</p>
+      }</p>
       ${
         card.expertReason
           ? `<p class="db-modal-section">${escapeHtml(card.expertReason)}</p>`

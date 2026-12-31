@@ -1,6 +1,5 @@
 import type { RatedPlayerCard } from "@sportverse/draftballer-types";
 import {
-  cameoBadgeLabel,
   derivePlayerCardProfile,
   signatureGlyph,
   starsHtml,
@@ -91,11 +90,6 @@ export function playerCardFaceHtml(
       <header class="db-card-top">
         <span class="db-ovr">${card.ovr}</span>
         <span class="db-pos">${card.position}</span>
-        ${
-          card.cameo
-            ? `<span class="db-cameo-tag" title="${escapeHtml(card.expertReason ?? "Cameo season")}">${escapeHtml(cameoBadgeLabel(card))}</span>`
-            : ""
-        }
       </header>
       <div class="db-card-viz" aria-hidden="true">
         ${attributeRadarSvg(card.attributes, radarSize)}

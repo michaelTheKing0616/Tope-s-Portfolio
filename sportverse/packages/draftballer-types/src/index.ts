@@ -137,7 +137,7 @@ export interface RatedPlayerCard {
   expertReason?: string;
   expertConfidence?: "high" | "medium" | "low";
   expertClubSeasonId?: string;
-  /** True when the expert card is a cameo or early exit. Shown in historical squads and draftable by default. */
+  /** Internal expert metadata: short spell or early exit. Not shown in the game UI and not used in pool filters. */
   cameo?: boolean;
   /** Engine output kept for the card's stats-check section after an expert overlay. */
   statsCheckOvr?: number;
