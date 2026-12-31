@@ -14,20 +14,27 @@ const draftballerRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)
 const repoRoot = path.resolve(draftballerRoot, "..");
 const draftballerRel = path.relative(repoRoot, draftballerRoot).replace(/\\/g, "/");
 const SNAPSHOT_ID = process.env.DRAFTBALLER_SNAPSHOT_ID?.trim() || DEFAULT_SNAPSHOT_ID;
+const m1Coverage =
+  process.env.DRAFTBALLER_M1_COVERAGE?.trim() ??
+  (SNAPSHOT_ID.startsWith("v1-m1-coverage") ? "1" : "0");
 const tmpParent = fs.mkdtempSync(path.join(os.tmpdir(), "draftballer-snapshot-drift-"));
 const rebuiltParent = path.join(tmpParent, "out");
 
-const build = spawnSync("npm", ["run", "pipeline:run", "--", SNAPSHOT_ID], {
+const build = spawnSync(
+  "npm",
+  ["run", "pipeline:run", "--", "--snapshot-id", SNAPSHOT_ID],
+  {
   cwd: draftballerRoot,
   stdio: "inherit",
   env: {
     ...process.env,
     DRAFTBALLER_ROOT: draftballerRoot,
     DRAFTBALLER_SNAPSHOT_OUTPUT_PARENT: rebuiltParent,
-    DRAFTBALLER_M1_COVERAGE: process.env.DRAFTBALLER_M1_COVERAGE ?? "0",
+    DRAFTBALLER_M1_COVERAGE: m1Coverage,
     DRAFTBALLER_OFFLINE: "1",
   },
-});
+  },
+);
 if (build.status !== 0) {
   console.error("snapshot-drift: pipeline rebuild failed");
   process.exit(build.status ?? 1);
