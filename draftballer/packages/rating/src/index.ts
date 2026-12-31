@@ -12,6 +12,7 @@ export * from "./confidence.js";
 export * from "./flag-rating.js";
 export * from "./expert-prior.js";
 export * from "./authored-pairwise.js";
+export * from "./pairwise-reason-names.js";
 export * from "./pairwise-split.js";
 export * from "./playing-time.js";
 export * from "./squad-spread.js";

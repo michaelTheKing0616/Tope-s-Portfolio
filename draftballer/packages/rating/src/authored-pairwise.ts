@@ -4,6 +4,10 @@ import { createHash } from "node:crypto";
 import type { ClubPlayerSeasonRating } from "./types.js";
 import type { PositionBucket8 } from "./types.js";
 import { splitMixStats } from "./pairwise-split.js";
+import {
+  isContestableReasonText,
+  validateReasonNamesForPair,
+} from "./pairwise-reason-names.js";
 
 export type AuthoredPairLine = {
   higherPlayerId: string;
@@ -12,7 +16,7 @@ export type AuthoredPairLine = {
   lowerClubSeasonId: string;
   positionGroup: PositionBucket8;
   confidence: "strong" | "moderate";
-  contested: false;
+  contested: boolean;
   split: "tuning" | "held-out";
   reason: string;
 };
@@ -47,16 +51,55 @@ export function loadAuthoredPairwiseDir(dir: string): AuthoredPairLine[] {
       const t = line.trim();
       if (!t || t.startsWith("#")) continue;
       const row = JSON.parse(t) as AuthoredPairLine;
-      if (row.contested !== false) throw new Error(`${f}: contested must be false`);
       pairs.push(row);
     }
   }
   return pairs;
 }
 
+export type ReasonAlignmentReport = {
+  aligned: number;
+  total: number;
+  contestedExcluded: number;
+  failures: Array<{ pairKey: string; missing: string[] }>;
+};
+
+export function validateAuthoredReasonAlignment(
+  pairs: AuthoredPairLine[],
+  namesByPlayerId: Map<string, string>,
+): ReasonAlignmentReport {
+  let aligned = 0;
+  let contestedExcluded = 0;
+  const failures: ReasonAlignmentReport["failures"] = [];
+  for (const p of pairs) {
+    if (p.contested) {
+      contestedExcluded++;
+      continue;
+    }
+    const pairKey = [p.higherPlayerId, p.higherClubSeasonId, p.lowerPlayerId, p.lowerClubSeasonId].join(
+      "|",
+    );
+    if (isContestableReasonText(p.reason)) {
+      failures.push({ pairKey, missing: ["contestable-text"] });
+      continue;
+    }
+    const check = validateReasonNamesForPair(
+      p.reason,
+      p.higherPlayerId,
+      p.lowerPlayerId,
+      namesByPlayerId,
+    );
+    if (check.ok) aligned += 1;
+    else failures.push({ pairKey, missing: check.missing });
+  }
+  const scored = pairs.filter((p) => !p.contested).length;
+  return { aligned, total: scored, contestedExcluded, failures };
+}
+
 export function validateAuthoredPairwise(
   pairs: AuthoredPairLine[],
   ratings: ClubPlayerSeasonRating[],
+  namesByPlayerId?: Map<string, string>,
 ): AuthoredValidation {
   const errors: string[] = [];
   const pool = new Set(ratings.map((r) => `${r.playerId}\0${r.clubSeasonId}`));
@@ -85,6 +128,18 @@ export function validateAuthoredPairwise(
     if (!p.reason || p.reason.length < 24) errors.push(`reason too short: ${k}`);
     if (/Football judgement \(clearly higher/i.test(p.reason)) {
       errors.push(`template-like reason: ${k}`);
+    }
+    if (isContestableReasonText(p.reason) && !p.contested) {
+      errors.push(`contestable reason text requires drop or contested=true: ${k}`);
+    }
+    if (namesByPlayerId && !p.contested) {
+      const check = validateReasonNamesForPair(
+        p.reason,
+        p.higherPlayerId,
+        p.lowerPlayerId,
+        namesByPlayerId,
+      );
+      if (!check.ok) errors.push(`reason missing player names (${check.missing.join(", ")}): ${k}`);
     }
     const hi = ratingByKey.get(`${p.higherPlayerId}\0${p.higherClubSeasonId}`);
     void ratingByKey.get(`${p.lowerPlayerId}\0${p.lowerClubSeasonId}`);
@@ -139,7 +194,7 @@ export function authoredPairsToCsvRows(pairs: AuthoredPairLine[]): Array<{
   positionGroupA: string;
   positionGroupB: string;
   confidence: "strong" | "moderate";
-  contested: false;
+  contested: boolean;
   reason: string;
 }> {
   return pairs.map((p) => ({
@@ -157,7 +212,7 @@ export function authoredPairsToCsvRows(pairs: AuthoredPairLine[]): Array<{
     positionGroupA: p.positionGroup,
     positionGroupB: p.positionGroup,
     confidence: p.confidence,
-    contested: false,
+    contested: p.contested,
     reason: p.reason,
   }));
 }

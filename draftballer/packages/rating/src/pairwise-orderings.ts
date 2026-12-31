@@ -25,6 +25,7 @@ export type PairwiseOrderingRow = {
   positionGroupA: string;
   positionGroupB: string;
   reason: string;
+  contested?: boolean;
 };
 
 function stableHash(s: string): number {
@@ -213,7 +214,8 @@ export function pairwiseMatchRate(
   for (const r of ratings) {
     ovrMap.set(`${r.playerId}\0${r.clubSeasonId}`, r.ovr);
   }
-  const subset = split ? pairs.filter((p) => p.split === split) : pairs;
+  const scoring = pairs.filter((p) => !p.contested);
+  const subset = split ? scoring.filter((p) => p.split === split) : scoring;
   let matched = 0;
   for (const p of subset) {
     const hi = ovrMap.get(`${p.higherPlayerId}\0${p.higherClubSeasonId}`);

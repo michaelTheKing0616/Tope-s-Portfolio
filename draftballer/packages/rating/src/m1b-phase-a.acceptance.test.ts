@@ -13,6 +13,8 @@ import {
   emptyFlagStore,
   pairwiseMatchRate,
   maxSquadIntegerFraction,
+  loadAuthoredPairwiseDir,
+  validateAuthoredReasonAlignment,
 } from "./index.js";
 
 const root = process.env.DRAFTBALLER_ROOT ?? path.resolve(import.meta.dirname, "../../..");
@@ -107,14 +109,22 @@ describe("M1B Phase A acceptance", () => {
           positionGroupA: cols[6]!,
           positionGroupB: cols[7]!,
           confidence: cols[8] as "strong" | "moderate",
-          contested: cols[9] === "false",
+          contested: cols[9] === "true",
           reason: cols.slice(10).join(",").replace(/^"|"$/g, ""),
         };
       });
-    expect(pairs.every((p) => p.contested === true)).toBe(true);
+    expect(pairs.every((p) => p.contested === false)).toBe(true);
     expect(pairs.every((p) => p.reason.length > 40)).toBe(true);
     const tuning = pairwiseMatchRate(pairs, bundle.ratings, "tuning");
     expect(tuning.total).toBeGreaterThan(0);
+    const snap = loadSnapshotFromDir(snapDir);
+    const namesByPlayerId = new Map(
+      snap.clubSeasonMembersCcBySa.map((m) => [m.playerId, m.displayName ?? ""]),
+    );
+    const authored = loadAuthoredPairwiseDir(path.join(root, "data/curated/m1b-pairwise-authored"));
+    const align = validateAuthoredReasonAlignment(authored, namesByPlayerId);
+    expect(align.aligned).toBe(align.total);
+    expect(align.total).toBeGreaterThanOrEqual(600);
   });
 
   it("team strength reproducible from fixtures only", () => {

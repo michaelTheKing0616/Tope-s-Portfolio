@@ -11,3 +11,9 @@ const bundle = loadLatestSnapshot(root);
 const wikidataFixturePath = path.join(root, "data/fixtures/wikidata/pipeline-build.json");
 assertSnapshotIntegrity(bundle, { wikidataFixturePath });
 console.log("data-quality: snapshot integrity OK for", bundle.manifest.snapshotId);
+
+import { execSync } from "node:child_process";
+execSync("npx tsx scripts/validate-authored-pairwise-reasons.mjs", {
+  cwd: root,
+  stdio: "inherit",
+});

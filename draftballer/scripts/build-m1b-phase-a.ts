@@ -11,6 +11,7 @@ import {
   loadAuthoredPairwiseDir,
   pairwiseMatchRate,
   validateAuthoredPairwise,
+  validateAuthoredReasonAlignment,
   writeM1bArtifacts,
   type M1bRatingBundle,
 } from "../packages/rating/src/index.js";
@@ -71,12 +72,23 @@ const kaneBySeason = ratingBundle.ratings
 const after31 = ratingBundle.ratings.filter((r) => r.ovr === 31).length;
 
 const authoredDir = path.join(root, "data/curated/m1b-pairwise-authored");
+const namesByPlayerId = new Map(
+  bundle.clubSeasonMembersCcBySa.map((m) => [m.playerId, m.displayName ?? ""]),
+);
 const authoredLines = loadAuthoredPairwiseDir(authoredDir);
-const validation = validateAuthoredPairwise(authoredLines, ratingBundle.ratings);
+const validation = validateAuthoredPairwise(authoredLines, ratingBundle.ratings, namesByPlayerId);
 if (!validation.ok) {
   console.error("authored pairwise validation failed:");
   for (const e of validation.errors.slice(0, 30)) console.error(" ", e);
   throw new Error(`authored pairwise: ${validation.errors.length} validation error(s)`);
+}
+const reasonAlign = validateAuthoredReasonAlignment(authoredLines, namesByPlayerId);
+console.log(
+  `authored reason alignment: ${reasonAlign.aligned}/${reasonAlign.total}`,
+  reasonAlign.contestedExcluded ? `contested excluded ${reasonAlign.contestedExcluded}` : "",
+);
+if (reasonAlign.aligned !== reasonAlign.total) {
+  throw new Error(`authored reason alignment ${reasonAlign.aligned}/${reasonAlign.total}`);
 }
 const pairs = authoredPairsToCsvRows(authoredLines);
 const csvHeader =
